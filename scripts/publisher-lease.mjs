@@ -11,7 +11,7 @@ export function proposeClaim(state,queue,{jobId,date,expectedHead,now=Date.now()
  const lease={owner,jobId,nonce:randomUUID(),order:item.order,date,expectedHead,claimedAt:new Date(now).toISOString(),expiresAt:new Date(now+30*60000).toISOString()};return {outcome:'claimed',item,mutation:true,state:{...state,lease}};
 }
 export function proposeFinish(state,{nonce,jobId,result,proofRef,now=Date.now()}){
- const l=state.lease;if(!l||l.owner!==owner||l.nonce!==nonce||l.jobId!==jobId||Date.parse(l.expiresAt)<=now)throw Error('STALE_OR_FOREIGN_WRITER');if(!['published','failed'].includes(result)||!proofRef)throw Error('VERIFIED_RESULT_REFERENCE_REQUIRED');
+ const l=state.lease;if(l?.exceptionId)throw Error('EXCEPTION_FINISH_REQUIRED');if(!l||l.owner!==owner||l.nonce!==nonce||l.jobId!==jobId||Date.parse(l.expiresAt)<=now)throw Error('STALE_OR_FOREIGN_WRITER');if(!['published','failed'].includes(result)||!proofRef)throw Error('VERIFIED_RESULT_REFERENCE_REQUIRED');
  const next=structuredClone(state);next.lease=null;next.history.push({jobId,order:l.order,date:l.date,result,proofRef,finishedAt:new Date(now).toISOString()});if(result==='published')next.completedDates=[...new Set([...next.completedDates,l.date])];else{let f=next.failures.find(x=>x.order===l.order);if(!f){f={order:l.order,attempts:0};next.failures.push(f);}f.attempts++;f.nextAttemptAt=new Date(now+Math.min(60,2**f.attempts)*60000).toISOString();f.reasonRef=proofRef;}return next;
 }
 
@@ -26,6 +26,14 @@ export function proposeReconcileExpired(state,{owner:caller,jobId,nonce,expected
  if(!Number.isFinite(checked)||checked>now||now-checked>5*60000||!evidence.sourceChecked||!evidence.liveChecked)throw Error('FRESH_SOURCE_AND_LIVE_CHECK_REQUIRED');
  if(evidence.publication==='published'&&(!evidence.date||!evidence.canonicalVerified))throw Error('VERIFIED_PUBLICATION_REQUIRED');
  const next=structuredClone(state);next.lease=null;
+ if(l.exceptionId){
+  if(evidence.slug!==l.slug||(evidence.publication==='published'&&evidence.payloadHash!==l.payloadHash))throw Error('RECONCILIATION_EVIDENCE_REQUIRED');
+  next.exceptionReconciliation=[...(next.exceptionReconciliation??[]),{...l,result:'reconciled-'+evidence.publication,finishedAt:new Date(now).toISOString(),proofRef:evidence.proofRef,evidence}];
+  if(evidence.publication==='published'){
+   next.exceptionHistory=[...(next.exceptionHistory??[]),{id:l.exceptionId,owner:l.owner,jobId:l.jobId,date:l.date,slug:l.slug,payloadHash:l.payloadHash,approvalRef:l.approvalRef,proofRef:evidence.proofRef,result:'reconciled-published',finishedAt:new Date(now).toISOString()}];
+  }
+  return next;
+ }
  next.history.push({...l,result:'reconciled-'+evidence.publication,finishedAt:new Date(now).toISOString(),proofRef:evidence.proofRef,evidence});
  if(evidence.publication==='published')next.completedDates=[...new Set([...next.completedDates,evidence.date])];
  return next;

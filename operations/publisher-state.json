@@ -2,7 +2,19 @@
   "site": "gasfitter.ca",
   "version": 1,
   "soleOwner": "codex:publish-daily-vancouver-gas-guide",
-  "lease": null,
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:owner-exception:2026-11-29:bbq",
+    "nonce": "299efa34-e56e-4a4d-a27e-6b0e002b1f71",
+    "date": "2026-11-29",
+    "slug": "how-to-get-a-gas-line-run-to-your-bbq",
+    "exceptionId": "gasfitter-ca:2026-11-29:how-to-get-a-gas-line-run-to-your-bbq",
+    "payloadHash": "691cce5053c421bd9222a00d6b1829d4341bda42c9061087f6ebede72f1f3f81",
+    "approvalRef": "owner-approved-nov29-prepared-batch-via-coordinator-01a1d11b-2167-7e91-9df6-f41587937551",
+    "expectedHead": "3d9811c431a98c56439d62be57a92aca7c1f4746",
+    "claimedAt": "2026-11-29T21:19:54.719Z",
+    "expiresAt": "2026-11-29T21:49:54.719Z"
+  },
   "completedDates": [
     "2026-11-09",
     "2026-11-10",
