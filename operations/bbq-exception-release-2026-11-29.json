@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "batchDate": "2026-11-29",
   "type": "owner-approved-single-use-prepared-batch-exception",
-  "status": "source-completion-production-verification-pending",
+  "status": "published-production-verified",
   "url": "https://www.gasfitter.ca/how-to-get-a-gas-line-run-to-your-bbq/",
   "payloadHash": "691cce5053c421bd9222a00d6b1829d4341bda42c9061087f6ebede72f1f3f81",
   "claim": {
@@ -62,15 +62,174 @@
   "image": "Official exactCanadianWeber1500844photograph; sourceprovenance inoperations/nov29-bbq/image-provenance.json; same1600x900JPEG forhero/card/OG/Twitter",
   "siteCardFix": "operations/home-share-card-2026-11-29.json",
   "production": {
-    "commit": null,
-    "deployment": null,
-    "checks": "pending actual public release"
+    "commit": "128d2e84c54b5ce0d5cb79cc55930b0e7c31ecfe",
+    "deployment": "dpl_F7eUjd4qePdNkZwxfNtb4rsagd4G",
+    "providerState": "READY",
+    "verifiedAt": "2026-11-29T21:31:02.971570+00:00",
+    "url": "https://www.gasfitter.ca/how-to-get-a-gas-line-run-to-your-bbq/",
+    "checks": {
+      "exactTitleH1CanonicalDate": true,
+      "bodyWords": 2078,
+      "exactRenderedMainParagraphs": 26,
+      "visibleFAQAndMatchingSchema": 5,
+      "heroCardOGTwitterSameApprovedPhotograph": true,
+      "photographDimensions": [
+        1600,
+        900
+      ],
+      "photographSHA256": "50f4661269dedd845f19141baed6ebe3835fa1fca41dd8a3e772aa77804600b5",
+      "homepageBlogFeedSitemapDiscovery": true,
+      "releaseIdentityMatchesCommit": true,
+      "nativeNovember29GuidePreserved": true,
+      "leaseCleared": true,
+      "exceptionConsumedExactlyOnce": true
+    },
+    "browser": {
+      "observer": "Codex root, actual connected browser",
+      "viewports": [
+        [
+          1440,
+          1000
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "evidence": "browser/",
+      "articleCardsHeroFAQ": "Root actually inspected published desktop/phone hero, home and blog cards and phoneFAQs; fullphotograph and brand within framing; no horizontaloverflow",
+      "homeSharingCard": {
+        "url": "https://www.gasfitter.ca/share/home-v4.jpg",
+        "dimensions": [
+          1200,
+          630
+        ],
+        "ownBrand": "Gasfitter.ca",
+        "newImageURLMetadataVerified": true,
+        "desktopPhoneVisual": "passed",
+        "media": "AI-assisted editorial brand artwork using existing approved fireplace artwork/logo; no customer installation claim"
+      },
+      "planner": [
+        {
+          "viewport": "desktop",
+          "complete": {
+            "height": 1000,
+            "overflow": false,
+            "position": [
+              "561",
+              "446"
+            ],
+            "summary": "Known input: 151,000 BTU/h. Longest entered route: 53.0 ft to Example furnace. ",
+            "width": 1440
+          },
+          "incomplete": "Known input: 151,000 BTU/h. Longest route incomplete: connect appliances and enter every section length. ",
+          "restored": "Known input: 151,000 BTU/h. Longest entered route: 53.0 ft to Example furnace. "
+        },
+        {
+          "viewport": "phone",
+          "complete": {
+            "height": 844,
+            "overflow": false,
+            "position": [
+              "561",
+              "446"
+            ],
+            "summary": "Known input: 151,000 BTU/h. Longest entered route: 53.0 ft to Example furnace. ",
+            "width": 390
+          },
+          "incomplete": "Known input: 151,000 BTU/h. Longest route incomplete: connect appliances and enter every section length. ",
+          "restored": "Known input: 151,000 BTU/h. Longest entered route: 53.0 ft to Example furnace. "
+        }
+      ],
+      "cityPermitSource": "HTTPclient403 mitigated by actual currentCitybrowserpage, text and screenshot saved",
+      "untested": [
+        "Real-device touch dragging",
+        "Actual third-party social-network cached preview rendering"
+      ]
+    },
+    "fourRoles": {
+      "worker": "Existing sole-owner Codex writer actually performed same-slot guarded manualexception claim+finish; independentnativeunattendedwriter not established",
+      "checker": "Separate assistant source/HTTP/state audits plus root actual production desktop/phone browser; no native unattended checker proof",
+      "supervisor": "Root manual source/approval/hash/SOT/lease/head/deployment supervision; independent native supervisor unverified",
+      "externalWatchdog": "Independent worker/supervisor silence detection, delivered incidents/canaries/recovery unverified",
+      "operationally_complete": false
+    },
+    "evidenceArtifacts": [
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/article-desktop.jpg",
+        "relative": "browser/article-desktop.jpg",
+        "sha256": "99e0d9a764780fe4198d6b1cab66bd8934658e5cabc0d0f2b7bf48a5da47261c"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/article-phone.jpg",
+        "relative": "browser/article-phone.jpg",
+        "sha256": "62ec82bc8153b7f6f5d5576b917fa6c254ca6ec3887351287906ed1cfb62e5c5"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/blog-card-desktop.jpg",
+        "relative": "browser/blog-card-desktop.jpg",
+        "sha256": "247e7d2bd21e15739efab22e32b0ee9a167e3b92ffc190bb286b352e317afa23"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/blog-card-phone.jpg",
+        "relative": "browser/blog-card-phone.jpg",
+        "sha256": "702a480245badd150dcd607f5622bf1a05e1665b38dc3b61b8671d7007b28436"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/home-card-desktop.jpg",
+        "relative": "browser/home-card-desktop.jpg",
+        "sha256": "3f6d3a9deea1d326b3201d3280a5cda20a10d35ba171efb25ace180c56f67a80"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/home-card-phone.jpg",
+        "relative": "browser/home-card-phone.jpg",
+        "sha256": "08bce1fe097fc3d48c060eda350d6e53ddee213905c166ad5e789283c9714a4a"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/site-sharing-desktop.jpg",
+        "relative": "browser/site-sharing-desktop.jpg",
+        "sha256": "0d244ff7e113c3eb75dac8376999e0820e8a511f15e4ea0d26c78c3f5d8e4095"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/site-sharing-phone.jpg",
+        "relative": "browser/site-sharing-phone.jpg",
+        "sha256": "41298c74092a164197115859809be2ac5fcf9676374af15b8a53e0177148ea69"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/planner-results.json",
+        "relative": "browser/planner-results.json",
+        "sha256": "ed87810c8e67ae0f971f53a7fd6abf94050a9ff97b4a34094899f807a3cddad4"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/browser/city-gas-permit.json",
+        "relative": "browser/city-gas-permit.json",
+        "sha256": "c0d12fa3b5dae17e35e9519d72b52193d4765f945255fb54f8fac089b2e4089f"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/production-http.json",
+        "relative": "production-http.json",
+        "sha256": "42c967284660627f7551e8d0a6b633fb3f84cfd9027d1fcb8dd449bc99fc18c2"
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-nov29-bbq-release/final-state-audit.json",
+        "relative": "final-state-audit.json",
+        "sha256": "61c0fc9b69d09c6ed95e62b19696d0938bfd16fe31c7e68e0a5637dd7cb7825d"
+      }
+    ],
+    "receiptScope": "Post-release proof of the cited content release. This receipt-only update changes no article, image, SOT, queue, ordinary publisher state or schedule."
   },
   "fourRoles": {
-    "worker": "ExistingCodexsolewriterownerperformedrealguardedmanualexception",
-    "checker": "Preparedbundlepreviewpassed; rootproductiondesktop/phonepending",
-    "supervisor": "RootreviewandfreshSOT/lease/headchecks; independentnativeunattendedunverified",
-    "watchdog": "Independentdetection/delivery/canary/recoveryunverified"
+    "worker": "Existing sole-owner Codex writer actually performed same-slot guarded manualexception claim+finish; independentnativeunattendedwriter not established",
+    "checker": "Separate assistant source/HTTP/state audits plus root actual production desktop/phone browser; no native unattended checker proof",
+    "supervisor": "Root manual source/approval/hash/SOT/lease/head/deployment supervision; independent native supervisor unverified",
+    "externalWatchdog": "Independent worker/supervisor silence detection, delivered incidents/canaries/recovery unverified",
+    "operationally_complete": false
   },
-  "search": "Yellow currentNov29evidence: GSCsiteOwner/readablebutnotactivated; BingAPInotconfigured; acceptance/indexingunknown. Nonblocking; no setup change."
+  "search": "Yellow currentNov29evidence: GSCsiteOwner/readablebutnotactivated; BingAPInotconfigured; acceptance/indexingunknown. Nonblocking; no setup change.",
+  "bookkeeping": {
+    "completedAt": "2026-11-29T21:32:22.890Z",
+    "previousStatus": "source-completion-production-verification-pending",
+    "contentReleaseCommit": "128d2e84c54b5ce0d5cb79cc55930b0e7c31ecfe",
+    "historicalFields": "Claim, payload, finish preparation and exception history retained. Production fields now contain actual observed results rather than pre-release placeholders."
+  }
 }
