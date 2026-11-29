@@ -1,0 +1,170 @@
+{
+  "site": "gasfitter.ca",
+  "automation": "publish-daily-vancouver-gas-guide",
+  "date": "2026-11-29",
+  "status": "leased-source-publication-production-verification-pending",
+  "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z:eligible-retry1",
+  "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+  "slug": "renfrew-collingwood-tankless-water-heater-unknown-gas-line-route",
+  "title": "Tankless Water Heater Planning in Renfrew-Collingwood: What If Part of the Gas Line Is Unknown?",
+  "bodyWords": 2481,
+  "wordMethod": "Whitespace-separated tokens containing ASCII letters or digits; intro and section paragraphs only; excludes headings, FAQs, captions, source credits and boilerplate",
+  "claim": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z:eligible-retry1",
+    "nonce": "ccf02e82-55bd-4f7c-9268-1bdd1e7f4053",
+    "order": 12,
+    "date": "2026-11-29",
+    "expectedHead": "f29b552bdcd4869f25026ce3e28db74eb4468db2",
+    "claimedAt": "2026-11-29T17:11:55.132Z",
+    "expiresAt": "2026-11-29T17:41:55.132Z",
+    "commit": "3b1b1d738e5eac255c5a675bb4f989178fa8aa61",
+    "CAS": true
+  },
+  "sourceBinding": {
+    "runtimeA": "597e1b75ac9abe687f0e3908a4d038e3a8812228",
+    "selectedStateSource": "f29b552bdcd4869f25026ce3e28db74eb4468db2",
+    "claimSource": "3b1b1d738e5eac255c5a675bb4f989178fa8aa61",
+    "deploymentB": "pending actual commit"
+  },
+  "sot": {
+    "canonical": "https://github.com/SHTFTV/gasfitter-ca/blob/main/operations/site-sot.json",
+    "approvedRevision": 4,
+    "qualityPolicyVersion": 1,
+    "operatingStandardVersion": 2,
+    "sha256": "ae903d9c9fc9bfbbe24c28ac924e685973fb9e9cf636888d6d31812879d3b305",
+    "unchangedAtReload": true,
+    "canonicalStandard": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "canonicalStandardSHA256": "b44415c607e1e60af80df1dc56019309155ec22e119d2f8dcd59ae1b02886d75"
+  },
+  "rotation": {
+    "previous": "Dunbar-Southlands outdoor kitchen normalizedBBQ Nov28",
+    "next": "Renfrew-Collingwood tankless water heater order12",
+    "intent": "Unknown shared route remains blank/incomplete; separate current/proposed loads and staged professional scope"
+  },
+  "failedItems": [
+    {
+      "order": 7,
+      "proofRef": "operations/furnace-media-hold-2026-11-29.json",
+      "reason": "No inspected official source image met native resolution; retained third failure, continued eligible independent topic"
+    }
+  ],
+  "validation": {
+    "checks": {
+      "body": true,
+      "canonical": true,
+      "Article": true,
+      "FAQ": true,
+      "heroOGTwitter": true,
+      "photoHash": true,
+      "feedFirst": true,
+      "sitemap": true,
+      "discovery": true,
+      "oldGuidesUnchanged": true,
+      "planner": true,
+      "stableSources": true
+    },
+    "bodyWords": 2481,
+    "wordMethod": "Whitespace-separated tokens containing ASCII letters or digits; intro and section paragraphs only; excludes headings, FAQs, captions, source credits and boilerplate",
+    "build": "Exact bundledNode Vite client+SSR and138route prerender passed with supported configLoader runner; existing runtime/dependencies unchanged",
+    "checkedAt": "2026-11-29T17:19:18.255Z"
+  },
+  "photo": {
+    "receipt": "operations/image-provenance-2026-11-29.json",
+    "native": [
+      2236,
+      2990
+    ],
+    "output": [
+      1600,
+      900
+    ],
+    "brand": "Gasfitter.ca",
+    "wholeSubjectRetained": true,
+    "noUpscaling": true,
+    "source": "Exact RX/RXP-series image linked from Canadian RX199iN page; truthful manufacturer family credit"
+  },
+  "manufacturer": {
+    "model": "RX199iN Canada page; current linked RX199i REU-NB3237FF-US specification",
+    "maxGasInputBTUh": 199000,
+    "minGasInputBTUh": 15000,
+    "gasAndConfiguration": "Actual unit/fuel requires qualified confirmation",
+    "stableDocumentLinks": true
+  },
+  "planner": {
+    "prepublicationDesktop": "Actual production controls tested: add/edit/position,289000enteredBTUh and48ftlongest to retained furnace; blanksharedlength returned incomplete",
+    "phone": "pending final production check",
+    "limits": "No pipe sizing, pressure drop, meter capacity or installation feasibility approval"
+  },
+  "search": {
+    "checkedAt": "2026-11-29T17:08:51.676Z",
+    "color": "yellow",
+    "gsc": [
+      {
+        "siteUrl": "http://gasfitter.ca/",
+        "tags": [],
+        "dataSource": "GSC",
+        "ga4PropertyId": null,
+        "permissionLevel": "siteOwner",
+        "readable": true,
+        "activated": false,
+        "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+        "gscScope": "full",
+        "status": "Not activated",
+        "tagList": ""
+      },
+      {
+        "siteUrl": "https://gasfitter.ca/",
+        "tags": [],
+        "dataSource": "GSC",
+        "ga4PropertyId": null,
+        "permissionLevel": "siteOwner",
+        "readable": true,
+        "activated": false,
+        "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+        "gscScope": "full",
+        "status": "Not activated",
+        "tagList": ""
+      },
+      {
+        "siteUrl": "sc-domain:gasfitter.ca",
+        "tags": [],
+        "dataSource": "GSC",
+        "ga4PropertyId": null,
+        "permissionLevel": "siteOwner",
+        "readable": true,
+        "activated": false,
+        "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+        "gscScope": "full",
+        "status": "Not activated",
+        "tagList": ""
+      }
+    ],
+    "bing": {
+      "notConfigured": true,
+      "hint": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "dataSource": "bing"
+    },
+    "reason": "GSC properties verified/readable but activated=false; dashboard not selected, so sitemap/inspection reads unavailable. Bing API not configured in this connector; actual Bing ownership/acceptance/indexing unverified.",
+    "publicationBlocking": false
+  },
+  "fourRoles": {
+    "worker": "This existing scheduled Codex run performed actual leased source work; independent native cloud publisher not established",
+    "checker": "Root preview desktop/phone and actual production desktop planner checked; final deployed-page/phone planner verification pending; native unattended checker unverified",
+    "supervisor": "Root manual source/SOT/lease/target/metadata review; native unattended supervisor unverified",
+    "externalWatchdog": "Independent worker/supervisor silence detection, delivered incident/canary and recovery evidence unverified",
+    "operationally_complete": false
+  },
+  "production": {
+    "status": "pending",
+    "commit": null,
+    "deployment": null,
+    "proof": "Actual final release evidence retained after deployment; no fabricated pre-release verification"
+  },
+  "environmentRepairs": [
+    "Sandbox HTTPS/DNS denied; exact authorized scoped read-only retry succeeded",
+    "Localhost bind denied; localhost-only preview approved",
+    "Exact bundledNode/configLoader runner avoids hardened-app runtime and externalcache writes"
+  ],
+  "preparedAt": "2026-11-29T17:19:18.261Z"
+}

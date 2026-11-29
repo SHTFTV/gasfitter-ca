@@ -1,5 +1,224 @@
 [
   {
+    "slug": "renfrew-collingwood-tankless-water-heater-unknown-gas-line-route",
+    "title": "Tankless Water Heater Planning in Renfrew-Collingwood: What If Part of the Gas Line Is Unknown?",
+    "description": "Prepare an honest incomplete gas-line sketch for a Renfrew-Collingwood tankless project: known routes, unknown sections, current and proposed loads, and staged professional review.",
+    "date": "2026-11-29",
+    "neighbourhood": "Renfrew-Collingwood",
+    "appliance": "tankless-water-heater",
+    "intent": "unknown-concealed-gas-route-honest-incomplete-sketch-before-tankless-addition-or-replacement",
+    "contentOrigin": "Original gas-line assessment guide. Both the complete network and incomplete-record scenarios are fictional teaching examples, not surveyed customer properties.",
+    "intro": [
+      "If part of the gas route is concealed, a useful tankless-water-heater enquiry should show what you know and name what you do not. Leave an unconfirmed section unconfirmed; do not enter zero or borrow a length from an example to make the sketch appear complete. For a Renfrew-Collingwood addition or replacement, give a qualified gas contractor separate current and proposed equipment lists, the exact selected appliance documents and a clearly labelled partial route record. Ask what needs to be assessed before installation can be priced and accepted.",
+      "The Canadian documentation example is Rinnai RX199iN, as listed on Rinnai’s Canadian product page, with a documented maximum gas input of 199,000 BTU/h; the actual unit and fuel configuration still require confirmation. A complete fictional network below has a 37-foot tankless path, a 48-foot retained furnace path and a 32-foot retained barbecue path. A separate incomplete-record scenario deliberately has no confirmed length for the shared section. These examples explain record quality, not pipe sizing or capacity. The Gasfitter.ca planner records entered information; it cannot discover concealed piping, calculate pressure loss or approve an installation."
+    ],
+    "sections": [
+      {
+        "heading": "Describe the water-heating change without filling the gaps",
+        "paragraphs": [
+          "State whether you are considering a tankless addition, replacing an existing gas water heater or changing from another arrangement. Those are different proposals. Identify the present equipment as far as you can substantiate it, the intended appliance position and any equipment expected to remain. If the existing fuel or connection is unknown, say that. An enquiry can be useful before every field is complete; it becomes misleading when an assumption is presented as an inspected fact.",
+          "Keep the purchase decision separate from the installation assessment. A product selected for its appearance or advertised hot-water features does not establish the suitability of the existing gas branch. Give the contractor the proposed model and the actual information gap before asking for a final installation price. If an initial budget discussion must rely on assumptions, ask which assumptions they are and what later assessment could change. That distinction is particularly useful when a route cannot be confirmed from the information available at the first conversation."
+        ]
+      },
+      {
+        "heading": "Make the Renfrew-Collingwood address specific, not the assumptions",
+        "paragraphs": [
+          "The City’s Renfrew-Collingwood page identifies Renfrew Ravine and Still Creek, amenities along Kingsway and the eastern boundary with Burnaby. Those landmarks establish the project area, not a particular home’s construction or gas services. Give the actual address and identify the equipment location and affected spaces. Explain any shared access or authorization needed for assessment. Do not infer that a concealed branch follows the shortest path between rooms, or that a nearby appliance proves another connection is available. The appropriate professionals must assess the actual property and proposed work.",
+          "Use safely accessible photographs to orient the enquiry: the present water-heating equipment, proposed location and visible service relationships. Describe where each photograph was taken and what remains outside the view. Leave personal details and access codes out of a general enquiry. Do not remove covers, disturb gas components or open finishes to obtain a more impressive photograph. A contractor can identify what additional investigation is appropriate. Your initial record should help them understand where knowledge ends, rather than disguising limited access as a complete survey."
+        ]
+      },
+      {
+        "heading": "Keep a current-equipment list beside the proposed list",
+        "paragraphs": [
+          "The current list describes what is understood to be connected now. Give each item an identifier, its known model or fuel, the source of any input figure and whether further confirmation is needed. An existing water heater should not disappear from this list because you plan to replace it. If its status is uncertain, retain that uncertainty. A record of equipment visible in one room is not necessarily a complete inventory of the connected system.",
+          "The proposed list describes the intended final arrangement. In the fictional worked example, it retains a furnace and barbecue and introduces the selected tankless unit. If an old gas water heater is to be removed, mark that as proposed removal rather than treating it as completed. The qualified contractor must address and confirm the actual alteration. Keep any temporary construction arrangement separate from the final proposal. Two clearly labelled lists prevent an arithmetic total from silently mixing existing equipment, intended changes and work that has not yet happened.",
+          "For an additional fictional load-record check, suppose the old gas water heater is documented at an illustrative 40,000 BTU/h. With the retained 60,000 BTU/h furnace and 30,000 BTU/h barbecue, the current-list arithmetic is 130,000 BTU/h. The proposed-list arithmetic replaces that old water-heater entry with the selected 199,000 BTU/h tankless entry. It does not keep both as permanent final appliances merely because both documents remain in the folder. This comparison illustrates record keeping only; none of those existing ratings or completed removals has been observed at a customer property."
+        ]
+      },
+      {
+        "heading": "Identify the exact Canadian model and the input field",
+        "paragraphs": [
+          "Rinnai’s Canadian product page labels the example RX199iN and links its current SENSEI RX specification sheet, document 100000883(03), dated October 2026. The sheet identifies RX199i, technical model REU-NB3237FF-US, and lists gas consumption from 15,000 to 199,000 BTU/h. The Canadian page also lists that minimum and maximum. For this worked input record, use the documented 199,000 BTU/h maximum, not the lower modulation figure, a heating-output estimate or an advertised water-flow number. Keep the full model identifier and document with the record, and have the installer confirm the actual unit and intended fuel configuration.",
+          "The manufacturer’s linked installation and operation manual supports the same maximum gas-consumption figure and provides requirements for the actual installation. The RX and RXP are separate model designations; do not assume that features of a pump-equipped RXP are included with the selected RX. This guide supplies no conversion between water flow, temperature rise, electrical power, delivered heat and gas input. A specification cannot establish the condition of a concealed branch or supply at your property. If the model changes, update the documents and proposal for review instead of leaving the earlier inputs in place."
+        ]
+      },
+      {
+        "heading": "Build the complete fictional network without treating it as a survey",
+        "paragraphs": [
+          "For a complete teaching example, enter an 18-foot section from the meter record to a junction. The proposed tankless branch then has 16 feet and a 3-foot rise, producing an 18 plus 16 plus 3, or 37-foot, complete entered path. The retained furnace branch has 29 feet and a 1-foot rise beyond the junction, producing 48 feet. The retained barbecue branch has 12 feet and a 2-foot rise beyond the same junction, producing 32 feet.",
+          "The furnace has the longest entered path in this complete example. Record the shared physical section once in the network and identify which branches depend on it. Each complete appliance path includes that section when its route is considered. Adding all three complete paths does not give unique installed piping, because it repeats the shared section. These figures are entered lengths, not approved sizing values or calculated equivalent lengths. They are not measurements of a Renfrew-Collingwood property and must not be copied into an actual project to resolve a missing value."
+        ]
+      },
+      {
+        "heading": "Show an incomplete path with the missing section still missing",
+        "paragraphs": [
+          "Now consider a separate fictional record in which the meter-to-junction section is concealed and its length has not been confirmed. The record shows that shared section as UNCONFIRMED, with no length supplied. The visible tankless branch entries are 16 feet and a 3-foot rise. Their 19-foot subtotal is only the recorded portion after the junction. It is not a complete tankless route. The unknown shared section is not zero, and its absence cannot be repaired by using the 18 feet from the complete teaching example.",
+          "The same missing shared section affects every path that depends on it. The visible furnace entries total 30 feet and the barbecue entries total 14 feet, but neither is a complete meter-to-appliance route without the shared portion. In the planner, leaving that shared length blank makes the longest-route summary incomplete, even while the known entered input total remains visible. That input subtotal does not fill the route gap. Do not describe a partial route as a verified longest route for the real system. Ask the contractor what assessment is needed and what can responsibly be discussed before the missing information is confirmed.",
+          "A useful incomplete entry can read: shared section, length unconfirmed; connection relationship requires contractor confirmation; source is the current owner sketch; no physical alteration has been undertaken. Keep that note beside the partial route, not hidden in an unrelated email. It tells the assessor both what the drawing is intended to communicate and what it cannot establish."
+        ]
+      },
+      {
+        "heading": "Separate the largest input from the longest recorded route",
+        "paragraphs": [
+          "For the complete fictional equipment example, use illustrative retained inputs of 60,000 BTU/h for the furnace and 30,000 BTU/h for the barbecue. Their known-input subtotal is 90,000 BTU/h. Adding the selected unit's verified input gives 90,000 plus the documented 199,000 BTU/h maximum, or 289,000 BTU/h of entered planning arithmetic. These existing-appliance figures are teaching assumptions, not observed ratings. In a real record, identify the source of each figure and retain an unknown state for an input that has not been established.",
+          "A selected tankless unit can have the largest input while the retained furnace has the longest entered route. Keep those as separate observations, with the exact unit's verified rating determining the input comparison. Neither observation approves a shared section, regulator or meter. A mathematically correct total can also describe an incomplete appliance list. The qualified assessor must determine the relevant technical treatment of the actual system. The planner does not establish capacity from the sum, and this article supplies no meter-unit conversion or shortcut to an installation decision."
+        ]
+      },
+      {
+        "heading": "Use the planner without making an unknown look like zero",
+        "paragraphs": [
+          "In the Gasfitter.ca gas-line planner, identify the supply record, junction and relevant appliances, then enter only information you can support. Keep the complete fictional example separate from the incomplete project record. Leave the unconfirmed shared section’s length blank and explain the uncertainty in the notes. The summary should remain incomplete; entering a guessed positive length just to make a longest route appear would change the record without adding knowledge. A known-input sum can be displayed alongside an incomplete route, so read both parts of the summary before sharing it.",
+          "Before sharing an export, check appliance identifiers and branch relationships as well as numbers. Explain whether a figure was measured, taken from appropriate documentation or entered only to try the example. The planner cannot infer a hidden connection from an appliance's position on the screen. It records entered lengths and known inputs; it does not calculate pressure loss, specify pipe sizes or approve meter capacity. Ask the contractor to identify the information needed for the next assessment stage, and update the record when that information is appropriately confirmed."
+        ]
+      },
+      {
+        "heading": "Stage the assessment and identify what the quotation assumes",
+        "paragraphs": [
+          "An incomplete sketch can support an initial scope discussion without becoming a final installation approval. Ask what can be assessed from the supplied documents and photographs, what requires a site visit and whether further investigation is needed before a firm proposal is possible. The contractor should determine the appropriate process. Do not interpret a preliminary budget, a booked visit or a received enquiry as confirmation that the tankless installation can proceed on the assumed route.",
+          "Keep a short open-questions record with an owner for each item. For example: the shared route requires contractor confirmation; the exact appliance configuration requires document review; authorization for access requires the relevant owner's decision. Identify which purchasing or construction commitment depends on each answer. If an assumption changes, request an updated scope before relying on the original price. This makes the handoff concrete without prescribing how to expose services, test equipment or carry out the connection yourself."
+        ]
+      },
+      {
+        "heading": "Keep water-side, electrical and venting responsibilities explicit",
+        "paragraphs": [
+          "A gas-line assessment is not the whole tankless installation. Ask which qualified parties assess and carry out the water-side work, the selected equipment's electrical requirements and the actual venting or other installation requirements. Keep those work packages visible in the quotation rather than assuming one contractor has accepted everything. A suitable entered gas-input total cannot establish water-side suitability, electrical compatibility or permission to reuse an existing vent arrangement.",
+          "Give the responsible people the same selected model and current proposed location. If another trade's review changes the position or configuration, return that revision to the gas assessor. This article provides no plumbing layout, vent design, termination clearance or electrical connection instructions. It also makes no claim that changing to tankless requires a particular room alteration at every property. The installation proposal must address the actual equipment and site, with related responsibilities accepted by the appropriate qualified people."
+        ]
+      },
+      {
+        "heading": "Confirm supply information and the applicable authority",
+        "paragraphs": [
+          "Leave pressure information unknown unless an appropriate professional or utility record has supplied or confirmed it. Record what the information describes and where it came from. Do not manipulate a meter, regulator or test point to complete a planning form. Keep meter label units intact; a CFH marking is not an appliance BTU/h input to add directly to the list. Ask the assessor whether utility coordination is needed for the actual proposal and who will handle it.",
+          "The City says new natural-gas installations and alterations require a gas permit, with City or Technical Safety BC authority determined by the actual building and installation scope. TSBC’s alteration bulletin includes additions, replacements and removals. Confirm the relevant gas, plumbing, electrical and other permits with the responsible professionals. Do not treat an exception for a particular same-type replacement as permission for a different tank-to-tankless project. Keep property authorization, technical assessment and permit status separate; a submitted application or utility enquiry is not an approved installation.",
+          "Also check the current Vancouver retrofit requirements before purchasing. The City’s retrofit page carries a November 18, 2026 update describing Council direction to delay the water-heater replacement efficiency bylaw’s effective date to January 1, 2028, with amendments planned to return for enactment in December 2026. It separately identifies existing renovation requirements that remain in effect. That changing regulatory context is a reason to confirm the rules for the actual address, building and work package with the City. It does not establish that this proposed gas tankless installation is approved or that every replacement has identical requirements.",
+          "For the provincial starting point checked for this guide, section 30 of the BC Gas Safety Regulation adopts CSA B149.1-20 with the BC Schedule variations. A consultation about a later code edition is not itself adoption. The qualified installer must confirm the requirements applying when the actual work proceeds; this record supplies no pipe-size table, pressure-loss method or installation design."
+        ]
+      },
+      {
+        "heading": "Send the incomplete record with an honest next question",
+        "paragraphs": [
+          "Your enquiry can say: “We are considering a tankless water-heater project in Renfrew-Collingwood. Here are the current and proposed equipment lists, the selected model documents and the route information we can support. The shared section remains unconfirmed, so the displayed lengths are incomplete. Please identify the assessment needed and the gas, water-side, electrical and venting responsibilities before we proceed.” That is more useful than an apparently complete drawing whose missing section has been entered as zero.",
+          "Keep the record current as the assessment progresses. When a value is confirmed, identify its source and distinguish the revised record from the earlier partial version. Do not erase the reason the proposal changed or keep using an old export after the route or appliance changes. The aim is a staged, understandable handoff: known facts stay identifiable, unknowns stay visible and the appropriate people resolve them. A complete-looking sketch is not the objective; a truthful basis for qualified review is."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should an unknown concealed gas-line length be entered as zero?",
+        "answer": "No. Keep it unconfirmed and mark the record incomplete. Zero would imply a confirmed length rather than a missing measurement."
+      },
+      {
+        "question": "Can I use the 18-foot shared section from this example in my property sketch?",
+        "answer": "No. It is fictional. In the incomplete-record scenario, the shared length remains unconfirmed until appropriately assessed."
+      },
+      {
+        "question": "Is the 19-foot visible tankless branch a complete route?",
+        "answer": "No. It covers only the 16-foot section and 3-foot rise after the junction. The unconfirmed shared section is missing, so the complete route is unknown."
+      },
+      {
+        "question": "Which route is longest in the complete fictional example?",
+        "answer": "The retained furnace path is 48 feet, compared with 37 feet for the proposed tankless unit and 32 feet for the barbecue. All share the fictional 18-foot section."
+      },
+      {
+        "question": "Does the largest gas input identify the longest route?",
+        "answer": "No. In the complete fictional example, the tankless maximum input is 199,000 BTU/h while the retained furnace has the longest entered route at 48 feet. Those are separate observations and do not approve the supply."
+      },
+      {
+        "question": "Does the planner approve a tankless installation or meter capacity?",
+        "answer": "No. It records entered information and known inputs. It cannot discover concealed routes, calculate pressure loss, select pipe sizes or approve capacity or installation feasibility."
+      },
+      {
+        "question": "Does a gas-line quotation cover the whole tankless installation?",
+        "answer": "Do not assume so. Identify who accepts the water-side, electrical, venting and other relevant work, and which decisions remain unresolved."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rinnai Canada RX199iN: exact product page and current model documents",
+        "url": "https://www.rinnai.ca/residential/product-detail/rx199in"
+      },
+      {
+        "label": "Rinnai current SENSEI RX installation and operation manual 100000839",
+        "url": "https://rinnai.widen.net/content/l2ijec4uvv/original/100000839%20SENSEI%20RX%20Residential%20Installation%20and%20Operation%20Manual.pdf?u=dayyv3&download=true"
+      },
+      {
+        "label": "Rinnai SENSEI RX specification100000883(03), October2026: minimum/maximum gas consumption",
+        "url": "https://rinnai.widen.net/content/o2yxhloki9/original/100000883%2803%29%20SENSEI%20RX%20Residential%20Condensing%20Spec%20Sheet-English.pdf?u=dayyv3&download=true"
+      },
+      {
+        "label": "Gasfitter.ca gas-line planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "City of Vancouver: gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "FortisBC: upgrading natural-gas service",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "City of Vancouver: Renfrew-Collingwood",
+        "url": "https://vancouver.ca/news-calendar/renfrew.aspx"
+      },
+      {
+        "label": "City of Vancouver: current home-retrofit water-heater update",
+        "url": "https://vancouver.ca/green-vancouver/green-home-retrofits.aspx"
+      },
+      {
+        "label": "City of Vancouver: mechanical permit scope and exceptions",
+        "url": "https://vancouver.ca/home-property-development/mechanical-permit.aspx"
+      },
+      {
+        "label": "Technical Safety BC: gas-equipment/system alteration permitting",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting"
+      },
+      {
+        "label": "British Columbia Gas Safety Regulation: section30 and provincial Schedule",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004"
+      },
+      {
+        "label": "Technical Safety BC: status of the2025 gas-code consultation",
+        "url": "https://engage.technicalsafetybc.ca/2025-gas-codes-co-alarms"
+      },
+      {
+        "label": "Related: tank versus tankless water-heater comparison",
+        "url": "/tank-vs-tankless-gas-water-heaters/"
+      },
+      {
+        "label": "Related: gas-work handover records",
+        "url": "/gas-work-handover-records-bc/"
+      },
+      {
+        "label": "Rinnai: original RX/RXP-series manufacturer product image",
+        "url": "https://rinnai.widen.net/content/blzlu54nce/original/SENSEI%20RX%20and%20RXP_straight%20on.png?u=dayyv3&download=true"
+      }
+    ],
+    "bodyWordCount": 2481,
+    "image": "/images/renfrew-collingwood-rinnai-rx199in-tankless.jpg",
+    "imageAlt": "Rinnai RX-series tankless water heater in the manufacturer product image linked from its Canadian RX199iN page, with a Gasfitter.ca brand label",
+    "imageCredit": "Rinnai official RX/RXP-series product image linked from its Canadian RX199iN page. Framed and labelled Gasfitter.ca; not a customer installation.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "publishedAt": "2026-11-29T17:17:26.147154Z",
+    "imageProvenance": {
+      "sourceUrl": "https://rinnai.widen.net/content/blzlu54nce/original/SENSEI%20RX%20and%20RXP_straight%20on.png?u=dayyv3&download=true",
+      "sourcePage": "https://www.rinnai.ca/residential/product-detail/rx199in",
+      "originalDimensions": [
+        2236,
+        2990
+      ],
+      "derivativeDimensions": [
+        1600,
+        900
+      ],
+      "credit": "Rinnai",
+      "rights": "Owner-directed editorial use of the exact public manufacturer image; source and credit retained. No general manufacturer licence, partnership or endorsement asserted.",
+      "receipt": "operations/image-provenance-2026-11-29.json"
+    }
+  },
+  {
     "slug": "dunbar-southlands-outdoor-kitchen-gas-branch-before-patio-cabinets",
     "title": "Planning an Outdoor Kitchen in Dunbar-Southlands? Settle the Gas Branch Before the Patio and Cabinets",
     "description": "Plan a Dunbar-Southlands outdoor-kitchen gas branch before patio finishes and cabinets, with clear assessment, access, locating and restoration responsibilities.",

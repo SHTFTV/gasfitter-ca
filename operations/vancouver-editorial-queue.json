@@ -101,6 +101,16 @@
       "bodyWords": 2309,
       "url": "https://www.gasfitter.ca/dunbar-southlands-outdoor-kitchen-gas-branch-before-patio-cabinets/",
       "sourceState": "leased source publication; production verification pending"
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "renfrew-collingwood-tankless-water-heater-unknown-gas-line-route",
+      "title": "Tankless Water Heater Planning in Renfrew-Collingwood: What If Part of the Gas Line Is Unknown?",
+      "neighbourhood": "Renfrew-Collingwood",
+      "appliance": "tankless-water-heater",
+      "bodyWords": 2481,
+      "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+      "sourceState": "leased source publication; production verification pending"
     }
   ],
   "queue": [
@@ -261,9 +271,15 @@
       "order": 12,
       "neighbourhood": "Renfrew-Collingwood",
       "topic": "Unknown gas-line routes: how to prepare an honest incomplete sketch",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "tankless-water-heater",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-11-29",
+      "slug": "renfrew-collingwood-tankless-water-heater-unknown-gas-line-route",
+      "title": "Tankless Water Heater Planning in Renfrew-Collingwood: What If Part of the Gas Line Is Unknown?",
+      "bodyWords": 2481,
+      "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+      "productionVerification": "pending"
     },
     {
       "order": 13,
@@ -427,16 +443,21 @@
     }
   ],
   "lastScheduledRun": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "status": "source-ready-production-pending",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-11-28T17:23:20.403Z",
-    "url": "https://www.gasfitter.ca/dunbar-southlands-outdoor-kitchen-gas-branch-before-patio-cabinets/",
-    "slug": "dunbar-southlands-outdoor-kitchen-gas-branch-before-patio-cabinets",
-    "title": "Planning an Outdoor Kitchen in Dunbar-Southlands? Settle the Gas Branch Before the Patio and Cabinets",
-    "bodyWords": 2309,
-    "neighbourhood": "Dunbar-Southlands",
-    "appliance": "outdoor-kitchen",
-    "execution": "Existing Codex scheduled sole writer; not independent native cloud publisher proof"
+    "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z:eligible-retry1",
+    "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+    "bodyWords": 2481,
+    "neighbourhood": "Renfrew-Collingwood",
+    "appliance": "tankless-water-heater",
+    "failedItems": [
+      {
+        "order": 7,
+        "proofRef": "operations/furnace-media-hold-2026-11-29.json",
+        "reason": "No inspected official source image met native resolution; retained third failure, continued eligible independent topic"
+      }
+    ],
+    "execution": "Existing scheduled Codex sole writer; not independent native cloud publisher proof"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",

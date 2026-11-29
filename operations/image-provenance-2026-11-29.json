@@ -1,0 +1,22 @@
+{
+  "site": "gasfitter.ca",
+  "modelPage": "Rinnai RX199iN Canadian product page; currentlinkedRX199i technicalmodelREU-NB3237FF-US",
+  "sourcePage": "https://www.rinnai.ca/residential/product-detail/rx199in",
+  "sourceImage": "https://rinnai.widen.net/content/blzlu54nce/original/SENSEI%20RX%20and%20RXP_straight%20on.png?u=dayyv3&download=true",
+  "native": {
+    "width": 2236,
+    "height": 2990,
+    "sha256": "47096acbad2faafe8870619abbc4bdf0336aed2c53122a66168e63d7066d5e06"
+  },
+  "derivative": {
+    "path": "/images/renfrew-collingwood-rinnai-rx199in-tankless.jpg",
+    "width": 1600,
+    "height": 900,
+    "bytes": 30017,
+    "sha256": "6aa7306e244938972b8a16bbb74727527e704fd86c1fef11497914b721ed5023",
+    "operation": "Downsample and contain entire original manufacturer product image on white16:9canvas; own-brand label outsideunit; no upscaling or appliance retouching"
+  },
+  "credit": "Rinnai official RX/RXP-series product image linked from its Canadian RX199iN page. Framed and labelled Gasfitter.ca; not a customer installation.",
+  "rights": "Owner-directed editorial use of the exact public manufacturer image; source and credit retained. No general manufacturer licence, partnership or endorsement asserted.",
+  "checkedAt": "2026-11-29T17:14:04.312Z"
+}
