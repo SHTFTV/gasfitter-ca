@@ -2,16 +2,7 @@
   "site": "gasfitter.ca",
   "version": 1,
   "soleOwner": "codex:publish-daily-vancouver-gas-guide",
-  "lease": {
-    "owner": "codex:publish-daily-vancouver-gas-guide",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z",
-    "nonce": "13d84350-8595-4e8b-86b9-37f9085ecbff",
-    "order": 7,
-    "date": "2026-11-29",
-    "expectedHead": "597e1b75ac9abe687f0e3908a4d038e3a8812228",
-    "claimedAt": "2026-11-29T17:05:28.936Z",
-    "expiresAt": "2026-11-29T17:35:28.936Z"
-  },
+  "lease": null,
   "completedDates": [
     "2026-11-09",
     "2026-11-10",
@@ -157,14 +148,22 @@
       "result": "published",
       "proofRef": "operations/publishing-run-2026-11-28.json",
       "finishedAt": "2026-11-28T17:51:46.829Z"
+    },
+    {
+      "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z",
+      "order": 7,
+      "date": "2026-11-29",
+      "result": "failed",
+      "proofRef": "operations/furnace-media-hold-2026-11-29.json",
+      "finishedAt": "2026-11-29T17:11:04.932Z"
     }
   ],
   "failures": [
     {
       "order": 7,
-      "attempts": 2,
-      "nextAttemptAt": "2026-11-26T04:30:47.024Z",
-      "reasonRef": "operations/publishing-run-2026-11-25.json"
+      "attempts": 3,
+      "nextAttemptAt": "2026-11-29T17:19:04.932Z",
+      "reasonRef": "operations/furnace-media-hold-2026-11-29.json"
     },
     {
       "order": 5,

@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-29",
+  "status": "failed-item-retained-continuing-independent-eligible-topic",
+  "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z",
+    "nonce": "13d84350-8595-4e8b-86b9-37f9085ecbff",
+    "order": 7,
+    "date": "2026-11-29",
+    "expectedHead": "597e1b75ac9abe687f0e3908a4d038e3a8812228",
+    "claimedAt": "2026-11-29T17:05:28.936Z",
+    "expiresAt": "2026-11-29T17:35:28.936Z"
+  },
+  "articleOrder": 7,
+  "reason": "All inspected official furnace source photographs are below required native1600x900 dimensions. No upscaling, generated substitute or misleading model image used.",
+  "media": {
+    "status": "no-passing-feature-photo",
+    "requirement": "native source at least1600wide900high; no upscaling",
+    "checked": [
+      {
+        "file": "ml196e.png",
+        "dimensions": [
+          633,
+          535
+        ],
+        "sha256": "a6bd79ea168562f924e5fba178888685a610a9a08262f2eabf68e55ec137fd26",
+        "pass": false
+      },
+      {
+        "file": "ml196e-support.jpg",
+        "dimensions": [
+          1920,
+          640
+        ],
+        "sha256": "066fa17f5dca5961db2536072490e8b6271a38b6161df7980560d8e9bb8c6399",
+        "pass": false
+      },
+      {
+        "file": "r962v-original.jpg",
+        "dimensions": [
+          327,
+          600
+        ],
+        "sha256": "8d062a4eae9351b34fa7294ffa914ad87c069b7cb40834b4194900b7a791d70c",
+        "pass": false
+      }
+    ],
+    "primary_sources": {
+      "lennox_product": "https://www.lennox.com/residential/products/heating-cooling/furnaces/ml196e",
+      "lennox_june2026_catalog": "https://s7d9.scene7.com/is/content/lennoxinternational/211280-04-000pdf",
+      "lennox_product_photo": "https://www.lennox.com/dA/d346054110/ml196e-prod.png",
+      "lennox_support_photo": "https://www.lennox.com/dA/8e8b44ce05/ml196e-prod-supportimage.jpg",
+      "lennox_brochure": "https://www.lennox.com/dA/f6a59384f2/ProductBrochureMERITGasFurnaceCard.pdf",
+      "rheem_canada_current": "https://www.rheem.ca/product/rheem-r962v-endeavor-line-classic-plus-series-gas-furnace-r962v1005a21m4scaprhc/",
+      "rheem_BIM": "https://bim.rheem.com/viewitems/residential-split-gas-furnace/r962v-endeavor-line-classic-plus-series-gas-furnac",
+      "rheem_original": "https://bim.rheem.com/Asset/R962V---Endeavor--Line-Classic-Plus---Series-Gas-Furnace.jpg"
+    },
+    "notes": [
+      "Lennoxbrochure724squareproductrasterfails;2559x3309backgroundisnotfurnacephoto.",
+      "RheemCanada1280squareWEBPfailsnativewidth.",
+      "ExactLennox070codeisnotassumed70k;currenttechnicalmodeltablemustconfirm66kinput. No completecandidateclaimed."
+    ]
+  },
+  "articlePublished": false,
+  "sourceDraft": "Hastings-Sunrise furnace replacement research retained locally; not committed as an article",
+  "nextAction": "Retain bounded failure/backoff and continue next eligible non-BBQ neighbourhood/appliance through a fresh existing-writer lease; no second writer",
+  "checkedAt": "2026-11-29T17:11:04.926Z"
+}
