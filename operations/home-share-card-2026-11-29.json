@@ -1,0 +1,23 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-11-29",
+  "request": "Owner reported Gasfitter.ca site card looked gross; replace actual homepage social placard, preserving article images",
+  "source": "Previously approved fireplace brand artwork and Gasfitter.ca logo, supplied as built-in image_gen edit references",
+  "tool": "Built-in image_gen",
+  "prompt": "Edit target image1: existing approved warm fireplace interior photograph. Supporting brand input image2: approved Gasfitter.ca logo. Create an elegant photographic website sharing card, wide 16:9 composition. Preserve the fireplace, marble surround, flames, furniture, snowy window and warm lighting as shown, no invented installations or new scenery. Keep the actual photograph prominent across the whole card. In the dark upper-left negative space, place a clean highly legible rendition of the approved Gasfitter.ca brand: italic white Gasfitter.ca lettering with the existing orange swoosh/flame motif, accurately spelled, tasteful and restrained. Preserve brand identity, no unrelated new logo. Optional small single line below in white: \"Gas lines. Fireplaces. Outdoor connections.\" No workflow boxes, numbered steps, giant text panels, generic clip art or extra copy. Keep logo and any text well inside generous crop-safe margins. No claims of an actual customer property or location. Keep full fireplace visible. The supplied logo has a transparent/light preview background: do not reproduce any checkerboard or white background rectangle; integrate the white/orange logo on the dark photographic wall.",
+  "asset": "/images/gasfitter-home-share-v4.jpg",
+  "publicShare": "/share/home-v4.jpg",
+  "dimensions": [
+    1200,
+    630
+  ],
+  "sha256": "79f889e422762f1b961a1ab19261fa74ac0ad78281985d2982401012f888d78a",
+  "generatedNative": [
+    1672,
+    941
+  ],
+  "operation": "Downsample and center crop generated deliverable to1200x630 without enlarging",
+  "disclosure": "AI-assisted editorial brand artwork; not a verified installation, named property or customer project photograph",
+  "scope": "Only homepage OG/Twitter image generation and alt metadata; legacy home.jpg copied for compatibility. Article/guide images and dates unchanged.",
+  "productionVerification": "pending"
+}

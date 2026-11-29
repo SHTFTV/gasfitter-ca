@@ -1,0 +1,76 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-11-29",
+  "batchDate": "2026-11-29",
+  "type": "owner-approved-single-use-prepared-batch-exception",
+  "status": "source-completion-production-verification-pending",
+  "url": "https://www.gasfitter.ca/how-to-get-a-gas-line-run-to-your-bbq/",
+  "payloadHash": "691cce5053c421bd9222a00d6b1829d4341bda42c9061087f6ebede72f1f3f81",
+  "claim": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:owner-exception:2026-11-29:bbq",
+    "nonce": "299efa34-e56e-4a4d-a27e-6b0e002b1f71",
+    "date": "2026-11-29",
+    "slug": "how-to-get-a-gas-line-run-to-your-bbq",
+    "exceptionId": "gasfitter-ca:2026-11-29:how-to-get-a-gas-line-run-to-your-bbq",
+    "payloadHash": "691cce5053c421bd9222a00d6b1829d4341bda42c9061087f6ebede72f1f3f81",
+    "approvalRef": "owner-approved-nov29-prepared-batch-via-coordinator-01a1d11b-2167-7e91-9df6-f41587937551",
+    "expectedHead": "3d9811c431a98c56439d62be57a92aca7c1f4746",
+    "claimedAt": "2026-11-29T21:19:54.719Z",
+    "expiresAt": "2026-11-29T21:49:54.719Z"
+  },
+  "claimCommit": "585bb510155c69c501a0e05cb0448f047168f54f",
+  "sourceHead": "3d9811c431a98c56439d62be57a92aca7c1f4746",
+  "finishPreparedAt": "2026-11-29T21:23:26.424Z",
+  "ordinaryHistoryPreserved": true,
+  "ordinaryQueuePreserved": true,
+  "nativeNov29ArticlePreserved": true,
+  "exceptionState": {
+    "id": "gasfitter-ca:2026-11-29:how-to-get-a-gas-line-run-to-your-bbq",
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:owner-exception:2026-11-29:bbq",
+    "date": "2026-11-29",
+    "slug": "how-to-get-a-gas-line-run-to-your-bbq",
+    "payloadHash": "691cce5053c421bd9222a00d6b1829d4341bda42c9061087f6ebede72f1f3f81",
+    "approvalRef": "owner-approved-nov29-prepared-batch-via-coordinator-01a1d11b-2167-7e91-9df6-f41587937551",
+    "claimHead": "3d9811c431a98c56439d62be57a92aca7c1f4746",
+    "finishHead": "585bb510155c69c501a0e05cb0448f047168f54f",
+    "proofRef": "operations/bbq-exception-release-2026-11-29.json",
+    "result": "source-committed",
+    "finishedAt": "2026-11-29T21:23:26.418Z"
+  },
+  "approvedSOTSHA256": "ae903d9c9fc9bfbbe24c28ac924e685973fb9e9cf636888d6d31812879d3b305",
+  "validation": {
+    "bodyWords": 2078,
+    "bodyRecorded": 2078,
+    "faqCount": 5,
+    "title": true,
+    "canonical": true,
+    "homeCard": [
+      "<meta property=\"og:image\" content=\"https://www.gasfitter.ca/share/home-v4.jpg\"/>",
+      "<meta name=\"twitter:image\" content=\"https://www.gasfitter.ca/share/home-v4.jpg\"/>"
+    ],
+    "imageSHA256": "50f4661269dedd845f19141baed6ebe3835fa1fca41dd8a3e772aa77804600b5",
+    "sitemap": true,
+    "feed": true,
+    "home": true,
+    "blog": true,
+    "existingNative": true
+  },
+  "tests": "Existing ordinary regressions plus3single-use exception tests passed; synthetic test evidence, not unattended operational proof",
+  "publication": "Actual article added with actualNovember29release timestamp; rawreviewpayload+image unchanged; existing dailycompletion untouched",
+  "image": "Official exactCanadianWeber1500844photograph; sourceprovenance inoperations/nov29-bbq/image-provenance.json; same1600x900JPEG forhero/card/OG/Twitter",
+  "siteCardFix": "operations/home-share-card-2026-11-29.json",
+  "production": {
+    "commit": null,
+    "deployment": null,
+    "checks": "pending actual public release"
+  },
+  "fourRoles": {
+    "worker": "ExistingCodexsolewriterownerperformedrealguardedmanualexception",
+    "checker": "Preparedbundlepreviewpassed; rootproductiondesktop/phonepending",
+    "supervisor": "RootreviewandfreshSOT/lease/headchecks; independentnativeunattendedunverified",
+    "watchdog": "Independentdetection/delivery/canary/recoveryunverified"
+  },
+  "search": "Yellow currentNov29evidence: GSCsiteOwner/readablebutnotactivated; BingAPInotconfigured; acceptance/indexingunknown. Nonblocking; no setup change."
+}
