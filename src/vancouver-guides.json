@@ -1,5 +1,195 @@
 [
   {
+    "slug": "carbon-monoxide-warning-signs-in-the-home",
+    "title": "Carbon Monoxide Warning Signs in the Home",
+    "description": "If a CO alarm sounds or exposure is suspected, leave immediately and call 911 outside. Learn warning signs, alarm preparation and safe professional follow-up.",
+    "date": "2026-11-30",
+    "publishedAt": "2026-11-30T19:56:27.927Z",
+    "neighbourhood": "BC household safety; owner-approved citywide extra",
+    "appliance": "carbon-monoxide-safety",
+    "intent": "emergency-response-alarm-preparation-and-professional-follow-up",
+    "image": "/images/gasfitter-kidde-cobdl-ca.jpg",
+    "imageAlt": "Official Kidde Canada COBDL-CA carbon monoxide alarm product photograph, framed with the Gasfitter.ca brand",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "imageCredit": "Kidde Canada: COBDL-CA official product photograph. Framed and labelled by Gasfitter.ca. Product image; not a customer installation.",
+    "rightsEvidence": "Owner-directed use of public official manufacturer image with exact credit and source link. No separate licence, endorsement or partnership asserted.",
+    "imageProvenance": {
+      "sourceUrl": "https://a.mktgcdn.com/p/2eVUC2s_oZkfElgY6sprBi3T5f--QenuOZVJohX66-I/3000x3000.jpg",
+      "sourcePage": "https://www.kiddecanada.com/en/products/carbon-monoxide-alarms/carbon-monoxide-alarm-aa-battery-powered-cobdl-ca",
+      "originalDimensions": [
+        3000,
+        3000
+      ],
+      "derivativeDimensions": [
+        1600,
+        900
+      ],
+      "credit": "Kidde Canada",
+      "receipt": "operations/nov30-co/image-transform.json"
+    },
+    "contentOrigin": "Original safety education; hypothetical household examples are explicitly labelled. No inspection, diagnosis or customer incident represented.",
+    "intro": [
+      "If your carbon monoxide alarm sounds, or you suspect carbon monoxide exposure, leave the building immediately and get to fresh air. Call 911 from outside. Tell the dispatcher about symptoms and anyone still inside. Do not search for the source, silence the warning and stay, or go back until emergency responders say it is safe. This is an emergency response, not an appointment request for a gas fitter.",
+      "Carbon monoxide has no colour, smell or taste. You cannot use your senses to decide that a room is safe, and feeling well does not rule out a dangerous situation. A working, appropriately installed CO alarm and professional appliance maintenance serve different purposes. This guide explains warning signs, household preparation and useful service records without giving instructions for combustion testing, repairing gas equipment or deciding when re-entry is safe."
+    ],
+    "sections": [
+      {
+        "heading": "Symptoms are reasons to act, not a home diagnosis",
+        "paragraphs": [
+          "Health Canada identifies headache, tiredness, dizziness, nausea and shortness of breath among possible symptoms. More severe exposure can cause confusion, impaired coordination, loss of consciousness and death. These symptoms can have other causes, which is precisely why an online checklist cannot diagnose the situation. If exposure is suspected, leave and get emergency help rather than waiting for the symptoms to become unmistakable. Tell responders what happened and follow their medical direction.",
+          "A concerning pattern is several people becoming ill in the same space, especially if they feel better away from the building. Technical Safety BC highlights this pattern in its current safety guidance. Do not deliberately return to see whether symptoms recur, and do not send somebody else inside to test your theory. A person who cannot describe symptoms clearly may need particular help getting out. Give dispatchers factual information about anyone needing assistance; do not attempt a dangerous rescue yourself."
+        ]
+      },
+      {
+        "heading": "An alarm warning takes priority over household explanations",
+        "paragraphs": [
+          "Imagine a hypothetical household where an alarm sounds while dinner is being prepared. One person suggests the alarm is old, another thinks cooking steam caused it, and a third feels completely fine. None of those explanations establishes that the air is safe. The household should leave, call from outside and let emergency responders determine the situation. Troubleshooting the device belongs after the immediate safety response, with the actual model instructions and the building cleared for entry.",
+          "This example is not a reported customer incident. Its purpose is to show how ordinary disagreements can delay a clear action. Decide on the basic response before an emergency occurs: leave together when possible, use a safe meeting place and call emergency services. Keep the explanation simple enough for visitors and children to understand. A long group discussion, an internet search or a message to a landlord should not become a condition for leaving."
+        ]
+      },
+      {
+        "heading": "A gas smell and carbon monoxide are different warnings",
+        "paragraphs": [
+          "The familiar rotten-egg smell associated with supplied natural gas comes from added odorant. Carbon monoxide itself does not have that warning smell. A home can therefore have a CO problem without smelling like a gas leak. Conversely, a gas smell should never be dismissed because the CO alarm is quiet. Different detection devices identify different hazards; one device's silence does not certify the absence of another hazard.",
+          "For a suspected gas leak, leave the area and contact emergency assistance from a safe place. FortisBC publishes a 24-hour emergency number, 1-800-663-9911, and also directs people to 911 for emergencies. This guide prioritizes 911 from outside when a CO alarm sounds or exposure is suspected. Do not delay medical or fire response while deciding which appliance might be involved. Tell the dispatcher about both a smell and any alarm or symptoms if those observations exist."
+        ]
+      },
+      {
+        "heading": "Appliance appearance cannot prove the air is safe",
+        "paragraphs": [
+          "Staining, repeated shutdowns, unusual operating behaviour or visible damage should be reported to the qualified contractor responsible for the equipment. They are observations to document when it is safe, not a reliable household CO test. Do not remove covers, inspect a live burner closely, interfere with venting or try changing a regulator to investigate. An appliance can need attention even when nobody has noticed a dramatic visual change.",
+          "Flame colour is particularly easy to oversimplify. Appliances and burner designs differ, and a decorative fireplace does not necessarily have the same normal appearance as a cooking burner. We do not use a universal yellow-flame rule here. Describe what changed compared with the equipment's normal operation and give the contractor the exact model. If there is an alarm or suspected exposure, skip the documentation task and leave first. Photographs and service notes can wait until the space is cleared."
+        ]
+      },
+      {
+        "heading": "Choose Canadian-certified alarms and follow their own instructions",
+        "paragraphs": [
+          "Health Canada advises choosing CO alarms certified for use in Canada and following the manufacturer's installation, testing and replacement instructions. Check the certification information on the actual product or packaging rather than assuming that an online seller's picture is sufficient. A smoke alarm is not automatically a CO alarm, and a combination unit must explicitly identify the hazards it detects. Confirm the device's function before relying on it for a particular warning.",
+          "The product photograph in this article shows Kidde Canada's COBDL-CA, an AA-battery-powered CO alarm with a digital display. It is a real manufacturer product image, not an installation at a BC home or an endorsement of one purchasing choice. The display in that promotional photograph is not a measurement from your building. We do not interpret it as a safe threshold or use it to teach alarm response settings. Use the exact instructions supplied with your actual device."
+        ]
+      },
+      {
+        "heading": "Learn signals before an emergency, not during one",
+        "paragraphs": [
+          "CO alarms can communicate alarm, trouble, battery and end-of-life conditions differently. Model-specific instructions matter. Save the manual where you can reach it without depending on a single person's phone, and note which model is installed in each location. Do not assume that a beep sequence described in a video for a different device applies to yours. A test button, display or indicator should be understood through the actual manufacturer documentation.",
+          "If you cannot safely identify a warning and suspect CO, get outside and call for help. This article deliberately does not give a universal chirp-count shortcut that might cause someone to stay in danger. Once the immediate situation is resolved, arrange the appropriate replacement or repair for a fault indication. Removing a battery and postponing the issue leaves a gap in protection. Follow the manufacturer's replacement requirements rather than waiting for a device to look worn out."
+        ]
+      },
+      {
+        "heading": "Placement is a model and building question",
+        "paragraphs": [
+          "Health Canada's prevention guidance recommends CO alarms in the home and near sleeping areas, following the manufacturer's directions. The actual mounting location and building requirements need to be checked for the selected equipment. Do not copy a social-media photograph as an installation diagram. Keep the instructions available to whoever is responsible for installation, including a landlord, property manager or qualified installer where required.",
+          "For an existing home, make a simple device inventory while no emergency is underway. Record each location, model, power source and replacement information. The inventory helps identify unanswered questions, such as a bedroom area with no confirmed protection or a device nobody can identify. It does not prove code compliance. Ask the appropriate building or fire-safety authority when the building's requirements are unclear, especially for shared premises, alterations or a change in occupancy."
+        ]
+      },
+      {
+        "heading": "Maintenance and detection protect different parts of the problem",
+        "paragraphs": [
+          "An alarm warns about a hazard; it does not maintain the furnace, water heater, fireplace or vent. Technical Safety BC and BC's public safety guidance emphasize qualified inspection and maintenance of fuel-burning equipment. Follow the equipment manufacturer's service requirements and arrange work with appropriately licensed people. A filter change, a quiet appliance or a recently paid gas bill is not evidence that combustion and venting have been assessed.",
+          "When requesting routine service, provide the equipment model, the last service record and the concern you want investigated. Ask what the completed service includes and what findings will be documented. Avoid writing a job description that assumes a diagnosis before anyone has assessed the appliance. For example, 'the appliance repeatedly stops during normal use' is more useful than declaring that one specific part must be replaced. Any urgent alarm or exposure concern follows the emergency route instead of the routine booking queue."
+        ]
+      },
+      {
+        "heading": "Winter outages need a plan that does not bring combustion indoors",
+        "paragraphs": [
+          "Health Canada warns against operating fuel-burning generators indoors, in garages or sheds. Its guidance specifies operating a generator at least six metres from a home or building and away from openings through which exhaust could enter. That advice does not turn every outdoor location into an approved generator setup; follow the exact equipment instructions and applicable requirements. A garage door being open does not make indoor engine operation safe.",
+          "BBQs, camping stoves and other outdoor cooking equipment are not substitutes for indoor heating. Do not use an oven to heat a room. Plan an outage response before cold weather, including a safe place to stay if heat cannot be maintained. Keep emergency contacts and necessary supplies accessible. A hypothetical family comparing a hotel stay with bringing an outdoor appliance inside should treat those as fundamentally different safety choices, not interchangeable methods of keeping warm."
+        ]
+      },
+      {
+        "heading": "Keep vent concerns visible without attempting a repair",
+        "paragraphs": [
+          "Outdoor snow, debris or a change near an exhaust termination can be important information for the contractor. Observe only from a safe, accessible position; do not climb onto a roof, dismantle a termination or restart equipment after a warning to see whether clearing something helped. The correct response depends on the equipment, the hazard and the person responsible for assessing it. A photograph taken during ordinary safe conditions may help communicate a concern, but is not a vent inspection.",
+          "Include nearby work in the service history when relevant. If landscaping, an enclosure or renovation has changed the area around equipment, tell the assessor what changed and when. Do not state that a change caused a CO event without evidence. A useful record separates observation from conclusion: 'a new enclosure was added last month' is an observation; 'the enclosure caused the poisoning' requires an investigation. Preserve that distinction when speaking to a contractor, landlord or insurer."
+        ]
+      },
+      {
+        "heading": "Rentals and strata buildings need clear responsibilities",
+        "paragraphs": [
+          "If you rent, tell the landlord or property manager about missing, damaged or unidentifiable alarms and keep a dated record of the communication. That administrative step is not the emergency response if a warning sounds. Leave and call emergency services first. Technical Safety BC specifically encourages renters to discuss CO alarms with landlords. Resolve who supplies, installs, tests and replaces the actual equipment instead of assuming somebody else has handled every task.",
+          "In a strata or other shared building, an alarm can raise questions about more than one dwelling or a common mechanical space. Report the exact location and observed warning to emergency responders and the responsible building contact. Do not enter a locked mechanical room or neighbouring unit to investigate. Management should coordinate access and professional follow-up through its established procedures. This guide does not define every building's legal alarm obligations or replace a building-specific fire-safety plan."
+        ]
+      },
+      {
+        "heading": "Keep a useful record after the emergency is cleared",
+        "paragraphs": [
+          "After responders confirm that entry is safe, write down the event time, alarm location, who attended and the directions you were given. Keep the actual service and repair documents. Do not invent a concentration reading if nobody supplied one, and distinguish your recollection from an instrument result documented by a professional. If an appliance remains out of service, preserve the instructions about that restriction until the responsible professional authorizes the next step.",
+          "A hypothetical handover note might say that the household evacuated, emergency services attended and a qualified contractor's follow-up is scheduled. It should not say 'everything is safe now' merely because the alarm stopped. Record the actual clearance and any remaining conditions. Ask for clarification when a document is unclear rather than translating it into a broad assurance. This keeps future occupants, building contacts and service providers from relying on an unsupported conclusion."
+        ]
+      },
+      {
+        "heading": "Make the household plan readable and easy to find",
+        "paragraphs": [
+          "A practical household note can identify the meeting place, emergency calling method and the person who may need assistance. Keep it concise and accessible for everyone using the space. Translate or explain the response where needed, and do not depend on a child remembering a technical explanation. Visitors should know the basic leave-and-call action without being expected to understand the building's gas system or alarm catalogue.",
+          "Review the plan when people move in, equipment changes or the household's assistance needs change. Keep routine maintenance information separate from emergency instructions so somebody looking for help is not distracted by a booking form. Gasfitter.ca can help readers organize a future service enquiry and understand gas-line project records, but a website cannot clear a building or provide an emergency dispatch service. When an alarm sounds or exposure is suspected, leave immediately and call 911 from outside."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What should I do if my CO alarm sounds?",
+        "answer": "Leave the building immediately, move to fresh air and call 911 from outside. Do not search for the source or return until emergency responders say it is safe."
+      },
+      {
+        "question": "Can I smell carbon monoxide?",
+        "answer": "No. Carbon monoxide has no colour, smell or taste. Natural gas odorant is a different warning; a quiet CO alarm does not make a suspected gas leak safe."
+      },
+      {
+        "question": "Does feeling well prove an alarm is false?",
+        "answer": "No. Do not wait for symptoms or investigate inside. Leave and call emergency services from outside."
+      },
+      {
+        "question": "Can flame colour tell me whether my home is safe?",
+        "answer": "No. Appearance is not a reliable household CO test. Report equipment concerns to a qualified contractor after any emergency has been resolved."
+      },
+      {
+        "question": "Does an alarm replace appliance maintenance?",
+        "answer": "No. Detection and qualified equipment maintenance serve different purposes. Follow the actual alarm and appliance instructions."
+      },
+      {
+        "question": "Is the featured alarm a reading from a BC home?",
+        "answer": "No. It is Kidde Canada’s official COBDL-CA product photograph, credited and framed by Gasfitter.ca. Its promotional display is not a site measurement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Health Canada: preventing carbon monoxide exposure",
+        "url": "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide/preventing-exposure.html"
+      },
+      {
+        "label": "Health Canada: carbon monoxide overview and symptoms",
+        "url": "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide.html"
+      },
+      {
+        "label": "Technical Safety BC: carbon monoxide safety",
+        "url": "https://www.technicalsafetybc.ca/public-safety/carbon-monoxide-safety"
+      },
+      {
+        "label": "FortisBC: carbon monoxide safety",
+        "url": "https://www.fortisbc.com/safety-outages/energy-safety/natural-gas-safety/carbon-monoxide-safety"
+      },
+      {
+        "label": "Kidde Canada: exact COBDL-CA product",
+        "url": "https://www.kiddecanada.com/en/products/carbon-monoxide-alarms/carbon-monoxide-alarm-aa-battery-powered-cobdl-ca"
+      },
+      {
+        "label": "Kidde Canada: CO alarm product range and source photo",
+        "url": "https://www.kiddecanada.com/en/products/carbon-monoxide-alarms"
+      },
+      {
+        "label": "Records to keep after gas work",
+        "url": "/gas-work-handover-records-bc/"
+      },
+      {
+        "label": "Gas-line planner for future project records, not emergencies",
+        "url": "/gas-line-planner/"
+      }
+    ],
+    "bodyWordCount": 2046
+  },
+  {
     "slug": "south-cambie-stove-gas-line-pressure-records",
     "title": "South Cambie Stove Gas Lines: What Does “Two Pounds” Mean?",
     "description": "Planning a stove gas line in South Cambie? Record pressure units, electrical needs, unknown appliance input and the longest measured route before a qualified assessment.",

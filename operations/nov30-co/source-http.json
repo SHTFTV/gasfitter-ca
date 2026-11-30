@@ -1,0 +1,28 @@
+[
+  {
+    "id": "health-prevention",
+    "url": "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide/preventing-exposure.html",
+    "status": 200,
+    "final": "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide/preventing-exposure.html",
+    "sha256": "934ad79ea35b16bbcb3ecdc9ff1afed29980d049420a446b295eb6a578c811f8"
+  },
+  {
+    "id": "health-overview",
+    "url": "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide.html",
+    "status": 200,
+    "final": "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide.html",
+    "sha256": "fe5c4524dd2ac9f2fe7664e65af207684d36ed06ca417831c5ae71a90d4656a5"
+  },
+  {
+    "id": "tsbc",
+    "url": "https://www.technicalsafetybc.ca/public-safety/carbon-monoxide-safety",
+    "status": 200,
+    "final": "https://www.technicalsafetybc.ca/public-safety/carbon-monoxide-safety",
+    "sha256": "7cef8fa2b5b513e752a734f0382a5ddc4487bcca6a47d2a656a8dea49c156b75"
+  },
+  {
+    "id": "bc",
+    "url": "https://www2.gov.bc.ca/gov/content/safety/public-safety/fire-safety/fire-safety-education/carbon-monoxide-safety",
+    "error": "Remote end closed connection without response"
+  }
+]

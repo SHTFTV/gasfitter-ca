@@ -2,19 +2,7 @@
   "site": "gasfitter.ca",
   "version": 1,
   "soleOwner": "codex:publish-daily-vancouver-gas-guide",
-  "lease": {
-    "owner": "codex:publish-daily-vancouver-gas-guide",
-    "jobId": "owner-extra-co:2026-11-30:get-them-all-live",
-    "nonce": "2ff76c6f-3336-4f78-b9af-684c8c8a06b1",
-    "date": "2026-11-30",
-    "slug": "carbon-monoxide-warning-signs-in-the-home",
-    "exceptionId": "gasfitter-ca:2026-11-30:carbon-monoxide-warning-signs-in-the-home",
-    "payloadHash": "035cddd65dbd396133ecff64714685be0afd3fc5e81fe355f7136554df969f63",
-    "approvalRef": "owner-direct-2026-11-30-get-them-all-live-lets-keep-going-six-remaining-including-gas-co",
-    "expectedHead": "32bacfe2761281b14549c8c423684faac1e18b50",
-    "claimedAt": "2026-11-30T19:54:26.228Z",
-    "expiresAt": "2026-11-30T20:24:26.228Z"
-  },
+  "lease": null,
   "completedDates": [
     "2026-11-09",
     "2026-11-10",
@@ -217,6 +205,20 @@
       "proofRef": "operations/bbq-exception-release-2026-11-29.json",
       "result": "source-committed",
       "finishedAt": "2026-11-29T21:23:26.418Z"
+    },
+    {
+      "id": "gasfitter-ca:2026-11-30:carbon-monoxide-warning-signs-in-the-home",
+      "owner": "codex:publish-daily-vancouver-gas-guide",
+      "jobId": "owner-extra-co:2026-11-30:get-them-all-live",
+      "date": "2026-11-30",
+      "slug": "carbon-monoxide-warning-signs-in-the-home",
+      "payloadHash": "035cddd65dbd396133ecff64714685be0afd3fc5e81fe355f7136554df969f63",
+      "approvalRef": "owner-direct-2026-11-30-get-them-all-live-lets-keep-going-six-remaining-including-gas-co",
+      "claimHead": "32bacfe2761281b14549c8c423684faac1e18b50",
+      "finishHead": "ca36c1dc2c3489ee85a9ede1dc727d64c2b35c77",
+      "proofRef": "operations/co-extra-release-2026-11-30.json",
+      "result": "source-committed",
+      "finishedAt": "2026-11-30T19:56:27.916Z"
     }
   ]
 }

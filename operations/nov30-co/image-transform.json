@@ -1,0 +1,22 @@
+{
+  "nativeSize": [
+    3000,
+    3000
+  ],
+  "whiteMarginCropBox": [
+    191,
+    774,
+    2819,
+    2320
+  ],
+  "subjectDownsampledSize": [
+    1258,
+    740
+  ],
+  "derivativeSize": [
+    1600,
+    900
+  ],
+  "sha256": "dc93df953c21ae7ed61c164b38f1fba40b702f0ba8437ad5936b8cfcd44c4ce9",
+  "transform": "Removed blank white margins, contained exact full device, downsampled only; added own-brandGasfitter.ca label50px on400x88 navy safe margin"
+}
