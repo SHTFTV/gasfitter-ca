@@ -1,10 +1,10 @@
 {
-  "status": "source-completion-production-verification-pending",
+  "status": "succeeded-production-verified",
   "site": "gasfitter.ca",
   "case": "gasfitter-ca:2026-11-30:carbon-monoxide-warning-signs-in-the-home",
   "claimCommit": "ca36c1dc2c3489ee85a9ede1dc727d64c2b35c77",
-  "sourceCommit": null,
-  "deployment": null,
+  "sourceCommit": "569a3d421db82a08a034a9f9cc0498ebca6ea9d6",
+  "deployment": "dpl_BqyJQeyap7s6NEcUPxnRmDtjtxyK",
   "bodyWords": 2046,
   "canonical": "https://www.gasfitter.ca/carbon-monoxide-warning-signs-in-the-home/",
   "publishedAt": "2026-11-30T19:56:27.927Z",
@@ -46,8 +46,67 @@
   },
   "publicationMode": "Additional owner-requested release through existing sole owner and lease slot; not another daily guide or scheduler",
   "untested": [
-    "Production URL/content/date and image verification pending",
-    "Desktop/phone production QA pending",
-    "Independent unattended Four Roles unverified"
-  ]
+    "Independent unattended Four Roles unverified; this was an owner-requested manual release"
+  ],
+  "verification": {
+    "http": 200,
+    "final": "https://www.gasfitter.ca/carbon-monoxide-warning-signs-in-the-home/",
+    "canonical": true,
+    "title": true,
+    "firstPublication": true,
+    "faqSchema": true,
+    "imageReferences": [
+      "https://www.gasfitter.ca/images/gasfitter-kidde-cobdl-ca.jpg",
+      "https://www.gasfitter.ca/images/gasfitter-kidde-cobdl-ca.jpg",
+      "/images/gasfitter-kidde-cobdl-ca.jpg"
+    ],
+    "imageDimensions": [
+      1600,
+      900
+    ],
+    "imageHTTP": 200,
+    "imageSHA256": "dc93df953c21ae7ed61c164b38f1fba40b702f0ba8437ad5936b8cfcd44c4ce9",
+    "discovery": {
+      "/": {
+        "http": 200,
+        "containsSlug": true
+      },
+      "/blog/": {
+        "http": 200,
+        "containsSlug": true
+      },
+      "/sitemap.xml": {
+        "http": 200,
+        "containsSlug": true
+      },
+      "/feed.xml": {
+        "http": 200,
+        "containsSlug": true
+      }
+    },
+    "browser": {
+      "desktop": [
+        1440,
+        1000
+      ],
+      "phone": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "subject": "Whole Kidde alarm visible",
+      "watermark": "Legible Gasfitter.ca label",
+      "screenshots": [
+        "home-phone.jpg",
+        "article-phone.jpg",
+        "blog-desktop.jpg",
+        "article-desktop.jpg",
+        "blog-phone.jpg",
+        "home-desktop.jpg",
+        "hero-desktop.jpg"
+      ],
+      "result": "passed"
+    },
+    "verifiedAt": "2026-11-30T20:07:43.708563+00:00"
+  }
 }
