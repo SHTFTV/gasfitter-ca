@@ -48,7 +48,8 @@
     "path": "/private/tmp/gasfitter-nov30/source/public/images/south-cambie-lg-lsgl6335x-gas-line.jpg",
     "width": 1600,
     "height": 900,
-    "sha256": "1eca21156ccc2f6001764bacdb91ee72761acf849a9630adfc6dc951f2d6ab05",
-    "transform": "Contain full native photograph, downsample only, white canvas, Gasfitter.ca brand label inside safe margins; no generative modification"
+    "sha256": "32bdf10e69511bb620deb6957d29b918d5fe24cf960e809a9452e5e104905f50",
+    "transform": "Contain full native photograph, downsample only, white canvas, Gasfitter.ca brand label inside safe margins; no generative modification",
+    "brandLabel": "50px white text inside 400\u00d788px navy label, safe margins; increased after real390px phone check"
   }
 }
