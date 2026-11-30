@@ -1,5 +1,216 @@
 [
   {
+    "slug": "south-cambie-stove-gas-line-pressure-records",
+    "title": "South Cambie Stove Gas Lines: What Does “Two Pounds” Mean?",
+    "description": "Planning a stove gas line in South Cambie? Record pressure units, electrical needs, unknown appliance input and the longest measured route before a qualified assessment.",
+    "date": "2026-11-30",
+    "publishedAt": "2026-11-30T17:15:18.208Z",
+    "neighbourhood": "South Cambie",
+    "appliance": "gas-stove",
+    "intent": "new-stove-gas-line-assessment-with-ambiguous-pressure-record-and-electrical-panel-question",
+    "image": "/images/south-cambie-lg-lsgl6335x-gas-line.jpg",
+    "imageAlt": "LG LSGL6335X Canadian gas stove shown in its official product photograph, framed with the Gasfitter.ca brand",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "imageCredit": "LG Electronics Canada: LSGL6335X official product photograph. Framed and labelled by Gasfitter.ca. Not a South Cambie property or a customer installation.",
+    "imageProvenance": {
+      "sourceUrl": "https://www.lg.com/content/dam/channel/wcms/ca_en/images/ranges-ovens/lsgl6335x/gallery/new/DZ-01.jpg",
+      "sourcePage": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgl6335x/",
+      "originalDimensions": [
+        2010,
+        1334
+      ],
+      "derivativeDimensions": [
+        1600,
+        900
+      ],
+      "credit": "LG Electronics Canada",
+      "receipt": "operations/nov30-stove/image-provenance.json"
+    },
+    "contentOrigin": "Original gas-line project guide. All route lengths and existing-appliance loads in the worked example are hypothetical, not a surveyed South Cambie installation.",
+    "rightsEvidence": "Owner-directed use of an exact publicly available manufacturer photograph, credited and linked. No separate manufacturer licence, partnership, endorsement or customer installation is asserted.",
+    "intro": [
+      "If you want a gas line for a stove in South Cambie, start with the actual appliance, the proposed route and a qualified assessment of the supply. A note saying “two pounds” is incomplete: the unit, location, source and meaning of that pressure must be confirmed. It does not establish the pressure available at the stove or authorize a connection. Gasfitter.ca’s planner records technical inputs and adds entered lengths and known gas loads; it does not size piping, calculate pressure loss or approve meter capacity.",
+      "This guide addresses the gas-line project, including the common question of whether gas cooking helps when the electrical panel has no room for a proposed electric cooking circuit. That question needs an electrical assessment as well as a gas assessment. A gas stove can still require electricity. The Canadian LG LSGL6335X provides a specific documentation example below, with a real manufacturer photograph and an explicitly unknown whole-appliance gas input. We are preparing a useful enquiry, not recommending a purchase or reporting work at a local home."
+    ],
+    "sections": [
+      {
+        "heading": "Start with the gas-line scope, not a stove shopping list",
+        "paragraphs": [
+          "Describe the intended work in one sentence: “We are considering a gas stove and need a new cooking connection assessed before buying the appliance.” State whether this is an existing kitchen, a renovation or a new building project. Identify which parts are already decided and which remain proposals. A request for a new line is different from asking someone to repair a stove. Keeping that boundary clear helps a business decide whether it can assess the work and what information it needs before quoting.",
+          "South Cambie is an officially identified Vancouver neighbourhood, but the neighbourhood name cannot tell us the age of your piping, the pressure delivered at your property or which appliances share a supply. Give the real project location privately to the intended contractor. For a rental or strata property, establish who can authorize alterations and coordinate access. Do not infer permission from an existing gas bill or from a neighbour having a similar stove. Property authorization, technical suitability and the permit process each require their own confirmation."
+        ]
+      },
+      {
+        "heading": "No room in the electrical panel: a question to assess",
+        "paragraphs": [
+          "An owner might ask whether choosing gas cooking avoids an electrical-panel upgrade. There is no reliable answer from the fuel name alone. The proposed model still has electrical requirements, and the existing circuit and panel arrangement need qualified review. Avoid promising that any ordinary outlet is suitable or that a particular household will avoid an upgrade. Ask the electrician what is actually missing: physical breaker space, an appropriate circuit, service capacity or some other condition. Those are different findings, with different possible responses.",
+          "For the Canadian LG LSGL6335X example, the current manufacturer installation manual specifies a grounded dedicated 120 V, 60 Hz circuit, protected by a 15 or 20 amp breaker or slow-blow fuse. This is a requirement to bring into the electrical discussion, not an instruction to add a circuit yourself. The product page also lists electrical information, but the applicable installation manual is essential for the full requirements. Coordinate that review with the gas-line proposal before ordering equipment or scheduling cabinet and finish work."
+        ]
+      },
+      {
+        "heading": "Identify the exact Canadian model and document version",
+        "paragraphs": [
+          "The example appliance is LG LSGL6335X, with Canadian support identity LSGL6335X.BRSELCA. Its official Canadian page links the photograph used here. The current support download reviewed for this guide is Owner’s Manual MFL68920591, including its installation sections, revision Rev.05_071626, covering LSGL6337 and LSGL6335 model families. Keep the model, fuel and applicable documentation together. A similarly named model, a different market version or an older listing may have different details. A photograph helps identification but cannot establish the configuration of equipment already in a home.",
+          "If the purchase is still tentative, label the model “proposed” in the brief and keep the date you reviewed the documentation. Before work is agreed, the responsible professional should confirm the actual appliance identity and applicable instructions. Do not treat this article as a complete installation specification. We have not tested the stove, confirmed retail stock or inspected a customer installation. The photograph is a manufacturer product image, and its credit should travel with the article when someone shares the project information."
+        ]
+      },
+      {
+        "heading": "Why “two pounds” is not a complete pressure record",
+        "paragraphs": [
+          "Imagine an old message that says “gas is two pounds,” with no further details. That is an unresolved note, not a value ready for a planner field. It might refer to a service arrangement or another point in the system, but the message itself does not establish which. Ask the responsible contractor or utility record-holder to identify the unit, the location to which it applies, the source and the date. Keep the original wording until the clarification arrives so that an assumption is not mistaken for a measurement.",
+          "The planner can retain pressure information with a selected unit, including psi, kilopascals or inches of water column. Selecting a unit does not verify the record. Leave the value unknown when the source is ambiguous. A supply-pressure note, an appliance operating requirement and a pressure observed under specified conditions answer different questions. Do not copy one into another field because the numbers look familiar. There is no need to adjust a regulator, expose equipment or perform a gas-pressure test to complete an initial enquiry."
+        ]
+      },
+      {
+        "heading": "Read manufacturer pressure requirements without turning them into settings",
+        "paragraphs": [
+          "The reviewed LG manual states a natural-gas operating pressure of 5 inches water column. It also describes a 5–13 inches water column supply range to the regulator and an additional inlet-pressure condition when the regulator is checked. Those statements belong to the manufacturer’s installation requirements and their surrounding instructions. They do not prove that your supply meets them. The important next step is for the qualified installer to evaluate the actual arrangement using the applicable documentation, equipment and regulatory requirements.",
+          "Do not interpret the manual’s appliance requirement as the utility delivery pressure at every Vancouver property. A project may involve distinct parts of a system and different pressure information at different locations. A useful brief separates “manufacturer requirement” from “confirmed site record” and “question awaiting assessment.” This prevents a quoted number from acquiring an authority it never had. The article supplies no regulator adjustment, pressure-testing method or installation procedure. Keep those tasks with the professionals responsible for the work and its verification."
+        ]
+      },
+      {
+        "heading": "Keep component ratings separate from whole-appliance gas input",
+        "paragraphs": [
+          "The Canadian product page lists a 62,100 BTU cooktop burner total, a 19,000 BTU/h bake rating and a 13,500 BTU/h broil rating in separate fields. We did not find an explicit verified whole-appliance rated gas input in the reviewed primary documents. Therefore the planner example leaves the proposed stove’s gas-input field unknown. The cooktop figure is not relabelled as the complete stove input, and the separate cooking functions are not added together to invent a manufacturer-certified whole-unit rating.",
+          "This distinction matters because a complete-looking load total can hide an important missing value. Ask the responsible professional to obtain and interpret the actual appliance rating record needed for the assessment. Keep a photograph or document reference with each confirmed input, rather than transferring a number from a different stove. If a future model is substituted, reopen the input question. A corrected field should identify why it changed, so that the person reviewing the brief can distinguish manufacturer evidence from an earlier planning assumption."
+        ]
+      },
+      {
+        "heading": "Worked sketch: the longest route can be to an existing furnace",
+        "paragraphs": [
+          "Use this hypothetical example to practise recording routes in the gas-line planner. It describes no real property and approves no installation. Enter a shared meter-to-junction section of 24 feet. From that junction, enter 29 feet to an existing furnace and another 2 feet of additional vertical distance. The entered route to the furnace is 24 + 29 + 2 = 55 feet. Only add a vertical distance separately when it has not already been included in the section measurement; otherwise the same distance would be counted twice.",
+          "Give an existing water heater its own branch of 9 feet plus 1 additional vertical foot. Its entered route is 24 + 9 + 1 = 34 feet. For the proposed stove, enter 17 feet plus 4 additional vertical feet: 24 + 17 + 4 = 45 feet. The longest entered route is therefore 55 feet to the furnace, even though the stove is the new project. These are sums of entered measurements, not equivalent lengths, an approved sizing-method selection or a calculation of pressure loss."
+        ]
+      },
+      {
+        "heading": "Worked loads: 100,000 known BTU/h and one unknown stove",
+        "paragraphs": [
+          "For the same software exercise, assign hypothetical known inputs of 60,000 BTU/h to the furnace and 40,000 BTU/h to the water heater. They are teaching assumptions, not typical-load recommendations or verified ratings at an address. Leave the proposed LG stove input blank for the evidence reason described above. The expected result is a known-input subtotal of 100,000 BTU/h with one unknown appliance input. It is not a complete connected-load total, and it cannot establish spare capacity for the new cooking connection.",
+          "Keep the shared 24-foot section visible in the drawing so the assessor can see which entered routes use it. If you erase its length, the downstream routes should become incomplete even though the known-input subtotal remains visible. Restore the missing measurement before comparing route sums. Moving a symbol across or down the sketch improves readability without changing the entered physical distances. These checks help you catch an incomplete brief; they do not establish pipe diameter, meter suitability, pressure drop or installation feasibility."
+        ]
+      },
+      {
+        "heading": "Use the Vancouver permit route for the actual proposal",
+        "paragraphs": [
+          "The City of Vancouver states that new natural-gas installations and alterations require a gas permit. Its page describes the installations within its administration and directs other circumstances to Technical Safety BC. Some jurisdiction descriptions include pressure and input thresholds, but those thresholds identify administrative scope; they do not certify the capacity available at your meter. Ask the responsible contractor or authority to confirm the route for the actual building and proposed work. Do not apply a threshold to an undocumented “two pounds” note.",
+          "Technical Safety BC’s gas-equipment alteration bulletin explains permitting considerations for additions, replacements and removals. Record who will obtain the required permit, what work the accepted scope covers and what completion records will be supplied. The current BC Gas Safety Regulation incorporates CSA B149.1-20 with provincial provisions; a newer standard’s publication or consultation is not itself proof of provincial adoption. This guide is not a substitute for the adopted requirements or a property-specific assessment, and it does not authorize a homeowner to undertake regulated work."
+        ]
+      },
+      {
+        "heading": "Separate gas cooking from claims about heating restrictions",
+        "paragraphs": [
+          "Questions about Vancouver energy requirements often mix cooking with space heating and water heating. The City’s current guide for one- to three-storey residential buildings, effective September 15, 2025, expressly describes gas cooking as allowed under the pathways it discusses. That is useful evidence against a blanket statement that every new gas stove is prohibited. It is still a guide with a defined building and compliance scope, not permission for every alteration or every property. Check the current requirements that apply to your particular proposal.",
+          "For an existing-kitchen enquiry, explain whether the plan changes only cooking equipment or is part of broader building work. Do not use a heating announcement as the sole answer to a cooking question, or use the cooking statement to promise approval of a heating system. Keep the contractor’s permit review tied to the actual scope. If the appliance, building design or renovation scope changes, request an updated assessment. A precise question is more useful than an argument built around a policy summary for a different project."
+        ]
+      },
+      {
+        "heading": "When FortisBC needs to review the service",
+        "paragraphs": [
+          "FortisBC’s upgrade guidance asks for information including total gas load and required delivery pressure. Its builder guidance distinguishes meter sizing from pressure and regulator selection. Those are reasons to collect accurate records and involve the right people, not reasons to announce that every stove needs a meter upgrade. Ask the gas contractor whether utility review is needed for the actual proposal and who will provide the required information. Keep a proposed load, a submitted request and a confirmed utility decision as separate stages.",
+          "A meter label or a successful connection of another appliance does not by itself establish capacity for the new project. Neither does subtracting the planner’s known-input subtotal from a rating copied from a document. The stove remains an unknown load in our worked example, and the tool does not approve meter capacity in any event. Record an unresolved utility question explicitly, including who is following it up. Do not promise a free upgrade, a particular pressure change or a completion date without an actual applicable confirmation."
+        ]
+      },
+      {
+        "heading": "Send a brief that supports a useful quote and handover",
+        "paragraphs": [
+          "The first enquiry can state: South Cambie kitchen, proposed LG LSGL6335X natural-gas stove, new cooking line assessment, and a separate question about the electrical arrangement. Attach the manufacturer links, a readable route sketch and any existing records you are entitled to share. Explain that the old pressure note lacks a confirmed unit and location, and that the stove’s whole-appliance input remains unverified. Request the next assessment step and the information needed to price the agreed scope. This is a model enquiry, not a booking or a representation of available service.",
+          "Before accepting a quote, clarify responsibility for gas work, electrical review, required permits, access and any making-good work. After completion, retain the actual equipment identification, agreed scope and records supplied by the responsible contractors. Keep unresolved questions visible until they are answered. Return to the planner when the proposed route or appliance changes, and give the assessor the updated version. A useful project record explains what is known, what was measured, what was assumed for an example and what still requires qualified confirmation."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a gas stove solve a lack of electrical-panel space?",
+        "answer": "It needs an assessment. A gas stove can still require a suitable electrical circuit. The reviewed LG manual calls for a grounded dedicated 120 V, 60 Hz circuit protected by 15 or 20 A. An electrician must assess the actual installation; gas cooking does not guarantee that a panel or circuit change can be avoided."
+      },
+      {
+        "question": "Can I enter “two pounds” as the supply pressure?",
+        "answer": "Not without confirmation of its unit, location, source and meaning. Leave an ambiguous pressure record unknown and ask the responsible contractor or utility record-holder to clarify it. The planner does not verify pressure or provide testing or regulator-setting instructions."
+      },
+      {
+        "question": "Is 62,100 BTU the verified whole-stove input for the LG LSGL6335X?",
+        "answer": "No. The Canadian page identifies that figure as a cooktop burner total and lists bake and broil separately. This guide does not sum those fields or claim a verified whole-appliance input. The proposed stove stays marked unknown until an appropriate rating record is confirmed."
+      },
+      {
+        "question": "Which is the longest measured route in the example?",
+        "answer": "The hypothetical furnace route is longest at 55 feet: 24 shared feet, 29 branch feet and 2 additional vertical feet. The water-heater route is 34 feet and the proposed stove route is 45 feet. These are entered-length sums, not approved sizing or equivalent-length calculations."
+      },
+      {
+        "question": "Does a 100,000 BTU/h known subtotal prove there is capacity for the stove?",
+        "answer": "No. It includes only the two hypothetical known loads and leaves one stove input unknown. The planner does not calculate pressure loss, size pipe or approve meter capacity, even when all input fields are complete."
+      },
+      {
+        "question": "Do new stove gas lines in Vancouver need a permit review?",
+        "answer": "Yes. Vancouver states that new natural-gas installations and alterations require a gas permit. Confirm the responsible authority, applicant and actual scope with the qualified contractor or authority. Property authorization and technical assessment remain separate requirements."
+      }
+    ],
+    "sources": [
+      {
+        "label": "LG Canada: exact LSGL6335X model, component ratings and product gallery",
+        "url": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgl6335x/"
+      },
+      {
+        "label": "LG Canada support: LSGL6335X.BRSELCA documentation",
+        "url": "https://www.lg.com/ca_en/support/product-support/cs-LSGL6335X.BRSELCA/"
+      },
+      {
+        "label": "LG installation manual MFL68920591 Rev.05_071626, pressure page 16 and electrical page 18",
+        "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q7Yp3DNcyXF9tbyY0SOP7Q"
+      },
+      {
+        "label": "LG Canada: original exact-model photograph",
+        "url": "https://www.lg.com/content/dam/channel/wcms/ca_en/images/ranges-ovens/lsgl6335x/gallery/new/DZ-01.jpg"
+      },
+      {
+        "label": "City of Vancouver: South Cambie neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/south-cambie.aspx"
+      },
+      {
+        "label": "City of Vancouver: gas permits and jurisdiction",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "Technical Safety BC: gas equipment or system alteration permitting",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting"
+      },
+      {
+        "label": "BC Laws: current Gas Safety Regulation, section 30 and provincial provisions",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004"
+      },
+      {
+        "label": "City of Vancouver: one- to three-storey residential building by-law guide, gas cooking discussion pages 3 and 6",
+        "url": "https://vancouver.ca/files/cov/building-by-law-guide-1-3-storey.pdf"
+      },
+      {
+        "label": "FortisBC: upgrading natural-gas service",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "FortisBC: connection standards, load and delivery-pressure information",
+        "url": "https://www.fortisbc.com/build-renovate/builders-and-developers/connect-your-project-to-gas/standards-and-guidelines-for-getting-connected"
+      },
+      {
+        "label": "Related guide: Vancouver longest measured run for stove, BBQ and pool-heater projects",
+        "url": "/vancouver-gas-fitter-longest-measured-run-stove-bbq-pool-heater/"
+      },
+      {
+        "label": "Use the gas-line sketch planner",
+        "url": "/gas-line-planner/"
+      },
+      {
+        "label": "Compare gas-fitting quotes",
+        "url": "/compare-gas-fitting-quotes-bc/"
+      },
+      {
+        "label": "Records to keep at handover",
+        "url": "/gas-work-handover-records-bc/"
+      }
+    ],
+    "bodyWordCount": 2190
+  },
+  {
     "slug": "how-to-get-a-gas-line-run-to-your-bbq",
     "title": "How to Get a Natural Gas Line Run to Your BBQ",
     "description": "Plan a natural gas BBQ connection in Vancouver: permits, grill specifications, existing gas loads, patio timing and what to send a licensed contractor.",

@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-11-30T17:08:08.583934+00:00",
+  "model": "LG LSGL6335X.BRSELCA",
+  "country": "Canada",
+  "product_url": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgl6335x/",
+  "support_url": "https://www.lg.com/ca_en/support/product-support/cs-LSGL6335X.BRSELCA/",
+  "http_status": 200,
+  "photo": {
+    "url": "https://www.lg.com/content/dam/channel/wcms/ca_en/images/ranges-ovens/lsgl6335x/gallery/new/DZ-01.jpg",
+    "path": "/private/tmp/gasfitter-nov30/research/lg-lsgl6335x-dz01.jpg",
+    "width": 2010,
+    "height": 1334,
+    "sha256": "df663afe8cca0136139b1963a35c7ad2bb116597d6a48148631d7321d8dda0bc",
+    "visually_checked": true,
+    "subject": "Exact model manufacturer product photograph, whole stove front view on white; no installation claim",
+    "composition": "Contain whole photograph in 1600x900 frame without upscaling; tight center crop clips product bottom/top",
+    "credit": "LG Electronics Canada; source linked from exact Canadian model gallery",
+    "rights": "Owner-directed public source image use; no separate manufacturer licence or partnership verified"
+  },
+  "manual": {
+    "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q7Yp3DNcyXF9tbyY0SOP7Q",
+    "path": "/private/tmp/gasfitter-nov30/research/lg-lsgl6335x-manual.pdf",
+    "sha256": "30becf60eeae6c83f63896bdd21e0dcda5165c55b514b725b8599288607dc9af",
+    "document": "MFL68920591 Rev.05_071626",
+    "models": "LSGL6337* / LSGL6335*",
+    "support_upload": "08/12/2026",
+    "pages": 84,
+    "pressure_pdf_page": 16,
+    "electrical_pdf_page": 18
+  },
+  "verified_requirements": {
+    "natural_gas_operating": "5 inches water column",
+    "natural_gas_to_regulator": "5\u201313 inches water column; manual also requires inlet at least 1 inch above operating pressure when checking regulator",
+    "lp_operating": "10 inches water column; exact fuel conversion/assessment belongs to qualified installer",
+    "electrical": "120 V,60 Hz, grounded dedicated circuit protected by 15 or 20 amp breaker/slow-blow fuse"
+  },
+  "gas_input_status": {
+    "whole_unit": "UNKNOWN: no explicit whole-appliance rated gas input found in current primary manual/product fields",
+    "numeric_fields_only": "Canadian product page separately lists gas burner total LNG 62,100 BTU, bake 19,000 BTU/h, broil 13,500 BTU/h. These are separate component marketing/technical fields, not verified whole-unit input. Do not sum or relabel as fuel input without further technical proof.",
+    "planner": "Leave whole stove BTU/h unknown; known other-appliance subtotal is incomplete and cannot establish sizing/capacity."
+  },
+  "notes": [
+    "Exact Canadian page is current, unlike discontinued LSGL6335F.",
+    "No site/repository/publisher mutation performed.",
+    "No installation, electrical capacity, pressure-loss or pipe-size approval implied."
+  ],
+  "derivative": {
+    "path": "/private/tmp/gasfitter-nov30/source/public/images/south-cambie-lg-lsgl6335x-gas-line.jpg",
+    "width": 1600,
+    "height": 900,
+    "sha256": "1eca21156ccc2f6001764bacdb91ee72761acf849a9630adfc6dc951f2d6ab05",
+    "transform": "Contain full native photograph, downsample only, white canvas, Gasfitter.ca brand label inside safe margins; no generative modification"
+  }
+}

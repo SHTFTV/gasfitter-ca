@@ -111,6 +111,16 @@
       "bodyWords": 2481,
       "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
       "sourceState": "leased source publication; production verification pending"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "south-cambie-stove-gas-line-pressure-records",
+      "title": "South Cambie Stove Gas Lines: What Does “Two Pounds” Mean?",
+      "neighbourhood": "South Cambie",
+      "appliance": "gas-stove",
+      "bodyWords": 2190,
+      "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+      "sourceState": "leased source publication; production verification pending"
     }
   ],
   "queue": [
@@ -285,9 +295,11 @@
       "order": 13,
       "neighbourhood": "South Cambie",
       "topic": "Recording pressure units: avoiding ambiguous project notes",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "gas-stove",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-11-30",
+      "slug": "south-cambie-stove-gas-line-pressure-records"
     },
     {
       "order": 14,
@@ -443,20 +455,17 @@
     }
   ],
   "lastScheduledRun": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
+    "slug": "south-cambie-stove-gas-line-pressure-records",
+    "title": "South Cambie Stove Gas Lines: What Does “Two Pounds” Mean?",
+    "neighbourhood": "South Cambie",
+    "appliance": "gas-stove",
+    "bodyWords": 2190,
+    "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+    "sourceState": "leased source publication; production verification pending",
     "status": "source-ready-production-pending",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z:eligible-retry1",
-    "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
-    "bodyWords": 2481,
-    "neighbourhood": "Renfrew-Collingwood",
-    "appliance": "tankless-water-heater",
-    "failedItems": [
-      {
-        "order": 7,
-        "proofRef": "operations/furnace-media-hold-2026-11-29.json",
-        "reason": "No inspected official source image met native resolution; retained third failure, continued eligible independent topic"
-      }
-    ],
+    "jobId": "publish-daily-vancouver-gas-guide:2026-11-30T17:02:23.123Z",
+    "failedItems": [],
     "execution": "Existing scheduled Codex sole writer; not independent native cloud publisher proof"
   },
   "featuredImageStandard": {
