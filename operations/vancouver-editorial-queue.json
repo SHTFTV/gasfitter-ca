@@ -115,12 +115,16 @@
     {
       "date": "2026-11-30",
       "slug": "south-cambie-stove-gas-line-pressure-records",
-      "title": "South Cambie Stove Gas Lines: What Does “Two Pounds” Mean?",
+      "title": "South Cambie Stove Gas Lines: What Does \u201cTwo Pounds\u201d Mean?",
       "neighbourhood": "South Cambie",
       "appliance": "gas-stove",
       "bodyWords": 2190,
       "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
-      "sourceState": "leased source publication; production verification pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-11-30T17:23:55.136847+00:00",
+      "commit": "f8c011e97a17d2e5c29362a0c0e8de556b92f90a",
+      "deployment": "dpl_FikAv6ZmF5v1u7BV2T3ksM9Sn292"
     }
   ],
   "queue": [
@@ -457,16 +461,21 @@
   "lastScheduledRun": {
     "date": "2026-11-30",
     "slug": "south-cambie-stove-gas-line-pressure-records",
-    "title": "South Cambie Stove Gas Lines: What Does “Two Pounds” Mean?",
+    "title": "South Cambie Stove Gas Lines: What Does \u201cTwo Pounds\u201d Mean?",
     "neighbourhood": "South Cambie",
     "appliance": "gas-stove",
     "bodyWords": 2190,
     "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
-    "sourceState": "leased source publication; production verification pending",
-    "status": "source-ready-production-pending",
+    "sourceState": "production-verified",
+    "status": "succeeded",
     "jobId": "publish-daily-vancouver-gas-guide:2026-11-30T17:02:23.123Z",
     "failedItems": [],
-    "execution": "Existing scheduled Codex sole writer; not independent native cloud publisher proof"
+    "execution": "Existing scheduled Codex sole writer; not independent native cloud publisher proof",
+    "productionVerification": "passed",
+    "verifiedAt": "2026-11-30T17:23:55.136847+00:00",
+    "commit": "f8c011e97a17d2e5c29362a0c0e8de556b92f90a",
+    "deployment": "dpl_FikAv6ZmF5v1u7BV2T3ksM9Sn292",
+    "proofRef": "operations/publishing-run-2026-11-30.json"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",

@@ -1,11 +1,11 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-11-30",
-  "status": "source-completion-production-verification-pending",
+  "status": "succeeded-production-verified",
   "sourceParent": "9e42a5a6797960ba286cf39609d9820c6830e66b",
   "claimCommit": "9e42a5a6797960ba286cf39609d9820c6830e66b",
-  "sourceCommit": null,
-  "deployment": null,
+  "sourceCommit": "f8c011e97a17d2e5c29362a0c0e8de556b92f90a",
+  "deployment": "dpl_FikAv6ZmF5v1u7BV2T3ksM9Sn292",
   "lease": {
     "owner": "codex:publish-daily-vancouver-gas-guide",
     "jobId": "publish-daily-vancouver-gas-guide:2026-11-30T17:02:23.123Z",
@@ -25,7 +25,9 @@
     "appliance": "gas-stove",
     "bodyWords": 2190,
     "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
-    "sourceState": "leased source publication; production verification pending"
+    "sourceState": "production-verified",
+    "productionVerification": "passed",
+    "publishedAt": "2026-11-30T17:15:18.208Z"
   },
   "selection": {
     "latestActualNewGuide": {
@@ -113,7 +115,14 @@
     "path": "/images/south-cambie-lg-lsgl6335x-gas-line.jpg",
     "width": 1600,
     "height": 900,
-    "proofRef": "operations/nov30-stove/image-provenance.json"
+    "proofRef": "operations/nov30-stove/image-provenance.json",
+    "sha256": "32bdf10e69511bb620deb6957d29b918d5fe24cf960e809a9452e5e104905f50",
+    "finalMediaCommit": "95f93c84375ce94744741093890519147b211f28",
+    "native": [
+      2010,
+      1334
+    ],
+    "watermarkFix": "Legibility enlarged after phoneQA, same exact photograph; body/date unchanged"
   },
   "sourceReview": {
     "local": "construction_content_review passed current City/BC/Fortis scope",
@@ -195,10 +204,24 @@
     "publicationBlocking": false
   },
   "fourRoles": {
-    "worker": "Scheduled Codex sole-owner lease and publication; native unattended cloud worker unverified",
-    "checker": "Independent bounded content reviews and root browser validation; native checker service unverified",
-    "supervisor": "Root manual lease/SOT/state review; native supervisor unverified",
-    "externalWatchdog": "Independent delivered external watchdog proof not established in this run"
+    "standard": "Canonical IAM Four Roles loaded from MarkEtt operating standard",
+    "worker": {
+      "evidence": "This scheduled Codex job, canonicalSOT load, claimed lease9e42a5a, atomic source finishf8c011e, no duplicate Nov30 guide",
+      "nativeUnattendedCloudProof": false
+    },
+    "checker": {
+      "evidence": "Independent content/manufacturer reviewers plus exact-page real-browser desktop/phone screenshot evidence",
+      "nativeIndependentCheckerServiceProof": false
+    },
+    "supervisor": {
+      "evidence": "Root inspected connector expectedSHA claim/finish, pinned source invariants, Vercel project/commit/aliases, live identity and content",
+      "nativeIndependentSupervisorServiceProof": false
+    },
+    "externalWatchdog": {
+      "evidence": "No independently delivered missed-worker-and-supervisor failure/recovery proof obtained in this run",
+      "verified": false
+    },
+    "wholeSiteOperationalCompletion": false
   },
   "unchanged": {
     "approvedSot": true,
@@ -207,12 +230,401 @@
     "nov29SingleUseException": true,
     "normalDailyCap": true,
     "publisherProtocol": true,
-    "homeShareCard": true
+    "homeShareCard": true,
+    "homeShareCardLiveHashVerified": true
   },
   "untested": [
-    "Production verification pending until deployment",
-    "Native unattended Four Roles services",
-    "Physical-device touch dragging",
-    "Search indexing acceptance and counts"
-  ]
+    "Physical-device touch dragging and other browsers",
+    "Third-party social-platform cache refresh or ingestion",
+    "Google/Bing indexing acceptance and index counts",
+    "Independent native unattended Four Roles operation"
+  ],
+  "verifiedAt": "2026-11-30T17:23:55.136847+00:00",
+  "deploymentSourceCommit": "95f93c84375ce94744741093890519147b211f28",
+  "runtimeSourceCommit": "7e9b8986d6d847ed57177b80aa55e2bb2935649d",
+  "deploymentState": "READY",
+  "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+  "teamId": "team_kTW4N3LZceZMmT95CWJpgwhM",
+  "productionAudit": {
+    "checkedAt": "2026-11-30T17:18:29.539688+00:00",
+    "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+    "expected_source_commit": "f8c011e97a17d2e5c29362a0c0e8de556b92f90a",
+    "expected_deployment": "dpl_6Z9i2zeZcHJZZkbrTarKcm7JbSSE",
+    "release_identity_note": "Exact live article paragraph comparison and image content evidence; provider commit/deployment association owned by root, not independently inferred from CDN headers.",
+    "checks": {
+      "http200": true,
+      "title": true,
+      "canonical": true,
+      "body_paragraphs_exact": true,
+      "strict_body_words": 2190,
+      "faq_count": 6,
+      "faq_schema_matches_source": true,
+      "faq_visible": true,
+      "datePublished": "2026-11-30T17:15:18.208Z",
+      "same_hero_og_twitter_schema": true,
+      "sitemap_contains": true,
+      "feed_contains": true,
+      "home_discovery_and_image": true,
+      "blog_discovery_and_image": true,
+      "image_sha256": "1eca21156ccc2f6001764bacdb91ee72761acf849a9630adfc6dc951f2d6ab05",
+      "decoded_dimensions": "/private/tmp/gasfitter-nov30/http/05.body\n  pixelWidth: 1600\n  pixelHeight: 900\n",
+      "nonbody_cta_excluded": [
+        "Open the gas-line sketch planner →"
+      ]
+    },
+    "http": [
+      {
+        "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "result": "200|0|https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/00.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/00.headers"
+      },
+      {
+        "url": "https://www.gasfitter.ca/",
+        "result": "200|0|https://www.gasfitter.ca/",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/01.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/01.headers"
+      },
+      {
+        "url": "https://www.gasfitter.ca/blog/",
+        "result": "200|0|https://www.gasfitter.ca/blog/",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/02.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/02.headers"
+      },
+      {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "result": "200|0|https://www.gasfitter.ca/sitemap.xml",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/03.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/03.headers"
+      },
+      {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "result": "200|0|https://www.gasfitter.ca/feed.xml",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/04.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/04.headers"
+      },
+      {
+        "url": "https://www.gasfitter.ca/images/south-cambie-lg-lsgl6335x-gas-line.jpg",
+        "result": "200|0|https://www.gasfitter.ca/images/south-cambie-lg-lsgl6335x-gas-line.jpg",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/05.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/05.headers"
+      },
+      {
+        "url": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgl6335x/",
+        "result": "200|0|https://www.lg.com/ca_en/cooking-appliances/ranges/lsgl6335x/",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/06.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/06.headers"
+      },
+      {
+        "url": "https://www.lg.com/ca_en/support/product-support/cs-LSGL6335X.BRSELCA/",
+        "result": "200|0|https://www.lg.com/ca_en/support/product-support/cs-LSGL6335X.BRSELCA/",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/07.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/07.headers"
+      },
+      {
+        "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q7Yp3DNcyXF9tbyY0SOP7Q",
+        "result": "200|0|https://gscs-b2c.lge.com/open/downloadFile?fileId=q7Yp3DNcyXF9tbyY0SOP7Q",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/08.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/08.headers"
+      },
+      {
+        "url": "https://www.lg.com/content/dam/channel/wcms/ca_en/images/ranges-ovens/lsgl6335x/gallery/new/DZ-01.jpg",
+        "result": "200|0|https://www.lg.com/content/dam/channel/wcms/ca_en/images/ranges-ovens/lsgl6335x/gallery/new/DZ-01.jpg",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/09.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/09.headers"
+      },
+      {
+        "url": "https://vancouver.ca/news-calendar/south-cambie.aspx",
+        "result": "403|0|https://vancouver.ca/news-calendar/south-cambie.aspx",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/10.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/10.headers"
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "result": "403|0|https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/11.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/11.headers"
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "result": "200|0|https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/12.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/12.headers"
+      },
+      {
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "result": "200|0|https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/13.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/13.headers"
+      },
+      {
+        "url": "https://vancouver.ca/files/cov/building-by-law-guide-1-3-storey.pdf",
+        "result": "403|0|https://vancouver.ca/files/cov/building-by-law-guide-1-3-storey.pdf",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/14.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/14.headers"
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "result": "200|0|https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/15.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/15.headers"
+      },
+      {
+        "url": "https://www.fortisbc.com/build-renovate/builders-and-developers/connect-your-project-to-gas/standards-and-guidelines-for-getting-connected",
+        "result": "200|0|https://www.fortisbc.com/build-renovate/builders-and-developers/connect-your-project-to-gas/standards-and-guidelines-for-getting-connected",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/16.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/16.headers"
+      },
+      {
+        "url": "https://www.gasfitter.ca/vancouver-gas-fitter-longest-measured-run-stove-bbq-pool-heater/",
+        "result": "200|0|https://www.gasfitter.ca/vancouver-gas-fitter-longest-measured-run-stove-bbq-pool-heater/",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/17.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/17.headers"
+      },
+      {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "result": "200|0|https://www.gasfitter.ca/gas-line-planner/",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/18.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/18.headers"
+      },
+      {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "result": "200|0|https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/19.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/19.headers"
+      },
+      {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "result": "200|0|https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "exit": 0,
+        "error": "",
+        "body": "/private/tmp/gasfitter-nov30/http/20.body",
+        "headers": "/private/tmp/gasfitter-nov30/http/20.headers"
+      }
+    ],
+    "browser_qa": "Not performed by this read-only auditor; root owns real browser checks.",
+    "source_access_note": "Three City sources return automated-client403; same exact URLs were successfully read through web tool today. Not broken-link or production-outage evidence. Other cited external and internal source requests HTTP200 validTLS."
+  },
+  "finalProductionIdentity": {
+    "checkedAt": "2026-11-30T17:22:45.303475+00:00",
+    "requests": [
+      {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "status": 200,
+        "sha256": "c8b7f7d7339786ecabbd44a4d380d532a1d65e6c00b67590d236fc133687d838",
+        "json": {
+          "site": "gasfitter.ca",
+          "sourceCommit": "95f93c84375ce94744741093890519147b211f28",
+          "builtAt": "2026-11-30T17:19:35.434Z"
+        }
+      },
+      {
+        "url": "https://www.gasfitter.ca/images/south-cambie-lg-lsgl6335x-gas-line.jpg",
+        "status": 200,
+        "sha256": "32bdf10e69511bb620deb6957d29b918d5fe24cf960e809a9452e5e104905f50",
+        "dimensions": [
+          1600,
+          900
+        ]
+      },
+      {
+        "url": "https://www.gasfitter.ca/share/home-v4.jpg",
+        "status": 200,
+        "sha256": "79f889e422762f1b961a1ab19261fa74ac0ad78281985d2982401012f888d78a",
+        "dimensions": [
+          1200,
+          630
+        ]
+      }
+    ]
+  },
+  "invariantsAudit": {
+    "checked_at": "2026-11-30T17:20:36.668572+00:00",
+    "canonical_commit": "95f93c84375ce94744741093890519147b211f28",
+    "source_publication_commit": "f8c011e97a17d2e5c29362a0c0e8de556b92f90a",
+    "source": "Connected GitHub fetch_file at pinned canonical commit for six textual files; home image staging byte comparison only (binary fetch_file unavailable)",
+    "checks": {
+      "prior_13_objects_and_dates_unchanged": true,
+      "prior_guide_count": 13,
+      "current_guide_count": 14,
+      "exactly_one_new_Nov30_guide": true,
+      "one_Nov30_completedDate": true,
+      "completed_dates_prior_preserved": true,
+      "lease_cleared": true,
+      "one_Nov30_published_history": true,
+      "prior_history_unchanged": true,
+      "failures_and_backoff_unchanged": true,
+      "Nov29_exception_unchanged": true,
+      "sole_owner_unchanged": true,
+      "queue_only_order13_changed": true,
+      "order13_published": true,
+      "queue_policy_top_fields_unchanged": true,
+      "operations/site-sot.json_byte_unchanged": true,
+      "scripts/publisher-lease.mjs_byte_unchanged": true,
+      "prerender.mjs_byte_unchanged": true,
+      "home_card_staging_bytes_unchanged": true
+    },
+    "changed_queue_orders": [
+      13
+    ],
+    "new_slug": [
+      "south-cambie-stove-gas-line-pressure-records"
+    ],
+    "home_card_sha256": "79f889e422762f1b961a1ab19261fa74ac0ad78281985d2982401012f888d78a",
+    "limits": [
+      "Remote binary home-card object not fetched; staging original bytes unchanged.",
+      "No browser/production verification performed by this invariants audit."
+    ],
+    "all_boolean_checks_pass": true
+  },
+  "browser": {
+    "status": "passed",
+    "productionDesktop": [
+      1440,
+      1000
+    ],
+    "productionPhone": [
+      390,
+      844
+    ],
+    "checks": [
+      "fresh real-browser article and full hero/credit",
+      "homepage and blog cards, followed blog link to exact article",
+      "full stove visible and Gasfitter.ca legible after 50px watermark correction",
+      "direct social image on desktop and phone; exact hero/OG/Twitter identity confirmed by HTML",
+      "no horizontal overflow at inspected390px and1440px layouts",
+      "six FAQs and source links rendered",
+      "no captured article browser console errors"
+    ],
+    "artifacts": {
+      "production-social-image-desktop.jpg": [
+        1440,
+        1000
+      ],
+      "production-social-image-phone.jpg": [
+        390,
+        844
+      ],
+      "preview-desktop.jpg": [
+        1440,
+        1000
+      ],
+      "preview-phone.jpg": [
+        390,
+        844
+      ],
+      "planner-desktop.jpg": [
+        1280,
+        720
+      ],
+      "production-faq-desktop.jpg": [
+        1440,
+        1000
+      ],
+      "production-home-phone.jpg": [
+        390,
+        844
+      ],
+      "production-blog-desktop.jpg": [
+        1440,
+        1000
+      ],
+      "production-article-phone.jpg": [
+        390,
+        844
+      ],
+      "production-blog-phone.jpg": [
+        390,
+        844
+      ],
+      "planner-phone.jpg": [
+        390,
+        844
+      ],
+      "production-article-desktop.jpg": [
+        1440,
+        1000
+      ],
+      "production-home-desktop.jpg": [
+        1440,
+        1000
+      ],
+      "production-hero-desktop.jpg": [
+        1440,
+        1000
+      ]
+    }
+  },
+  "planner": {
+    "status": "passed",
+    "desktop": [
+      1280,
+      720
+    ],
+    "phone": [
+      390,
+      844
+    ],
+    "actions": [
+      "load example",
+      "edit shared section24ft",
+      "edit furnace29ft+2ft rise",
+      "edit proposed stove17ft+4ft rise; clear input",
+      "add other appliance as hypothetical waterheater9ft+1ft rise,40000BTU/h",
+      "operate Across/Down keyboard position controls",
+      "blank shared length gives incomplete route; restore24ft returns55ft"
+    ],
+    "expectedAndObserved": "Known input:100,000BTU/h;1unknown appliance;longest entered route55.0ft to Example furnace",
+    "positionProofPhone": "Across slider661 to662 afterArrowRight; DownArrowDown also operated",
+    "scope": "Hypothetical inputs; no sizing/pressureloss/metercapacity approval; no enquiry sent"
+  },
+  "validation": {
+    "clientBuild": "passed",
+    "ssrBuild": "passed",
+    "prerenderRoutes": 140,
+    "canonicalArticleFAQDiscovery": "passed",
+    "existingLeaseRegressions": "passed; synthetic guard evidence only",
+    "knownBuildWarning": "Existing client bundle exceeds500kB; no buildfailure"
+  },
+  "sourceAccess": "All referenced links retained and current primary research reviewed; three City sources block automated curl403 but successfully loaded via web reader today. This is an automated-source-access limitation, not a broken source or site outage."
 }
