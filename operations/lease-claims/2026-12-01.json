@@ -1,0 +1,18 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-01",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "instructionSource": "Current user-authored heartbeat, current_time_iso 2026-12-01T17:04:48.590Z",
+  "authorizationQuote": "Publish one distinct Vancouver gas-fitting guide on https://www.gasfitter.ca per America/Los_Angeles calendar day. This recurring research, writing, repository publication and production verification is authorized.",
+  "requiredProtocolQuote": "Claim through the existing GitHub connector with exact expected_sha compare-and-swap before writing.",
+  "priorScope": "November30 request prepared the December1 batch as unpublished previews for tomorrow. That preparation was completed. The current December1 publication heartbeat expressly authorizes today's one-guide release.",
+  "sourceHead": "1076b764a290bca02c1869a0df26e45eb10ddff3",
+  "sourceSotRevision": 4,
+  "sourceSotBlob": "630a20c54a5159030461802631c55095fdfa30e7",
+  "completedDateAbsent": true,
+  "liveBlogFeedSitemapHadNoDecember1Guide": true,
+  "soleWriter": "codex:publish-daily-vancouver-gas-guide",
+  "selectedQueueOrder": 8,
+  "scope": "Existing sole writer claims only today's lease. No second publisher, new schedule, deployment activation or other-site mutation. Article, media and production completion are subsequent separate guarded actions.",
+  "automaticReview": "Initial tree creation rejected because earlier draft-only scope was applied. No tree/commit/ref mutation occurred. This packet supplies the newer dated explicit user authorization for a normal review retry; it is not a workaround."
+}
