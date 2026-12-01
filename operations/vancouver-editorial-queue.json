@@ -134,8 +134,12 @@
       "appliance": "natural-gas-bbq",
       "bodyWords": 2390,
       "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
-      "sourceState": "leased source publication; production verification pending",
-      "publishedAt": "2026-12-01T17:14:45.526634Z"
+      "sourceState": "production-verified",
+      "publishedAt": "2026-12-01T17:14:45.526634Z",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-01T17:23:54.487Z",
+      "commit": "04b882473e0ce217257c61879b41cb4c1d9c1e3f",
+      "deployment": "dpl_FZNX66SYo8jJ3rdGZm1vXRDhHM17"
     }
   ],
   "queue": [
@@ -255,9 +259,12 @@
       "title": "Two Outdoor Gas Appliances in Riley Park? Map the Shared Branch Before Comparing the Inputs",
       "bodyWords": 2390,
       "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
-      "sourceState": "leased source publication; production verification pending",
+      "sourceState": "production-verified",
       "publishedAt": "2026-12-01T17:14:45.526634Z",
-      "productionVerification": "pending"
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-01T17:23:54.487Z",
+      "commit": "04b882473e0ce217257c61879b41cb4c1d9c1e3f",
+      "deployment": "dpl_FZNX66SYo8jJ3rdGZm1vXRDhHM17"
     },
     {
       "order": 9,

@@ -1,13 +1,13 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-01",
-  "status": "source-committed-production-verification-pending",
+  "status": "succeeded-production-verified",
   "heartbeatAt": "2026-12-01T17:04:48.590Z",
   "sourceParent": "834611933c05802ff93f73c268b24550ca576cd1",
   "runtimeSourceCommit": "1076b764a290bca02c1869a0df26e45eb10ddff3",
   "claimCommit": "834611933c05802ff93f73c268b24550ca576cd1",
-  "sourceCommit": null,
-  "deployment": null,
+  "sourceCommit": "04b882473e0ce217257c61879b41cb4c1d9c1e3f",
+  "deployment": "dpl_FZNX66SYo8jJ3rdGZm1vXRDhHM17",
   "lease": {
     "owner": "codex:publish-daily-vancouver-gas-guide",
     "jobId": "publish-daily-vancouver-gas-guide:2026-12-01T17:04:48.590Z",
@@ -26,8 +26,9 @@
     "appliance": "natural-gas-bbq",
     "bodyWords": 2390,
     "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
-    "sourceState": "leased source publication; production verification pending",
-    "publishedAt": "2026-12-01T17:14:45.526634Z"
+    "sourceState": "production-verified",
+    "publishedAt": "2026-12-01T17:14:45.526634Z",
+    "productionVerification": "passed"
   },
   "image": {
     "path": "/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
@@ -186,7 +187,7 @@
       "nativeIndependentCheckerServiceProof": false
     },
     "supervisor": {
-      "evidence": "Root inspected canonical source/lease/CAS and declared Vercel project; actual production proof pending",
+      "evidence": "Root verified GitHub CAS transaction and unchangedSOT/runtime, exact declared Vercel project/sourcecommit, public source content, image hash and independent live audit",
       "nativeIndependentSupervisorServiceProof": false
     },
     "externalWatchdog": {
@@ -212,12 +213,375 @@
   "environment": {
     "initialHTTPS": "Restricted DNS denied; precise direct HTTPS retry succeeded for blog/feed/sitemap; no production outage inferred"
   },
-  "publishedProductionVerified": false,
+  "publishedProductionVerified": true,
   "untested": [
-    "Actual production release verification pending",
     "Physical-device touch drag and other browsers",
     "Third-party social cache refresh or indexing",
     "Google/Bing indexing acceptance/counts",
     "Independent native unattended Four Roles operation"
-  ]
+  ],
+  "deploymentState": "READY",
+  "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+  "teamId": "team_kTW4N3LZceZMmT95CWJpgwhM",
+  "deploymentSourceCommit": "04b882473e0ce217257c61879b41cb4c1d9c1e3f",
+  "verifiedAt": "2026-12-01T17:23:54.487Z",
+  "productionAudit": {
+    "checkedAt": "2026-12-01T17:20:48.866509+00:00",
+    "expectedCommit": "04b882473e0ce217257c61879b41cb4c1d9c1e3f",
+    "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+    "http": [
+      {
+        "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "finalURL": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "status": 200,
+        "containsSlug": true
+      },
+      {
+        "url": "https://www.gasfitter.ca/",
+        "finalURL": "https://www.gasfitter.ca/",
+        "status": 200,
+        "containsSlug": true
+      },
+      {
+        "url": "https://www.gasfitter.ca/blog/",
+        "finalURL": "https://www.gasfitter.ca/blog/",
+        "status": 200,
+        "containsSlug": true
+      },
+      {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "finalURL": "https://www.gasfitter.ca/feed.xml",
+        "status": 200,
+        "containsSlug": true
+      },
+      {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "finalURL": "https://www.gasfitter.ca/sitemap.xml",
+        "status": 200,
+        "containsSlug": true
+      }
+    ],
+    "content": {
+      "h1": [
+        "Two Outdoor Gas Appliances in Riley Park? Map the Shared Branch Before Comparing the Inputs"
+      ],
+      "canonical": [
+        "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/"
+      ],
+      "allBodyParagraphsPresent": true,
+      "missingParagraphIndices": [],
+      "expectedBodyWords": 2390,
+      "allFAQVisible": true,
+      "faqSchemaExactlyMatches": true,
+      "publicationDateMatches": true
+    },
+    "schema": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Two Outdoor Gas Appliances in Riley Park? Map the Shared Branch Before Comparing the Inputs",
+        "name": "Two Outdoor Gas Appliances in Riley Park? Map the Shared Branch Before Comparing the Inputs",
+        "description": "Prepare a Riley Park barbecue and patio-heater assessment with shared segments counted once, separate appliance routes and clearly sourced natural-gas inputs.",
+        "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "inLanguage": "en-CA",
+        "datePublished": "2026-12-01T17:14:45.526634Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca"
+        },
+        "image": "https://www.gasfitter.ca/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+        "mainEntityOfPage": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Should the shared 40-foot path be entered twice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not as two separate physical segments. In the hypothetical network it is entered once, but it belongs to both appliance paths. The grill path is 46 feet, the heater path is 54 feet, and the five distinct segments total 60 feet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does choosing the grill as the target exclude the patio heater?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A selected target identifies the destination being viewed. The second appliance remains relevant to an assessment of their shared supply, along with other equipment actually served by that supply."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the longest entered route the same as total network length?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Here the longest of the two entered destination paths is 54 feet, while the five distinct physical segments total 60 feet. These are hypothetical entered measurements, not sizing or equivalent-length calculations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the combined appliance input approve the meter or branch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The selected Weber Spirit E-325 natural-gas model 1500844 publishes 31,000 BTU/h main-burner input; the Bromic Tungsten Gas 300 NG manual lists 26,000 BTU/h gas consumption. Their 57,000 BTU/h subtotal is planning arithmetic, not pressure-loss calculation, pipe sizing, meter-capacity approval or installation feasibility."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if a shared section is concealed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mark the route or length unknown and ask the qualified contractor to establish it. Do not invent a concealed connection or add an estimated measurement merely to complete the drawing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this a documented Riley Park customer installation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The route labels, lengths and property arrangement are hypothetical teaching examples. The manufacturer products are identified separately, and the actual address requires its own professional assessment."
+            }
+          }
+        ]
+      }
+    ],
+    "images": {
+      "og:image": {
+        "url": "https://www.gasfitter.ca/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+        "status": 200,
+        "sha256": "6a92cd7533a56524119d9d14546756d32f803682ee570625ffb415860b60a038",
+        "expectedHashMatch": true,
+        "decodedDimensions": [
+          1600,
+          900
+        ],
+        "dimensionEvidence": "Native macOS sips decoded fetched hero bytes; all three fetched hashes identical."
+      },
+      "twitter:image": {
+        "url": "https://www.gasfitter.ca/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+        "status": 200,
+        "sha256": "6a92cd7533a56524119d9d14546756d32f803682ee570625ffb415860b60a038",
+        "expectedHashMatch": true,
+        "decodedDimensions": [
+          1600,
+          900
+        ],
+        "dimensionEvidence": "Native macOS sips decoded fetched hero bytes; all three fetched hashes identical."
+      },
+      "hero": {
+        "url": "https://www.gasfitter.ca/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+        "status": 200,
+        "sha256": "6a92cd7533a56524119d9d14546756d32f803682ee570625ffb415860b60a038",
+        "expectedHashMatch": true,
+        "decodedDimensions": [
+          1600,
+          900
+        ],
+        "dimensionEvidence": "Native macOS sips decoded fetched hero bytes; all three fetched hashes identical."
+      }
+    },
+    "discoveryImages": {
+      "home": true,
+      "blog": true
+    },
+    "sources": [
+      {
+        "url": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+        "finalURL": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+        "status": 200
+      },
+      {
+        "url": "https://www.bromic.ca/product/tungsten-smart-heat-gas/",
+        "finalURL": "https://www.bromic.ca/product/tungsten-smart-heat-gas/",
+        "status": 200
+      },
+      {
+        "url": "https://pim.bromic.com/wp-content/uploads/2026/05/Manual-Tungsten-Gas-V2.3.pdf",
+        "finalURL": "https://pim.bromic.com/wp-content/uploads/2026/05/Manual-Tungsten-Gas-V2.3.pdf",
+        "status": 200
+      },
+      {
+        "url": "https://vancouver.ca/news-calendar/riley-park.aspx",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "finalURL": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "status": 200
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "finalURL": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "status": 200
+      },
+      {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "finalURL": "https://www.gasfitter.ca/gas-line-planner/",
+        "status": 200
+      },
+      {
+        "url": "https://www.gasfitter.ca/dunbar-southlands-outdoor-kitchen-gas-branch-before-patio-cabinets/",
+        "finalURL": "https://www.gasfitter.ca/dunbar-southlands-outdoor-kitchen-gas-branch-before-patio-cabinets/",
+        "status": 200
+      },
+      {
+        "url": "https://www.gasfitter.ca/grandview-woodland-natural-gas-bbq-longest-run/",
+        "finalURL": "https://www.gasfitter.ca/grandview-woodland-natural-gas-bbq-longest-run/",
+        "status": 200
+      }
+    ],
+    "sourceAccessNote": "City sources return direct HTTPS403 from this network; current official contents independently read with web reader. Not reported as outage.",
+    "verdict": "HTTP_CONTENT_MEDIA_DISCOVERY_PASS_WITH_TWO_CITY_DIRECT_ACCESS_403",
+    "browserQA": "Root owns actual desktop/phone; not tested by this HTTP audit."
+  },
+  "sourceInvariants": {
+    "checkedAt": "2026-12-01T17:20:43.407Z",
+    "repository": "SHTFTV/gasfitter-ca",
+    "base": "1076b764a290bca02c1869a0df26e45eb10ddff3",
+    "claim": "834611933c05802ff93f73c268b24550ca576cd1",
+    "finishedHead": "04b882473e0ce217257c61879b41cb4c1d9c1e3f",
+    "method": "Exact pinned GitHub connector file fetch and full changed-file comparison; read-only",
+    "status": "PASS",
+    "checks": {
+      "dailyDec1CompletedExactlyOnce": true,
+      "completedDatesOnlyOneAppend": true,
+      "activeLeaseCleared": true,
+      "soleOwnerUnchanged": true,
+      "priorHistoryUnchanged": true,
+      "historyExactlyOneNewPublishedEntry": true,
+      "failuresBackoffUnchanged": true,
+      "exceptionHistoryUnchanged": true,
+      "all15OldGuidesDeepEqual": true,
+      "exactlyOneNewGuide": true,
+      "onlyQueueOrder8Modified": true,
+      "priorQueuePublishedHistoryPreserved": true,
+      "cadenceRotationImagePoliciesUnchanged": true,
+      "newGuideNeighbourhoodAndApplianceDiffer": true,
+      "SOTRuntimePublisherCodeSchedulesUnchanged": true
+    },
+    "guideCounts": {
+      "before": 15,
+      "after": 16,
+      "allPriorGuideObjectsAndDatesPreserved": true
+    },
+    "previousOrdinary": {
+      "date": "2026-11-30",
+      "neighbourhood": "South Cambie",
+      "appliance": "gas-stove",
+      "slug": "south-cambie-stove-gas-line-pressure-records"
+    },
+    "newGuide": {
+      "slug": "riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs",
+      "neighbourhood": "Riley Park",
+      "appliance": "natural-gas-bbq",
+      "publishedAt": "2026-12-01T17:14:45.526634Z"
+    },
+    "changedFiles": [
+      {
+        "path": "operations/dec1-riley-park/image-provenance.json",
+        "status": "added"
+      },
+      {
+        "path": "operations/dec1-riley-park/source-review.json",
+        "status": "added"
+      },
+      {
+        "path": "operations/lease-claims/2026-12-01.json",
+        "status": "added"
+      },
+      {
+        "path": "operations/publisher-state.json",
+        "status": "modified"
+      },
+      {
+        "path": "operations/publishing-run-2026-12-01.json",
+        "status": "added"
+      },
+      {
+        "path": "operations/vancouver-editorial-queue.json",
+        "status": "modified"
+      },
+      {
+        "path": "public/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+        "status": "added"
+      },
+      {
+        "path": "src/vancouver-guides.json",
+        "status": "modified"
+      }
+    ],
+    "stateBlobShas": {
+      "before": "446727ed9d4e022c3e80ffdea8d838cf52a2bfc2",
+      "after": "4e726d18342bbb1af00d3e83015e3f3345e7c485"
+    },
+    "proofBoundary": "Source invariants only. Root owns provider/live HTTP/production desktop and phone/browser checks; none claimed by this checker.",
+    "remoteMutations": false
+  },
+  "productionBrowser": {
+    "desktop": {
+      "canonical": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+      "caption": "Weber Canada: Spirit E-325 natural-gas model1500844. Manufacturer photograph with Gasfitter.ca branding; not a Riley Park customer installation.",
+      "dateElements": [],
+      "faqHeading": true,
+      "image": [
+        {
+          "h": 900,
+          "loaded": true,
+          "src": "/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+          "w": 1600
+        }
+      ],
+      "og": "https://www.gasfitter.ca/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+      "scrollWidth": 1440,
+      "title": "Two Outdoor Gas Appliances in Riley Park? Map the Shared Branch Before Comparing the Inputs",
+      "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+      "width": 1440
+    },
+    "phone": {
+      "image": [
+        {
+          "h": 900,
+          "loaded": true,
+          "src": "/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+          "w": 1600
+        }
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    },
+    "visualPassed": true,
+    "social": {
+      "phone": {
+        "images": [
+          {
+            "h": 900,
+            "loaded": true,
+            "rect": {
+              "h": 219,
+              "w": 390
+            },
+            "w": 1600
+          }
+        ],
+        "url": "https://www.gasfitter.ca/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+        "width": 390
+      },
+      "qa": "Exact real manufacturer subject and own-brand badge visible in phone and desktop image view; third-party social caches not tested."
+    },
+    "homeAndBlog": "Actual desktop1440x1000 and phone390x844 cards inspected; publication date, exact image, whole subject, own-brand legibility and no overflow verified",
+    "faq": "Actual phone FAQ rendering and matching6Question schema verified",
+    "artifacts": "outputs/gasfitter-daily-2026-12-01/browser/"
+  },
+  "screenshotEvidencePath": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-daily-2026-12-01/browser"
 }
