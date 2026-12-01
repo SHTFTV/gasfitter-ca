@@ -1,0 +1,223 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-01",
+  "status": "source-committed-production-verification-pending",
+  "heartbeatAt": "2026-12-01T17:04:48.590Z",
+  "sourceParent": "834611933c05802ff93f73c268b24550ca576cd1",
+  "runtimeSourceCommit": "1076b764a290bca02c1869a0df26e45eb10ddff3",
+  "claimCommit": "834611933c05802ff93f73c268b24550ca576cd1",
+  "sourceCommit": null,
+  "deployment": null,
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-01T17:04:48.590Z",
+    "nonce": "c485f4b4-f92a-4bc7-8e72-d90ab24f6e0c",
+    "order": 8,
+    "date": "2026-12-01",
+    "expectedHead": "1076b764a290bca02c1869a0df26e45eb10ddff3",
+    "claimedAt": "2026-12-01T17:07:42.149Z",
+    "expiresAt": "2026-12-01T17:37:42.149Z"
+  },
+  "article": {
+    "date": "2026-12-01",
+    "slug": "riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs",
+    "title": "Two Outdoor Gas Appliances in Riley Park? Map the Shared Branch Before Comparing the Inputs",
+    "neighbourhood": "Riley Park",
+    "appliance": "natural-gas-bbq",
+    "bodyWords": 2390,
+    "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+    "sourceState": "leased source publication; production verification pending",
+    "publishedAt": "2026-12-01T17:14:45.526634Z"
+  },
+  "image": {
+    "path": "/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+    "width": 1600,
+    "height": 900,
+    "sha256": "6a92cd7533a56524119d9d14546756d32f803682ee570625ffb415860b60a038",
+    "proofRef": "operations/dec1-riley-park/image-provenance.json"
+  },
+  "sourceReview": {
+    "local": "Independent current City/BC/Fortis source and final body review passed",
+    "manufacturer": "Exact WeberCanadaNG1500844 and BromicCanadaBH0210001-1 product/manual reviewed;31000main+26000consumption figures, no additionalBoost allowance",
+    "articleWords": 2390,
+    "bodyReview": "PASS_NO_FATAL_FACTUAL_ISSUE_FOUND",
+    "originalScenariosOnly": true
+  },
+  "build": {
+    "words": 2390,
+    "FAQcount": 6,
+    "schemaMatchesVisible": true,
+    "canonical": true,
+    "sameHeroSocial": true,
+    "feed": true,
+    "sitemap": true,
+    "home": true,
+    "blog": true,
+    "routes": 142,
+    "firstAttempt": "Restricted Vite cache write EPERM; local retry used installed configLoader runner without changing source or permissions."
+  },
+  "preview": {
+    "desktop": {
+      "caption": "Weber official Spirit E-325 photograph, linked from Canadian natural-gas SKU1500844 product page; whole photograph contained with same-source blurred frame and Gasfitter.ca label. Not a RileyPark installation. Owner-directed manufacturer-source editorial use; no licence, endorsement or partnership claimed.",
+      "image": [
+        {
+          "complete": true,
+          "h": 900,
+          "src": "/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+          "w": 1600
+        }
+      ],
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    "phone": {
+      "image": [
+        {
+          "complete": true,
+          "h": 900,
+          "src": "/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+          "w": 1600
+        }
+      ],
+      "scrollWidth": 390,
+      "width": 390
+    },
+    "visual": "Whole grill and own-brand label visible; readable typography, caption and no overflow."
+  },
+  "planner": {
+    "desktop": {
+      "label": "Bromic Tungsten300NG",
+      "nodes": 6,
+      "scrollWidth": 1440,
+      "selected": "item-5",
+      "summary": "Known input: 57,000 BTU/h. Longest entered route: 54.0 ft to Bromic Tungsten300NG.",
+      "width": 1440,
+      "x": "915",
+      "y": "545"
+    },
+    "phone": {
+      "nodes": 6,
+      "scrollWidth": 390,
+      "summary": "Known input: 57,000 BTU/h. Longest entered route: 54.0 ft to Bromic Tungsten300NG.",
+      "width": 390
+    },
+    "temporarySummary": [
+      "Known input: 58,000 BTU/h. Longest entered route: 54.0 ft to Bromic Tungsten300NG. ",
+      "",
+      ""
+    ],
+    "phonePosition": {
+      "x": "86",
+      "y": "55"
+    },
+    "enteredDistinctNetworkLength": 60,
+    "exportNotTested": true
+  },
+  "search": {
+    "checkedAt": "2026-12-01T17:11:09.209Z",
+    "color": "yellow",
+    "gsc": [
+      {
+        "siteUrl": "http://gasfitter.ca/",
+        "tags": [],
+        "dataSource": "GSC",
+        "ga4PropertyId": null,
+        "permissionLevel": "siteOwner",
+        "readable": true,
+        "activated": false,
+        "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+        "gscScope": "full",
+        "status": "Not activated",
+        "tagList": ""
+      },
+      {
+        "siteUrl": "https://gasfitter.ca/",
+        "tags": [],
+        "dataSource": "GSC",
+        "ga4PropertyId": null,
+        "permissionLevel": "siteOwner",
+        "readable": true,
+        "activated": false,
+        "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+        "gscScope": "full",
+        "status": "Not activated",
+        "tagList": ""
+      },
+      {
+        "siteUrl": "sc-domain:gasfitter.ca",
+        "tags": [],
+        "dataSource": "GSC",
+        "ga4PropertyId": null,
+        "permissionLevel": "siteOwner",
+        "readable": true,
+        "activated": false,
+        "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+        "gscScope": "full",
+        "status": "Not activated",
+        "tagList": ""
+      }
+    ],
+    "bing": {
+      "notConfigured": true,
+      "hint": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "dataSource": "bing"
+    },
+    "reason": "GSC properties are siteOwner/readable but activated=false; current sitemap/indexing data unavailable through this connector. Bing API key not configured, so actual ownership, sitemap acceptance and indexing remain unverified.",
+    "publicationBlocking": false
+  },
+  "sotLoad": {
+    "canonicalRef": "SHTFTV/gasfitter-ca/operations/site-sot.json",
+    "loadedRevision": 4,
+    "loadedBlob": "630a20c54a5159030461802631c55095fdfa30e7",
+    "operatingStandardVersion": 2,
+    "qualityPolicyVersion": 1,
+    "reloadedBeforeFinish": true,
+    "unchanged": true
+  },
+  "fourRoles": {
+    "canonicalStandard": "SHTFTV/markett-ca/docs/completion/OPERATING-STANDARD.md",
+    "canonicalStandardBlob": "45109b27c8b2b5d10cf6ac21007b23a6c6133ab7",
+    "worker": {
+      "evidence": "This scheduled Codex heartbeat loaded canonical SOT and claimed through expected_sha CAS; no second publisher",
+      "nativeUnattendedCloudProof": false
+    },
+    "checker": {
+      "evidence": "Two independent factual/manufacturer reviews, root actual desktop/phone preview and planner interactions",
+      "nativeIndependentCheckerServiceProof": false
+    },
+    "supervisor": {
+      "evidence": "Root inspected canonical source/lease/CAS and declared Vercel project; actual production proof pending",
+      "nativeIndependentSupervisorServiceProof": false
+    },
+    "externalWatchdog": {
+      "evidence": "No matching independent delivered worker-and-supervisor-silence incident/recovery proof verified in this run",
+      "verified": false
+    },
+    "wholeSiteOperationalCompletion": false
+  },
+  "unchanged": {
+    "approvedSot": true,
+    "priorGuides": true,
+    "priorFailuresAndBackoff": true,
+    "normalOneDailyCap": true,
+    "priorSingleUseExceptions": true,
+    "publisherCodeAndOwnership": true,
+    "homeShareCard": true,
+    "schedulesAndMonitors": true
+  },
+  "automaticReview": {
+    "initialClaimTreeRejected": "Earlier November30 preview-only restriction applied to current scheduled publication",
+    "resolution": "Fresh dated December1 explicit user publication heartbeat and mandatory lease protocol supplied in operations/lease-claims/2026-12-01.json; same normal connected review then approved claim; no workaround"
+  },
+  "environment": {
+    "initialHTTPS": "Restricted DNS denied; precise direct HTTPS retry succeeded for blog/feed/sitemap; no production outage inferred"
+  },
+  "publishedProductionVerified": false,
+  "untested": [
+    "Actual production release verification pending",
+    "Physical-device touch drag and other browsers",
+    "Third-party social cache refresh or indexing",
+    "Google/Bing indexing acceptance/counts",
+    "Independent native unattended Four Roles operation"
+  ]
+}

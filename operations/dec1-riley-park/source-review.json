@@ -1,0 +1,187 @@
+{
+  "local": {
+    "checkedAt": "2026-12-01T17:11:58.414420+00:00",
+    "scope": "Read-onlyprimarylocal/code/utilityresearchforRileyParktwo-outdoor-appliancegas-route/loadrecordsguide. Noclaim/queue/state/sourcewrites.",
+    "verdict": "Primaryfactsavailable;permit/location/model/systemassessmentremainsqualifiedandproperty-specific. Noexactappliance,photo,routeorinputisverifiedbythislocal-sourcebrief.",
+    "facts": [
+      {
+        "topic": "Riley Park local relevance",
+        "url": "https://vancouver.ca/news-calendar/riley-park.aspx",
+        "evidence": "Current official Citypage identifies RileyPark andnamedpubliclandmarks.",
+        "allowedUse": "UseonebriefgeographicreferenceorVancouvermunicipalcontext;donotinferhousingstock,lotaccess,gasroutes,deckconfigurationoractualinstallation.",
+        "verification": "Currentwebreaderread;directHTTPS403retainedastransportrestriction."
+      },
+      {
+        "topic": "Vancouver gas permit and balcony restriction",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "facts": [
+          "Newnaturalgasinstallations/alterationsrequiregaspermit.",
+          "Citypermitjurisdictionisconditionalonbuildingtype,meterdeliverypressureandconnectedload;otherinstallationsgotoTSBC.",
+          "Pagebalconysectionstatesgeneralnogasconnectionwithspecificexceptionforbuildingnotmorethan2principaldwellingunitsandunenclosedbalcony."
+        ],
+        "articleGuard": "Ground-levelpatio,balcony,cover,enclosure,strataauthorityandactualpermitjurisdictionmustbereviewed;noneareestablishedbyanapplianceinputsum. Omitnumericalthresholdsifunneeded;donotpromisepermitissuetiming.",
+        "verification": "Currentwebreaderread;directHTTPS403notanoutage."
+      },
+      {
+        "topic": "Adopted BC code",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "facts": [
+          "DisplayedconsolidationcurrenttoNovember17,2026;lastamendedMay1,2025.",
+          "Section30listsCSAB149.1-20;BCschedulevariationsalsoapply.",
+          "Section31addressesinstallation/useandcertification/approvalrequirements."
+        ],
+        "notEvidence": "A2025CSAeditionorconsultationtitleisnotproofthatBCadoptedit.",
+        "verification": "CurrentwebreaderanddirectHTTPS200."
+      },
+      {
+        "topic": "Qualified gas work",
+        "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+        "facts": [
+          "TSBClicensingguidancedescribesqualified/authorizedworkandcontractorresponsibilitiesforpermits,qualifiedstaff,complianceandapprovedequipment."
+        ],
+        "articleGuard": "Usequalifiedcontractorassessment;donotclaimpublishercredentialsorprovidevalve,regulator,pressuretesting,connectionorpipe-sizinginstructions.",
+        "verification": "Currentwebreaderread."
+      },
+      {
+        "topic": "2025 code adoption status",
+        "url": "https://engage.technicalsafetybc.ca/2025-gas-codes-co-alarms/gas-codes",
+        "facts": [
+          "Currentconsultationmaterialdescribesproposed2025codeadoptionandcontrastsCurrent2020withNew2025.",
+          "ConsultationclosedOctober2,2026;statusdoesnotestablishin-forceadoption."
+        ],
+        "verification": "Currentwebreaderread."
+      },
+      {
+        "topic": "Utility service upgrade",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "facts": [
+          "Forrelevantmeter/regulatorexchangeinquiries,FortisBCrequestsfittername/phone,requireddeliverypressureandtotalBTUload.",
+          "FortisBCdeterminesneeds,processandtimeline."
+        ],
+        "articleGuard": "Aninputsum,existingoutlet,meterlabelorpressureentrydoesnotapproveavailablecapacity;donotpromiseno-upgrade/fixedcost/timing.",
+        "verification": "CurrentwebreaderanddirectHTTPS200."
+      },
+      {
+        "topic": "Outdoor connections context",
+        "url": "https://www.fortisbc.com/build-renovate/builders-and-developers/connect-your-project-to-gas/pre-piping-for-gas",
+        "facts": [
+          "FortisBCdiscussespre-pipingforoutdoorbarbecues,patioheatersandotherappliancesandquick-connecttechnology.",
+          "Thepagealsoexpresslyrequirespipinginstalledtocode."
+        ],
+        "articleGuard": "Thisiscontext,notapprovalofsplitters,anyhose/connectorcombination,twoappliancesononeoutletorbalconypermission. Donotapplyutilityillustrativehoselengthsascodelimits.",
+        "verification": "CurrentproductiondomainwebreaderanddirectHTTPS200;donotcitestaginghostname."
+      },
+      {
+        "topic": "Planner actual scope",
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "facts": [
+          "Currentplannerrecordsenteredpressureandunits,meterlabelinformation,applianceinputsandmeasuredroutes.",
+          "Itwarnsthatmeterratingconditions/availablecapacityrequireutilityorcontractorconfirmation.",
+          "Itdoesnotapprovepressureloss,pipediameter,complianceorinstallationfeasibility."
+        ],
+        "articleGuard": "FictionalsharedrouteandBTUinputarithmeticmustbelabelledillustrative;unknownsectionisnotzero;CFHlabelsarenotconvertedintosparecapacity.",
+        "verification": "DirectHTTPS200afterwebreadercachemiss;actualUIverificationownedbyroot."
+      }
+    ],
+    "directHTTPReceipt": "local-primary-http.json",
+    "plannerEvidenceClips": [
+      ". w.c. psi kPa Recorded meter rating Meter rating unit CFH m³/h BTU/h Meter rating conditions and available capacity require utility or contractor confirmation. No conversion between flow and BTU/h is assumed. City / neighbourhood Project notes Download brief (.txt) Save editable plan (.json) Restore saved plan Print / save PDF Downloads contain th",
+      "his LMR sketch planner totals entered routes and appliance inputs; it does not select pipe sizes. How to use the sketch planner Add junctions, regulators and appliances. Drag the symbols into place, or use the position controls. For each item, choose the upstream connection and enter that pipe section’s measured length. Add vertical distance separa",
+      ": a sketch cannot confirm meter capacity, permitted routing, bonding, pressure loss, installation compliance or a safe pipe diameter. Read what the longest measured run tells you . The interactive sketch needs JavaScript. You can still prepare a measured drawing and appliance list and contact Gasfitter.ca . Add to sketch Pipe junction / branch Regu",
+      " Gas-Line Sketch Planner &amp; Longest Measured Run | Gasfitter.ca *{box-sizing:border-box}body{margin:0;background:#f4f1eb;color:#182921;font:17px/1.6 system-ui,sans-serif}a{color:inherit}header{background:#173d31;padding:20px max(20px,5vw);display:flex;align-items:center;justify-content:space-between;gap:20p"
+    ],
+    "claimLimits": [
+      "NoRileyParkbuilding-patternorcustomer-installationassertion.",
+      "Outdoor-kitchenandbarbecueareoneappliancefamilyforpublisherrotation;thisresearchdoesnotalterqueueeligibility.",
+      "Twopublishedinputsarearithmetic,notmetercapacityapprovalorcalculatedpressureloss.",
+      "Fullsupplypressureandapplianceinletpressurearedistinctrecordlocations;retainunit,sourceandlocationwithoutDIYtesting.",
+      "ActualCanadianmodel/inputandphotographicidentityneedmanufacturerproofownedbyseparateresearch."
+    ]
+  },
+  "article": {
+    "checkedAt": "2026-12-01T17:14:22.027211+00:00",
+    "articlePath": "/private/tmp/gasfitter-dec1/article.json",
+    "articleSHA256": "5e212a5083d595a70cb850421ab3f6a85d9555005d8d147bef0a19d5bd495fa4",
+    "verdict": "PASS_NO_FATAL_FACTUAL_ISSUE_FOUND",
+    "bodyWordCount": 2390,
+    "sections": 14,
+    "visibleFAQs": 6,
+    "checks": {
+      "hypotheticalArithmetic": "Shared40; grill46; heater54; distinct network60; path-sum100 is expressly not network length.",
+      "inputs": "Weber Canadian1500844 source explicitly31000 BTU/h main-burner input. Bromic USA-Canadian v2.3 p5 specifies26000 gas consumption for Tungsten300 NG. Pair57000 only, not whole-property load or approval. Exact Bromic SKU mapping separately owned by manufacturer researcher.",
+      "jurisdiction": "City permit jurisdiction conditional; balcony exception correctly restricted; no inferred Riley Park buildings.",
+      "code": "GSR section30 currently adopts B149.1-20 with provincial variations; consultation not equated with adoption.",
+      "safety": "No pipe sizes, testing, regulator adjustment, installation instructions or capacity/feasibility approval.",
+      "faq": "Six answers consistent with body. Native renderer must generate matching schema from these pairs."
+    },
+    "publicationGates": [
+      "Root fills actual publishedAt before release.",
+      "Image/manufacturer exact-SKU proof, native schema validation, live source/discovery and real desktop/phone checks remain root gates."
+    ],
+    "evidence": [
+      "/private/tmp/gasfitter-dec1/local-source-review.json",
+      "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+      "https://pim.bromic.com/wp-content/uploads/2026/05/Manual-Tungsten-Gas-V2.3.pdf"
+    ],
+    "editsMade": false
+  },
+  "manufacturer": {
+    "checkedAt": "2026-12-01T17:14:10.866990+00:00",
+    "grill": {
+      "manufacturerPage": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+      "directHTTP": 200,
+      "model": "Spirit E-325 Natural Gas",
+      "sku": "1500844",
+      "publishedMainBurnerInputBtuh": 31000,
+      "scope": "Three main burners including twoBoost features. No separate side/rear burner listed. Do not add40% marketingBoost to31k. Confirm actualrating/configuration atassessment.",
+      "manual": "https://digital-assets.weber.com/documents/8653810_062024.pdf?fm=pdf",
+      "manualDirectHTTP": 200,
+      "manualCurrentCover": "8653810_012026 enUS, NGOwnerManual, E325named;Canadianinstallationnotes",
+      "pressure": "Manual general three/fourburnerNG spec7inWC; not aninstructionorapproval ofanyactualsupply.",
+      "legacyHold": "Old E215 page responded200SiteOffline shell; cachedspecnotused."
+    },
+    "heater": {
+      "manufacturerCanadianPage": "https://www.bromic.ca/product/tungsten-smart-heat-gas/",
+      "directHTTP": 200,
+      "model": "Tungsten Smart-Heat Gas300 naturalgas",
+      "sku": "BH0210001-1",
+      "skuObservedOnCanadianPage": true,
+      "manual": "https://pim.bromic.com/wp-content/uploads/2026/05/Manual-Tungsten-Gas-V2.3.pdf",
+      "manualDirectHTTP": 200,
+      "manualVersion": "2.3 USA–CANADIAN",
+      "specPage": 5,
+      "publishedGasConsumption": 26000,
+      "inputBoundary": "ManualGasConsumption, not productpageOUTPUT7.6kW. Fuelinputplanningvalue interpretedasBTU/h gasconsumptionrating; actualratingplate mustbeconfirmed.",
+      "electrical": "Manual110Volt,<2Amp;Canadianproductpage110V/2A",
+      "pressure": "NGminline6inWC,max14inWC,manifold5inWC, onlyqualifiedassessmentnotDIYtest"
+    },
+    "knownOutdoorSubtotalBtuh": 57000,
+    "draftReview": {
+      "path": "/private/tmp/gasfitter-dec1/article.json",
+      "verdict": "PASS boundedmanufacturer/route/safety review",
+      "arithmetic": "shared12+18+10=40;grill46;heater54;distinct5segments60;fullpaths100isnotdistinctnetwork",
+      "noDIYGasProcedure": true,
+      "noSizingMeterCapacityApproval": true,
+      "sixFAQsReflectSameBoundaries": true,
+      "photo": "Official exactE325pictured; not RileyParkinstallation"
+    },
+    "files": {
+      "weber-e325-ng-manual.pdf": {
+        "bytes": 1402934,
+        "sha256": "25a5d96c8bcd13e2b17c150d8012eed128f2a8f5f0ff85888ff8b8af1e02baea"
+      },
+      "bromic-manual.pdf": {
+        "bytes": 5098012,
+        "sha256": "c6a63a4137d17145bf0170abce874c54161a0a8035a8a1116d5277da80063254"
+      },
+      "weber-current.html": {
+        "bytes": 817842,
+        "sha256": "5db5f35d8c759d37aaae8529d168f43a746dadc1c7529eaa0a9bec0909ab5c54"
+      },
+      "bromic-canada.html": {
+        "bytes": 447706,
+        "sha256": "345256653b64142dd33966c1822a521fd040f19b610220d433df42758fb84cc8"
+      }
+    }
+  }
+}

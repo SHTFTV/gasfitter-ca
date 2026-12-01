@@ -1,5 +1,210 @@
 [
   {
+    "slug": "riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs",
+    "title": "Two Outdoor Gas Appliances in Riley Park? Map the Shared Branch Before Comparing the Inputs",
+    "description": "Prepare a Riley Park barbecue and patio-heater assessment with shared segments counted once, separate appliance routes and clearly sourced natural-gas inputs.",
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T17:14:45.526634Z",
+    "neighbourhood": "Riley Park",
+    "appliance": "natural-gas-bbq",
+    "intent": "two-outdoor-appliances-shared-branch-map-longest-route-versus-combined-known-input",
+    "contentOrigin": "Original service-planning guide. All route lengths, labels and property arrangements in the worked example are hypothetical; no surveyed Riley Park installation or verified customer result is represented.",
+    "intro": [
+      "For two outdoor natural-gas appliances, prepare one map of the shared supply and a separate path to each appliance. Count a shared physical segment once in the network, include it in each appliance path that uses it, and keep the combined known appliance input separate from the longest entered route. Those are different pieces of information. Neither the longer path nor the input total establishes that an existing branch, meter or proposed connection can serve the equipment.",
+      "This Riley Park guide uses a hypothetical barbecue and patio heater to explain that distinction before a qualified gas fitter assesses the work. It is about preparing a useful request for two outdoor connections, not choosing a pipe diameter or installing a tee. The example does not describe a particular neighbourhood property. Access, permissions, actual routing, equipment configuration and the supplied pressure must be established for the specific address rather than inferred from its location."
+    ],
+    "sections": [
+      {
+        "heading": "Start with two appliance destinations, not two unrelated estimates",
+        "paragraphs": [
+          "A request that says only “add a barbecue point” can leave the second outdoor appliance outside the assessment. Describe both intended destinations at the beginning, even if the heater will be purchased later. Give each a stable label, such as G for the grill and H for the heater, and state which equipment is selected and which is still provisional. Ask the fitter to identify what can be assessed now and what must wait for a confirmed product.",
+          "The useful starting question is how the proposed destinations relate to the existing supply. One may share an upstream section with the other, or the actual arrangement may prove different when inspected. Do not assume that two visible outlets have independent feeds, or that a capped point is available for another appliance. Describe visible locations and retain uncertainty about concealed connections. An incomplete but honest map is more useful than a tidy drawing that invents the hidden route."
+        ]
+      },
+      {
+        "heading": "A Riley Park address sets the jurisdiction, not the hidden conditions",
+        "paragraphs": [
+          "The City of Vancouver identifies Riley Park as a city neighbourhood. That supports the local context of this guide; it does not establish the construction, gas layout or outdoor space at any particular address. A detached home, rental property or strata address can have different permission and access questions. Supply the actual address and who may authorize work. Do not substitute a neighbourhood description for checking the building and the people responsible for its shared areas.",
+          "The City’s gas-permit guidance says new natural-gas installations and alterations require a permit, and explains that jurisdiction depends on the actual building, meter pressure and connected load. Confirm whether the City or Technical Safety BC administers the particular work. Its barbecue-box guidance also restricts balcony connections, with a stated exception for buildings containing not more than two principal dwelling units and an unenclosed balcony. Do not assume a balcony or another outdoor location qualifies. Have the responsible professional review the actual site and applicable requirements."
+        ]
+      },
+      {
+        "heading": "Use the Canadian natural-gas versions of both appliances",
+        "paragraphs": [
+          "Model names can conceal important differences between a natural-gas configuration and a propane version. Record the complete Canadian model identifier, fuel and the manufacturer’s published input information for each selected appliance. A retailer’s short title is not enough when it omits the fuel suffix or combines several configurations. Save the product page and exact manual used for the enquiry, then have the fitter confirm the actual equipment and rating information before relying on the entry.",
+          "The current Canadian barbecue example is Weber’s Spirit E-325 natural-gas grill, model 1500844. Its Canadian product page publishes 31,000 BTU per hour for the main burners. The page describes three burners and Boost features; do not add a separate percentage to the published main-burner input. This example does not substitute an older Spirit model or a propane configuration. Confirm the supplied equipment and its rating information with the fitter, since the product selected for an enquiry must match the appliance actually installed."
+        ]
+      },
+      {
+        "heading": "Pair the grill record with the exact heater consumption rating",
+        "paragraphs": [
+          "The second example is Bromic’s Tungsten Smart-Heat Gas 300 in its natural-gas configuration, model BH0210001-1. The manufacturer’s USA–Canadian installation manual, version 2.3, identifies 26,000 BTU per hour as gas consumption for the 300 model. That wording matters: the planning entry is supported by the manual’s consumption table rather than treating a generic promotional heat-output description as a different fuel-input rating. Retain the exact Canadian product and manual references with the heater entry.",
+          "The two documented figures add to 57,000 BTU per hour: 31,000 for the selected grill plus 26,000 for the heater. This is the known outdoor-pair subtotal for the worked example, not the whole property’s verified connected input. Do not enter only the grill because it is the current target, and do not add a second Boost allowance to its published input. The fitter must confirm the actual ratings, configurations and other connected equipment before performing the relevant assessment.",
+          "A gas patio heater also has requirements beyond a gas consumption figure. The exact manual addresses the appliance and its installation; the owner’s role here is to supply that document and the proposed location for professional review. This article does not provide installation clearances, gas-pressure settings, wiring instructions or permission to place the heater under a particular covering. A pair of correctly added input figures cannot establish that the selected outdoor positions are suitable."
+        ]
+      },
+      {
+        "heading": "Draw three shared segments and two appliance drops",
+        "paragraphs": [
+          "Imagine a fictional outdoor project with a known starting reference P and a junction J. The entered route from P to J consists of three measured segments: P to A is 12 feet, A to B is 18 feet, and B to J is 10 feet. The entered shared path is therefore 40 feet. From J, the grill drop is 6 feet and the heater drop is 14 feet. These are hypothetical entered measurements, not recommended distances, separation requirements or surveyed conditions.",
+          "The drawing has five physical segments: 12, 18, 10, 6 and 14 feet. Each shared section receives one label and one length entry in the network. The grill path follows P, A, B and J before its own drop. The heater follows the same three shared segments before its different drop. The labels let the fitter see what the owner believes is shared and which part is appliance-specific. They do not prove that the actual supply has that arrangement."
+        ]
+      },
+      {
+        "heading": "The longest entered route is 54 feet; the network total is 60",
+        "paragraphs": [
+          "The hypothetical grill route is 12 plus 18 plus 10 plus 6, giving 46 feet. The heater route is 12 plus 18 plus 10 plus 14, giving 54 feet. The longest of these two entered appliance paths is 54 feet. The total of the five distinct entered physical segments is 60 feet. Both results are correct for this example because they answer different questions. Neither result is a calculated equivalent length or a pipe-sizing instruction.",
+          "Adding the two full destination paths produces 100 feet, but that would count the same 40-foot shared section twice if presented as the total distinct network length. Conversely, entering only the two final drops would omit the shared route entirely. State which total you are reporting. A measured-route total can also be incomplete where a concealed section is unknown. Keep an unknown section marked unknown instead of adding a plausible distance to make the numbers look finished."
+        ]
+      },
+      {
+        "heading": "A selected target is a viewing choice, not the whole shared demand",
+        "paragraphs": [
+          "When discussing the grill, it is natural to focus on its 46-foot entered path. That selected target helps explain where the proposed connection would go. It does not mean the heater disappears from the shared-supply assessment. The upstream shared section in this hypothetical map is associated with both intended appliances. The fitter needs to know about both, alongside any other equipment that the actual supply serves. Selecting a destination is not an engineering determination of the system boundary.",
+          "The reverse mistake is to attach the combined input to every final drop as though each destination were a different copy of the whole project. The grill and heater have their own appliance records, and their common upstream relationship is shown by the shared segments. Keep destination identity, route length and appliance input as separate fields. That makes a later correction possible without rewriting an entire drawing or losing track of which number came from a manufacturer."
+        ]
+      },
+      {
+        "heading": "Keep the appliance-input arithmetic separate from the route arithmetic",
+        "paragraphs": [
+          "The manufacturer-verified figures for this example are 31,000 and 26,000 BTU per hour, giving 57,000 BTU per hour of known outdoor appliance input. Retain each source and its configuration qualification. That sum is not a meter-capacity finding, a diversity calculation or confirmation that every burner can operate together in a proposed arrangement. The actual scope of the rating and the installation must be checked by the qualified assessor.",
+          "Do not add feet to BTU per hour or compare the larger number as though both measure the same thing. Length describes an entered path; input describes the appliance’s stated fuel-demand rating. The map connects those records but does not transform them into approval. If another appliance is discovered on the same supply, add its verified record and revise the scope openly. An earlier sum covering only these two outdoor appliances must not be relabelled as the property’s complete connected load."
+        ]
+      },
+      {
+        "heading": "Record pressure and meter information without interpreting it yourself",
+        "paragraphs": [
+          "Bring existing service records or accessible meter identification information to the enquiry where available. Record the source and date of a pressure figure, and distinguish a documented value from an owner’s recollection. Do not open equipment, disturb connections or carry out a pressure test to fill a planner field. A blank value with a clear question for the fitter is preferable to a number copied from a different property or a general online example.",
+          "FortisBC provides an upgrade process for changes in natural-gas requirements. A qualified contractor can establish what the actual project needs and whether utility coordination is necessary. The presence of a meter or a functioning indoor appliance does not settle the proposed outdoor addition. Utility-side work, privately owned piping and appliance connections must be scoped by the responsible parties. Avoid accepting a quote that leaves an important interface unassigned simply because two organizations may be involved."
+        ]
+      },
+      {
+        "heading": "Use the planner as a structured record, then explain its limits",
+        "paragraphs": [
+          "The Gasfitter.ca gas-line planner helps record appliances, pressure and meter details, entered segment lengths and known inputs. Use it to preserve the labels in the worked example and make the two destinations understandable. Its totals summarize what has been entered. It does not calculate pressure loss, approve pipe sizing, establish meter capacity or decide installation feasibility. A clear screen and internally consistent arithmetic are useful preparation, not a completed gas-system assessment.",
+          "Before sending a planner record, check that a changed appliance input has not left an outdated description elsewhere in your notes. Check that a segment has not been duplicated under two nearly identical labels. If a destination moves, update the relevant measured path rather than quietly changing the shared starting point. Export or retain a dated version so the fitter can tell which proposal is being discussed. Label the record preliminary when measurements or equipment selections remain incomplete."
+        ]
+      },
+      {
+        "heading": "Give the contractor a location brief without prescribing the installation",
+        "paragraphs": [
+          "Explain how the outdoor space is intended to be used and what existing access must remain available. Supply ordinary photographs taken safely from accessible areas and show the proposed appliance positions on a simple plan. The contractor must review the selected equipment’s requirements and the actual surroundings. This guide supplies no universal clearances, connection details or enclosure design. Do not treat a photograph of another patio as an installation drawing for your own.",
+          "If the preferred heater position and the grill position are close together, show both rather than photographing each in isolation. The question is not merely whether a hose can reach. The actual appliance instructions, site constraints and installation arrangement need professional review. Avoid purchasing permanent finishes or moving other equipment on the assumption that the preliminary sketch has been accepted. A location change may alter the route information and the work scope even when the product model remains the same."
+        ]
+      },
+      {
+        "heading": "Ask for a quote that names both destinations and the shared work",
+        "paragraphs": [
+          "A useful assessment request identifies the two appliance models, the proposed locations, the measured and unknown sections, and the questions requiring confirmation. Ask the contractor to describe the included scope, permit and inspection responsibility, utility coordination where required, and what happens if the existing arrangement differs from the preliminary map. This does not require the owner to design the installation. It makes the requested outcome and the limits of the initial information reviewable.",
+          "In the hypothetical example, a quote that mentions only the six-foot grill drop would not by itself explain how the shared path or second destination was considered. Ask what the quoted work actually covers before comparing prices. Another quote may include investigation or a different supply arrangement, so its description matters alongside its total. No prices, appointments or completed assessments are represented in this guide. The purpose is to compare defined scopes rather than assumed equivalents."
+        ]
+      },
+      {
+        "heading": "Check the applicable code edition without substituting a newer publication",
+        "paragraphs": [
+          "As checked for this guide, section 30 of British Columbia’s Gas Safety Regulation identifies CSA B149.1-20 with provincial variations in the Schedule. A newer code publication or a consultation about adoption does not establish that it has already replaced the adopted edition. Have the qualified contractor apply the current requirements to the actual work. The public code reference explains why model documentation, local permit jurisdiction and the completed installation must be considered together; it is not a household design checklist.",
+          "Keep any proposed future appliance distinct from a selected, documented appliance. For example, replacing the heater record with “larger heater later” leaves a material input unknown. Explain that possibility before accepting a defined scope, and ask what needs to be reassessed when the product is chosen. There is no reliable approval hidden in the word future-proof. The useful outcome is a clear record of what the professional assessment includes, which assumptions have been resolved and what remains to be confirmed."
+        ]
+      },
+      {
+        "heading": "Keep the handover useful after either appliance changes",
+        "paragraphs": [
+          "At completion, retain the records supplied for the actual work, including relevant equipment information and permit or inspection documentation applicable to the project. Ask the responsible contractor what has been confirmed and what remains outside the scope. Keep the preliminary owner sketch distinguishable from the final professional records. A corrected route or different installed appliance should not be obscured by an older planner export still labelled as the final arrangement.",
+          "Later replacement of the heater or grill is another reason to keep exact model information. A similar-looking product may have a different input or different requirements. Do not assume that an existing connection is approved for any future outdoor appliance. Start the next enquiry with the actual replacement model and the retained records, then obtain the necessary qualified assessment. The practical value of this exercise is a clearer conversation about shared supply, not a permanent permission attached to a patio outlet."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should the shared 40-foot path be entered twice?",
+        "answer": "Not as two separate physical segments. In the hypothetical network it is entered once, but it belongs to both appliance paths. The grill path is 46 feet, the heater path is 54 feet, and the five distinct segments total 60 feet."
+      },
+      {
+        "question": "Does choosing the grill as the target exclude the patio heater?",
+        "answer": "No. A selected target identifies the destination being viewed. The second appliance remains relevant to an assessment of their shared supply, along with other equipment actually served by that supply."
+      },
+      {
+        "question": "Is the longest entered route the same as total network length?",
+        "answer": "No. Here the longest of the two entered destination paths is 54 feet, while the five distinct physical segments total 60 feet. These are hypothetical entered measurements, not sizing or equivalent-length calculations."
+      },
+      {
+        "question": "Does the combined appliance input approve the meter or branch?",
+        "answer": "The selected Weber Spirit E-325 natural-gas model 1500844 publishes 31,000 BTU/h main-burner input; the Bromic Tungsten Gas 300 NG manual lists 26,000 BTU/h gas consumption. Their 57,000 BTU/h subtotal is planning arithmetic, not pressure-loss calculation, pipe sizing, meter-capacity approval or installation feasibility."
+      },
+      {
+        "question": "What should I do if a shared section is concealed?",
+        "answer": "Mark the route or length unknown and ask the qualified contractor to establish it. Do not invent a concealed connection or add an estimated measurement merely to complete the drawing."
+      },
+      {
+        "question": "Is this a documented Riley Park customer installation?",
+        "answer": "No. The route labels, lengths and property arrangement are hypothetical teaching examples. The manufacturer products are identified separately, and the actual address requires its own professional assessment."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Weber Canada: Spirit E-325 natural-gas grill 1500844, 31,000 BTU/h main-burner input",
+        "url": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844"
+      },
+      {
+        "label": "Bromic Canada: Tungsten Smart-Heat Gas",
+        "url": "https://www.bromic.ca/product/tungsten-smart-heat-gas/"
+      },
+      {
+        "label": "Bromic USA–Canadian Tungsten Gas manual v2.3: 300 model gas-consumption table",
+        "url": "https://pim.bromic.com/wp-content/uploads/2026/05/Manual-Tungsten-Gas-V2.3.pdf"
+      },
+      {
+        "label": "City of Vancouver: Riley Park",
+        "url": "https://vancouver.ca/news-calendar/riley-park.aspx"
+      },
+      {
+        "label": "City of Vancouver: gas permits and barbecue-box guidance",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "BC Gas Safety Regulation: section 30 and provincial Schedule",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004"
+      },
+      {
+        "label": "FortisBC: upgrade your natural-gas service",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "Gasfitter.ca gas-line planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "Related: barbecue branch planning before patio finishes",
+        "url": "https://www.gasfitter.ca/dunbar-southlands-outdoor-kitchen-gas-branch-before-patio-cabinets/"
+      },
+      {
+        "label": "Related: Grandview-Woodland barbecue longest-route records",
+        "url": "https://www.gasfitter.ca/grandview-woodland-natural-gas-bbq-longest-run/"
+      }
+    ],
+    "bodyWordCount": 2390,
+    "image": "/images/riley-park-weber-e325-two-outdoor-appliances.jpg",
+    "imageAlt": "Weber Spirit E-325 natural-gas grill from its official Canadian product page, with Gasfitter.ca label; illustrative manufacturer photograph, not a Riley Park installation",
+    "imageCredit": "Weber Canada: Spirit E-325 natural-gas model1500844. Manufacturer photograph with Gasfitter.ca branding; not a Riley Park customer installation.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "imageProvenance": {
+      "sourcePage": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+      "photoUrl": "https://amer.weber.com/cdn/shop/files/01_SpiritE325_Hero_sync.jpg?v=1788180653",
+      "originalDimensions": [
+        1800,
+        1800
+      ],
+      "originalSHA256": "fec16b6b21b9f1fe60d03f3ba525f6996cd11df98cac38c8e4a3d578acbe9e1a",
+      "finalSHA256": "6a92cd7533a56524119d9d14546756d32f803682ee570625ffb415860b60a038",
+      "operation": "DeterministicSharp: whole1800square source downscaled900square centeredon1600x900; same-source blurred/darkened background fillsframe; Gasfitter.ca badge46px type inside36px margins. No generated appliance or scene.",
+      "checkedAt": "2026-12-01T17:13:20.879Z",
+      "ownerInstruction": "Standing exact official manufacturer photograph standard; no licence, endorsement, partnership or customer installation asserted."
+    },
+    "rightsEvidence": "Owner-directed editorial use of exact official Weber Canadian product photograph; attributed source; no manufacturer licence or endorsement invented."
+  },
+  {
     "slug": "carbon-monoxide-warning-signs-in-the-home",
     "title": "Carbon Monoxide Warning Signs in the Home",
     "description": "If a CO alarm sounds or exposure is suspected, leave immediately and call 911 outside. Learn warning signs, alarm preparation and safe professional follow-up.",
