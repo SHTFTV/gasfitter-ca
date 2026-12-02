@@ -1,7 +1,7 @@
 {
   "automationId": "publish-daily-vancouver-gas-guide",
   "date": "2026-12-02",
-  "status": "source-committed-production-verification-pending",
+  "status": "production-verified",
   "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
   "title": "Replacing a Gas Stove in Sunset? Identify the Exact Model Before the Gas-Line Assessment",
   "bodyWords": 2197,
@@ -87,9 +87,265 @@
     "screenshots": "Retained inline in Codex CUA tool outputs; filesystem persistence attempt denied EPERM. Do not claim screenshot files saved."
   },
   "production": {
-    "status": "pending",
-    "commit": null,
-    "deployment": null
+    "status": "verified",
+    "commit": "efd1d87dee213dd47150474c3d4404d0ab545c6e",
+    "deployment": "dpl_EDPTjYBHheCYRJEbxyQJq2oYG854",
+    "target": "production",
+    "state": "READY",
+    "aliases": [
+      "www.gasfitter.ca",
+      "gasfitter.ca"
+    ],
+    "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+    "http": {
+      "checkedAt": "2026-12-02T17:18:43.694224+00:00",
+      "expectedCommit": "efd1d87dee213dd47150474c3d4404d0ab545c6e",
+      "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+      "http": [
+        {
+          "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+          "finalURL": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+          "status": 200,
+          "containsSlug": true
+        },
+        {
+          "url": "https://www.gasfitter.ca/",
+          "finalURL": "https://www.gasfitter.ca/",
+          "status": 200,
+          "containsSlug": true
+        },
+        {
+          "url": "https://www.gasfitter.ca/blog/",
+          "finalURL": "https://www.gasfitter.ca/blog/",
+          "status": 200,
+          "containsSlug": true
+        },
+        {
+          "url": "https://www.gasfitter.ca/feed.xml",
+          "finalURL": "https://www.gasfitter.ca/feed.xml",
+          "status": 200,
+          "containsSlug": true
+        },
+        {
+          "url": "https://www.gasfitter.ca/sitemap.xml",
+          "finalURL": "https://www.gasfitter.ca/sitemap.xml",
+          "status": 200,
+          "containsSlug": true
+        }
+      ],
+      "content": {
+        "h1": [
+          "Replacing a Gas Stove in Sunset? Identify the Exact Model Before the Gas-Line Assessment"
+        ],
+        "canonical": [
+          "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/"
+        ],
+        "allBodyParagraphsPresent": true,
+        "missingParagraphIndices": [],
+        "expectedBodyWords": 2197,
+        "allFAQVisible": true,
+        "faqSchemaExactlyMatches": true,
+        "publicationDateMatches": true
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Replacing a Gas Stove in Sunset? Identify the Exact Model Before the Gas-Line Assessment",
+          "name": "Replacing a Gas Stove in Sunset? Identify the Exact Model Before the Gas-Line Assessment",
+          "description": "Prepare a Sunset gas-stove replacement enquiry with the customer-selected model, fuel configuration, rating evidence and an honest shared-route record for qualified assessment.",
+          "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+          "inLanguage": "en-CA",
+          "datePublished": "2026-12-02T17:14:03.574429Z",
+          "author": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca"
+          },
+          "image": "https://www.gasfitter.ca/images/sunset-customer-selected-gas-stove-exact-model-before-line-assessment.jpg",
+          "mainEntityOfPage": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is a stove series name enough for a gas-line assessment?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Provide the exact Canadian model identifier, including its suffix, intended fuel configuration and matching manufacturer installation and rating information. Similar-looking models can differ."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can a burner rating be entered as the whole-stove input?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. LG Canada’s 20,000 BTU power-burner description for the selected LSGS6338F is not a verified whole-stove input. Retain the full model LSGS6338F.BRSESTC and applicable documentation, and leave the complete input unknown until appropriately established."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are the route totals in the worked example?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The hypothetical shared segments are 12 and 18 feet, followed by a 9-foot stove branch or a 7-foot furnace branch. The stove path is 39 feet, the furnace path is 37 feet and the four distinct physical segments total 46 feet."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the combined load known if only the furnace input is known?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. The example’s fictional 60,000 BTU/h furnace record does not include an unknown stove input. A known-input subtotal must be labelled partial and must not be called the complete shared load."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the planner approve the existing line for my replacement stove?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. It records technical inputs and sums entered lengths and known appliance inputs. It does not calculate pressure loss, size piping, approve meter capacity or determine installation feasibility."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Gasfitter.ca supply the replacement stove in this guide?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "This guide addresses assessment and gas-line work for a customer-selected stove. It is not an appliance sales or supply offer. The actual appliance selection and purchase arrangements remain separate from the requested service scope."
+              }
+            }
+          ]
+        }
+      ],
+      "images": {
+        "og:image": {
+          "url": "https://www.gasfitter.ca/images/sunset-customer-selected-gas-stove-exact-model-before-line-assessment.jpg",
+          "finalURL": "https://www.gasfitter.ca/images/sunset-customer-selected-gas-stove-exact-model-before-line-assessment.jpg",
+          "status": 200,
+          "sha256": "9a1a815a71d8f691efc1ec592f707765463abf8bb891a2da4b5058eb976a13ce",
+          "expectedHashMatch": true,
+          "decodedDimensions": [
+            1600,
+            900
+          ],
+          "dimensionEvidence": "sips decoded fetched hero; all three identical SHA256"
+        },
+        "twitter:image": {
+          "url": "https://www.gasfitter.ca/images/sunset-customer-selected-gas-stove-exact-model-before-line-assessment.jpg",
+          "finalURL": "https://www.gasfitter.ca/images/sunset-customer-selected-gas-stove-exact-model-before-line-assessment.jpg",
+          "status": 200,
+          "sha256": "9a1a815a71d8f691efc1ec592f707765463abf8bb891a2da4b5058eb976a13ce",
+          "expectedHashMatch": true,
+          "decodedDimensions": [
+            1600,
+            900
+          ],
+          "dimensionEvidence": "sips decoded fetched hero; all three identical SHA256"
+        },
+        "hero": {
+          "url": "https://www.gasfitter.ca/images/sunset-customer-selected-gas-stove-exact-model-before-line-assessment.jpg",
+          "finalURL": "https://www.gasfitter.ca/images/sunset-customer-selected-gas-stove-exact-model-before-line-assessment.jpg",
+          "status": 200,
+          "sha256": "9a1a815a71d8f691efc1ec592f707765463abf8bb891a2da4b5058eb976a13ce",
+          "expectedHashMatch": true,
+          "decodedDimensions": [
+            1600,
+            900
+          ],
+          "dimensionEvidence": "sips decoded fetched hero; all three identical SHA256"
+        }
+      },
+      "discoveryImages": {
+        "home": true,
+        "blog": true
+      },
+      "sources": [
+        {
+          "url": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgs6338f/",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q6P1o3iOilA4ERMOucnFHw",
+          "finalURL": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q6P1o3iOilA4ERMOucnFHw",
+          "status": 200
+        },
+        {
+          "url": "https://vancouver.ca/news-calendar/sunset.aspx",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+          "finalURL": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+          "status": 200
+        },
+        {
+          "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+          "finalURL": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+          "status": 200
+        },
+        {
+          "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+          "finalURL": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+          "status": 200
+        },
+        {
+          "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+          "finalURL": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+          "status": 200
+        },
+        {
+          "url": "https://www.gasfitter.ca/gas-line-planner/",
+          "finalURL": "https://www.gasfitter.ca/gas-line-planner/",
+          "status": 200
+        },
+        {
+          "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+          "finalURL": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+          "status": 200
+        },
+        {
+          "url": "https://www.gasfitter.ca/fairview-strata-gas-range-permissions-shared-load/",
+          "finalURL": "https://www.gasfitter.ca/fairview-strata-gas-range-permissions-shared-load/",
+          "status": 200
+        }
+      ],
+      "sourceAccessNote": "LG product and City sources direct403 from this client; independently verified through current official web/manufacturer research, not site outages.",
+      "releaseIdentity": "HTTP body/media match reviewed source; exact provider Git commit mapping root-owned, not independently inferred from content.",
+      "verdict": "HTTP_CONTENT_MEDIA_DISCOVERY_PASS_WITH_THREE_SOURCE_ACCESS_403",
+      "browserQA": "Root owns actual desktop/phone verification; not performed by HTTP checker."
+    },
+    "browser": {
+      "method": "Actual Google Chrome native UI through CUA; browser-tab providers unavailable, no headless substitute",
+      "desktopCSSWidth": 1440,
+      "phoneViewport": {
+        "width": 390,
+        "height": 944
+      },
+      "checked": [
+        "Live article heading/body/credit/date and complete correct manufacturer photograph",
+        "Home and blog cards with December2 date, matching image and legible Gasfitter.ca badge at desktop and phone sizes",
+        "Live image URL browser-decoded1600x900 and whole subject at desktop and phone",
+        "Actual homepage story anchor navigates to exact new article"
+      ],
+      "planner": {
+        "desktop": "Added two junctions and stove/furnace, edited labels/12+18+9/7ft, 60000 knowninput with1unknown, longest39ft; position sliders500→502 and300→301",
+        "phone": "Native keyboard created temporary furnace; edited10ft/1000BTUh yielding61000known+1unknown and40ft longest; deleted temporary item yielding60000+1unknown and39ft again; accessible position controls502→503,301→302",
+        "limits": "Entered arithmetic only; whole stove input remains unknown. No sizing, loss, meter-capacity or feasibility approval.",
+        "untested": "Touch/pointer interactions in device emulation not verified; keyboard/accessibility inputs used after CUA offscreen-coordinate errors"
+      },
+      "screenshotEvidence": "Actual CUA screenshots retained inline in this Codex chat for preview/live article/home/blog/social/phone planner. Export of preview-desktop.png to scoped temp directory was denied EPERM; no saved screenshot file claimed.",
+      "toolRecovery": "IAB/Chrome tab providers unavailable; native Chrome used. Two20second CUA timeouts recovered via60second native selection; no production outage inferred.",
+      "thirdPartySocialCache": "Untested; production OG/Twitter metadata and identical public image resource verified"
+    }
   },
   "search": {
     "checkedAt": "2026-12-02T17:17:27.568Z",
@@ -138,5 +394,25 @@
     "supervisor": "Configuration exists; independent scheduled native proof not established by this run",
     "externalWatchdog": "Separate-provider silence and delivered recovery proof unverified"
   },
-  "centralPreservation": "No central columns, valuation, other publishers or monitoring changed"
+  "centralPreservation": "No central columns, valuation, other publishers or monitoring changed",
+  "verifiedAt": "2026-12-02T17:32:35.559Z",
+  "invariants": {
+    "previousGuidesDeepIdentical": true,
+    "singleNewGuide": true,
+    "oneDecember2Completion": true,
+    "leaseNull": true,
+    "priorHistoryPreserved": true,
+    "failuresPreserved": true,
+    "exceptionsPreserved": true,
+    "sotBlobUnchanged": "630a20c54a5159030461802631c55095fdfa30e7",
+    "runtimeFilesUnchanged": true,
+    "onlyQueueItemPublished": 14
+  },
+  "remainingGates": [
+    "Bing GSCWizard API key absent; actual ownership/sitemap acceptance/index counts unverified",
+    "Page-level GSC indexing of this new URL not verified",
+    "Independent native unattended worker/checker/supervisor/external-watchdog delivery proof not established",
+    "Screenshot file persistence denied; inline CUA screenshots retained",
+    "Phone touch/pointer controls not verified; actual native keyboard/accessibility workflow passed"
+  ]
 }

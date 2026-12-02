@@ -150,7 +150,11 @@
       "bodyWords": 2197,
       "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
       "publishedAt": "2026-12-02T17:14:03.574429Z",
-      "sourceState": "leased source publication; production verification pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-02T17:32:35.559Z",
+      "commit": "efd1d87dee213dd47150474c3d4404d0ab545c6e",
+      "deployment": "dpl_EDPTjYBHheCYRJEbxyQJq2oYG854"
     }
   ],
   "queue": [
@@ -355,7 +359,11 @@
       "bodyWords": 2197,
       "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
       "publishedAt": "2026-12-02T17:14:03.574429Z",
-      "sourceState": "leased source publication; production verification pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-02T17:32:35.559Z",
+      "commit": "efd1d87dee213dd47150474c3d4404d0ab545c6e",
+      "deployment": "dpl_EDPTjYBHheCYRJEbxyQJq2oYG854"
     },
     {
       "order": 15,
@@ -506,8 +514,10 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-02",
     "jobId": "publish-daily-vancouver-gas-guide:2026-12-02T16:56:48.027Z",
-    "status": "source-committed-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-02.json"
+    "status": "production-verified",
+    "proofRef": "operations/publishing-run-2026-12-02.json",
+    "verifiedAt": "2026-12-02T17:32:35.559Z",
+    "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",
