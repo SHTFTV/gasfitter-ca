@@ -1,5 +1,206 @@
 [
   {
+    "slug": "sunset-customer-selected-gas-stove-exact-model-before-line-assessment",
+    "title": "Replacing a Gas Stove in Sunset? Identify the Exact Model Before the Gas-Line Assessment",
+    "description": "Prepare a Sunset gas-stove replacement enquiry with the customer-selected model, fuel configuration, rating evidence and an honest shared-route record for qualified assessment.",
+    "date": "2026-12-02",
+    "publishedAt": "2026-12-02T17:14:03.574429Z",
+    "neighbourhood": "Sunset",
+    "appliance": "gas-stove",
+    "intent": "customer-selected-replacement-stove-full-model-fuel-rating-verification-before-gas-line-assessment",
+    "contentOrigin": "Original gas-line service-planning education. All route lengths, appliance placement and existing furnace input in the worked example are hypothetical, not a surveyed Sunset installation or customer job.",
+    "intro": [
+      "Before asking whether an existing gas line can serve your replacement stove, identify the exact stove you intend to use. Record the complete Canadian model, its proposed natural-gas configuration, the matching installation instructions and the rating information available for that appliance. “Another gas stove” is not a defined load or installation scope. A familiar brand name, a similar cabinet width or an existing connection cannot establish that the replacement is suitable for the supply.",
+      "This guide is for arranging gas-line assessment and installation work for a customer-selected stove in Sunset. It is not an appliance sales or supply offer. The practical objective is a clear handover: what equipment you selected, which facts are documented, what remains unknown and what the qualified contractor needs to establish. The hypothetical route example separates the longest entered appliance path from shared segments and known input records without claiming that those totals approve the installation."
+    ],
+    "sections": [
+      {
+        "heading": "Begin with the proposed replacement, not the old connection",
+        "paragraphs": [
+          "A replacement enquiry often starts with a photograph of the current stove or the connection behind it. That may help describe the existing situation, but it does not identify the new equipment. Keep the current appliance and the proposed replacement in separate records. Label which photographs show equipment already installed and which come from a manufacturer product page. Otherwise, a contractor can receive an old model number attached to a discussion about a different appliance.",
+          "You do not need to pull a stove away from a wall or disturb a connection to prepare this information. Use documents, purchase information and safely accessible markings. If a label cannot be read safely, record that limitation and ask the contractor how it should be confirmed. An uncertain field is not a failure to prepare. It becomes a problem when a guessed value is presented as a verified fact and silently carried into later assessment or quotation work."
+        ]
+      },
+      {
+        "heading": "A full model identifier is more useful than a series name",
+        "paragraphs": [
+          "Manufacturers may use similar names across different widths, burner arrangements, fuel options and national markets. Copy the complete model identifier from the selected Canadian product information, including its suffix where supplied. Retain the source page and matching installation document rather than forwarding only a cropped promotional image. The useful question is whether the documents describe the exact configuration proposed for your home, not whether the photograph looks close to the stove you want.",
+          "Keep any retailer description alongside the primary manufacturer record, but do not let an abbreviated order title replace it. If two documents disagree, flag the discrepancy instead of choosing the larger number or the most convenient specification. Ask the supplier or manufacturer to clarify the selected product and have the qualified contractor confirm what is actually supplied. That sequence helps prevent an assessment from being based on a different configuration than the one that arrives."
+        ]
+      },
+      {
+        "heading": "Confirm the intended fuel configuration explicitly",
+        "paragraphs": [
+          "Natural gas and propane are not interchangeable labels in a planning record. State which fuel the selected model is intended to use at the proposed address and identify the manufacturer documentation supporting that configuration. A product page offering several fuel versions does not establish which one is in your order. Nor does the existence of conversion instructions establish that a particular appliance has already been converted correctly or is suitable for the proposed connection.",
+          "This guide does not provide conversion, regulator adjustment or connection instructions. Those are matters for appropriately qualified people working within the applicable requirements and exact manufacturer instructions. If the selected product can be configured in more than one way, keep its as-supplied state separate from any proposed work. Describe an unconfirmed configuration as unconfirmed. That is more useful than assuming that every stove sold under a familiar series name has the same gas requirements."
+        ]
+      },
+      {
+        "heading": "Read the input evidence without inventing a whole-appliance total",
+        "paragraphs": [
+          "The customer-selection example is the LG STUDIO LSGS6338F shown on LG Canada’s product page. Its Canadian support link identifies the fuller code LSGS6338F.BRSESTC. Retain both references rather than shortening the record to “LG gas range.” The current manual linked from Canadian model support covers the LSGS6338 family; the contractor still needs to confirm that the actual supplied appliance and its configuration match the applicable documentation. Nothing here represents a customer purchase, a fitted stove or a completed assessment.",
+          "LG Canada advertises a 20,000 BTU power burner for this product. That is a burner-specific figure, not a verified whole-stove input. This guide has not established the complete appliance input and therefore leaves that field unknown. The fictional 60,000 BTU/h furnace figure later in the guide must not be added to this one burner and presented as the full stove-plus-furnace load. Keep the published burner description available as evidence while the qualified assessor resolves the complete rating and relevant operating configuration.",
+          "Where a whole-stove input has not been verified, keep it unknown in the planning record. Save the individual published figures with their labels so the fitter can resolve the missing information using the actual appliance and appropriate manufacturer documentation. This is not a reason to choose a smaller number simply to complete a calculator. A known partial input is useful evidence when correctly described; it becomes misleading when relabelled as the complete connected load."
+        ]
+      },
+      {
+        "heading": "Keep product dimensions separate from connection suitability",
+        "paragraphs": [
+          "A stove may fit the intended cabinet opening while still raising gas, electrical, ventilation or access questions. Give the assessor the selected model instructions and explain the existing kitchen arrangement without assuming that one dimension answers every requirement. This guide does not publish a universal clearance or receptacle rule for replacement stoves. The actual equipment and applicable requirements need to govern the assessment, rather than an installation photograph from a different model.",
+          "Gas cooking also does not mean that electrical work is automatically unnecessary. The manual linked by LG Canadian support specifies a properly grounded, dedicated 120 V, 60 Hz, 15- or 20-amp circuit on printed page 18. Give the exact document to the appropriate qualified person to assess the existing electrical provision rather than relying on the word gas. This Sunset guide focuses on identifying the appliance before the gas-line assessment, not promising a way around a panel constraint. Describe what you know about existing services and leave unverified capacity or suitability conclusions to the responsible professionals."
+        ]
+      },
+      {
+        "heading": "Use Sunset as location context, not as a substitute for a site visit",
+        "paragraphs": [
+          "The City of Vancouver’s Sunset page identifies the neighbourhood. It does not establish a particular home’s gas routing, meter arrangement, construction or access. Supply the actual address and explain who owns or controls the areas relevant to the proposed work. A neighbourhood name cannot show whether the supply serves another dwelling or whether a concealed section follows the route an owner expects. Those questions belong to the specific property assessment.",
+          "For a rental or strata address, establish the permission process before arranging work that affects property or shared systems. Do not assume that a resident’s product choice authorizes an alteration elsewhere in the building. Give the contractor relevant contact and access information without sending unnecessary private records. If permission is pending, state that clearly so a preliminary discussion is not mistaken for authority to proceed. This is a practical coordination step, not a claim about the legal status of a particular building."
+        ]
+      },
+      {
+        "heading": "Build the worked map from distinct physical segments",
+        "paragraphs": [
+          "Consider a fictional arrangement beginning at reference M near the meter. The entered path from M to junction A is 12 feet, and A to junction B is 18 feet. From B, a proposed stove branch is 9 feet and an existing furnace branch is 7 feet. These four entered segments describe a hypothetical map. They are not surveyed measurements, a recommended piping arrangement, installation instructions or a representation of a Sunset customer’s home.",
+          "The shared entered portion is 30 feet. The stove destination path is 12 plus 18 plus 9, giving 39 feet. The furnace path is 12 plus 18 plus 7, giving 37 feet. The longest of these two entered paths is therefore 39 feet. The total of the four distinct physical segments is 46 feet. Name the quantity being reported so the fitter can distinguish an appliance route from the sum of the network’s unique entered sections."
+        ]
+      },
+      {
+        "heading": "Do not count the shared path twice as installed network length",
+        "paragraphs": [
+          "Adding the two complete destination paths would produce 76 feet. That number counts the common 30-foot section twice and is not the distinct network total in this example. The shared section properly belongs to both destination paths, but it remains one physical section in the map. Conversely, recording only the nine-foot stove branch would omit the shared part of the route. Neither shortcut gives the same information as the labelled four-segment record.",
+          "A concealed or uncertain section should remain visibly uncertain. If the owner can confirm the endpoints but not the route between them, the sketch should say so. Do not trace a straight line through a floor plan and call it a measured gas route. Ask the qualified contractor to establish the actual arrangement. Entered length is also not a calculated equivalent length, and this guide does not turn either route total into pipe-sizing or pressure-loss advice."
+        ]
+      },
+      {
+        "heading": "Separate the hypothetical furnace record from the unknown stove input",
+        "paragraphs": [
+          "For this example only, suppose a retained furnace record states 60,000 BTU per hour. That is a fictional existing-appliance input used to explain the record structure, not a verified rating at a real address. Label it hypothetical in the teaching example. In an actual enquiry, provide the furnace’s own identification and rating evidence rather than borrowing this number. The selected stove remains a separate appliance record with its own documented and unresolved fields.",
+          "If the whole-stove input is still unknown, the complete combined input of the stove and furnace is also unknown. Reporting 60,000 BTU per hour as the full shared load would wrongly omit the stove. Adding one known cooktop burner would not solve that problem if other relevant appliance input remains unresolved. Keep a known-input subtotal clearly labelled as partial, identify what it excludes and ask the fitter to establish the appropriate complete record for the actual assessment."
+        ]
+      },
+      {
+        "heading": "Use the planner to organize information, not approve the replacement",
+        "paragraphs": [
+          "The Gasfitter.ca gas-line planner can record appliances, meter and pressure details, entered lengths and known BTU-per-hour inputs. Use it to keep the hypothetical stove and furnace destinations distinct and preserve the shared segments consistently. Its arithmetic describes the information entered. It does not calculate pressure loss, select pipe sizes, establish meter capacity or determine installation feasibility. A completed screen cannot turn missing appliance-rating evidence into a verified whole-system assessment.",
+          "When sharing a planner record, include a short explanation of unresolved fields. For example, say that the proposed stove model is selected but its whole-appliance input still requires confirmation, or that a concealed shared route has not been measured. Retain a dated copy of the proposal being discussed. If the product selection changes, update the model and its supporting documents as well as any input field; do not leave a new number attached to the old appliance description."
+        ]
+      },
+      {
+        "heading": "Preserve the pressure record and let the responsible parties interpret it",
+        "paragraphs": [
+          "Where existing service documents contain pressure or meter information, retain the value, its units, its source and the date. Do not remove equipment covers or carry out testing to fill a missing field. A remembered phrase is not the same evidence as a relevant service record. If documentation is absent, tell the fitter that the value is unknown. The assessment must establish what matters for the actual supply and selected equipment.",
+          "FortisBC’s service-upgrade process asks for information including required delivery pressure and total gas load, with contractor involvement. FortisBC determines the utility-side requirements and process. A stove replacement does not automatically require an upgrade, and it does not automatically avoid one. The point of collecting exact appliance and existing-system information is to support that determination where necessary, not to infer a utility outcome from a route length, a past bill or the appearance of the meter."
+        ]
+      },
+      {
+        "heading": "Ask who handles permits, assessment and any changed scope",
+        "paragraphs": [
+          "The City’s gas-permit guidance says new natural-gas installations and alterations require a permit, while jurisdiction depends on factors including the actual building, meter pressure and connected load. Confirm whether the City or Technical Safety BC administers the particular work. Do not treat the word replacement as a blanket permit exemption. Ask the responsible licensed contractor to establish the applicable process and explain what the quoted scope includes.",
+          "As checked for this guide, section 30 of the BC Gas Safety Regulation identifies CSA B149.1-20 with provincial variations. A consultation about a newer code does not establish that the newer edition has been adopted. The contractor must apply current requirements and the exact manufacturer instructions to the actual project. This guide provides a preparation record rather than an installation checklist, and it does not represent an inspection, approval or certificate for the proposed replacement."
+        ]
+      },
+      {
+        "heading": "Make the quotation and handover match the customer-selected stove",
+        "paragraphs": [
+          "A useful enquiry states the exact selected model, intended fuel, available rating evidence, known access constraints and any unresolved route information. Ask the contractor to explain the included assessment and gas work, permit and inspection responsibility, utility coordination where applicable, and what happens if the supplied appliance differs from the initial documents. Keep appliance purchase and delivery arrangements distinct from the gas-line service being requested. Do not assume the gas contractor is supplying the stove.",
+          "After the actual work, retain the relevant records supplied for that project and keep the preliminary owner sketch distinguishable from confirmed professional information. If the selected model changes before installation, reopen the equipment review rather than treating a previous discussion as approval of every replacement. For further preparation, use the gas-line planner and the related South Cambie pressure-record and Fairview permission guides linked below. Their different questions complement this model-identification step without establishing the outcome at your address."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a stove series name enough for a gas-line assessment?",
+        "answer": "No. Provide the exact Canadian model identifier, including its suffix, intended fuel configuration and matching manufacturer installation and rating information. Similar-looking models can differ."
+      },
+      {
+        "question": "Can a burner rating be entered as the whole-stove input?",
+        "answer": "No. LG Canada’s 20,000 BTU power-burner description for the selected LSGS6338F is not a verified whole-stove input. Retain the full model LSGS6338F.BRSESTC and applicable documentation, and leave the complete input unknown until appropriately established."
+      },
+      {
+        "question": "What are the route totals in the worked example?",
+        "answer": "The hypothetical shared segments are 12 and 18 feet, followed by a 9-foot stove branch or a 7-foot furnace branch. The stove path is 39 feet, the furnace path is 37 feet and the four distinct physical segments total 46 feet."
+      },
+      {
+        "question": "Is the combined load known if only the furnace input is known?",
+        "answer": "No. The example’s fictional 60,000 BTU/h furnace record does not include an unknown stove input. A known-input subtotal must be labelled partial and must not be called the complete shared load."
+      },
+      {
+        "question": "Does the planner approve the existing line for my replacement stove?",
+        "answer": "No. It records technical inputs and sums entered lengths and known appliance inputs. It does not calculate pressure loss, size piping, approve meter capacity or determine installation feasibility."
+      },
+      {
+        "question": "Does Gasfitter.ca supply the replacement stove in this guide?",
+        "answer": "This guide addresses assessment and gas-line work for a customer-selected stove. It is not an appliance sales or supply offer. The actual appliance selection and purchase arrangements remain separate from the requested service scope."
+      }
+    ],
+    "sources": [
+      {
+        "label": "LG Canada: LG STUDIO LSGS6338F customer-selection example",
+        "url": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgs6338f/"
+      },
+      {
+        "label": "LG Canada support-linked LSGS6338 manual: confirm supplied configuration",
+        "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q6P1o3iOilA4ERMOucnFHw"
+      },
+      {
+        "label": "City of Vancouver: Sunset neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/sunset.aspx"
+      },
+      {
+        "label": "City of Vancouver: gas permits and jurisdiction",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "Technical Safety BC: gas licences",
+        "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences"
+      },
+      {
+        "label": "Technical Safety BC: gas equipment or system alteration permitting",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting"
+      },
+      {
+        "label": "BC Gas Safety Regulation: section 30 and provincial Schedule",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004"
+      },
+      {
+        "label": "FortisBC: upgrade your natural-gas service",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "Gasfitter.ca gas-line planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "Related: South Cambie stove gas-line pressure records",
+        "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/"
+      },
+      {
+        "label": "Related: Fairview stove permissions and shared load",
+        "url": "https://www.gasfitter.ca/fairview-strata-gas-range-permissions-shared-load/"
+      }
+    ],
+    "bodyWordCount": 2197,
+    "image": "/images/sunset-customer-selected-gas-stove-exact-model-before-line-assessment.jpg",
+    "imageAlt": "LG STUDIO LSGS6338F manufacturer photograph with Gasfitter.ca branding; illustrative product, not a Sunset installation",
+    "imageCredit": "LG: official LSGS6338F product photograph. Editorial composition; not a Sunset installation.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "imageProvenance": {
+      "sourcePage": "https://www.lg.com/us/cooking-appliances/lg-lsgs6338f-slide-in-gas-range",
+      "photoUrl": "https://media.us.lg.com/transform/d6052245-e967-4128-a13c-2da66fa2e259/md08001494-DZ01_v1-jpg",
+      "originalDimensions": [
+        2000,
+        2000
+      ],
+      "originalSHA256": "8d2c3e4d32698b73da473542db2afb6c9db90da5ab188e14ebf2733c4f2a1be9",
+      "finalSHA256": "9a1a815a71d8f691efc1ec592f707765463abf8bb891a2da4b5058eb976a13ce",
+      "operation": "Crop blank margins and separate US promotional award from exact-model manufacturer photograph; retain whole stove including feet. Crop110,70,1330,1770 downscale800px height, contain centered on1600x900 neutral frame; Gasfitter.ca54px label. No enlargement, generated appliance or installation.",
+      "checkedAt": "2026-12-02T17:14:03.574750+00:00"
+    },
+    "rightsEvidence": "Owner-directed public exact-manufacturer-photo editorial use; source credited. No manufacturer licence, partnership, endorsement or customer installation asserted."
+  },
+  {
     "slug": "riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs",
     "title": "Two Outdoor Gas Appliances in Riley Park? Map the Shared Branch Before Comparing the Inputs",
     "description": "Prepare a Riley Park barbecue and patio-heater assessment with shared segments counted once, separate appliance routes and clearly sourced natural-gas inputs.",

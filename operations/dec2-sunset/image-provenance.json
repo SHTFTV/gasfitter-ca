@@ -1,0 +1,39 @@
+{
+  "model": "LG STUDIO LSGS6338F",
+  "canadianSupportCode": "LSGS6338F.BRSESTC",
+  "sourcePage": "https://www.lg.com/us/cooking-appliances/lg-lsgs6338f-slide-in-gas-range",
+  "canadianProductPage": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgs6338f/",
+  "photoUrl": "https://media.us.lg.com/transform/d6052245-e967-4128-a13c-2da66fa2e259/md08001494-DZ01_v1-jpg",
+  "nativeDimensions": [
+    2000,
+    2000
+  ],
+  "originalSha256": "8d2c3e4d32698b73da473542db2afb6c9db90da5ab188e14ebf2733c4f2a1be9",
+  "finalDimensions": [
+    1600,
+    900
+  ],
+  "finalSha256": "9a1a815a71d8f691efc1ec592f707765463abf8bb891a2da4b5058eb976a13ce",
+  "operation": "Crop blank margins and separate US promotional award from exact-model manufacturer photograph; retain whole stove including feet. Crop110,70,1330,1770 downscale800px height, contain centered on1600x900 neutral frame; Gasfitter.ca54px label. No enlargement, generated appliance or installation.",
+  "credit": "LG official LSGS6338F manufacturer product photograph; source-preserving editorial composition with Gasfitter.ca label. Not a Sunset installation. Owner-directed public manufacturer-source use; no licence, partnership or endorsement asserted.",
+  "input": {
+    "wholeAppliance": null,
+    "status": "Unknown; Canada20,000BTU power-burner marketing is not complete input."
+  },
+  "manualUrl": "https://media.us.lg.com/m/7ca62fd8b5210f6b/original/LSGS6338F-Owners-Manual.pdf",
+  "manualScope": "LSGS6338 family; actual supplied configuration must be confirmed",
+  "review": "Article2165words: no unsafe DIY, no whole-input substitution;39ft stove,37ft furnace,46ft network correct;60k furnace fictional partial subtotal. Local raster review pending; root production/browser responsibility.",
+  "visualReview": "PASS local full-raster inspection: whole stove including feet preserved; label readable; no award retained. Production desktop/phone QA remains root-owned and untested here.",
+  "manualLinkQualification": "Canadian support model identity verified, but exact PDF is official US manufacturer model-family document, not proven directly linked from Canadian support. Do not assert Canadian-specific certification or exact supplied configuration from this family PDF.",
+  "canadianManual": {
+    "supportPage": "https://www.lg.com/ca_en/support/product-support/cs-LSGS6338F/",
+    "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q6P1o3iOilA4ERMOucnFHw",
+    "http": 200,
+    "bytes": 7724665,
+    "sha256": "b8ff39d64d6218024878c0ece1d7da1080198407c576d67587a0f5c6ec4a09c1",
+    "document": "MFL68920539 Rev.13_071526 LSGS6338",
+    "electricalPrintedPage10": "0.5kW120VAC",
+    "electricalPrintedPage18": "120V60Hz properlygrounded dedicated15or20Amp circuit",
+    "wholeGasInput": "not established"
+  }
+}

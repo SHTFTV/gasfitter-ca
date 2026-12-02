@@ -1,0 +1,142 @@
+{
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "date": "2026-12-02",
+  "status": "source-committed-production-verification-pending",
+  "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+  "title": "Replacing a Gas Stove in Sunset? Identify the Exact Model Before the Gas-Line Assessment",
+  "bodyWords": 2197,
+  "faqCount": 6,
+  "sourceHeadBeforeFinish": "61122b034a497baf69f31ba3ac83073aaeac841c",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-02T16:56:48.027Z",
+    "nonce": "2be9d5f0-909d-4ce7-8ba4-993ca6a8c008",
+    "order": 14,
+    "date": "2026-12-02",
+    "expectedHead": "e87477e3ed6aa8341ae2a6fcf6c3df25a450c821",
+    "claimedAt": "2026-12-02T17:02:18.719Z",
+    "expiresAt": "2026-12-02T17:32:18.719Z"
+  },
+  "claim": {
+    "automationId": "publish-daily-vancouver-gas-guide",
+    "trigger": "2026-12-02T16:56:48.027Z",
+    "authority": "Current user heartbeat explicitly authorizes recurring research, writing, repository publication and production verification; mandatory existing-writer protocol requires this guarded claim before article work.",
+    "scope": "One December 2 Pacific guide; sole existing owner; no competing schedule; no second daily guide.",
+    "head": "e87477e3ed6aa8341ae2a6fcf6c3df25a450c821",
+    "sotRevision": 4,
+    "liveChecks": {
+      "blog": 200,
+      "feed": 200,
+      "sitemap": 200,
+      "todayAbsent": true
+    },
+    "lease": {
+      "owner": "codex:publish-daily-vancouver-gas-guide",
+      "jobId": "publish-daily-vancouver-gas-guide:2026-12-02T16:56:48.027Z",
+      "nonce": "2be9d5f0-909d-4ce7-8ba4-993ca6a8c008",
+      "order": 14,
+      "date": "2026-12-02",
+      "expectedHead": "e87477e3ed6aa8341ae2a6fcf6c3df25a450c821",
+      "claimedAt": "2026-12-02T17:02:18.719Z",
+      "expiresAt": "2026-12-02T17:32:18.719Z"
+    }
+  },
+  "sotRevision": 4,
+  "sotUnchanged": true,
+  "preview": {
+    "build": "passed143routes",
+    "independentAudit": {
+      "checkedAt": "2026-12-02T17:15:22.845181+00:00",
+      "verdict": "PASS_BOUNDED_LOCAL_PREPUBLICATION",
+      "bodyWordCount": 2197,
+      "fullBodyRendered": true,
+      "allVisibleFAQs": true,
+      "sixFAQSchemaExact": true,
+      "canonicalPresent": true,
+      "schemaURLMatches": true,
+      "schemaPublicationDateMatches": true,
+      "headlineMatches": true,
+      "prior16DeepIdentical": true,
+      "onlyOneNewGuide": true,
+      "discovery": {
+        "index.html": true,
+        "blog/index.html": true,
+        "feed.xml": true,
+        "sitemap.xml": true
+      },
+      "image": {
+        "dimensions": [
+          1600,
+          900
+        ],
+        "decodeEvidence": "macOS sips decoded dist raster",
+        "sha256": "9a1a815a71d8f691efc1ec592f707765463abf8bb891a2da4b5058eb976a13ce",
+        "expectedSHA256": "9a1a815a71d8f691efc1ec592f707765463abf8bb891a2da4b5058eb976a13ce",
+        "allHeroSocialPathsPresent": true
+      },
+      "factualReview": "No fatal error found. Exact Canadian model retained; burner20000 explicitly partial, whole input unknown; furnace60000 fictional/partial;39/37paths46network correct. No sales/electrical-capacity guarantee, sizing or installation instructions. City/TSBC jurisdiction and current GSR20edition correctly qualified. Manufacturer manual proof supplied by independent manufacturer researcher.",
+      "notTested": [
+        "Actual browser desktop/phone root-owned",
+        "Production deployment/HTTPS pending root release",
+        "Full independent Canadian PDF text extraction not repeated; current manufacturer receipt reviewed"
+      ],
+      "canonicalMutations": false
+    },
+    "desktop": "Actual nativeChrome1440wide article header and live planner checked",
+    "phone": "Actual ChromeResponsive390x944 article title/wholefeaturedphoto/credit/body checked",
+    "screenshots": "Retained inline in Codex CUA tool outputs; filesystem persistence attempt denied EPERM. Do not claim screenshot files saved."
+  },
+  "production": {
+    "status": "pending",
+    "commit": null,
+    "deployment": null
+  },
+  "search": {
+    "checkedAt": "2026-12-02T17:17:27.568Z",
+    "gsc": {
+      "status": "verified-readable-active",
+      "property": "sc-domain:gasfitter.ca",
+      "performance": {
+        "clicks": 60,
+        "impressions": 12596,
+        "ctr": 0.476341695776437,
+        "avgPosition": 27.050174658621785
+      },
+      "range": {
+        "startDate": "2026-11-02",
+        "endDate": "2026-11-29",
+        "days": 28
+      },
+      "sitemap": {
+        "path": "https://www.gasfitter.ca/sitemap.xml",
+        "lastSubmitted": "2026-10-12T20:39:35.356Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-02T00:01:04.073Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "147",
+            "indexed": null
+          }
+        ]
+      },
+      "indexing": "Not checked; sitemap submitted counts do not prove indexing"
+    },
+    "bing": {
+      "color": "yellow",
+      "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data."
+    },
+    "overall": "yellow: Bing integration/setup and page-level indexing remain unverified"
+  },
+  "fourRoles": {
+    "worker": "This existing scheduled Codex writer; claim/finish CAS evidence; no independent unattended native cloud run proved",
+    "checker": "Manual independent evidence review and root real-browser checks, not native scheduled checker proof",
+    "supervisor": "Configuration exists; independent scheduled native proof not established by this run",
+    "externalWatchdog": "Separate-provider silence and delivered recovery proof unverified"
+  },
+  "centralPreservation": "No central columns, valuation, other publishers or monitoring changed"
+}

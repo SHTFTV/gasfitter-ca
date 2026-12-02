@@ -140,6 +140,17 @@
       "verifiedAt": "2026-12-01T17:23:54.487Z",
       "commit": "04b882473e0ce217257c61879b41cb4c1d9c1e3f",
       "deployment": "dpl_FZNX66SYo8jJ3rdGZm1vXRDhHM17"
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "sunset-customer-selected-gas-stove-exact-model-before-line-assessment",
+      "title": "Replacing a Gas Stove in Sunset? Identify the Exact Model Before the Gas-Line Assessment",
+      "neighbourhood": "Sunset",
+      "appliance": "gas-range",
+      "bodyWords": 2197,
+      "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+      "publishedAt": "2026-12-02T17:14:03.574429Z",
+      "sourceState": "leased source publication; production verification pending"
     }
   ],
   "queue": [
@@ -335,9 +346,16 @@
       "order": 14,
       "neighbourhood": "Sunset",
       "topic": "Gas range replacement: identifying the exact proposed model",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "gas-range",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-02",
+      "slug": "sunset-customer-selected-gas-stove-exact-model-before-line-assessment",
+      "title": "Replacing a Gas Stove in Sunset? Identify the Exact Model Before the Gas-Line Assessment",
+      "bodyWords": 2197,
+      "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+      "publishedAt": "2026-12-02T17:14:03.574429Z",
+      "sourceState": "leased source publication; production verification pending"
     },
     {
       "order": 15,
@@ -485,23 +503,11 @@
     }
   ],
   "lastScheduledRun": {
-    "date": "2026-11-30",
-    "slug": "south-cambie-stove-gas-line-pressure-records",
-    "title": "South Cambie Stove Gas Lines: What Does “Two Pounds” Mean?",
-    "neighbourhood": "South Cambie",
-    "appliance": "gas-stove",
-    "bodyWords": 2190,
-    "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
-    "sourceState": "production-verified",
-    "status": "succeeded",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-11-30T17:02:23.123Z",
-    "failedItems": [],
-    "execution": "Existing scheduled Codex sole writer; not independent native cloud publisher proof",
-    "productionVerification": "passed",
-    "verifiedAt": "2026-11-30T17:23:55.136847+00:00",
-    "commit": "f8c011e97a17d2e5c29362a0c0e8de556b92f90a",
-    "deployment": "dpl_FikAv6ZmF5v1u7BV2T3ksM9Sn292",
-    "proofRef": "operations/publishing-run-2026-11-30.json"
+    "automationId": "publish-daily-vancouver-gas-guide",
+    "date": "2026-12-02",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-02T16:56:48.027Z",
+    "status": "source-committed-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-02.json"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",
