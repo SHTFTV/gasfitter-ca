@@ -1,0 +1,24 @@
+{
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "trigger": "2026-12-03T17:57:30.303Z",
+  "authority": "Current user heartbeat explicitly authorizes recurring research, writing, repository publication and production verification. Mandatory existing-writer protocol requires this claim before article work.",
+  "scope": "One December3 Pacific guide; existing sole owner only; no competing publisher or scheduler; preserve prior publications and completion dates.",
+  "head": "32e2982e469224bcb41375635cdc8785797fa4ca",
+  "sotRevision": 4,
+  "liveDiscoveryChecks": {
+    "blog": 200,
+    "feed": 200,
+    "sitemap": 200,
+    "todayDateAbsent": true
+  },
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-03T17:57:30.303Z",
+    "nonce": "fd329641-1029-4493-bc98-5a701eca3aed",
+    "order": 10,
+    "date": "2026-12-03",
+    "expectedHead": "32e2982e469224bcb41375635cdc8785797fa4ca",
+    "claimedAt": "2026-12-03T17:58:59.821Z",
+    "expiresAt": "2026-12-03T18:28:59.821Z"
+  }
+}
