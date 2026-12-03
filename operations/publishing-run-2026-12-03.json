@@ -3,7 +3,7 @@
   "triggerAt": "2026-12-03T17:57:30.303Z",
   "execution": "existing Codex scheduled heartbeat; manual tool-operated source release, not unattended cloud-worker proof",
   "date": "2026-12-03",
-  "status": "source-committed-production-verification-pending",
+  "status": "production-verified",
   "preparedAt": "2026-12-03T18:14:14.293106Z",
   "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
   "slug": "west-end-balcony-natural-gas-bbq-property-permission-assessment",
@@ -19,8 +19,8 @@
     "expiresAt": "2026-12-03T18:28:59.821Z",
     "SOTUnchanged": true
   },
-  "sourceCommit": null,
-  "deployment": null,
+  "sourceCommit": "5a74f1e57cb0a8667af97c55d9c2fa07dac24271",
+  "deployment": "dpl_6y2tFkf3w1U3om5UMiFSzJFNp9wx",
   "validation": {
     "build": "144 distinct prerendered routes; client and SSR builds passed using existing dependencies. Existing client chunk-size warning remains.",
     "static": {
@@ -103,9 +103,312 @@
     "operationally_complete": false
   },
   "preservation": "No runtime, scheduler, publisher owner, central columns, valuation, SOT, prior publication dates, completed dates or failure holds changed except adding today's ordinary published state.",
-  "remaining": [
-    "Exact production release/source binding",
-    "Production HTTP/content/canonical/date/FAQ/schema/source and discovery checks",
-    "Production desktop/phone card and hero visual checks"
+  "remaining": [],
+  "verifiedAt": "2026-12-03T18:19:41.745879Z",
+  "productionVerification": {
+    "checkedAt": "2026-12-03T18:15:55.821695+00:00",
+    "expectedCommit": "5a74f1e57cb0a8667af97c55d9c2fa07dac24271",
+    "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
+    "http": [
+      {
+        "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
+        "finalURL": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
+        "status": 200,
+        "containsSlug": true
+      },
+      {
+        "url": "https://www.gasfitter.ca/",
+        "finalURL": "https://www.gasfitter.ca/",
+        "status": 200,
+        "containsSlug": true
+      },
+      {
+        "url": "https://www.gasfitter.ca/blog/",
+        "finalURL": "https://www.gasfitter.ca/blog/",
+        "status": 200,
+        "containsSlug": true
+      },
+      {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "finalURL": "https://www.gasfitter.ca/feed.xml",
+        "status": 200,
+        "containsSlug": true
+      },
+      {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "finalURL": "https://www.gasfitter.ca/sitemap.xml",
+        "status": 200,
+        "containsSlug": true
+      }
+    ],
+    "content": {
+      "h1": [
+        "A Natural-Gas BBQ on a West End Balcony? Check Property Rules Before Requesting a Connection"
+      ],
+      "canonical": [
+        "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/"
+      ],
+      "allBodyParagraphsPresent": true,
+      "missingParagraphIndices": [],
+      "expectedBodyWords": 2150,
+      "allFAQVisible": true,
+      "sixFAQSchemaExact": true,
+      "publicationDateMatches": true
+    },
+    "schema": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "A Natural-Gas BBQ on a West End Balcony? Check Property Rules Before Requesting a Connection",
+        "name": "A Natural-Gas BBQ on a West End Balcony? Check Property Rules Before Requesting a Connection",
+        "description": "Prepare a West End balcony BBQ enquiry by checking property restrictions, the exact natural-gas model and who must assess the location, shared supply and proposed work.",
+        "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
+        "inLanguage": "en-CA",
+        "datePublished": "2026-12-03T18:09:55.995776Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca"
+        },
+        "image": "https://www.gasfitter.ca/images/west-end-balcony-natural-gas-bbq-property-permission-assessment.jpg",
+        "mainEntityOfPage": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does permission to use a barbecue approve a natural-gas connection?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Property rules and alteration authorization are separate from the qualified technical assessment, permit process and actual appliance/location requirements. Both questions must be resolved for the defined proposal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this guide say a West End balcony can have a gas BBQ connection?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It does not establish the conditions or eligibility of any balcony. Ask the responsible property representative, qualified contractor and applicable authority about the actual address and proposal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which barbecue input is used in the example?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Weber Canada publishes 39,000 BTU/h main-burner input for the Genesis E-315 natural-gas model 1500011. The exact supplied model and configuration still require confirmation; the figure is not location or supply approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is the longest route 42 feet rather than the BBQ’s 38 feet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The hypothetical shared path is 14+16=30 feet. The BBQ branch adds 8 feet for 38, while the furnace branch adds 12 feet for 42. The distinct network totals 50 feet; adding both full paths would count the shared portion twice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the example’s 99,000 BTU/h prove capacity?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It adds the selected BBQ’s 39,000 BTU/h main-burner input to a fictional 60,000 BTU/h furnace record. It is entered planning arithmetic, not a whole-building load verification or meter, pipe-size, pressure-loss or feasibility approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the property rules or technical review reject the proposal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keep the written decision and its stated scope. Do not proceed on the strength of a purchased appliance, existing outlet or planner total. Changes to the proposal require the relevant property and qualified technical review."
+            }
+          }
+        ]
+      }
+    ],
+    "images": {
+      "og:image": {
+        "url": "https://www.gasfitter.ca/images/west-end-balcony-natural-gas-bbq-property-permission-assessment.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/west-end-balcony-natural-gas-bbq-property-permission-assessment.jpg",
+        "status": 200,
+        "sha256": "545a1df2eb668501267a5061d687d4287beacd1e36ed0dd9582eafdef5a48b03",
+        "expectedHashMatch": true,
+        "decodedDimensions": [
+          1600,
+          900
+        ],
+        "dimensionEvidence": "sips decoded fetched hero; identical three hashes"
+      },
+      "twitter:image": {
+        "url": "https://www.gasfitter.ca/images/west-end-balcony-natural-gas-bbq-property-permission-assessment.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/west-end-balcony-natural-gas-bbq-property-permission-assessment.jpg",
+        "status": 200,
+        "sha256": "545a1df2eb668501267a5061d687d4287beacd1e36ed0dd9582eafdef5a48b03",
+        "expectedHashMatch": true,
+        "decodedDimensions": [
+          1600,
+          900
+        ],
+        "dimensionEvidence": "sips decoded fetched hero; identical three hashes"
+      },
+      "hero": {
+        "url": "https://www.gasfitter.ca/images/west-end-balcony-natural-gas-bbq-property-permission-assessment.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/west-end-balcony-natural-gas-bbq-property-permission-assessment.jpg",
+        "status": 200,
+        "sha256": "545a1df2eb668501267a5061d687d4287beacd1e36ed0dd9582eafdef5a48b03",
+        "expectedHashMatch": true,
+        "decodedDimensions": [
+          1600,
+          900
+        ],
+        "dimensionEvidence": "sips decoded fetched hero; identical three hashes"
+      }
+    },
+    "discoveryImages": {
+      "home": true,
+      "blog": true
+    },
+    "sources": [
+      {
+        "url": "https://amer.weber.com/en-ca/products/genesis-e-315-gas-grill-natural-gas-black-1500011",
+        "finalURL": "https://amer.weber.com/en-ca/products/genesis-e-315-gas-grill-natural-gas-black-1500011",
+        "status": 200
+      },
+      {
+        "url": "https://digital-assets.weber.com/documents/9500130_071423.pdf?fm=pdf",
+        "finalURL": "https://digital-assets.weber.com/documents/9500130_071423.pdf?fm=pdf",
+        "status": 200
+      },
+      {
+        "url": "https://vancouver.ca/news-calendar/west-end.aspx",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://blog.technicalsafetybc.ca/6-bbq-safety-tips-apartments-and-condos",
+        "finalURL": "https://blog.technicalsafetybc.ca/6-bbq-safety-tips-apartments-and-condos",
+        "status": 200
+      },
+      {
+        "url": "https://blog.technicalsafetybc.ca/ask-safety-officer-barbecue-safety",
+        "finalURL": "https://blog.technicalsafetybc.ca/ask-safety-officer-barbecue-safety",
+        "status": 200
+      },
+      {
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_18",
+        "finalURL": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_18",
+        "status": 200
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "finalURL": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "status": 200
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "finalURL": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "status": 200
+      },
+      {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "finalURL": "https://www.gasfitter.ca/gas-line-planner/",
+        "status": 200
+      },
+      {
+        "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "finalURL": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "status": 200
+      },
+      {
+        "url": "https://www.gasfitter.ca/dunbar-southlands-outdoor-kitchen-gas-branch-before-patio-cabinets/",
+        "finalURL": "https://www.gasfitter.ca/dunbar-southlands-outdoor-kitchen-gas-branch-before-patio-cabinets/",
+        "status": 200
+      }
+    ],
+    "resourceSnapshots": [
+      {
+        "resource": "article",
+        "path": "/private/tmp/gasfitter-dec3/production-artifacts/0.html",
+        "sha256": "ee2c9b67ffb73634f4702c42e5f9c1a210ea6b93dee40cb8f6abf2a846fa0df9"
+      },
+      {
+        "resource": "home",
+        "path": "/private/tmp/gasfitter-dec3/production-artifacts/1.html",
+        "sha256": "7f3aa7dc621b9a72f1bb6a74a195d6a4923b0e567754554c97d2ca65645ba8e0"
+      },
+      {
+        "resource": "blog",
+        "path": "/private/tmp/gasfitter-dec3/production-artifacts/2.html",
+        "sha256": "b07e8defac99967b7e65c1396ae292ea73668ef4d97d3e83c2f8bda81ac9f7c1"
+      },
+      {
+        "resource": "feed",
+        "path": "/private/tmp/gasfitter-dec3/production-artifacts/3.html",
+        "sha256": "f9c3fb04f5b9422a3f0c38c13c272c6e1dd0221252a8242068bcb0afbc55881b"
+      },
+      {
+        "resource": "sitemap",
+        "path": "/private/tmp/gasfitter-dec3/production-artifacts/4.html",
+        "sha256": "0a3443c1d5ea75ec82985f22cba7a526516295e50c60dd1af61b077504e5796e"
+      },
+      {
+        "resource": "hero",
+        "path": "/private/tmp/gasfitter-dec3/production-artifacts/hero.jpg",
+        "sha256": "545a1df2eb668501267a5061d687d4287beacd1e36ed0dd9582eafdef5a48b03"
+      }
+    ],
+    "verdict": "PASS_HTTP_CONTENT_MEDIA_DISCOVERY_WITH_CITY_SOURCE_CLIENT_403",
+    "sourceAccessNote": "City source direct403 restrictions; current official content verified separately by web reader. Not an outage claim.",
+    "releaseIdentity": "Expected source5a74f1e57cb0a8667af97c55d9c2fa07dac24271; actual body and media match. Provider Git mapping and desktop/phone evidence root-owned."
+  },
+  "providerProof": {
+    "checkedAt": "2026-12-03T18:19:41.745879Z",
+    "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+    "teamId": "team_kTW4N3LZceZMmT95CWJpgwhM",
+    "deployment": "dpl_6y2tFkf3w1U3om5UMiFSzJFNp9wx",
+    "state": "READY",
+    "gitOrg": "SHTFTV",
+    "gitRepo": "gasfitter-ca",
+    "gitRef": "main",
+    "gitSHA": "5a74f1e57cb0a8667af97c55d9c2fa07dac24271",
+    "aliases": [
+      "www.gasfitter.ca",
+      "gasfitter.ca"
+    ],
+    "source": "Git integration; no GitHub Actions budget increase or competing schedule"
+  },
+  "productionBrowser": {
+    "checkedAt": "2026-12-03T18:19:41.745879Z",
+    "desktop": {
+      "CSSWidth": 1440,
+      "article": "Actual Chrome title, full subject+brand in real manufacturer photograph and prose inspected.",
+      "homeCard": "Actual live Guides anchor, new December3 card with full photograph and legible brand; clicked through to actual article."
+    },
+    "phone": {
+      "CSSViewport": [
+        390,
+        944
+      ],
+      "article": "Actual Chrome responsive heading/wrapping/complete photograph with label/credit and visible FAQ answers inspected.",
+      "blogCard": "Actual new top card with December3 date, whole exact-model grill, legible brand and text; clicked through to article."
+    },
+    "screenshotEvidence": "Inline CUA screenshots in Dec3 heartbeat transcript; no saved screenshot files claimed because export returned filesystem EPERM. Real browser checks distinguishable from static build.",
+    "limitations": [
+      "Physical phone touch/pointer not separately tested.",
+      "Third-party social sharing scraper caches not independently refreshed.",
+      "Planner phone edit controls showed viewport clipping with long hypothetical labels; keyboard add/edit/delete/position and exact route/input arithmetic verified. No layout repair included."
+    ],
+    "currentBrowserDestination": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/"
+  },
+  "nonBlockingOpenGates": [
+    "Bing integration API key not configured; ownership/current index state unknown (yellow).",
+    "Native worker/checker/supervisor/external watchdog proof remains unproven; manual and heartbeat evidence cannot establish unattended operation.",
+    "Existing planner phone field clipping recorded for follow-up; keyboard flow and article/card layouts verified."
   ]
 }

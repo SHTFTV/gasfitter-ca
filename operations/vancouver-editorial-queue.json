@@ -165,8 +165,11 @@
       "bodyWords": 2150,
       "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
       "publishedAt": "2026-12-03T18:09:55.995776Z",
-      "sourceState": "source-committed-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-03T18:19:41.745879Z",
+      "commit": "5a74f1e57cb0a8667af97c55d9c2fa07dac24271",
+      "deployment": "dpl_6y2tFkf3w1U3om5UMiFSzJFNp9wx"
     }
   ],
   "queue": [
@@ -322,8 +325,11 @@
       "bodyWords": 2150,
       "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
       "publishedAt": "2026-12-03T18:09:55.995776Z",
-      "sourceState": "source-committed-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-03T18:19:41.745879Z",
+      "commit": "5a74f1e57cb0a8667af97c55d9c2fa07dac24271",
+      "deployment": "dpl_6y2tFkf3w1U3om5UMiFSzJFNp9wx"
     },
     {
       "order": 11,
@@ -534,9 +540,10 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-03",
     "jobId": "publish-daily-vancouver-gas-guide:2026-12-03T17:57:30.303Z",
-    "status": "source-committed-production-verification-pending",
+    "status": "production-verified",
     "proofRef": "operations/publishing-run-2026-12-03.json",
-    "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/"
+    "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
+    "verifiedAt": "2026-12-03T18:19:41.745879Z"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",
