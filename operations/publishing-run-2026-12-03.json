@@ -1,0 +1,111 @@
+{
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "triggerAt": "2026-12-03T17:57:30.303Z",
+  "execution": "existing Codex scheduled heartbeat; manual tool-operated source release, not unattended cloud-worker proof",
+  "date": "2026-12-03",
+  "status": "source-committed-production-verification-pending",
+  "preparedAt": "2026-12-03T18:14:14.293106Z",
+  "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
+  "slug": "west-end-balcony-natural-gas-bbq-property-permission-assessment",
+  "bodyWordCount": 2150,
+  "bodyWordCountMethod": "Regex word tokens across intro and section paragraphs only; excludes headings, FAQs, sources and credits.",
+  "strictWhitespaceBodyWords": 2142,
+  "lease": {
+    "claimCommit": "bbadb9414c095e9c8c5a8d30fb6f38ac0c78d4af",
+    "expectedPublicationHead": "bbadb9414c095e9c8c5a8d30fb6f38ac0c78d4af",
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-03T17:57:30.303Z",
+    "nonce": "fd329641-1029-4493-bc98-5a701eca3aed",
+    "expiresAt": "2026-12-03T18:28:59.821Z",
+    "SOTUnchanged": true
+  },
+  "sourceCommit": null,
+  "deployment": null,
+  "validation": {
+    "build": "144 distinct prerendered routes; client and SSR builds passed using existing dependencies. Existing client chunk-size warning remains.",
+    "static": {
+      "checkedAt": "2026-12-03T18:11:17.750815+00:00",
+      "verdict": "PASS_BOUNDED_STATIC_PREPUBLICATION",
+      "bodyWordsWhitespace": 2142,
+      "bodyWordsRegex": 2150,
+      "fullBodyPresent": true,
+      "allHeadingsPresent": true,
+      "sixFAQVisible": true,
+      "faqSchemaExact": true,
+      "canonicalAndDate": true,
+      "headlineExact": true,
+      "prior17DeepIdentical": true,
+      "oneNewGuide": true,
+      "discovery": {
+        "index.html": true,
+        "blog/index.html": true,
+        "feed.xml": true,
+        "sitemap.xml": true
+      },
+      "media": {
+        "path": "/images/west-end-balcony-natural-gas-bbq-property-permission-assessment.jpg",
+        "sha256": "545a1df2eb668501267a5061d687d4287beacd1e36ed0dd9582eafdef5a48b03",
+        "expectedSHA256": "545a1df2eb668501267a5061d687d4287beacd1e36ed0dd9582eafdef5a48b03",
+        "decodedDimensions": [
+          1600,
+          900
+        ],
+        "dimensionEvidence": "macOS sips decoded dist JPEG",
+        "heroOGTwitterSamePath": true,
+        "homeBlogSamePath": true
+      },
+      "factualReview": "No fatal issue found. Actual property permission separated from technical/site approval; precise TSBC existing-hookup versus new-piping permit distinction; no unsupported historical City balcony exception;39k model input plus60k fictional furnace=99k teaching subtotal;38/42paths50network arithmetic correct. NoDIYwork or sizing/capacity claims.",
+      "remainingRootGates": [
+        "Actual browser desktop/phone",
+        "Fresh sole-owner lease/SOT CAS checks",
+        "Production deploy identity and HTTP"
+      ],
+      "canonicalMutations": false
+    },
+    "prior17GuidesDeepIdentical": true,
+    "rotation": "Sunset gas-stove to West End natural-gas-bbq; different question, both neighbourhood and appliance family changed.",
+    "image": {
+      "width": 1600,
+      "height": 900,
+      "sha256": "545a1df2eb668501267a5061d687d4287beacd1e36ed0dd9582eafdef5a48b03",
+      "sameHeroCardSocial": true,
+      "wholeSubjectAndLabelInspected": true
+    },
+    "browserPreview": {
+      "desktop": "Actual Chrome 1440CSS width, article heading/description/full real grill photograph including hose/wheels/brand inspected.",
+      "phone": "Actual Chrome responsive390x944, complete subject and legible label, heading and prose wrapping inspected.",
+      "plannerDesktop": "Actual add/edit/position controls;14+16 shared, BBQ8ft39000BTU/h, retained hypothetical furnace12ft60000BTU/h;99,000BTU/h and42ft longest verified.",
+      "plannerPhone": "Actual390x944 keyboard add/edit test: temporary furnace15ft1000BTU/h ->100,000BTU/h and45ft; delete ->99,000BTU/h and42ft. Position sliders incremented to732/449. Pointer/touch not separately tested.",
+      "screenshotEvidence": "Inline native CUA screenshots in this heartbeat transcript: desktop planner baseline; phone edit; desktop heading and full hero; phone heading and full hero. PNG export unavailable due filesystem EPERM; no saved PNG claimed.",
+      "limits": [
+        "Phone planner screenshot shows fields extending beyond visible viewport edge in emulation; keyboard interactions and computed results verified. No planner layout code changed.",
+        "Physical phone and third-party social cache refresh untested."
+      ]
+    }
+  },
+  "search": {
+    "status": "GSC readable; Bing yellow setup pending",
+    "GSCWindow": "2026-11-03 through2026-11-30",
+    "clicks": 65,
+    "priorClicks": 69,
+    "impressions": 12901,
+    "priorImpressions": 11520,
+    "position": 26.949073715215874,
+    "priorPosition": 22.338975694444443,
+    "sitemap": "Canonical sitemap downloaded2026-12-02;0errors0warnings;submitted147;indexed count unknown.",
+    "bing": "GSC Wizard Bing API key not configured; current ownership/index coverage unverified. Does not block publication."
+  },
+  "fourRoles": {
+    "nativeWorker": "unproven; this is configured Codex heartbeat execution",
+    "checker": "current manual browser and independent agent static checks only",
+    "supervisor": "native scheduled recovery not proven",
+    "externalWatchdog": "delivered independent silence/canary/recovery evidence not proven",
+    "operationally_complete": false
+  },
+  "preservation": "No runtime, scheduler, publisher owner, central columns, valuation, SOT, prior publication dates, completed dates or failure holds changed except adding today's ordinary published state.",
+  "remaining": [
+    "Exact production release/source binding",
+    "Production HTTP/content/canonical/date/FAQ/schema/source and discovery checks",
+    "Production desktop/phone card and hero visual checks"
+  ]
+}

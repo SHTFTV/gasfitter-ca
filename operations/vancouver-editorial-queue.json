@@ -155,6 +155,18 @@
       "verifiedAt": "2026-12-02T17:32:35.559Z",
       "commit": "efd1d87dee213dd47150474c3d4404d0ab545c6e",
       "deployment": "dpl_EDPTjYBHheCYRJEbxyQJq2oYG854"
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "west-end-balcony-natural-gas-bbq-property-permission-assessment",
+      "title": "A Natural-Gas BBQ on a West End Balcony? Check Property Rules Before Requesting a Connection",
+      "neighbourhood": "West End",
+      "appliance": "natural-gas-bbq",
+      "bodyWords": 2150,
+      "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
+      "publishedAt": "2026-12-03T18:09:55.995776Z",
+      "sourceState": "source-committed-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -301,9 +313,17 @@
       "order": 10,
       "neighbourhood": "West End",
       "topic": "A balcony BBQ enquiry: property rules, equipment and who to ask",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "natural-gas-bbq",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-03",
+      "slug": "west-end-balcony-natural-gas-bbq-property-permission-assessment",
+      "title": "A Natural-Gas BBQ on a West End Balcony? Check Property Rules Before Requesting a Connection",
+      "bodyWords": 2150,
+      "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
+      "publishedAt": "2026-12-03T18:09:55.995776Z",
+      "sourceState": "source-committed-production-verification-pending",
+      "productionVerification": "pending"
     },
     {
       "order": 11,
@@ -512,12 +532,11 @@
   ],
   "lastScheduledRun": {
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-02",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-12-02T16:56:48.027Z",
-    "status": "production-verified",
-    "proofRef": "operations/publishing-run-2026-12-02.json",
-    "verifiedAt": "2026-12-02T17:32:35.559Z",
-    "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/"
+    "date": "2026-12-03",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-03T17:57:30.303Z",
+    "status": "source-committed-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-03.json",
+    "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",

@@ -1,0 +1,57 @@
+{
+  "article": "west-end-balcony-natural-gas-bbq-property-permission-assessment",
+  "provenance": {
+    "sourcePage": "https://amer.weber.com/en-ca/products/genesis-e-315-gas-grill-natural-gas-black-1500011",
+    "photoUrl": "https://amer.weber.com/cdn/shop/files/1500011B_Rev1_1800x1800_sync.png?v=1783623357",
+    "originalDimensions": [
+      1800,
+      1800
+    ],
+    "originalSHA256": "ea6871480d818acfd2ddeb2f315e2aa01d34589305250e50e36500dd95f9fffd",
+    "finalSHA256": "545a1df2eb668501267a5061d687d4287beacd1e36ed0dd9582eafdef5a48b03",
+    "operation": "Downscale exact official transparent product photograph onto neutral 1600x900 composition, retaining entire grill, tables, wheels and natural-gas hose. Add small Gasfitter.ca label; no upscaling or generated appliance.",
+    "checkedAt": "2026-12-03T18:09:55.995776Z"
+  },
+  "rightsEvidence": "Owner-directed use of public exact-model manufacturer photograph with source and credit; no manufacturer licence, partnership, endorsement or customer installation asserted.",
+  "modelReview": {
+    "checkedAt": "2026-12-03T18:02:31.783Z",
+    "model": "Weber Genesis E-315 Natural Gas",
+    "sku": "1500011",
+    "sourcePage": "https://amer.weber.com/en-ca/products/genesis-e-315-gas-grill-natural-gas-black-1500011",
+    "photoUrl": "https://amer.weber.com/cdn/shop/files/1500011B_Rev1_1800x1800_sync.png?v=1783623357",
+    "originalDimensions": [
+      1800,
+      1800
+    ],
+    "originalSha256": "ea6871480d818acfd2ddeb2f315e2aa01d34589305250e50e36500dd95f9fffd",
+    "finalDimensions": [
+      1600,
+      900
+    ],
+    "finalSha256": "545a1df2eb668501267a5061d687d4287beacd1e36ed0dd9582eafdef5a48b03",
+    "input": {
+      "value": 39000,
+      "unit": "BTU/h",
+      "scope": "Main burners, manufacturer explicitly labels input. Three main burners; no additional side/rear burner rating claimed."
+    },
+    "operation": "Sharp trims transparent margins only, contains whole photograph maximum1300x730 without enlargement on1600x900neutral canvas, adds ownGasfitter.ca54px label. Full grill/hose/wheels preserved; no generated equipment or location.",
+    "credit": "Weber official Genesis E-315 natural-gas model1500011 photograph; editorial source-preserving composition with Gasfitter.ca branding. Not a WestEnd installation or balcony approval. Owner-directed public manufacturer-source use; no licence/partnership/endorsement claim.",
+    "manual": {
+      "url": "https://digital-assets.weber.com/documents/9500130_071423.pdf?fm=pdf",
+      "http": 200,
+      "contentType": "application/pdf",
+      "pages": 8,
+      "sha256": "2bc84a0edeeb8a45426f4bd97a8a044773b723bb69a1afda54e57840b5d3cbb7",
+      "identity": "NG Owner manual cover includesE315,9500130_071423enUS, Canadianinstallationparagraph",
+      "printedPage1Limits": [
+        "outdoorswellventilatedonly",
+        "noenclosedarea orbeneathoverheadcombustibleconstruction",
+        "notwithin24in61cm combustiblematerials topbottombacksides",
+        "nobuiltinorslideinconstruction"
+      ],
+      "printedPage3Pressure": "Threeburnergrills designedoperate7inwatercolumn; qualifiedassessmentonly, noownertestinginstructions",
+      "qualification": "Notbalconyapproval; actualCanadianunit/instructions/codeapplicationmustbeconfirmed. NoANZorLPmanualsubstitution."
+    },
+    "localVisualQA": "PASS fullrasterwholegrill/hose/wheels intactandownbadgelegible; productiondesktopphonependingroot"
+  }
+}
