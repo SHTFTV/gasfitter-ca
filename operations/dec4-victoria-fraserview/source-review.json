@@ -1,0 +1,113 @@
+{
+  "localPrimary": {
+    "checkedAt": "2026-12-04T17:07:59.231455+00:00",
+    "topic": "Victoria-Fraserview detached-building generator gas-line enquiry; separate property/gas/electrical decisions",
+    "sources": [
+      {
+        "url": "https://vancouver.ca/news-calendar/victoria-fraserview.aspx",
+        "verified": "official web reader",
+        "claim": "Neighbourhood geographic context only.",
+        "limit": "No inferred detached building, lane access, gas supply, actual project or generator eligibility."
+      },
+      {
+        "url": "https://vancouver.ca/doing-business/long-term-rental-business-licence.aspx",
+        "verified": "official web reader",
+        "claim": "City describes laneway house as separate rear-yard dwelling with existing single detached house.",
+        "limit": "Do not imply specific property has eligible/legal laneway dwelling; this is not generator siting authorization."
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "verified": "official web reader",
+        "claim": "New NG installations/alterations need permit; City/TSBC jurisdiction conditional on actual building, meter pressure and connected load.",
+        "limit": "No permit or capacity approval inferred from planner total; independent electrical/building requirements must be checked."
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+        "verified": "official web reader",
+        "claim": "Regulated gas work requires licensed, employed-under-licensed-contractor or authorized scope.",
+        "limit": "No publisher credential or DIY authorization implied."
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "verified": "official web reader",
+        "claim": "Appropriate alteration/installation permitting review required for actual scope."
+      },
+      {
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "verified": "Direct HTTPS200 after web-reader rejection; consolidationNov17,2026",
+        "claim": "Section30 retains CSA B149.1-20 and provincial variations.",
+        "limit": "Published newer code or consultation is not adoption proof."
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "verified": "official web reader",
+        "claim": "Fitter contact, required delivery pressure and total load inform utility process; Fortis determines needs/process/timeline.",
+        "limit": "No BTU-to-electrical-kW shortcut, meter capacity approval or upgrade guarantee."
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/incident-investigations/carbon-monoxide-exposure-use-portable-generator-enclosed-space",
+        "verified": "official web reader",
+        "claim": "Documents enclosed-space generator CO fatality hazard.",
+        "limit": "Portable incident does not establish universal standby-generator clearances or allow indoor operation; exact model manual/professional siting governs."
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/public-safety/carbon-monoxide-safety",
+        "verified": "official search current primary result",
+        "claim": "CO alarm/suspected exposure: leave immediately, call911 outside, do not re-enter until responders confirm safe.",
+        "limit": "No attempt to investigate gas equipment or test before leaving."
+      }
+    ],
+    "tradeBoundaries": "Gas fuel input and route record is separate from electrical output, backed-up circuits, transfer equipment and utility interconnection. Qualified gas/electrical professionals and authorities establish actual installation; no wiring/clearance/trenching instructions provided.",
+    "distinctIntent": "Separate detached-building/access/ownership and trade handoffs before gas-line assessment, unlike prior BBQ/stove/dryer/tankless intents.",
+    "canonicalMutations": false
+  },
+  "manufacturer": {
+    "checkedAt": "2026-12-04T17:09:56.343Z",
+    "model": "Generac G0072600 (specification G007260-0),22kWmarketing/21kWNG electrical output",
+    "sourcePage": "https://www.generac.com/residential-products/standby-generators/gaseous/standby-generator-22kw-7260/",
+    "canadianEvidence": "Exactmodelofficialspecp1 explicitlycertifiedUSandCanada",
+    "specUrl": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0005151077/0",
+    "installationUrl": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332575/0",
+    "ownerUrl": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332577/0",
+    "fuel": {
+      "fullLoadNG": {
+        "value": 311,
+        "unit": "ft3/h",
+        "metric": 8.8,
+        "metricUnit": "m3/h"
+      },
+      "halfLoadNG": {
+        "value": 221,
+        "unit": "ft3/h"
+      },
+      "btuExample": 311000,
+      "basis": "EXPLICITmaker specp4 andinstallationp24 ft3/h multiplied1000forNG. This is manufacturer fuelheatingbasis, not electricalkW conversion or universalutilitycontent. Actual fueldata decal andqualifiedassessment govern."
+    },
+    "restrictions": [
+      "Installationmanualp5 exclusivelyoutdoorinstallation",
+      "Ownerp7 donotoperateindoors",
+      "Ownerp7 approvedtransfer switch/licensedelectricianrequiredforbuildingconnection",
+      "Installationp24 fueldata decalcorrectBTU/h, pressures; fuelsupplyfull-load,actualmeter/allloadsassessment",
+      "Notinstallationapproval; noinside-detached-building placement implied"
+    ],
+    "photoUrl": "https://www.generac.com/globalassets/products/residential/standby-generators/new-product-images/02.jpg",
+    "photoScope": "Manufacturer promotional outdoor-generator scene from exactmodel productgallery; notVancouver/customerinstallation or siteplacementapproval; noindependentlocalidentification.",
+    "nativeDimensions": [
+      1801,
+      1801
+    ],
+    "originalSha256": "a337ef06cb7c62ce2c22aee26858ffe0764d34b228c2857c8bbaebcec5441b52",
+    "finalDimensions": [
+      1600,
+      900
+    ],
+    "finalSha256": "b2331097d266c515fdf3b7661bfc0895828f41b8e87ad1278aa7db938cff1a16",
+    "operation": "Exact1600x900crop at100,40 removesseparatemanufacturerpromotionaltextpanel belowphoto; preservesgenerator/buildingphotographiccontext;54pxGasfitter.ca label. No enlargement/generatedequipment.",
+    "credit": "Generac official product-gallery promotional photograph; cropped/labelled byGasfitter.ca. Not a Victoria-Fraserview installation. Owner-directed publicmanufacturer editorialuse; no licence/endorsement/partnership asserted.",
+    "qa": "PASS local final1600x900 raster inspected: full outdoor generator retained, readable54px ownlabel. Production desktop/phone remains root-owned and untested here.",
+    "specSha256": "1b7cf9ffcea36c22a2107f0dee014cc9002bab35f1b210ac40b16047ac88d7c4",
+    "ownerSha256": "5d815bbac22dbfb2333d73fc999b0002e1150f0fcb10c5ba3d17c8c015b7ae16",
+    "installationSha256": "2b9532bb3a71b04b128f211539f803d036e8d651ab452a2d543dc1fc32c4d104",
+    "installationNuance": "Printedp24 generator shouldbeplumbeddirectlyfromfuelsource throughappropriate regulator,notendofexistinglowpressuresystem. Anyhypotheticalmap isrecord-only/notrecommendeddesign. ActualCanadianrequirementsandfueldecalgovern."
+  }
+}

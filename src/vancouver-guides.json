@@ -1,5 +1,208 @@
 [
   {
+    "slug": "victoria-fraserview-detached-building-standby-generator-gas-enquiry",
+    "title": "A Standby Generator for a Detached Building in Victoria-Fraserview? Separate the Location, Gas and Electrical Questions",
+    "description": "Prepare a Victoria-Fraserview standby-generator enquiry with an outdoor equipment location, exact natural-gas model, shared-route records and separate electrical and property reviews.",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T17:15:01.809719Z",
+    "neighbourhood": "Victoria-Fraserview",
+    "appliance": "generator",
+    "intent": "detached-building-supplied-versus-outdoor-generator-location-gas-electrical-property-scope",
+    "contentOrigin": "Original service-planning education. The building arrangement, route lengths, retained furnace input and enquiry examples are hypothetical, not a surveyed Victoria-Fraserview property or completed installation.",
+    "intro": [
+      "If you are considering a natural-gas standby generator to supply a detached building in Victoria-Fraserview, separate three questions before requesting installation work: where the generator itself could be located outdoors, what gas supply the selected model requires, and what electrical and property approvals the proposed project needs. A building being supplied is not a place to operate the generator. Do not put a combustion generator inside a detached garage, workshop or dwelling to protect it from weather.",
+      "This guide helps prepare a defined enquiry for qualified assessment; it does not determine whether a generator or a detached-building project is feasible. The exact equipment and outdoor location require review alongside the gas arrangement, electrical system and applicable property requirements. A worked hypothetical map below distinguishes the longest entered route from the unique network length and separates fuel input from electrical output. None of those records substitutes for a professional design, permit, inspection or utility decision."
+    ],
+    "sections": [
+      {
+        "heading": "Name the building being supplied and the equipment location separately",
+        "paragraphs": [
+          "An enquiry saying “generator for the garage” is ambiguous. It can mean that electrical circuits in a garage are the intended loads, or incorrectly suggest putting the generator in that building. State the intended electrical destination separately from the proposed outdoor equipment location. Ask the responsible professionals to establish whether the actual location can be considered. Do not assume an open door, an exhaust opening or an improvised shelter makes an indoor or enclosed location acceptable.",
+          "Technical Safety BC has documented fatal carbon-monoxide exposure involving a portable generator in an enclosed space. That incident illustrates the seriousness of combustion exhaust, but it is not a standby-generator installation manual or a source of universal setback distances. Use the selected standby model’s exact requirements and qualified review for the proposed location. This article provides no enclosure design, exhaust modification, mounting instructions or permission to operate equipment in a detached building."
+        ]
+      },
+      {
+        "heading": "Describe the property without assuming a detached-building entitlement",
+        "paragraphs": [
+          "The City of Vancouver identifies Victoria-Fraserview as a neighbourhood; that does not establish the status or suitability of a particular property. Describe the actual building and intended use without labelling it an approved dwelling, workshop or other occupancy unless that status is established. An owner’s sketch, a real-estate description or the presence of an existing structure cannot settle all planning, building or service questions for a proposed project.",
+          "If the enquiry concerns a new structure, a change of use or a separate dwelling, make that clear at the beginning. Those questions extend beyond a gas connection and need the relevant authority and qualified professionals. Do not combine an unresolved building proposal with a generator request as though one assessment approves both. Keep property authorization, the building’s intended use and the generator’s technical scope distinguishable so each responsible party knows what remains to be decided."
+        ]
+      },
+      {
+        "heading": "Use an exact Canadian natural-gas equipment record",
+        "paragraphs": [
+          "Identify the complete selected Canadian model and its natural-gas configuration, not simply a brand and an advertised electrical output. Keep the manufacturer specification and matching installation documentation together. Models that look similar can have different fuel arrangements, electrical characteristics or installation requirements. A brochure covering several sizes is useful only when the relevant row and configuration are identified. Confirm that the supplied equipment matches the records used for assessment.",
+          "The verified manufacturer example is Generac model G0072600, identified as G007260-0 in the official specification. That document states United States and Canadian certification. Retain the exact identifier and natural-gas configuration with the matching documentation instead of using a generic standby-generator size. These records illustrate an enquiry; they do not represent equipment supply, a purchase, an assessed property or an installation approved for the proposed address."
+        ]
+      },
+      {
+        "heading": "Retain the manufacturer’s operating condition and heating-value basis",
+        "paragraphs": [
+          "The official specification lists natural-gas consumption of 311 cubic feet per hour at full load, also stated as 8.80 cubic metres per hour. Its footnote explicitly instructs multiplying the natural-gas cubic-feet-per-hour figure by 1,000 to obtain BTU content. On that stated manufacturer basis, 311 multiplied by 1,000 gives 311,000 BTU per hour. Keep the full-load condition and this heating-value basis attached to the planning record rather than presenting the result as an unqualified universal input.",
+          "That calculation is supported by this specific manufacturer document. It is not a general assertion that every supplied cubic foot of gas always contains exactly the same energy, and it does not convert electrical output into fuel input. The qualified contractor and utility must establish the information appropriate to the actual supply and equipment assessment. The same specification identifies a different natural-gas electrical output figure; those electrical kilowatts belong in the electrical discussion, not as a substitute for the gas record."
+        ]
+      },
+      {
+        "heading": "Electrical output and gas input are different measurements",
+        "paragraphs": [
+          "An electrical kilowatt rating describes a generator output specification under stated conditions. Gas input or fuel consumption describes a different side of the equipment’s operation. Do not copy the electrical kilowatt number into a gas-load field, convert output using a simple energy-unit relationship or assume that a nameplate output is a fuel-input rating. The manufacturer’s actual natural-gas specification and its operating basis are needed for the gas-supply assessment.",
+          "Likewise, an advertised output does not establish which building circuits can be supplied, how a transfer arrangement should work or whether the existing electrical system is suitable. Give the electrical professional a clear description of the intended loads and project. This guide supplies no wiring, transfer-switch, grounding or connection instructions. The electrical review and the gas review need compatible equipment information, but neither discipline’s arithmetic replaces the other’s assessment."
+        ]
+      },
+      {
+        "heading": "Record the intended electrical outcome without designing it yourself",
+        "paragraphs": [
+          "Explain what you want the standby system to accomplish during an outage and identify which building or buildings are involved. Keep a list of intended uses separate from a statement of calculated electrical demand. For example, saying that refrigeration and selected lighting are priorities communicates a goal; it does not prove an output requirement or describe an approved circuit arrangement. Ask the qualified electrical professional what further information is needed.",
+          "Changes to the intended outcome should be communicated before work is scoped. Adding another building or a different major electrical load can change the enquiry even when the generator model has not changed. Do not let a preliminary conversation about one destination become an undocumented commitment to supply everything on the property. A clear project brief helps the responsible people identify dependencies without asking the owner to design either the electrical or gas installation."
+        ]
+      },
+      {
+        "heading": "Build the hypothetical gas map from four distinct segments",
+        "paragraphs": [
+          "Imagine a fictional record beginning at reference M near a meter. The entered segment from M to junction A is 10 feet, followed by 18 feet from A to junction B. A proposed generator branch from B is 22 feet, while a retained furnace branch is 9 feet. These are teaching measurements only, not a surveyed property, a recommended route or an instruction to create this arrangement. Actual routing and connections require professional assessment.",
+          "The shared entered section totals 28 feet. The generator path is 10 plus 18 plus 22, giving 50 feet. The furnace path is 10 plus 18 plus 9, giving 37 feet. The generator is the longer of these two entered appliance paths. Keep each segment label and destination identifiable so the assessor can see what is shared in the sketch and what serves a particular appliance. An unverified hidden section must not be presented as measured.",
+          "This shared map demonstrates recordkeeping arithmetic, not a recommended generator piping arrangement or permission to tap the end of an existing low-pressure system. The exact installation manual specifies a fuel-supply arrangement that must be followed, and the qualified assessment may require a different dedicated supply arrangement. The actual fuel decal also governs verification of the equipment rating. Keep those requirements separate from the owner’s preliminary sketch; the example does not prescribe regulator sizing, placement or pressure settings."
+        ]
+      },
+      {
+        "heading": "A 50-foot longest path is not the 59-foot network total",
+        "paragraphs": [
+          "The four distinct physical segments total 59 feet: 10 plus 18 plus 22 plus 9. Adding the two complete destination paths gives 87 feet because the common 28-foot portion is counted twice. The shared section correctly belongs to both appliance paths, but there is only one copy of that physical section in this hypothetical map. State which quantity is being reported rather than presenting several unlabeled totals as interchangeable measurements.",
+          "Entered route lengths are not equivalent-length calculations and do not select pipe sizes. If the real route is concealed, show where knowledge stops and ask the contractor how it will be established. Do not trace an assumed direct line through a property plan and call it the gas route. The useful record is an honest account of measured, documented and unknown sections, not a drawing made to appear complete before the actual arrangement has been checked."
+        ]
+      },
+      {
+        "heading": "Treat the existing furnace input as its own evidence item",
+        "paragraphs": [
+          "For this worked example only, assign the retained furnace a fictional input of 60,000 BTU per hour. In a real enquiry, replace that teaching number with the actual appliance identification and rating evidence. Do not assume a furnace’s input from its appearance, room size or another home’s service record. The purpose of keeping the furnace entry is to show that a proposed generator may share an upstream supply with equipment that remains relevant to the assessment.",
+          "Using the manufacturer’s stated full-load conversion basis, add the generator’s 311,000 BTU per hour to the fictional furnace’s 60,000 BTU per hour. The entered example subtotal is 371,000 BTU per hour. It covers only those two records and retains the manufacturer’s operating-condition and heating-value qualifications. It is not a verified whole-property load, available meter capacity or approval to operate the proposed combination. Other connected equipment and unresolved information must remain part of the professional assessment."
+        ]
+      },
+      {
+        "heading": "Use the planner to prepare the assessment conversation",
+        "paragraphs": [
+          "The Gasfitter.ca gas-line planner records appliance details, meter and pressure information, entered segment lengths and known appliance inputs. Use it to preserve the distinction between the hypothetical generator destination, the retained furnace and their shared upstream section. The displayed sums describe entered information. The tool does not calculate pressure loss, choose pipe sizes, establish meter capacity or approve installation feasibility. It also does not decide building permission or an electrical transfer arrangement.",
+          "Retain the source, units and date of any pressure information available in existing records. Do not open equipment or carry out a test merely to complete a planner field. Where a value is unknown, identify the question for the qualified contractor. Keep a dated copy of the proposal so a later model change or revised destination does not leave several incompatible versions circulating. The record should support a professional conversation, not masquerade as its conclusion."
+        ]
+      },
+      {
+        "heading": "Confirm who administers the gas work and other approvals",
+        "paragraphs": [
+          "The City’s gas-permit guidance says new natural-gas installations and alterations require a permit and explains jurisdiction using the actual building, meter pressure and connected load. Confirm whether the City or Technical Safety BC administers the specific work. Do not assume a Victoria-Fraserview address automatically selects one authority for every gas proposal. The appropriately licensed contractor should establish the relevant process and identify what can be assessed before other project information is settled.",
+          "British Columbia’s Gas Safety Regulation identifies adopted technical requirements and provincial variations. As checked for this guide, section 30 refers to CSA B149.1-20; a newer published edition or adoption consultation alone is not evidence that the legal reference has changed. Electrical and property-related requirements remain separate matters for the appropriate responsible people. A gas permit, where applicable, should not be described as blanket approval of an unrelated building use or electrical design."
+        ]
+      },
+      {
+        "heading": "Assign the utility interface instead of guessing from a meter",
+        "paragraphs": [
+          "FortisBC’s service-upgrade process requests information including required delivery pressure and total gas load, with contractor involvement. The utility determines its requirements and process for the actual proposal. A 50-foot entered path, an existing meter or a functioning furnace does not establish available supply for a generator. Nor does a fuel-input subtotal determine whether utility work will be required. Keep the utility question conditional until the responsible parties have established the relevant facts.",
+          "Ask who would coordinate any utility enquiry, provide the necessary technical information and communicate changes to the project. Identify the interface between utility-side work, privately owned gas piping, the generator installation and the electrical work. Do not assume that one contractor’s quote includes another party’s responsibilities. Clear ownership of those interfaces helps avoid a project being described as ready while a required decision, access arrangement or supply question remains unanswered."
+        ]
+      },
+      {
+        "heading": "Make the quote and final records describe the same project",
+        "paragraphs": [
+          "A useful assessment request identifies the selected model, intended natural-gas configuration, proposed outdoor equipment location, building or circuits to be considered, route evidence and unresolved permissions. Ask what the quoted work includes, who handles each applicable permit and inspection, and how a change to the model or location affects the scope. No prices, bookings, credentials or completed assessments are represented in this guide. The objective is a defined enquiry rather than an assumed installation outcome.",
+          "Ask how the handover will identify the exact equipment, assessed outdoor location, gas-work records and electrical responsibilities. Keep model revisions visible: substituting a different generator after one part of the project has been reviewed can change more than the equipment photograph. The parties need to know which documents and assumptions still apply. A clear handover does not require the owner to perform testing; it requires a record that distinguishes confirmed work from preliminary information and outstanding questions.",
+          "Keep the final records supplied for the actual work distinct from the preliminary owner sketch. If the proposed arrangement cannot proceed, retain the stated reason and scope rather than treating it as a universal verdict on every property. For further preparation, use the gas-line planner and the related shared-branch and unknown-route guides linked below. They help organize supply questions, but cannot authorize a generator location, decide electrical suitability or establish whether the detached-building proposal is permitted."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can the generator operate inside the detached building it supplies?",
+        "answer": "No. Supplying a building does not make it an operating location for a combustion generator. The selected standby equipment requires an appropriate outdoor location assessed against its exact instructions and applicable requirements."
+      },
+      {
+        "question": "Is electrical output in kW the generator’s gas input?",
+        "answer": "No. Generac’s G0072600 specification separately reports natural-gas electrical output and fuel consumption. The example’s gas arithmetic uses its explicit full-load fuel-volume and heating-value basis, not a conversion from electrical kW."
+      },
+      {
+        "question": "What do the hypothetical route totals mean?",
+        "answer": "The shared segments are 10 and 18 feet. The generator branch adds 22 feet for a 50-foot path; the furnace branch adds 9 feet for 37 feet. The four distinct segments total 59 feet. Adding both full paths gives 87 feet by counting the shared 28 feet twice."
+      },
+      {
+        "question": "What does the example’s 371,000 BTU/h subtotal include?",
+        "answer": "It adds a fictional 60,000 BTU/h furnace record to 311,000 BTU/h calculated from Generac’s 311 ft³/h full-load NG consumption using the manufacturer’s explicit 1,000 BTU/ft³ basis. It is a qualified two-record planning subtotal, not verified whole-property load or supply approval."
+      },
+      {
+        "question": "Does the planner establish that the meter and piping can serve the generator?",
+        "answer": "No. It records technical information and sums entered lengths and known inputs. It does not calculate pressure loss, size piping, approve meter capacity or determine installation feasibility."
+      },
+      {
+        "question": "Does a gas assessment approve the electrical system or building use?",
+        "answer": "No. Gas, electrical and property decisions have separate responsibilities. Identify the proposed outdoor equipment location and the building being supplied, then obtain the relevant qualified assessments and approvals."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Generac official G0072600 specification A0005151077: Canadian certification and full-load natural-gas fuel basis",
+        "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0005151077/0"
+      },
+      {
+        "label": "Generac official G0072600 owner manual A0004332577",
+        "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332577/0"
+      },
+      {
+        "label": "Generac official G0072600 installation manual A0004332575: outdoor location and model-specific fuel-supply requirements",
+        "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332575/0"
+      },
+      {
+        "label": "City of Vancouver: Victoria-Fraserview neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/victoria-fraserview.aspx"
+      },
+      {
+        "label": "City of Vancouver: gas permits and jurisdiction",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "Technical Safety BC: enclosed-space generator carbon-monoxide incident",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/incident-investigations/carbon-monoxide-exposure-use-portable-generator-enclosed-space"
+      },
+      {
+        "label": "BC Gas Safety Regulation: section30 and Schedule",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004"
+      },
+      {
+        "label": "FortisBC: upgrade your natural-gas service",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "Gasfitter.ca gas-line planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "Related: Riley Park shared-branch and known-input records",
+        "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/"
+      },
+      {
+        "label": "Related: unknown gas routes in a replacement enquiry",
+        "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/"
+      }
+    ],
+    "bodyWordCount": 2212,
+    "image": "/images/victoria-fraserview-detached-building-standby-generator-gas-enquiry.jpg",
+    "imageAlt": "Generac promotional outdoor-generator photograph from its G0072600 product gallery with Gasfitter.ca branding; not a Victoria-Fraserview installation or approved siting example",
+    "imageCredit": "Generac: official G0072600 product-gallery promotional outdoor scene. Cropped and labelled by Gasfitter.ca; not a Victoria-Fraserview installation or approved location.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "rightsEvidence": "Owner-directed editorial use of public manufacturer photograph with honest source and credit; no manufacturer licence, partnership, endorsement or customer installation asserted.",
+    "imageProvenance": {
+      "sourcePage": "https://www.generac.com/residential-products/standby-generators/gaseous/standby-generator-22kw-7260/",
+      "photoUrl": "https://www.generac.com/globalassets/products/residential/standby-generators/new-product-images/02.jpg",
+      "originalDimensions": [
+        1801,
+        1801
+      ],
+      "originalSHA256": "a337ef06cb7c62ce2c22aee26858ffe0764d34b228c2857c8bbaebcec5441b52",
+      "finalSHA256": "b2331097d266c515fdf3b7661bfc0895828f41b8e87ad1278aa7db938cff1a16",
+      "operation": "Exact1600x900crop at100,40 removesseparatemanufacturerpromotionaltextpanel belowphoto; preservesgenerator/buildingphotographiccontext;54pxGasfitter.ca label. No enlargement/generatedequipment.",
+      "scope": "Manufacturer promotional outdoor-generator scene from exactmodel productgallery; notVancouver/customerinstallation or siteplacementapproval; noindependentlocalidentification.",
+      "checkedAt": "2026-12-04T17:15:01.809719Z"
+    }
+  },
+  {
     "slug": "west-end-balcony-natural-gas-bbq-property-permission-assessment",
     "title": "A Natural-Gas BBQ on a West End Balcony? Check Property Rules Before Requesting a Connection",
     "description": "Prepare a West End balcony BBQ enquiry by checking property restrictions, the exact natural-gas model and who must assess the location, shared supply and proposed work.",

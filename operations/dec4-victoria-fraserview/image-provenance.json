@@ -1,0 +1,66 @@
+{
+  "article": "victoria-fraserview-detached-building-standby-generator-gas-enquiry",
+  "imageProvenance": {
+    "sourcePage": "https://www.generac.com/residential-products/standby-generators/gaseous/standby-generator-22kw-7260/",
+    "photoUrl": "https://www.generac.com/globalassets/products/residential/standby-generators/new-product-images/02.jpg",
+    "originalDimensions": [
+      1801,
+      1801
+    ],
+    "originalSHA256": "a337ef06cb7c62ce2c22aee26858ffe0764d34b228c2857c8bbaebcec5441b52",
+    "finalSHA256": "b2331097d266c515fdf3b7661bfc0895828f41b8e87ad1278aa7db938cff1a16",
+    "operation": "Exact1600x900crop at100,40 removesseparatemanufacturerpromotionaltextpanel belowphoto; preservesgenerator/buildingphotographiccontext;54pxGasfitter.ca label. No enlargement/generatedequipment.",
+    "scope": "Manufacturer promotional outdoor-generator scene from exactmodel productgallery; notVancouver/customerinstallation or siteplacementapproval; noindependentlocalidentification.",
+    "checkedAt": "2026-12-04T17:15:01.809719Z"
+  },
+  "rightsEvidence": "Owner-directed editorial use of public manufacturer photograph with honest source and credit; no manufacturer licence, partnership, endorsement or customer installation asserted.",
+  "manufacturerReview": {
+    "checkedAt": "2026-12-04T17:09:56.343Z",
+    "model": "Generac G0072600 (specification G007260-0),22kWmarketing/21kWNG electrical output",
+    "sourcePage": "https://www.generac.com/residential-products/standby-generators/gaseous/standby-generator-22kw-7260/",
+    "canadianEvidence": "Exactmodelofficialspecp1 explicitlycertifiedUSandCanada",
+    "specUrl": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0005151077/0",
+    "installationUrl": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332575/0",
+    "ownerUrl": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332577/0",
+    "fuel": {
+      "fullLoadNG": {
+        "value": 311,
+        "unit": "ft3/h",
+        "metric": 8.8,
+        "metricUnit": "m3/h"
+      },
+      "halfLoadNG": {
+        "value": 221,
+        "unit": "ft3/h"
+      },
+      "btuExample": 311000,
+      "basis": "EXPLICITmaker specp4 andinstallationp24 ft3/h multiplied1000forNG. This is manufacturer fuelheatingbasis, not electricalkW conversion or universalutilitycontent. Actual fueldata decal andqualifiedassessment govern."
+    },
+    "restrictions": [
+      "Installationmanualp5 exclusivelyoutdoorinstallation",
+      "Ownerp7 donotoperateindoors",
+      "Ownerp7 approvedtransfer switch/licensedelectricianrequiredforbuildingconnection",
+      "Installationp24 fueldata decalcorrectBTU/h, pressures; fuelsupplyfull-load,actualmeter/allloadsassessment",
+      "Notinstallationapproval; noinside-detached-building placement implied"
+    ],
+    "photoUrl": "https://www.generac.com/globalassets/products/residential/standby-generators/new-product-images/02.jpg",
+    "photoScope": "Manufacturer promotional outdoor-generator scene from exactmodel productgallery; notVancouver/customerinstallation or siteplacementapproval; noindependentlocalidentification.",
+    "nativeDimensions": [
+      1801,
+      1801
+    ],
+    "originalSha256": "a337ef06cb7c62ce2c22aee26858ffe0764d34b228c2857c8bbaebcec5441b52",
+    "finalDimensions": [
+      1600,
+      900
+    ],
+    "finalSha256": "b2331097d266c515fdf3b7661bfc0895828f41b8e87ad1278aa7db938cff1a16",
+    "operation": "Exact1600x900crop at100,40 removesseparatemanufacturerpromotionaltextpanel belowphoto; preservesgenerator/buildingphotographiccontext;54pxGasfitter.ca label. No enlargement/generatedequipment.",
+    "credit": "Generac official product-gallery promotional photograph; cropped/labelled byGasfitter.ca. Not a Victoria-Fraserview installation. Owner-directed publicmanufacturer editorialuse; no licence/endorsement/partnership asserted.",
+    "qa": "PASS local final1600x900 raster inspected: full outdoor generator retained, readable54px ownlabel. Production desktop/phone remains root-owned and untested here.",
+    "specSha256": "1b7cf9ffcea36c22a2107f0dee014cc9002bab35f1b210ac40b16047ac88d7c4",
+    "ownerSha256": "5d815bbac22dbfb2333d73fc999b0002e1150f0fcb10c5ba3d17c8c015b7ae16",
+    "installationSha256": "2b9532bb3a71b04b128f211539f803d036e8d651ab452a2d543dc1fc32c4d104",
+    "installationNuance": "Printedp24 generator shouldbeplumbeddirectlyfromfuelsource throughappropriate regulator,notendofexistinglowpressuresystem. Anyhypotheticalmap isrecord-only/notrecommendeddesign. ActualCanadianrequirementsandfueldecalgovern."
+  }
+}

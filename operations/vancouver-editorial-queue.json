@@ -170,6 +170,18 @@
       "verifiedAt": "2026-12-03T18:19:41.745879Z",
       "commit": "5a74f1e57cb0a8667af97c55d9c2fa07dac24271",
       "deployment": "dpl_6y2tFkf3w1U3om5UMiFSzJFNp9wx"
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "victoria-fraserview-detached-building-standby-generator-gas-enquiry",
+      "title": "A Standby Generator for a Detached Building in Victoria-Fraserview? Separate the Location, Gas and Electrical Questions",
+      "neighbourhood": "Victoria-Fraserview",
+      "appliance": "generator",
+      "bodyWords": 2212,
+      "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
+      "publishedAt": "2026-12-04T17:15:01.809719Z",
+      "sourceState": "source-committed-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -395,9 +407,17 @@
       "order": 15,
       "neighbourhood": "Victoria-Fraserview",
       "topic": "A detached-building enquiry: route records and separate project scopes",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "generator",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-04",
+      "slug": "victoria-fraserview-detached-building-standby-generator-gas-enquiry",
+      "title": "A Standby Generator for a Detached Building in Victoria-Fraserview? Separate the Location, Gas and Electrical Questions",
+      "bodyWords": 2212,
+      "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
+      "publishedAt": "2026-12-04T17:15:01.809719Z",
+      "sourceState": "source-committed-production-verification-pending",
+      "productionVerification": "pending"
     },
     {
       "order": 16,
@@ -538,12 +558,11 @@
   ],
   "lastScheduledRun": {
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-03",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-12-03T17:57:30.303Z",
-    "status": "production-verified",
-    "proofRef": "operations/publishing-run-2026-12-03.json",
-    "url": "https://www.gasfitter.ca/west-end-balcony-natural-gas-bbq-property-permission-assessment/",
-    "verifiedAt": "2026-12-03T18:19:41.745879Z"
+    "date": "2026-12-04",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-04T17:04:25.151Z",
+    "status": "source-committed-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-04.json",
+    "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",
