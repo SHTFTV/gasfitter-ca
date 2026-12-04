@@ -1,0 +1,51 @@
+{
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "heartbeat": "2026-12-04T17:04:25.151Z",
+  "authorization": "Standing owner recurring research, writing, source publication and production verification; sole existing writer, exact date, at most one new guide, no second publisher or spending.",
+  "sourceHead": "e39e497889311c57b582c841a940326afb80f019",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-04T17:04:25.151Z",
+    "nonce": "0200126f-b835-4bc9-9519-b72a9ed6d5b6",
+    "order": 15,
+    "date": "2026-12-04",
+    "expectedHead": "e39e497889311c57b582c841a940326afb80f019",
+    "claimedAt": "2026-12-04T17:05:51.921Z",
+    "expiresAt": "2026-12-04T17:35:51.921Z"
+  },
+  "item": {
+    "order": 15,
+    "neighbourhood": "Victoria-Fraserview",
+    "topic": "A detached-building enquiry: route records and separate project scopes",
+    "status": "requires-research-writing-and-visual-review",
+    "appliance": "generator",
+    "requiresLongestRunAndPlannerExample": true
+  },
+  "SOTBlob": "630a20c54a5159030461802631c55095fdfa30e7",
+  "liveBeforeClaim": {
+    "checkedAt": "2026-12-04T17:06:19.460926+00:00",
+    "responses": [
+      {
+        "path": "/blog/",
+        "status": 200,
+        "finalURL": "https://www.gasfitter.ca/blog/",
+        "todayFound": false,
+        "sha256": "b07e8defac99967b7e65c1396ae292ea73668ef4d97d3e83c2f8bda81ac9f7c1"
+      },
+      {
+        "path": "/feed.xml",
+        "status": 200,
+        "finalURL": "https://www.gasfitter.ca/feed.xml",
+        "todayFound": false,
+        "sha256": "f9c3fb04f5b9422a3f0c38c13c272c6e1dd0221252a8242068bcb0afbc55881b"
+      },
+      {
+        "path": "/sitemap.xml",
+        "status": 200,
+        "finalURL": "https://www.gasfitter.ca/sitemap.xml",
+        "todayFound": false,
+        "sha256": "0a3443c1d5ea75ec82985f22cba7a526516295e50c60dd1af61b077504e5796e"
+      }
+    ]
+  }
+}
