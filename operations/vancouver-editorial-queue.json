@@ -180,8 +180,11 @@
       "bodyWords": 2212,
       "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
       "publishedAt": "2026-12-04T17:15:01.809719Z",
-      "sourceState": "source-committed-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-04T17:23:46.147857Z",
+      "commit": "d8c0483a411d18f2cbf80892842960d4962310d4",
+      "deployment": "dpl_45RsxDh33fGuqseKND61g9gamFXT"
     }
   ],
   "queue": [
@@ -416,8 +419,11 @@
       "bodyWords": 2212,
       "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
       "publishedAt": "2026-12-04T17:15:01.809719Z",
-      "sourceState": "source-committed-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-04T17:23:46.147857Z",
+      "commit": "d8c0483a411d18f2cbf80892842960d4962310d4",
+      "deployment": "dpl_45RsxDh33fGuqseKND61g9gamFXT"
     },
     {
       "order": 16,
@@ -560,9 +566,10 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-04",
     "jobId": "publish-daily-vancouver-gas-guide:2026-12-04T17:04:25.151Z",
-    "status": "source-committed-production-verification-pending",
+    "status": "production-verified",
     "proofRef": "operations/publishing-run-2026-12-04.json",
-    "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/"
+    "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
+    "verifiedAt": "2026-12-04T17:23:46.147857Z"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",

@@ -3,15 +3,15 @@
   "triggerAt": "2026-12-04T17:04:25.151Z",
   "date": "2026-12-04",
   "execution": "Existing Codex scheduled heartbeat with tool-operated source publication; not a native unattended cloud-worker run.",
-  "status": "source-committed-production-verification-pending",
+  "status": "production-verified",
   "preparedAt": "2026-12-04T17:17:33.774727Z",
   "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
   "slug": "victoria-fraserview-detached-building-standby-generator-gas-enquiry",
   "bodyWordCount": 2212,
   "strictWhitespaceBodyWords": 2202,
   "bodyWordCountMethod": "Intro and section-paragraph regex word tokens only, excluding headings, FAQs, credits and sources.",
-  "sourceCommit": null,
-  "deployment": null,
+  "sourceCommit": "d8c0483a411d18f2cbf80892842960d4962310d4",
+  "deployment": "dpl_45RsxDh33fGuqseKND61g9gamFXT",
   "runtimeSourceCommit": "e39e497889311c57b582c841a940326afb80f019",
   "loadedSOT": {
     "canonicalRef": "SHTFTV/gasfitter-ca/operations/site-sot.json@e39e497889311c57b582c841a940326afb80f019",
@@ -101,7 +101,7 @@
         ],
         "checked": "Actual Chrome responsive heading/prose/whole generator photograph and own label/source credit; no article overflow observed."
       },
-      "screenshots": "Actual inline CUA screenshots in Dec4 heartbeat transcript; exported screenshot files unavailable under current read-only native tool filesystem. No saved PNG claimed."
+      "screenshots": "Inline actual preview screenshots in transcript. Production PNG captures separately saved using Chrome DevTools, recorded in productionBrowser.screenshots."
     },
     "planner": {
       "desktop": "Actual added A10ft+B18ft shared, generator22ft311000BTU/h and fictional retained furnace9ft60000BTU/h. Display371000BTU/h,50ft longest. Position controls exercised.",
@@ -709,9 +709,438 @@
     "operationally_complete": false
   },
   "preservation": "SOT/runtime/schedule/sole-owner unchanged. All prior dates, ordinary completedDates/history and exception/failure holds preserved; today appended once.",
-  "remaining": [
-    "Exact production commit/deployment binding",
-    "Production HTTP/content/date/canonical/FAQs/schema/source/image/discovery verification",
-    "Production desktop/phone article/card and social-image identity verification"
+  "remaining": [],
+  "verifiedAt": "2026-12-04T17:23:46.147857Z",
+  "productionVerification": {
+    "checkedAt": "2026-12-04T17:19:23.445763+00:00",
+    "expectedCommit": "d8c0483a411d18f2cbf80892842960d4962310d4",
+    "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
+    "resources": [
+      {
+        "resource": "article",
+        "path": "/private/tmp/gasfitter-dec4/production-artifacts/article.html",
+        "sha256": "3b51c5dda61c178f52d2c9c709acec82c946f1e3ea189e7ab1118a89d2c01add",
+        "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
+        "finalURL": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
+        "status": 200
+      },
+      {
+        "resource": "home",
+        "path": "/private/tmp/gasfitter-dec4/production-artifacts/home.html",
+        "sha256": "7b12617a27d9d3948b5dcca3beadeaf3320d18b53ad8556f970eef3d24231577",
+        "url": "https://www.gasfitter.ca/",
+        "finalURL": "https://www.gasfitter.ca/",
+        "status": 200
+      },
+      {
+        "resource": "blog",
+        "path": "/private/tmp/gasfitter-dec4/production-artifacts/blog.html",
+        "sha256": "f3b258623aad5374a6f3a7d1f18ba3b9d169de09d71f8fddb4c3e97d5e32c924",
+        "url": "https://www.gasfitter.ca/blog/",
+        "finalURL": "https://www.gasfitter.ca/blog/",
+        "status": 200
+      },
+      {
+        "resource": "feed",
+        "path": "/private/tmp/gasfitter-dec4/production-artifacts/feed.html",
+        "sha256": "81c7f0405c6d1cb0cda63122fb3fd2a6d3fe0680bf6cc557a8b51c2f7bd60541",
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "finalURL": "https://www.gasfitter.ca/feed.xml",
+        "status": 200
+      },
+      {
+        "resource": "sitemap",
+        "path": "/private/tmp/gasfitter-dec4/production-artifacts/sitemap.html",
+        "sha256": "bb815fee742f093e0e397df870fe112a050f9393946d77b9c5706b751ea14d9e",
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "finalURL": "https://www.gasfitter.ca/sitemap.xml",
+        "status": 200
+      },
+      {
+        "resource": "hero",
+        "path": "/private/tmp/gasfitter-dec4/production-artifacts/hero.jpg",
+        "sha256": "b2331097d266c515fdf3b7661bfc0895828f41b8e87ad1278aa7db938cff1a16",
+        "url": "https://www.gasfitter.ca/images/victoria-fraserview-detached-building-standby-generator-gas-enquiry.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/victoria-fraserview-detached-building-standby-generator-gas-enquiry.jpg",
+        "status": 200
+      }
+    ],
+    "bodyWordsExpected": 2212,
+    "fullBodyParagraphsPresent": true,
+    "allFAQsVisible": true,
+    "sixFAQSchemaExact": true,
+    "canonicalDateHeadline": true,
+    "schema": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "A Standby Generator for a Detached Building in Victoria-Fraserview? Separate the Location, Gas and Electrical Questions",
+        "name": "A Standby Generator for a Detached Building in Victoria-Fraserview? Separate the Location, Gas and Electrical Questions",
+        "description": "Prepare a Victoria-Fraserview standby-generator enquiry with an outdoor equipment location, exact natural-gas model, shared-route records and separate electrical and property reviews.",
+        "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
+        "inLanguage": "en-CA",
+        "datePublished": "2026-12-04T17:15:01.809719Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca"
+        },
+        "image": "https://www.gasfitter.ca/images/victoria-fraserview-detached-building-standby-generator-gas-enquiry.jpg",
+        "mainEntityOfPage": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can the generator operate inside the detached building it supplies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Supplying a building does not make it an operating location for a combustion generator. The selected standby equipment requires an appropriate outdoor location assessed against its exact instructions and applicable requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is electrical output in kW the generator’s gas input?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Generac’s G0072600 specification separately reports natural-gas electrical output and fuel consumption. The example’s gas arithmetic uses its explicit full-load fuel-volume and heating-value basis, not a conversion from electrical kW."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do the hypothetical route totals mean?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The shared segments are 10 and 18 feet. The generator branch adds 22 feet for a 50-foot path; the furnace branch adds 9 feet for 37 feet. The four distinct segments total 59 feet. Adding both full paths gives 87 feet by counting the shared 28 feet twice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the example’s 371,000 BTU/h subtotal include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It adds a fictional 60,000 BTU/h furnace record to 311,000 BTU/h calculated from Generac’s 311 ft³/h full-load NG consumption using the manufacturer’s explicit 1,000 BTU/ft³ basis. It is a qualified two-record planning subtotal, not verified whole-property load or supply approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the planner establish that the meter and piping can serve the generator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It records technical information and sums entered lengths and known inputs. It does not calculate pressure loss, size piping, approve meter capacity or determine installation feasibility."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a gas assessment approve the electrical system or building use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Gas, electrical and property decisions have separate responsibilities. Identify the proposed outdoor equipment location and the building being supplied, then obtain the relevant qualified assessments and approvals."
+            }
+          }
+        ]
+      }
+    ],
+    "discovery": {
+      "home": true,
+      "blog": true,
+      "feed": true,
+      "sitemap": true
+    },
+    "homeBlogImageIdentity": true,
+    "images": {
+      "og:image": {
+        "url": "https://www.gasfitter.ca/images/victoria-fraserview-detached-building-standby-generator-gas-enquiry.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/victoria-fraserview-detached-building-standby-generator-gas-enquiry.jpg",
+        "status": 200,
+        "sha256": "b2331097d266c515fdf3b7661bfc0895828f41b8e87ad1278aa7db938cff1a16",
+        "expectedHashMatch": true
+      },
+      "twitter:image": {
+        "url": "https://www.gasfitter.ca/images/victoria-fraserview-detached-building-standby-generator-gas-enquiry.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/victoria-fraserview-detached-building-standby-generator-gas-enquiry.jpg",
+        "status": 200,
+        "sha256": "b2331097d266c515fdf3b7661bfc0895828f41b8e87ad1278aa7db938cff1a16",
+        "expectedHashMatch": true
+      }
+    },
+    "heroExpectedHashMatch": true,
+    "sources": [
+      {
+        "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0005151077/0",
+        "finalURL": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0005151077/0",
+        "status": 200
+      },
+      {
+        "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332577/0",
+        "finalURL": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332577/0",
+        "status": 200
+      },
+      {
+        "url": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332575/0",
+        "finalURL": "https://manfilemode-generacsoa.generac.com/api/manualfiles/G0072600/A0004332575/0",
+        "status": 200
+      },
+      {
+        "url": "https://vancouver.ca/news-calendar/victoria-fraserview.aspx",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/incident-investigations/carbon-monoxide-exposure-use-portable-generator-enclosed-space",
+        "finalURL": "https://www.technicalsafetybc.ca/regulatory-resources/incident-investigations/carbon-monoxide-exposure-use-portable-generator-enclosed-space",
+        "status": 200
+      },
+      {
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "finalURL": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "status": 200
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "finalURL": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "status": 200
+      },
+      {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "finalURL": "https://www.gasfitter.ca/gas-line-planner/",
+        "status": 200
+      },
+      {
+        "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "finalURL": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "status": 200
+      },
+      {
+        "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "finalURL": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "status": 200
+      }
+    ],
+    "sourceAccessNote": "Client403 is access restriction, not outage. Separate current official primary evidence retained.",
+    "releaseIdentity": "Reviewed content/media expected source hash; provider mapping and actual browser root-owned.",
+    "decodedHeroDimensions": [
+      1600,
+      900
+    ],
+    "dimensionEvidence": "macOS sips decoded fetched production JPEG; OG/Twitter hashes identical.",
+    "verdict": "PASS_HTTP_CONTENT_MEDIA_DISCOVERY_WITH_CITY_CLIENT403"
+  },
+  "providerProof": {
+    "provider": {
+      "result": {
+        "deployment": {
+          "id": "dpl_45RsxDh33fGuqseKND61g9gamFXT",
+          "name": "gasfitter-ca",
+          "url": "gasfitter-obuhzx136-colins-projects-208e3ca1.vercel.app",
+          "type": "LAMBDAS",
+          "state": "READY",
+          "createdAt": 1796404708434,
+          "creator": {
+            "uid": "LfvwNTzhMiqeoht0ax4Ztap1",
+            "username": "frameinsteel-1249"
+          },
+          "project": {
+            "id": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+            "name": "gasfitter-ca",
+            "framework": "vite"
+          },
+          "meta": {
+            "githubCommitRef": "main",
+            "githubCommitSha": "d8c0483a411d18f2cbf80892842960d4962310d4",
+            "githubCommitMessage": "Publish Dec 4 Victoria-Fraserview standby generator enquiry guide under sole-writer lease",
+            "githubRepo": "gasfitter-ca",
+            "githubOrg": "SHTFTV"
+          },
+          "alias": [
+            "www.gasfitter.ca",
+            "gasfitter-ca.vercel.app",
+            "gasfitter.ca",
+            "gasfitter-ca-colins-projects-208e3ca1.vercel.app",
+            "gasfitter-ca-git-main-colins-projects-208e3ca1.vercel.app"
+          ],
+          "target": "production",
+          "regions": [
+            "iad1"
+          ],
+          "buildingAt": 1796404709495,
+          "ready": 1796404718198,
+          "readyState": "READY",
+          "source": "git",
+          "aliasError": null
+        }
+      }
+    },
+    "compare": {
+      "repository_full_name": "SHTFTV/gasfitter-ca",
+      "base": "e39e497889311c57b582c841a940326afb80f019",
+      "head": "d8c0483a411d18f2cbf80892842960d4962310d4",
+      "status": "ahead",
+      "ahead_by": 2,
+      "behind_by": 0,
+      "total_commits": 2,
+      "too_large": null,
+      "base_commit": {
+        "sha": "e39e497889311c57b582c841a940326afb80f019",
+        "url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/commits/e39e497889311c57b582c841a940326afb80f019",
+        "html_url": "https://github.com/SHTFTV/gasfitter-ca/commit/e39e497889311c57b582c841a940326afb80f019"
+      },
+      "merge_base_commit": {
+        "sha": "e39e497889311c57b582c841a940326afb80f019",
+        "url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/commits/e39e497889311c57b582c841a940326afb80f019",
+        "html_url": "https://github.com/SHTFTV/gasfitter-ca/commit/e39e497889311c57b582c841a940326afb80f019"
+      },
+      "files": [
+        {
+          "filename": "operations/dec4-victoria-fraserview/image-provenance.json",
+          "status": "added",
+          "additions": 66,
+          "deletions": 0,
+          "changes": 66,
+          "previous_filename": null
+        },
+        {
+          "filename": "operations/dec4-victoria-fraserview/source-review.json",
+          "status": "added",
+          "additions": 113,
+          "deletions": 0,
+          "changes": 113,
+          "previous_filename": null
+        },
+        {
+          "filename": "operations/lease-claims/2026-12-04.json",
+          "status": "added",
+          "additions": 51,
+          "deletions": 0,
+          "changes": 51,
+          "previous_filename": null
+        },
+        {
+          "filename": "operations/publisher-state.json",
+          "status": "modified",
+          "additions": 10,
+          "deletions": 1,
+          "changes": 11,
+          "previous_filename": null
+        },
+        {
+          "filename": "operations/publishing-run-2026-12-04.json",
+          "status": "added",
+          "additions": 717,
+          "deletions": 0,
+          "changes": 717,
+          "previous_filename": null
+        },
+        {
+          "filename": "operations/vancouver-editorial-queue.json",
+          "status": "modified",
+          "additions": 27,
+          "deletions": 8,
+          "changes": 35,
+          "previous_filename": null
+        },
+        {
+          "filename": "public/images/victoria-fraserview-detached-building-standby-generator-gas-enquiry.jpg",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0,
+          "changes": 0,
+          "previous_filename": null
+        },
+        {
+          "filename": "src/vancouver-guides.json",
+          "status": "modified",
+          "additions": 203,
+          "deletions": 0,
+          "changes": 203,
+          "previous_filename": null
+        }
+      ]
+    },
+    "finalGuard": {
+      "head": "5a65349557967ac1921e9aea2464f73346fa0ee3",
+      "lease": {
+        "owner": "codex:publish-daily-vancouver-gas-guide",
+        "jobId": "publish-daily-vancouver-gas-guide:2026-12-04T17:04:25.151Z",
+        "nonce": "0200126f-b835-4bc9-9519-b72a9ed6d5b6",
+        "order": 15,
+        "date": "2026-12-04",
+        "expectedHead": "e39e497889311c57b582c841a940326afb80f019",
+        "claimedAt": "2026-12-04T17:05:51.921Z",
+        "expiresAt": "2026-12-04T17:35:51.921Z"
+      },
+      "checkedAt": "2026-12-04 17:18:19 UTC",
+      "SOTUnchanged": true
+    },
+    "preservation": {
+      "head": "d8c0483a411d18f2cbf80892842960d4962310d4",
+      "leaseCleared": true,
+      "todayCount": 1,
+      "failuresAndExceptionsPreserved": true,
+      "SOTUnchanged": true
+    }
+  },
+  "productionBrowser": {
+    "checkedAt": "2026-12-04T17:23:46.147857Z",
+    "desktop": {
+      "CSSWidth": 1440,
+      "article": "Actual production heading/photo/legiblelabel/sourcecredit checked in native desktop and responsive1440x900.",
+      "homepageCard": "New December4 card whole image, legible own label, date and text visually checked at1440x900. Card href exact independently HTTP-verified; no claim that initial native click navigated."
+    },
+    "phone": {
+      "CSSViewport": [
+        390,
+        944
+      ],
+      "article": "Actual production heading/body/whole photograph with legible own label and source credit; FAQs visible and read.",
+      "blogCard": "Actual new top card/date/whole generator image/brand/text checked; keyboard activated live card and observed exact article."
+    },
+    "screenshots": [
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-daily-2026-12-04/production-phone-390.png",
+        "source": "Actual Chrome DevTools Capture full size screenshot via native CUA; public production URL",
+        "CSSViewport": [
+          390,
+          944
+        ],
+        "rasterDimensions": [
+          780,
+          16384
+        ],
+        "sha256": "b9e61a5c22a6e4827a5ef0beb7e9c4dba9f1a6f516ea64571ec1b00c1e242ca4",
+        "captureLimit": "Browser capped raster height at16384pixels; inline CUA screenshots separately inspected later FAQ/credit/card views. Not a complete-page capture."
+      },
+      {
+        "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/outputs/gasfitter-daily-2026-12-04/production-desktop-1440.png",
+        "source": "Actual Chrome DevTools Capture full size screenshot via native CUA; public production URL",
+        "CSSViewport": [
+          1440,
+          900
+        ],
+        "rasterDimensions": [
+          2880,
+          16384
+        ],
+        "sha256": "7ca52ab1e7a84fdbe0667c2c12b6d5c779067e7006aaaa8381297f7d4abd79de",
+        "captureLimit": "Browser capped raster height at16384pixels; inline CUA screenshots separately inspected later FAQ/credit/card views. Not a complete-page capture."
+      }
+    ],
+    "inlineEvidence": "Additional actual native CUA screenshots in Dec4 heartbeat transcript cover desktop and phone planner, preview hero/headings, production hero/headings, home desktop card, blog phone card and later FAQs.",
+    "limits": [
+      "Physical phone and touch/pointer interaction not separately tested.",
+      "Third-party social-scraper cache refresh untested; actual OG/Twitter image bytes match hero and inspected card imagery.",
+      "Long-label planner overflow noted Dec3 remains an unrepaired historical issue; today's short-label controls and phone viewport rendered within available width."
+    ]
+  },
+  "nonBlockingOpenGates": [
+    "Bing yellow: GSC Wizard API key not configured, current ownership/indexing unknown.",
+    "Native scheduled worker/checker/supervisor/external-watchdog proof remains unverified; this article receipt is not site operational completion.",
+    "Historical planner long-label clipping remains unverified for repair; today's shorter hypothetical labels and actual keyboard controls passed."
   ]
 }
