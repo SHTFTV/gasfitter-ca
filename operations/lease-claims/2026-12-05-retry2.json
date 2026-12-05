@@ -1,0 +1,26 @@
+{
+  "sourceHead": "87721628001fb2294271f58402caa00b3802e746",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry2",
+    "nonce": "0b381af5-9a5a-440b-8e6a-810457258573",
+    "order": 18,
+    "date": "2026-12-05",
+    "expectedHead": "87721628001fb2294271f58402caa00b3802e746",
+    "claimedAt": "2026-12-05T17:30:22.357Z",
+    "expiresAt": "2026-12-05T18:00:22.357Z"
+  },
+  "selectionEvidence": {
+    "excludedCurrentRunOrders": [
+      16,
+      17
+    ],
+    "reason": "Actual retained unsatisfied photo/source gates in this run; owner requires continuing independent eligible work rather than repeatedly retrying unchanged failures. Canonical queue unchanged. Daily cap/owner/nonce/appliance normalization guards unchanged.",
+    "proofRefs": [
+      "operations/pool-heater-media-hold-2026-12-05.json",
+      "operations/arbutus-furnace-source-hold-2026-12-05.json"
+    ]
+  },
+  "sotBlob": "630a20c54a5159030461802631c55095fdfa30e7",
+  "authorization": "Existing daily heartbeat; skip retained failed source/media topics and continue independent eligible work."
+}
