@@ -1,0 +1,37 @@
+{
+  "status": "SAMSUNG_PHOTO_AND_PUBLISHED_TOTAL_RATING_VERIFIED",
+  "model": "Samsung NA30N6555TS/AA",
+  "siteMarket": "Canadaexact/AAidentityfromSamsungCAcurrentmodelSupportandCAofferlist; not/AC",
+  "canadianSupport": "https://www.samsung.com/ca/support/model/NA30N6555TS/AA/",
+  "canadianChart": "https://images.samsung.com/is/content/samsung/assets/ca/campaign/innovation-spotlight-microwaves/EN_Samsung_Step_Charts_Built_In.pdf",
+  "canadianChartHTTP": 200,
+  "chartRating": "Printedp2exactNA30N6555TS:TotalBTUPower56KBTU,5burners,nooven. ManufacturerpublishedTOTAL,notindependentlyinventedcomponentconcurrency.",
+  "usSpec": "https://image-us.samsung.com/SamsungUS/samsungbusiness/samsung-builder/products/spec-sheets-v2/NA30N6555TS.pdf",
+  "usSpecHTTP": 200,
+  "specRating": "Printedp2TotalPower(BTU)56K,powersource120V60Hz1A; distinguishthisratingfromsingle19kcenterburner",
+  "manualUrl": "https://org.downloadcenter.samsung.com/downloadfile/ContentsFile.aspx?CDSite=UNI_CA&OriginYN=N&ModelType=N&ModelName=NA30N6555TS%2FAA&CttFileID=10070591&CDCttType=UM&VPath=UM%2F202502%2F20250213162607655%2FO_01._DG68-01089A-08_IB_FULL_NA30N6555TG_EN.pdf",
+  "manualHTTP": 200,
+  "manualScope": "CAmodellinkedfamilyNA30N6555T*,DG68-01089A-08.P6indoorhouseholdonly,qualifiedcorrectnatural/LPconfigurationandCanadianinstallationcodes/certification. Actualequipmentconfigurationnotassumedconverted.",
+  "inputBTUh": 56000,
+  "inputQualifier": "ManufacturerpublishedTotalBTUPower.Naturalgasexample;donotapplytoLPconfigurationoraddoven.Assessorconfirmsactualratingplate/fullsuffix.",
+  "photoSourcePage": "https://www.samsung.com/us/business/cooking-appliances/cooktops/30-gas-cooktop-2018-sku-na30n6555ts-aa/",
+  "photoUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/na30n6555ts-aa/gallery/us-na9300k-gas-cooktop-with-19k-btu-dual-burner-na30n6555ts-aa-554816549",
+  "photoHTTP": 200,
+  "nativeDimensions": [
+    1600,
+    1200
+  ],
+  "originalSha256": "c8d9272c5231a8601cf0ba6a9fb7de1288f5b3e92eed7dd332c634eab86afc9c",
+  "finalPath": "/private/tmp/gasfitter-dec5/stove-media/samsung-featured.jpg",
+  "finalDimensions": [
+    1600,
+    900
+  ],
+  "finalSha256": "207e9c2753faf4ac965652847b0ba4b86419389ca9a31133903829ba1e731c94",
+  "operation": "Sharptrimblankmarginsandcontainwholeexactphotomax1380x720withoutenlargementon1600x900whitecanvas;Gasfitter.ca54pxlabel. No generatedequipment/installation.",
+  "caption": "Samsung official NA30N6555TS/AA gas-cooktop product photograph; source-preserving Gasfitter.ca composition. Not a Kensington-Cedar Cottage installation or appliance-supply offer. Owner-directed manufacturer-source use; no licence, endorsement or partnership claimed.",
+  "qa": "PASS local1600x900full-rasterinspection: wholeexactcooktopandown54pxGasfitterlabelvisible.No upscaling.Sourceproviderdownload1600x1200withoutresizequery. Productiondesktopphoneuntestedroot-owned.",
+  "samsung-manualSha256": "724b6c4b26322613b3cc9456ab026ecae03c20a1466cab4b21473ed704b50973",
+  "samsung-specSha256": "03f2f2c4914c40c068ccfa7ca9b54a6163ed0b24ca398cdc0cd75b2e76751518",
+  "samsung-canada-chartSha256": "90322f17cf13267bdd1e816898ed66658a67b68c74f674e1c02e1475118f1359"
+}

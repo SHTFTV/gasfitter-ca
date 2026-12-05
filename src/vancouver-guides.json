@@ -1,5 +1,211 @@
 [
   {
+    "slug": "kensington-cedar-cottage-gas-cooktop-equipment-inventory",
+    "title": "Adding or Replacing a Gas Cooktop in Kensington-Cedar Cottage? Make the Equipment List Clear First",
+    "description": "Prepare a customer-selected cooktop gas-line enquiry with dated existing, proposed, removal-pending and unknown equipment records, shared routes and honest input subtotals.",
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-05T17:41:03.498467Z",
+    "neighbourhood": "Kensington-Cedar Cottage",
+    "appliance": "gas-stove",
+    "intent": "gas-line-assessment-equipment-inventory-existing-proposed-removed-unknown-without-doublecount",
+    "contentOrigin": "Original service-planning education. Equipment identifiers used for the inventory example, route lengths and retained furnace input are hypothetical, not a surveyed property or customer installation.",
+    "intro": [
+      "Before requesting gas-line assessment for a customer-selected cooktop in Kensington-Cedar Cottage, make an equipment list that separates what exists, what is proposed, what is awaiting removal and what remains unknown. Keep a date and source beside each input figure. Do not count an old and new cooktop as simultaneous retained equipment merely because both appear in the paperwork, but do not erase the old appliance simply because a replacement is planned. The actual arrangement must be established.",
+      "This guide concerns assessment and gas-line work for the cooktop you select, not appliance sales or supply. Its focus is the handover between equipment records and the actual supply enquiry. A hypothetical route example explains shared segments, while the manufacturer example keeps a cooktop-only total separate from any other kitchen equipment. An organized list supports professional assessment; it does not approve pipe sizes, meter capacity, pressure loss or installation feasibility."
+    ],
+    "sections": [
+      {
+        "heading": "Give each physical appliance a stable identity",
+        "paragraphs": [
+          "Use a simple label for each appliance, such as F1 for a retained furnace, S0 for an existing cooktop and S1 for a proposed replacement. The labels are an owner’s recordkeeping aid, not manufacturer model numbers or a contractor’s certification. Keep the complete equipment identification alongside each label. If a photograph shows the old appliance and a specification describes the new one, their labels should make that distinction obvious.",
+          "Do not use the room name alone as the equipment identity. A file called kitchen can contain several appliances or several versions of a proposal. Keep ordinary photographs distinguishable from manufacturer product images and retain the date of the information. Where a nameplate cannot be read safely, state that it needs confirmation. Do not move connected equipment, remove panels or disturb gas fittings to improve a planning record."
+        ]
+      },
+      {
+        "heading": "Use statuses that describe evidence rather than intention",
+        "paragraphs": [
+          "For an equipment list, existing means equipment identified as present in the arrangement being discussed. Proposed identifies a selected addition or replacement that has not been confirmed as installed. Removal pending describes an existing appliance intended to leave the arrangement. Unknown identifies unresolved information; it does not mean absent or zero input. These are plain-language notes for the enquiry, not claims that the planner itself implements a formal approval workflow.",
+          "Use confirmed removed only when the relevant professional records or responsible confirmation establish the actual change. A scheduled delivery, an order confirmation or a photograph of an empty space does not by itself establish the final gas-system configuration. Ask the contractor what the completed scope and records will confirm. Keeping intention separate from evidence avoids a preliminary replacement discussion being mistaken for a completed alteration.",
+          "For each row, retain the appliance label, complete model, intended fuel, status, rating value and units, source document and date. Add a short note explaining any uncertainty, such as a label awaiting confirmation or a proposed removal not yet completed. These fields do not require the owner to perform technical tests. They make it possible to trace a number back to evidence and to understand why a record belongs in a particular version of the enquiry."
+        ]
+      },
+      {
+        "heading": "Date the proposed arrangement, not just the appliance photograph",
+        "paragraphs": [
+          "Attach a version date to the equipment list and state what it describes. A useful heading might say preliminary replacement proposal, with the actual date it was prepared. Do not backdate an owner’s assumption to match an older invoice. If the selected model or the removal plan changes, issue an updated record and explain the change. That is more useful than silently replacing a number while leaving the rest of the enquiry unchanged.",
+          "Keep source dates separate from the list version. A manufacturer manual has its own revision, while a service record or nameplate photograph may describe a different point in time. Neither date automatically establishes the present configuration. Give the assessor enough context to identify which records are current, which are historical and which require verification. Preserve uncertainty rather than choosing the newest-looking document and assuming it resolves every discrepancy.",
+          "Keep both the preliminary list and the completed-work record where supplied, rather than overwriting one with the other. The preliminary version explains what was requested; the later professional information describes the actual work and its scope. If a final record does not answer a remaining question, ask the responsible person for clarification. An owner changing a status label is not a substitute for confirmation of an actual equipment change."
+        ]
+      },
+      {
+        "heading": "Keep the proposed replacement distinct from an additional cooktop",
+        "paragraphs": [
+          "Consider a fictional household asking about replacing S0 with S1 while retaining furnace F1. Its intended final arrangement differs from another enquiry that would keep S0 and add S1 elsewhere. The same two product descriptions can therefore support different assessment scopes. State the intended outcome explicitly, then have the qualified contractor establish the actual arrangement and work required. Do not infer a replacement merely because the products have similar functions.",
+          "For a replacement proposal, retain the old record for context but explain its removal-pending status instead of treating both cooktops as confirmed retained appliances in the proposed final list. For an addition, do not subtract the old appliance. A comparison of input records is not a household permission to disconnect equipment or decide what can operate together. The responsible professional must resolve the installed configuration and relevant assessment requirements.",
+          "Imagine that an initial enquiry lists the old cooktop as removal pending, but a revised proposal would retain it and add the selected cooktop in a different location. The change is material to the scope even if the new product has not changed. Send a revised list and ask for the appropriate reassessment. Do not reuse an earlier input subtotal as though it described the new arrangement. This fictional example illustrates a version-control problem, not a project at a particular property."
+        ]
+      },
+      {
+        "heading": "Use the exact Canadian cooktop and preserve the scope of each rating",
+        "paragraphs": [
+          "The equipment example is Samsung’s built-in gas cooktop NA30N6555TS/AA, identified by Samsung Canada’s support page. Samsung’s Canadian built-in appliance chart publishes 56,000 BTU of total burner power for the NA30N6555TS cooktop. Keep that complete model and full suffix with the Canadian documentation. This is a cooktop without an oven, not a freestanding range or evidence about the input of a separate oven. It is a defined equipment-record example, not a recommendation to purchase or a statement about availability.",
+          "The scope of the published total matters. This is a natural-gas planning example; it does not assert the same rating for an LP configuration. The Canada-linked NA30N6555T family manual addresses qualified gas configuration and Canadian installation context. Confirm the actual supplied NA30N6555TS/AA and applicable rating evidence. Its cooktop-only total must not become the combined rating of every kitchen appliance. Keep a separate oven and other relevant equipment in their own records rather than transferring this figure to them."
+        ]
+      },
+      {
+        "heading": "Unknown input is different from zero input",
+        "paragraphs": [
+          "For this teaching example, assign retained furnace F1 a fictional input of 60,000 BTU per hour. Add the selected cooktop’s published 56,000 BTU total burner rating and the entered pair subtotal is 116,000 BTU per hour. An actual enquiry needs the furnace’s own identification and rating evidence, not this borrowed number. The subtotal covers this defined pair; it is not a verified whole-property load or available supply figure.",
+          "If another relevant appliance input is unknown, the complete connected load remains unresolved. A known-input subtotal is useful only when its scope and exclusions are clear. For example, explain if a separate appliance has not yet been identified rather than quietly omitting it from a total described as complete. Do not insert zero as a placeholder merely to finish the calculator. Missing information is a question for assessment, not evidence that the appliance places no demand on the supply."
+        ]
+      },
+      {
+        "heading": "Keep model identification separate from installation suitability",
+        "paragraphs": [
+          "Give the contractor the exact selected model, intended natural-gas configuration and applicable manual. Confirm that the actual supplied appliance matches those records. A Canadian product page and a matching cabinet photograph are useful evidence, but they do not establish suitability of the existing gas connection, kitchen location or electrical supply. This guide does not provide conversion, regulator adjustment, connection or testing instructions.",
+          "A gas cooktop can also have electrical requirements that must be checked for the selected equipment. A separate oven and other kitchen appliances require their own assessment; choosing a gas cooktop does not establish that a panel constraint is solved. Do not assume the existing outlet or another model’s instructions apply. Keep appliance purchase and delivery arrangements separate from the gas-line service, and identify who resolves equipment changes before work proceeds."
+        ]
+      },
+      {
+        "heading": "Use Kensington-Cedar Cottage as location context only",
+        "paragraphs": [
+          "The City of Vancouver identifies Kensington-Cedar Cottage as a neighbourhood. That does not establish the gas arrangement, hidden pipe route, building construction or permission status at a particular address. Provide the actual address and identify who controls access and authorizes the proposed work. Do not assume an arrangement from a neighbourhood description or a similar-looking property. A local guide should help prepare questions, not invent facts about the building.",
+          "If the enquiry involves a rental or shared property, establish the relevant authorization process and contacts. A resident’s appliance choice is not automatically authority to change a shared system. Keep permission pending where necessary and distinguish it from the contractor’s technical assessment. Give relevant access information without circulating unnecessary private records. A clear list of responsibilities is more useful than presenting an unresolved proposal as ready for installation."
+        ]
+      },
+      {
+        "heading": "Map the shared path without duplicating physical segments",
+        "paragraphs": [
+          "Imagine a fictional route beginning at reference M near a meter. The entered segment from M to junction A is 14 feet and A to junction B is 19 feet. From B, the proposed cooktop branch is 27 feet and the retained furnace branch is 8 feet. These are teaching measurements, not a surveyed Kensington-Cedar Cottage system, a recommended route or permission to create that arrangement.",
+          "The cooktop path is 14 plus 19 plus 27, giving 60 feet. The furnace path is 14 plus 19 plus 8, giving 41 feet. The longest of these two entered appliance paths is therefore 60 feet. The four distinct physical segments total 68 feet. Adding both full paths instead produces 101 feet because the shared 33-foot section is counted twice. State which quantity each total describes."
+        ]
+      },
+      {
+        "heading": "Connect the map to the equipment list without treating it as design",
+        "paragraphs": [
+          "Attach the cooktop and furnace labels to their respective destinations so the assessor can see which records the route discussion concerns. If a destination moves, revise the relevant route instead of quietly changing the shared starting point. Mark concealed or unmeasured sections unknown. A straight line drawn through a floor plan is not automatically a measured pipe route. Ask the qualified contractor how the actual arrangement will be established.",
+          "The route totals are not equivalent-length calculations and do not select pipe sizes or establish pressure loss. The map also does not show that a pipe material, connection or meter is suitable. Keep documented pressure and material information with its source and identify unresolved fields. Do not open equipment or perform testing to complete an owner’s sketch. The purpose is to make the professional enquiry clearer while preserving the limits of the available evidence."
+        ]
+      },
+      {
+        "heading": "Use the planner to share consistent technical inputs",
+        "paragraphs": [
+          "The Gasfitter.ca gas-line planner records appliance, meter and pressure details, entered lengths and known appliance inputs. Use it with a dated equipment list explaining existing, proposed and removal-pending items. The tool sums entered information. It does not calculate pressure loss, size piping, approve meter capacity or decide installation feasibility. Nor does it independently verify that an appliance has been removed or that a manufacturer rating has been interpreted correctly.",
+          "Before sharing the record, check that the selected model and description match and that an old appliance has not accidentally been carried into a proposed final subtotal as retained equipment. Check that an unresolved input has not become zero. If the interface shows a numerical total, explain any exclusions in the accompanying record. A consistent set of entries is useful preparation, but a displayed total cannot resolve information that was never established.",
+          "Keep a short change note with each revised record. It might explain that a model selection changed, a removal was confirmed or an additional appliance was identified. A useful note describes the evidence and scope rather than declaring the supply approved. This helps the contractor reconcile an earlier quote with a later equipment list and prevents an outdated attachment from silently becoming the basis for decisions about a different proposal."
+        ]
+      },
+      {
+        "heading": "Ask for a quote and handover that describe the actual change",
+        "paragraphs": [
+          "The City’s gas-permit guidance says new natural-gas installations and alterations require a permit and explains jurisdiction using factors including the building, meter pressure and connected load. Ask whether the City or Technical Safety BC administers the actual work. Technical Safety BC’s alteration bulletin includes replacements, removals and additions in its discussion. Do not use an intended replacement label as a blanket exemption from the relevant process.",
+          "Ask who will tell you when a change in the equipment list requires a revised assessment or quote. A different appliance, an additional retained load or a changed removal plan should not be hidden in an email attachment sent after the scope was agreed. The useful handover is a consistent record of the actual proposal, not a declaration that every unknown has disappeared.",
+          "Ask the appropriately licensed contractor to define the included assessment, gas work, applicable permits and inspections, and how equipment or scope changes are handled. FortisBC’s upgrade process requests contractor information, required delivery pressure and total load where relevant; the utility determines its requirements, not the owner’s arithmetic. At handover, retain the records supplied for the actual work and keep them distinct from the preliminary equipment list. Use the planner and related equipment-identification and shared-route guides linked below to prepare that conversation, without treating them as approval of your project."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should an old and new cooktop always be counted together?",
+        "answer": "No. Identify whether the proposal is an addition or replacement and retain separate existing, proposed and removal-pending records. The actual installed arrangement and removal must be established rather than assumed."
+      },
+      {
+        "question": "Can an unknown appliance input be entered as zero?",
+        "answer": "No. Unknown input is not zero demand. Keep the missing information visible and label a known-input subtotal partial, identifying what it excludes."
+      },
+      {
+        "question": "What does the Samsung 56,000 BTU figure cover?",
+        "answer": "Samsung’s Canadian built-in appliance chart lists 56,000 BTU of total burner power for the NA30N6555TS cooktop. It is a cooktop-only figure, not the input of a separate oven or every kitchen appliance. Confirm the actual NA30N6555TS/AA configuration and rating evidence for the assessment."
+      },
+      {
+        "question": "What are the hypothetical route totals?",
+        "answer": "The shared segments are 14 and 19 feet. The cooktop branch adds 27 for 60 feet; the furnace branch adds 8 for 41. The distinct network totals 68 feet. Adding both complete paths gives 101 by counting the shared 33 feet twice."
+      },
+      {
+        "question": "Does the planner verify removal or approve the gas supply?",
+        "answer": "No. It records technical information and sums entered lengths and known inputs. It does not verify an equipment removal, calculate pressure loss, size piping, approve meter capacity or establish feasibility."
+      },
+      {
+        "question": "Does this guide offer to supply a cooktop?",
+        "answer": "No. It concerns assessment and gas-line work for a customer-selected cooktop. Appliance selection and purchase arrangements remain separate from the requested service scope."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Samsung Canada: NA30N6555TS/AA model support and documentation",
+        "url": "https://www.samsung.com/ca/support/model/NA30N6555TS/AA/"
+      },
+      {
+        "label": "Samsung Canada built-in appliance chart: NA30N6555TS total burner power",
+        "url": "https://images.samsung.com/is/content/samsung/assets/ca/campaign/innovation-spotlight-microwaves/EN_Samsung_Step_Charts_Built_In.pdf#page=2"
+      },
+      {
+        "label": "Samsung Canada-linked NA30N6555T family user manual: qualified gas configuration and Canadian installation context",
+        "url": "https://org.downloadcenter.samsung.com/downloadfile/ContentsFile.aspx?CDSite=UNI_CA&OriginYN=N&ModelType=N&ModelName=NA30N6555TS%2FAA&CttFileID=10070591&CDCttType=UM&VPath=UM%2F202502%2F20250213162607655%2FO_01._DG68-01089A-08_IB_FULL_NA30N6555TG_EN.pdf"
+      },
+      {
+        "label": "City of Vancouver: Kensington-Cedar Cottage neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/kensington-cedar-cottage.aspx"
+      },
+      {
+        "label": "City of Vancouver: gas permits and jurisdiction",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "Technical Safety BC: gas equipment or system alteration permitting",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting"
+      },
+      {
+        "label": "Technical Safety BC: gas licences",
+        "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences"
+      },
+      {
+        "label": "FortisBC: upgrade your natural-gas service",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "Gasfitter.ca gas-line planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "Related: exact selected-model identification",
+        "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/"
+      },
+      {
+        "label": "Related: shared-route and appliance-input records",
+        "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/"
+      },
+      {
+        "label": "Samsung official exact-model photograph and source credit",
+        "url": "https://www.samsung.com/us/business/cooking-appliances/cooktops/30-gas-cooktop-2018-sku-na30n6555ts-aa/"
+      },
+      {
+        "label": "Samsung exact-model original product photograph",
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/us/na30n6555ts-aa/gallery/us-na9300k-gas-cooktop-with-19k-btu-dual-burner-na30n6555ts-aa-554816549"
+      }
+    ],
+    "bodyWordCount": 2209,
+    "image": "/images/kensington-cedar-cottage-gas-cooktop-equipment-inventory.jpg",
+    "imageAlt": "Samsung NA30N6555TS/AA built-in gas cooktop, showing all five burners in its official manufacturer product photograph, with a Gasfitter.ca label.",
+    "imageCredit": "Samsung manufacturer product photograph of NA30N6555TS/AA, composed and labelled by Gasfitter.ca. Product image, not a Kensington-Cedar Cottage installation; no appliance-supply, partnership or endorsement claim.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "imageProvenance": {
+      "sourcePage": "https://www.samsung.com/us/business/cooking-appliances/cooktops/30-gas-cooktop-2018-sku-na30n6555ts-aa/",
+      "photoUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/na30n6555ts-aa/gallery/us-na9300k-gas-cooktop-with-19k-btu-dual-burner-na30n6555ts-aa-554816549",
+      "originalDimensions": [
+        1600,
+        1200
+      ],
+      "originalSHA256": "c8d9272c5231a8601cf0ba6a9fb7de1288f5b3e92eed7dd332c634eab86afc9c",
+      "finalSHA256": "207e9c2753faf4ac965652847b0ba4b86419389ca9a31133903829ba1e731c94",
+      "operation": "Sharptrimblankmarginsandcontainwholeexactphotomax1380x720withoutenlargementon1600x900whitecanvas;Gasfitter.ca54pxlabel. No generatedequipment/installation.",
+      "checkedAt": "2026-12-05T17:41:03.498718+00:00"
+    },
+    "rightsEvidence": "Standing owner instruction permits editorial use of exact public official manufacturer photographs with honest source/credit. No manufacturer licence, partnership, endorsement or customer installation invented."
+  },
+  {
     "slug": "victoria-fraserview-detached-building-standby-generator-gas-enquiry",
     "title": "A Standby Generator for a Detached Building in Victoria-Fraserview? Separate the Location, Gas and Electrical Questions",
     "description": "Prepare a Victoria-Fraserview standby-generator enquiry with an outdoor equipment location, exact natural-gas model, shared-route records and separate electrical and property reviews.",

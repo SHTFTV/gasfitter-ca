@@ -2,16 +2,7 @@
   "site": "gasfitter.ca",
   "version": 1,
   "soleOwner": "codex:publish-daily-vancouver-gas-guide",
-  "lease": {
-    "owner": "codex:publish-daily-vancouver-gas-guide",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry2",
-    "nonce": "0b381af5-9a5a-440b-8e6a-810457258573",
-    "order": 18,
-    "date": "2026-12-05",
-    "expectedHead": "87721628001fb2294271f58402caa00b3802e746",
-    "claimedAt": "2026-12-05T17:30:22.357Z",
-    "expiresAt": "2026-12-05T18:00:22.357Z"
-  },
+  "lease": null,
   "completedDates": [
     "2026-11-09",
     "2026-11-10",
@@ -28,7 +19,8 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "history": [
     {
@@ -235,6 +227,14 @@
       "result": "failed",
       "proofRef": "operations/arbutus-furnace-source-hold-2026-12-05.json",
       "finishedAt": "2026-12-05T17:28:59.389Z"
+    },
+    {
+      "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry2",
+      "order": 18,
+      "date": "2026-12-05",
+      "result": "published",
+      "proofRef": "operations/publishing-run-2026-12-05.json",
+      "finishedAt": "2026-12-05T17:43:43.318Z"
     }
   ],
   "failures": [

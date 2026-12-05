@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-05T17:31:36.884228+00:00",
+  "topic": "Kensington-Cedar Cottage customer-selected stove existing/proposed/removed/unknown equipment records",
+  "sources": [
+    {
+      "url": "https://vancouver.ca/news-calendar/kensington-cedar-cottage.aspx",
+      "verified": "Current official web reader",
+      "claim": "Neighbourhood geography only; no house, gas route, installed equipment or actual job assumptions."
+    },
+    {
+      "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+      "verified": "Current official web reader",
+      "claim": "New NG installations/alterations need permit; actual building/pressure/load determine City versus TSBC jurisdiction."
+    },
+    {
+      "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+      "verified": "Current official web reader",
+      "claim": "Regulated gas work licensed/employed-under-contractor/authorized; actual qualified contractor applies code and equipment approval responsibilities."
+    },
+    {
+      "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+      "verified": "Current official web reader earlierDec5",
+      "claim": "Additions/replacements/removals are alteration work requiring appropriate permit; a proposed removal is not evidence it happened."
+    },
+    {
+      "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+      "verified": "Current official web reader",
+      "claim": "Fitter contact, required delivery pressure and total load inform utility request; utility determines requirements/process/timeline."
+    },
+    {
+      "url": "https://engage.technicalsafetybc.ca/2025-gas-codes-co-alarms/gas-codes",
+      "verified": "Current official web reader earlierDec5",
+      "claim": "Current2020 versus proposed2025 described; no need current edition assertion in article after currentBClaws access502."
+    }
+  ],
+  "boundaries": [
+    "Stove gas-line service only, not appliance sales or guaranteed electrical-panel solution.",
+    "Actual installed/proposed/confirmed removed/unknown categories keep dates/source and avoid counting planned removal as completed.",
+    "Partial known input subtotal excludes unknowns and is not capacity or pipe-sizing approval.",
+    "Input is distinct from output; manufacturer exactCanadian model/manual supplied separately.",
+    "No DIYtesting/disconnection, regulator setting, pipe sizes, electrical or connection instructions."
+  ],
+  "canonicalMutations": false
+}

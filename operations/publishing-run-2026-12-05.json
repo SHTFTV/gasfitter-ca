@@ -1,0 +1,537 @@
+{
+  "site": "gasfitter.ca",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "trigger": "2026-12-05T17:01:08.837Z",
+  "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry2",
+  "status": "source-committed-production-verification-pending",
+  "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
+  "slug": "kensington-cedar-cottage-gas-cooktop-equipment-inventory",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-05T17:41:03.498467Z",
+  "runtimeSourceCommit": "3b55b999ab63cf1c543b66c6cc77c1f86b2c1d09",
+  "deploymentSourceCommit": null,
+  "deployment": null,
+  "sourceCommit": null,
+  "publicationMode": "source-writing",
+  "claimHead": "58e9464d2a18ec884fd30678b414a09f8d4d9c8d",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry2",
+    "nonce": "0b381af5-9a5a-440b-8e6a-810457258573",
+    "order": 18,
+    "date": "2026-12-05",
+    "expectedHead": "87721628001fb2294271f58402caa00b3802e746",
+    "claimedAt": "2026-12-05T17:30:22.357Z",
+    "expiresAt": "2026-12-05T18:00:22.357Z"
+  },
+  "sot": {
+    "ref": "SHTFTV/gasfitter-ca/operations/site-sot.json",
+    "revision": 4,
+    "sha256": "ae903d9c9fc9bfbbe24c28ac924e685973fb9e9cf636888d6d31812879d3b305",
+    "blob": "630a20c54a5159030461802631c55095fdfa30e7",
+    "unchangedBeforeFinish": true,
+    "operatingStandardVersion": 2,
+    "qualityPolicyVersion": 1
+  },
+  "canonicalIamStandard": {
+    "ref": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "blob": "45109b27c8b2b5d10cf6ac21007b23a6c6133ab7",
+    "sha256": "760f198a773c87c9d9495de2ff5d4adfc2e17197ab8f26e67b7b6ccc4b50c4b9"
+  },
+  "bodyWords": 2209,
+  "bodyWordsWhitespace": 2202,
+  "wordScope": "intro and section paragraphs only; excludes headings/FAQ/sources/credit/navigation",
+  "build": {
+    "client": true,
+    "ssr": true,
+    "prerenderRoutes": 146,
+    "warning": "Existing >500kB client chunk warning retained; no build failure."
+  },
+  "staticAudit": {
+    "checkedAt": "2026-12-05T17:41:21.966176+00:00",
+    "mode": "static",
+    "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
+    "resources": [
+      {
+        "resource": "article",
+        "path": "/private/tmp/gasfitter-dec5/preview-artifacts/article.html",
+        "sha256": "c61be2454059caf79650ec9a0e1a57e7a68176979d5ab38f425f5c2c41f10a45",
+        "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
+        "status": 200
+      },
+      {
+        "resource": "home",
+        "path": "/private/tmp/gasfitter-dec5/preview-artifacts/home.html",
+        "sha256": "f68bb37ff3294e813bdf01e6ec725bc71afcfd59a3cfd9330fb567f9fcbc9699",
+        "url": "https://www.gasfitter.ca/",
+        "status": 200
+      },
+      {
+        "resource": "blog",
+        "path": "/private/tmp/gasfitter-dec5/preview-artifacts/blog.html",
+        "sha256": "e55e7ad8f66260c57ebafef6a5ef36e9a852de80e23b588a30f281d87b21aea9",
+        "url": "https://www.gasfitter.ca/blog/",
+        "status": 200
+      },
+      {
+        "resource": "feed",
+        "path": "/private/tmp/gasfitter-dec5/preview-artifacts/feed.html",
+        "sha256": "7cdbb90bdfa110ff637818341bd46b14915cb5fb987b0bb8c4e4bb0b81260bec",
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "status": 200
+      },
+      {
+        "resource": "sitemap",
+        "path": "/private/tmp/gasfitter-dec5/preview-artifacts/sitemap.html",
+        "sha256": "ae958d6d6e41b869c7c04fabb7229d34295e38c1982cd51d0f6370f106d5aee9",
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "status": 200
+      },
+      {
+        "resource": "hero",
+        "path": "/private/tmp/gasfitter-dec5/preview-artifacts/hero.jpg",
+        "sha256": "207e9c2753faf4ac965652847b0ba4b86419389ca9a31133903829ba1e731c94",
+        "url": "https://www.gasfitter.ca/images/kensington-cedar-cottage-gas-cooktop-equipment-inventory.jpg",
+        "status": 200
+      }
+    ],
+    "bodyWordsWhitespace": 2202,
+    "bodyWordsRegex": 2209,
+    "fullBodyPresent": true,
+    "headingsPresent": true,
+    "sixFAQVisible": true,
+    "faqSchemaExact": true,
+    "canonicalDateHeadline": true,
+    "schema": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Adding or Replacing a Gas Cooktop in Kensington-Cedar Cottage? Make the Equipment List Clear First",
+        "name": "Adding or Replacing a Gas Cooktop in Kensington-Cedar Cottage? Make the Equipment List Clear First",
+        "description": "Prepare a customer-selected cooktop gas-line enquiry with dated existing, proposed, removal-pending and unknown equipment records, shared routes and honest input subtotals.",
+        "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
+        "inLanguage": "en-CA",
+        "datePublished": "2026-12-05T17:41:03.498467Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca"
+        },
+        "image": "https://www.gasfitter.ca/images/kensington-cedar-cottage-gas-cooktop-equipment-inventory.jpg",
+        "mainEntityOfPage": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Should an old and new cooktop always be counted together?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Identify whether the proposal is an addition or replacement and retain separate existing, proposed and removal-pending records. The actual installed arrangement and removal must be established rather than assumed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can an unknown appliance input be entered as zero?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Unknown input is not zero demand. Keep the missing information visible and label a known-input subtotal partial, identifying what it excludes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the Samsung 56,000 BTU figure cover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Samsung\u2019s Canadian built-in appliance chart lists 56,000 BTU of total burner power for the NA30N6555TS cooktop. It is a cooktop-only figure, not the input of a separate oven or every kitchen appliance. Confirm the actual NA30N6555TS/AA configuration and rating evidence for the assessment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the hypothetical route totals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The shared segments are 14 and 19 feet. The cooktop branch adds 27 for 60 feet; the furnace branch adds 8 for 41. The distinct network totals 68 feet. Adding both complete paths gives 101 by counting the shared 33 feet twice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the planner verify removal or approve the gas supply?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It records technical information and sums entered lengths and known inputs. It does not verify an equipment removal, calculate pressure loss, size piping, approve meter capacity or establish feasibility."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this guide offer to supply a cooktop?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It concerns assessment and gas-line work for a customer-selected cooktop. Appliance selection and purchase arrangements remain separate from the requested service scope."
+            }
+          }
+        ]
+      }
+    ],
+    "discovery": {
+      "home": true,
+      "blog": true,
+      "feed": true,
+      "sitemap": true
+    },
+    "homeBlogImageSame": true,
+    "heroExpectedHashMatch": true,
+    "images": {
+      "og:image": {
+        "sha256": "207e9c2753faf4ac965652847b0ba4b86419389ca9a31133903829ba1e731c94",
+        "expectedHashMatch": true,
+        "url": "https://www.gasfitter.ca/images/kensington-cedar-cottage-gas-cooktop-equipment-inventory.jpg",
+        "status": 200
+      },
+      "twitter:image": {
+        "sha256": "207e9c2753faf4ac965652847b0ba4b86419389ca9a31133903829ba1e731c94",
+        "expectedHashMatch": true,
+        "url": "https://www.gasfitter.ca/images/kensington-cedar-cottage-gas-cooktop-equipment-inventory.jpg",
+        "status": 200
+      }
+    },
+    "decodedDimensionsEvidence": "/private/tmp/gasfitter-dec5/preview-artifacts/hero.jpg\n  pixelWidth: 1600\n  pixelHeight: 900\n",
+    "image1600x900": true,
+    "sourceAccessNote": "Client403 is access restriction, not outage. Primary verification separate. Browser/provider root-owned.",
+    "priorDeepIdentical": true,
+    "onlyOneNew": true
+  },
+  "editorial": {
+    "checkedAt": "2026-12-05T17:41:56.611691+00:00",
+    "verdict": "PASS_NO_FATAL_EDITORIAL_ISSUE",
+    "articleSHA256": "bdbd323aa0324ff8f5b05f71a6c1ce080da620e7a9ed9c85c7f6bd2c148dc8fc",
+    "bodyWordsWhitespace": 2202,
+    "bodyWordsRegex": 2209,
+    "sixFAQs": true,
+    "review": {
+      "angle": "Distinct equipment inventory evidence/status/version-control intent, not repeating Sunset exact-model identification alone.",
+      "repetition": "Related cautions recur but each section develops an operational distinction: physical identity, status evidence, document/version dates, addition versus replacement, partial ratings, permissions, routes, changed quote and handover. No substantial copied paragraph or repetitive filler found.",
+      "arithmetic": "14+19 shared33; cooktop60; furnace41; unique network68; pathsum101 double-counts33.56000cooktop+fictional60000furnace=116000 scopedpair.",
+      "ratings": "Canada cooktop total explicitly not range/oven/wholekitchen total, natural-gas configuration qualified and actual supplied suffix retained.",
+      "scope": "Gas-line service only, no appliance sales, electrical-panel guarantee, credentials, real customer projects, DIYwork or sizing/capacity approval.",
+      "statuses": "Removal pending never treated as confirmed; unknown not zero; planner not represented as formal status/approval workflow.",
+      "localSources": "City geography only; actual City/TSBC jurisdiction conditional; TSBC replacements/removals included; Fortis utility process conditional. No unverified current code-edition assertion.",
+      "faq": "All six questions/answers align body and do not add unsupported claims."
+    },
+    "limits": [
+      "Exact Samsung manufacturer input/manual/photo validation supplied by separate manufacturer checker, not re-extracted here.",
+      "Production source-link HTTP and image identity only after publication; root browser owns visual QA."
+    ],
+    "canonicalMutations": false
+  },
+  "manufacturer": {
+    "status": "SAMSUNG_PHOTO_AND_PUBLISHED_TOTAL_RATING_VERIFIED",
+    "model": "Samsung NA30N6555TS/AA",
+    "siteMarket": "Canadaexact/AAidentityfromSamsungCAcurrentmodelSupportandCAofferlist; not/AC",
+    "canadianSupport": "https://www.samsung.com/ca/support/model/NA30N6555TS/AA/",
+    "canadianChart": "https://images.samsung.com/is/content/samsung/assets/ca/campaign/innovation-spotlight-microwaves/EN_Samsung_Step_Charts_Built_In.pdf",
+    "canadianChartHTTP": 200,
+    "chartRating": "Printedp2exactNA30N6555TS:TotalBTUPower56KBTU,5burners,nooven. ManufacturerpublishedTOTAL,notindependentlyinventedcomponentconcurrency.",
+    "usSpec": "https://image-us.samsung.com/SamsungUS/samsungbusiness/samsung-builder/products/spec-sheets-v2/NA30N6555TS.pdf",
+    "usSpecHTTP": 200,
+    "specRating": "Printedp2TotalPower(BTU)56K,powersource120V60Hz1A; distinguishthisratingfromsingle19kcenterburner",
+    "manualUrl": "https://org.downloadcenter.samsung.com/downloadfile/ContentsFile.aspx?CDSite=UNI_CA&OriginYN=N&ModelType=N&ModelName=NA30N6555TS%2FAA&CttFileID=10070591&CDCttType=UM&VPath=UM%2F202502%2F20250213162607655%2FO_01._DG68-01089A-08_IB_FULL_NA30N6555TG_EN.pdf",
+    "manualHTTP": 200,
+    "manualScope": "CAmodellinkedfamilyNA30N6555T*,DG68-01089A-08.P6indoorhouseholdonly,qualifiedcorrectnatural/LPconfigurationandCanadianinstallationcodes/certification. Actualequipmentconfigurationnotassumedconverted.",
+    "inputBTUh": 56000,
+    "inputQualifier": "ManufacturerpublishedTotalBTUPower.Naturalgasexample;donotapplytoLPconfigurationoraddoven.Assessorconfirmsactualratingplate/fullsuffix.",
+    "photoSourcePage": "https://www.samsung.com/us/business/cooking-appliances/cooktops/30-gas-cooktop-2018-sku-na30n6555ts-aa/",
+    "photoUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/na30n6555ts-aa/gallery/us-na9300k-gas-cooktop-with-19k-btu-dual-burner-na30n6555ts-aa-554816549",
+    "photoHTTP": 200,
+    "nativeDimensions": [
+      1600,
+      1200
+    ],
+    "originalSha256": "c8d9272c5231a8601cf0ba6a9fb7de1288f5b3e92eed7dd332c634eab86afc9c",
+    "finalPath": "/private/tmp/gasfitter-dec5/stove-media/samsung-featured.jpg",
+    "finalDimensions": [
+      1600,
+      900
+    ],
+    "finalSha256": "207e9c2753faf4ac965652847b0ba4b86419389ca9a31133903829ba1e731c94",
+    "operation": "Sharptrimblankmarginsandcontainwholeexactphotomax1380x720withoutenlargementon1600x900whitecanvas;Gasfitter.ca54pxlabel. No generatedequipment/installation.",
+    "caption": "Samsung official NA30N6555TS/AA gas-cooktop product photograph; source-preserving Gasfitter.ca composition. Not a Kensington-Cedar Cottage installation or appliance-supply offer. Owner-directed manufacturer-source use; no licence, endorsement or partnership claimed.",
+    "qa": "PASS local1600x900full-rasterinspection: wholeexactcooktopandown54pxGasfitterlabelvisible.No upscaling.Sourceproviderdownload1600x1200withoutresizequery. Productiondesktopphoneuntestedroot-owned.",
+    "samsung-manualSha256": "724b6c4b26322613b3cc9456ab026ecae03c20a1466cab4b21473ed704b50973",
+    "samsung-specSha256": "03f2f2c4914c40c068ccfa7ca9b54a6163ed0b24ca398cdc0cd75b2e76751518",
+    "samsung-canada-chartSha256": "90322f17cf13267bdd1e816898ed66658a67b68c74f674e1c02e1475118f1359"
+  },
+  "sourceReview": {
+    "checkedAt": "2026-12-05T17:31:36.884228+00:00",
+    "topic": "Kensington-Cedar Cottage customer-selected stove existing/proposed/removed/unknown equipment records",
+    "sources": [
+      {
+        "url": "https://vancouver.ca/news-calendar/kensington-cedar-cottage.aspx",
+        "verified": "Current official web reader",
+        "claim": "Neighbourhood geography only; no house, gas route, installed equipment or actual job assumptions."
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "verified": "Current official web reader",
+        "claim": "New NG installations/alterations need permit; actual building/pressure/load determine City versus TSBC jurisdiction."
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+        "verified": "Current official web reader",
+        "claim": "Regulated gas work licensed/employed-under-contractor/authorized; actual qualified contractor applies code and equipment approval responsibilities."
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "verified": "Current official web reader earlierDec5",
+        "claim": "Additions/replacements/removals are alteration work requiring appropriate permit; a proposed removal is not evidence it happened."
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "verified": "Current official web reader",
+        "claim": "Fitter contact, required delivery pressure and total load inform utility request; utility determines requirements/process/timeline."
+      },
+      {
+        "url": "https://engage.technicalsafetybc.ca/2025-gas-codes-co-alarms/gas-codes",
+        "verified": "Current official web reader earlierDec5",
+        "claim": "Current2020 versus proposed2025 described; no need current edition assertion in article after currentBClaws access502."
+      }
+    ],
+    "boundaries": [
+      "Stove gas-line service only, not appliance sales or guaranteed electrical-panel solution.",
+      "Actual installed/proposed/confirmed removed/unknown categories keep dates/source and avoid counting planned removal as completed.",
+      "Partial known input subtotal excludes unknowns and is not capacity or pipe-sizing approval.",
+      "Input is distinct from output; manufacturer exactCanadian model/manual supplied separately.",
+      "No DIYtesting/disconnection, regulator setting, pipe sizes, electrical or connection instructions."
+    ],
+    "canonicalMutations": false
+  },
+  "heldIndependentItems": [
+    {
+      "order": 16,
+      "commit": "f36ecb00d22bae6254266b993d5a347a0e92b08e"
+    },
+    {
+      "order": 17,
+      "commit": "87721628001fb2294271f58402caa00b3802e746"
+    }
+  ],
+  "selectionEvidence": {
+    "excludedCurrentRunOrders": [
+      16,
+      17
+    ],
+    "reason": "Actual retained unsatisfied photo/source gates in this run; owner requires continuing independent eligible work rather than repeatedly retrying unchanged failures. Canonical queue unchanged. Daily cap/owner/nonce/appliance normalization guards unchanged.",
+    "proofRefs": [
+      "operations/pool-heater-media-hold-2026-12-05.json",
+      "operations/arbutus-furnace-source-hold-2026-12-05.json"
+    ]
+  },
+  "browser": {
+    "preview": {
+      "desktopCssWidth": 1440,
+      "phoneCss": [
+        390,
+        944
+      ],
+      "articleHeadlineHeroBrandCreditProse": "visually inspected in actual Chrome",
+      "artifacts": "CUA inline screenshots retained in this run"
+    },
+    "production": "pending"
+  },
+  "planner": {
+    "url": "https://www.gasfitter.ca/gas-line-planner/",
+    "actualDesktop": {
+      "nodes": "M\u2192A14;A\u2192B19;B\u2192furnace8;B\u2192cooktop27",
+      "knownInputBTUh": 116000,
+      "longestFeet": 60
+    },
+    "actualPhone": {
+      "viewport": [
+        390,
+        944
+      ],
+      "addedTemporaryAppliance": true,
+      "editedLengthFeet": 3,
+      "editedInputBTUh": 1000,
+      "knownInputAfterAddition": 117000,
+      "longestAfterAddition": 60,
+      "downPositionChanged": true,
+      "deletedTemporaryItem": true,
+      "knownInputRestored": 116000
+    },
+    "visualLimitation": "Existing planner showed horizontal clipping in the emulated narrow form while a longer label was present; this content release does not repair or claim that resolved. Functional add/edit/position/arithmetic observed; no physical phone test.",
+    "boundary": "Input and length sums only, no sizing/loss/capacity or feasibility approval."
+  },
+  "search": {
+    "googleProperty": [
+      {
+        "siteUrl": "sc-domain:gasfitter.ca",
+        "tags": [],
+        "dataSource": "GSC",
+        "ga4PropertyId": null,
+        "permissionLevel": "siteOwner",
+        "readable": true,
+        "activated": true,
+        "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+        "gscScope": "full",
+        "status": "",
+        "tagList": ""
+      }
+    ],
+    "range": {
+      "startDate": "2026-11-05",
+      "endDate": "2026-12-02",
+      "days": 28
+    },
+    "current": {
+      "clicks": 66,
+      "impressions": 13131,
+      "ctr": 0.5026273703449852,
+      "avgPosition": 26.708856903510775
+    },
+    "previous": {
+      "clicks": 63,
+      "impressions": 11370,
+      "ctr": 0.554089709762533,
+      "avgPosition": 23.159454705364997
+    },
+    "sitemaps": {
+      "siteUrl": "sc-domain:gasfitter.ca",
+      "sitemaps": [
+        {
+          "path": "http://gasfitter.ca/sitemap-pt-page-2018-03.xml",
+          "lastSubmitted": "2018-03-15T18:02:19.753Z",
+          "isPending": false,
+          "isSitemapsIndex": false,
+          "lastDownloaded": "2026-11-28T20:38:51.591Z",
+          "warnings": "8",
+          "errors": "1"
+        },
+        {
+          "path": "http://gasfitter.ca/sitemap.xml",
+          "lastSubmitted": "2011-10-05T16:13:44.448Z",
+          "isPending": false,
+          "isSitemapsIndex": false,
+          "type": "sitemap",
+          "lastDownloaded": "2026-11-29T09:48:39.671Z",
+          "warnings": "6",
+          "errors": "0",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "142",
+              "indexed": null
+            }
+          ]
+        },
+        {
+          "path": "http://www.gasfitter.ca/sitemap.xml",
+          "lastSubmitted": "2011-10-21T19:31:32.458Z",
+          "isPending": false,
+          "isSitemapsIndex": true,
+          "lastDownloaded": "2023-07-08T03:56:14.010Z",
+          "warnings": "12",
+          "errors": "1",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "0",
+              "indexed": null
+            }
+          ]
+        },
+        {
+          "path": "https://gasfitter.ca/sitemap_index.xml",
+          "lastSubmitted": "2026-09-24T22:41:26.248Z",
+          "isPending": false,
+          "isSitemapsIndex": true,
+          "lastDownloaded": "2026-12-03T15:49:32.260Z",
+          "warnings": "0",
+          "errors": "0",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "147",
+              "indexed": null
+            }
+          ]
+        },
+        {
+          "path": "https://www.gasfitter.ca/sitemap.xml",
+          "lastSubmitted": "2026-10-12T20:39:35.356Z",
+          "isPending": false,
+          "isSitemapsIndex": false,
+          "type": "sitemap",
+          "lastDownloaded": "2026-12-02T00:01:04.073Z",
+          "warnings": "0",
+          "errors": "0",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "147",
+              "indexed": null
+            }
+          ]
+        },
+        {
+          "path": "https://www.gasfitter.ca/sitemap_index.xml",
+          "lastSubmitted": "2026-09-26T17:39:57.570Z",
+          "isPending": false,
+          "isSitemapsIndex": true,
+          "lastDownloaded": "2026-12-01T10:47:57.318Z",
+          "warnings": "0",
+          "errors": "0",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "147",
+              "indexed": null
+            }
+          ]
+        }
+      ],
+      "listKey": "sitemaps",
+      "sortedBy": "path",
+      "sortOrder": "asc",
+      "note": "contents[].indexed is null on purpose: Google deprecated that field and no longer reports how many URLs of a sitemap are indexed (it reads 0 whatever the real state). For indexing, use get_sitemap_performance (indexedInGscCount: sitemap URLs that received impressions, a lower bound on indexed URLs), get_indexing_tracker, or inspect_url for a single URL."
+    },
+    "bing": {
+      "status": "yellow-pending-setup",
+      "evidence": {
+        "notConfigured": true,
+        "hint": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+        "dataSource": "bing"
+      },
+      "reason": "GSC Wizard has no configured Bing Webmaster Tools API key; current ownership/index state unverified, not a publication blocker."
+    }
+  },
+  "fourRoles": {
+    "worker": {
+      "configuredMechanism": "existing Codex scheduled heartbeat; this tool-operated run",
+      "nativeUnattendedProof": false,
+      "sourceSotLoaded": true
+    },
+    "checker": {
+      "manualIndependentEditorialAndStatic": "editorial-review.json/prepublication-audit.json",
+      "manualNativeBrowser": "desktop1440 and DevTools responsive390x944 article photograph/brand/prose viewed",
+      "nativeScheduledProof": false
+    },
+    "supervisor": {
+      "manualProviderAndPublicChecks": "pending production verification",
+      "nativeScheduledProof": false
+    },
+    "externalWatchdog": {
+      "nativeIndependentSilenceDetectionDeliveryRecoveryProof": false,
+      "reason": "No current independent watchdog incident/delivery/recovery evidence inspected or created."
+    }
+  },
+  "operationally_complete": false,
+  "untested": [
+    "Native unattended worker/checker/supervisor/external watchdog",
+    "Physical phone",
+    "Third-party social scraper caches",
+    "Actual installation or equipment capacity"
+  ],
+  "completedAt": null
+}

@@ -115,7 +115,7 @@
     {
       "date": "2026-11-30",
       "slug": "south-cambie-stove-gas-line-pressure-records",
-      "title": "South Cambie Stove Gas Lines: What Does “Two Pounds” Mean?",
+      "title": "South Cambie Stove Gas Lines: What Does \u201cTwo Pounds\u201d Mean?",
       "neighbourhood": "South Cambie",
       "appliance": "gas-stove",
       "bodyWords": 2190,
@@ -185,6 +185,17 @@
       "verifiedAt": "2026-12-04T17:23:46.147857Z",
       "commit": "d8c0483a411d18f2cbf80892842960d4962310d4",
       "deployment": "dpl_45RsxDh33fGuqseKND61g9gamFXT"
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "kensington-cedar-cottage-gas-cooktop-equipment-inventory",
+      "title": "Adding or Replacing a Gas Cooktop in Kensington-Cedar Cottage? Make the Equipment List Clear First",
+      "neighbourhood": "Kensington-Cedar Cottage",
+      "appliance": "gas-stove",
+      "bodyWords": 2209,
+      "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
+      "publishedAt": "2026-12-05T17:41:03.498467Z",
+      "sourceState": "source-committed-production-verification-pending"
     }
   ],
   "queue": [
@@ -445,9 +456,16 @@
       "order": 18,
       "neighbourhood": "Kensington-Cedar Cottage",
       "topic": "Existing and proposed appliances: building a readable equipment list",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "gas-stove",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-05",
+      "slug": "kensington-cedar-cottage-gas-cooktop-equipment-inventory",
+      "title": "Adding or Replacing a Gas Cooktop in Kensington-Cedar Cottage? Make the Equipment List Clear First",
+      "bodyWords": 2209,
+      "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
+      "publishedAt": "2026-12-05T17:41:03.498467Z",
+      "sourceState": "source-committed-production-verification-pending"
     },
     {
       "order": 19,
@@ -563,13 +581,11 @@
     }
   ],
   "lastScheduledRun": {
-    "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-04",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-12-04T17:04:25.151Z",
-    "status": "production-verified",
-    "proofRef": "operations/publishing-run-2026-12-04.json",
-    "url": "https://www.gasfitter.ca/victoria-fraserview-detached-building-standby-generator-gas-enquiry/",
-    "verifiedAt": "2026-12-04T17:23:46.147857Z"
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry2",
+    "date": "2026-12-05",
+    "status": "source-committed-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-05.json",
+    "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",
