@@ -1,0 +1,40 @@
+{
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "trigger": "2026-12-05T17:01:08.837Z",
+  "authorization": "Standing owner daily publishing authorization; exact expected-sha existing sole-writer claim",
+  "sourceHead": "3b55b999ab63cf1c543b66c6cc77c1f86b2c1d09",
+  "sotBlob": "630a20c54a5159030461802631c55095fdfa30e7",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z",
+    "nonce": "c41a4f96-1a7a-4ff7-ae4d-a8e09c7b03fa",
+    "order": 16,
+    "date": "2026-12-05",
+    "expectedHead": "3b55b999ab63cf1c543b66c6cc77c1f86b2c1d09",
+    "claimedAt": "2026-12-05T17:05:20.102Z",
+    "expiresAt": "2026-12-05T17:35:20.102Z"
+  },
+  "liveAbsence": {
+    "checkedAt": "2026-12-05T17:05:16.757625+00:00",
+    "results": [
+      {
+        "url": "https://www.gasfitter.ca/blog/",
+        "status": 200,
+        "sha256": "f3b258623aad5374a6f3a7d1f18ba3b9d169de09d71f8fddb4c3e97d5e32c924",
+        "containsDate": false
+      },
+      {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "status": 200,
+        "sha256": "81c7f0405c6d1cb0cda63122fb3fd2a6d3fe0680bf6cc557a8b51c2f7bd60541",
+        "containsDate": false
+      },
+      {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "status": 200,
+        "sha256": "bb815fee742f093e0e397df870fe112a050f9393946d77b9c5706b751ea14d9e",
+        "containsDate": false
+      }
+    ]
+  }
+}
