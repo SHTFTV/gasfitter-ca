@@ -195,7 +195,11 @@
       "bodyWords": 2209,
       "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
       "publishedAt": "2026-12-05T17:41:03.498467Z",
-      "sourceState": "source-committed-production-verification-pending"
+      "sourceState": "production-verified",
+      "productionVerification": "article-passed-planner-visual-followup",
+      "verifiedAt": "2026-12-05T17:53:48.678903Z",
+      "commit": "84d83c0e6061b9cd1fa64036ef149b8302c01fdc",
+      "deployment": "dpl_AUuX8hV3LhB2MzZYB7oHwAiK4ZG4"
     }
   ],
   "queue": [
@@ -465,7 +469,11 @@
       "bodyWords": 2209,
       "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
       "publishedAt": "2026-12-05T17:41:03.498467Z",
-      "sourceState": "source-committed-production-verification-pending"
+      "sourceState": "production-verified",
+      "productionVerification": "article-passed-planner-visual-followup",
+      "verifiedAt": "2026-12-05T17:53:48.678903Z",
+      "commit": "84d83c0e6061b9cd1fa64036ef149b8302c01fdc",
+      "deployment": "dpl_AUuX8hV3LhB2MzZYB7oHwAiK4ZG4"
     },
     {
       "order": 19,
@@ -583,9 +591,12 @@
   "lastScheduledRun": {
     "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry2",
     "date": "2026-12-05",
-    "status": "source-committed-production-verification-pending",
+    "status": "article-production-verified-with-planner-visual-followup",
     "proofRef": "operations/publishing-run-2026-12-05.json",
-    "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/"
+    "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
+    "verifiedAt": "2026-12-05T17:53:48.678903Z",
+    "commit": "84d83c0e6061b9cd1fa64036ef149b8302c01fdc",
+    "deployment": "dpl_AUuX8hV3LhB2MzZYB7oHwAiK4ZG4"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",
