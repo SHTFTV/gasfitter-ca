@@ -2,16 +2,7 @@
   "site": "gasfitter.ca",
   "version": 1,
   "soleOwner": "codex:publish-daily-vancouver-gas-guide",
-  "lease": {
-    "owner": "codex:publish-daily-vancouver-gas-guide",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z",
-    "nonce": "c41a4f96-1a7a-4ff7-ae4d-a8e09c7b03fa",
-    "order": 16,
-    "date": "2026-12-05",
-    "expectedHead": "3b55b999ab63cf1c543b66c6cc77c1f86b2c1d09",
-    "claimedAt": "2026-12-05T17:05:20.102Z",
-    "expiresAt": "2026-12-05T17:35:20.102Z"
-  },
+  "lease": null,
   "completedDates": [
     "2026-11-09",
     "2026-11-10",
@@ -219,6 +210,14 @@
       "result": "published",
       "proofRef": "operations/publishing-run-2026-12-04.json",
       "finishedAt": "2026-12-04T17:17:36.890Z"
+    },
+    {
+      "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z",
+      "order": 16,
+      "date": "2026-12-05",
+      "result": "failed",
+      "proofRef": "operations/pool-heater-media-hold-2026-12-05.json",
+      "finishedAt": "2026-12-05T17:15:39.819Z"
     }
   ],
   "failures": [
@@ -233,6 +232,12 @@
       "attempts": 1,
       "nextAttemptAt": "2026-11-26T19:52:17.417Z",
       "reasonRef": "operations/publishing-run-2026-11-26.json"
+    },
+    {
+      "order": 16,
+      "attempts": 1,
+      "nextAttemptAt": "2026-12-05T17:17:39.819Z",
+      "reasonRef": "operations/pool-heater-media-hold-2026-12-05.json"
     }
   ],
   "proofBoundary": "State and proposal guard prepared for existing Codex writer; production CAS claim/finish adoption requires actual run evidence. No native cloud writer implied.",

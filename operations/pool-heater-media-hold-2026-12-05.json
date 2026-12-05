@@ -1,0 +1,69 @@
+{
+  "status": "failed-topic-retained",
+  "checkedAt": "2026-12-05T17:15Z",
+  "model": "Hayward Universal H-Series H250FDN naturalgas",
+  "inputBTUh": 250000,
+  "inputProof": "Officialinstallationmanualp21table10 explicitlyBTU/hrinput H250FDN250000; p10NATmodelmapping;p9Canadianinstallationrequirements",
+  "manualUrl": "https://hayward.com/media/akeneo_connector/asset_files/U/H/UHS_Service_Installation_011717_RevT_6fd9.pdf",
+  "manualSha256": "d69ab46d8823f798e28a7246019ab59eab9ead909bc42e6895d5329b455c90db",
+  "checks": [
+    {
+      "path": "/private/tmp/gasfitter-dec5/media/original.png",
+      "nativeDimensions": [
+        1064,
+        680
+      ],
+      "sha256": "50950da6c0e5994caf2b83788d2ad49d1627db6f223a9081961c9e8bdb81eea6",
+      "qualifies": false
+    },
+    {
+      "path": "/private/tmp/gasfitter-dec5/media/front.jpg",
+      "nativeDimensions": [
+        1280,
+        1219
+      ],
+      "sha256": "a42c922b7e8caaaff03cebd560da047f244060d56cb3bcec4c446b6366c59d27",
+      "qualifies": false
+    },
+    {
+      "path": "/private/tmp/gasfitter-dec5/media/side.jpg",
+      "nativeDimensions": [
+        1280,
+        1260
+      ],
+      "sha256": "f792b0a9883b019a57f62099b8e9ed423bb7b90afc0a99fae11a19959108d7cc",
+      "qualifies": false
+    },
+    {
+      "path": "/private/tmp/gasfitter-dec5/media/raypak-original.png",
+      "nativeDimensions": [
+        800,
+        600
+      ],
+      "sha256": "f7fc20ca28e6b13d04eaa39e262d69140ed50a6e65d7785cc9e928ee3781bd10",
+      "qualifies": false
+    },
+    {
+      "path": "/private/tmp/gasfitter-dec5/media/raypak-product.png",
+      "nativeDimensions": [
+        500,
+        446
+      ],
+      "sha256": "82884fc9fe20426001c5efbbbf7f58ee91495537c78fcbd85ef90f92dcdd008a",
+      "qualifies": false
+    }
+  ],
+  "brochureNativeRasterChecks": {
+    "official2023Brochure": "largestoriginalembeddedphoto1280x943;cover1051x899",
+    "official2026Brochure": "largestwidth1205;no1600widephoto"
+  },
+  "reason": "Checked official exact-model originals and embedded brochure images are too small for 1600x900 without upscaling; no photograph substituted, no publication. Continue next eligible independent item.",
+  "finalFeatured": null,
+  "sourceHead": "44131dd6bca004530a9a45933492edcd82b1ca76",
+  "owner": "codex:publish-daily-vancouver-gas-guide",
+  "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z",
+  "nonce": "c41a4f96-1a7a-4ff7-ae4d-a8e09c7b03fa",
+  "order": 16,
+  "articleDraftWords": 2176,
+  "productionChanged": false
+}
