@@ -2,16 +2,7 @@
   "site": "gasfitter.ca",
   "version": 1,
   "soleOwner": "codex:publish-daily-vancouver-gas-guide",
-  "lease": {
-    "owner": "codex:publish-daily-vancouver-gas-guide",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry1",
-    "nonce": "c6a6d1b9-87d2-43aa-851d-e846fad5a86d",
-    "order": 17,
-    "date": "2026-12-05",
-    "expectedHead": "f36ecb00d22bae6254266b993d5a347a0e92b08e",
-    "claimedAt": "2026-12-05T17:16:22.673Z",
-    "expiresAt": "2026-12-05T17:46:22.673Z"
-  },
+  "lease": null,
   "completedDates": [
     "2026-11-09",
     "2026-11-10",
@@ -227,6 +218,14 @@
       "result": "failed",
       "proofRef": "operations/pool-heater-media-hold-2026-12-05.json",
       "finishedAt": "2026-12-05T17:15:39.819Z"
+    },
+    {
+      "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry1",
+      "order": 17,
+      "date": "2026-12-05",
+      "result": "failed",
+      "proofRef": "operations/arbutus-furnace-source-hold-2026-12-05.json",
+      "finishedAt": "2026-12-05T17:28:59.389Z"
     }
   ],
   "failures": [
@@ -247,6 +246,12 @@
       "attempts": 1,
       "nextAttemptAt": "2026-12-05T17:17:39.819Z",
       "reasonRef": "operations/pool-heater-media-hold-2026-12-05.json"
+    },
+    {
+      "order": 17,
+      "attempts": 1,
+      "nextAttemptAt": "2026-12-05T17:30:59.389Z",
+      "reasonRef": "operations/arbutus-furnace-source-hold-2026-12-05.json"
     }
   ],
   "proofBoundary": "State and proposal guard prepared for existing Codex writer; production CAS claim/finish adoption requires actual run evidence. No native cloud writer implied.",

@@ -1,0 +1,54 @@
+{
+  "status": "failed-topic-retained",
+  "model": "Trane S9V2-VS S9V2C100U4VSAD",
+  "sourcePage": "https://www.trane.com/residential/en/products/furnaces/premier-97/",
+  "photoUrl": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2022/03/Premier_S9V2C100U4VSAD_Prem97_2560x923px.webp",
+  "nativeDimensions": [
+    2560,
+    923
+  ],
+  "nativeSha256": "1977cbdd4e61ecd07e9279af608e8154a46a15931bfa27906eb679ee64441eb4",
+  "finalDimensions": [
+    1600,
+    900
+  ],
+  "finalSha256": "f7412ecc14a73a3b783eaae3401d521f0165cbc05be2b38b66d7faeaa0db0f7f",
+  "manualUrl": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE19D1-1B-EN_02072022.pdf",
+  "manualSha256": "976da66c1cb6823e7fef91ddc75630ac177ca21a3abf87a34280843e7eee9600",
+  "manualScope": "2022installercoverexplicitS9V2C100U4VSAC/D; printedp37/38Canadianinstallationcolumns. Qualifiedpersonnelonly. NoDIYinstructions.",
+  "inputBTUh": 100000,
+  "inputReason": "ExactAC/DmanufacturerProductData22-1964-1C-ENprintedp6indexedprimarytableexplicit2ndStageInput100000and1stStageInput65000;NOToutput97150.NottransferredfromAB.",
+  "operation": "Exact1600x900cropfrom2560x923manufactureroriginal,left960top10 preserveswholefurnacecabinet.54pxownbrandlabelleft. No enlargement,generation,alteredappliance.",
+  "credit": "Trane official S9V2-VS manufacturer promotional photograph identified asS9V2C100U4VSAD; cropped andlabelledGasfitter.ca. Not anArbutusRidgecustomerinstallation. Owner-directededitorialuse; no licence/endorsement/partnershipclaimed.",
+  "currentMarketQualification": "CurrentmanufacturerpageillustratesADphotographbutmodeltablehasnewBBrevision; noADavailabilityassertion.",
+  "qa": "PASS local1600x900wholefurnacecabinet/own54pxlabelinspected. Productiondesktopphoneuntestedroot-owned.",
+  "firstStageInputBTUh": 65000,
+  "inputSource": {
+    "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Product%20Data/22-1964-1C-EN_01062023.pdf#page=6",
+    "directHTTP": 404,
+    "primarySearchIndexRead": true,
+    "page8": "CanadianinputratingconditionsandANSI Z21.47/CSA2.3certificationfootnote",
+    "limitation": "IndexedofficialtableverifiedbutlivePDFcurrently404;finalsourcegateownerdecision.NoPDFbytesclaimed."
+  },
+  "citationRecovery": {
+    "indexedExactPrimaryTable": "PreservedverifiedAD100000high65000lowinput,notinvalidated",
+    "liveExactManual": "200;entire108pagesexaminedwithPDFium;noexplicitmodelnomenclatureinputdecode;genericorificechartnotmodelratingproof",
+    "variants": "Normal/case/download/no-date/12012022/history-b/history404;TraneS3product-data403",
+    "publicLibrary": "ExactpublicationandquotedID0results;fullslashmodel500",
+    "conclusion": "No stableliveexactADratedinputcitationrecovered.Nopublicationgatepass.NoactualPDFdownloadsuccessclaimedforremovedProductData."
+  },
+  "order": 17,
+  "sourceHead": "5cd741282db6ea91c64f89a0a366cd49fed3a6ab",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry1",
+    "nonce": "c6a6d1b9-87d2-43aa-851d-e846fad5a86d",
+    "order": 17,
+    "date": "2026-12-05",
+    "expectedHead": "f36ecb00d22bae6254266b993d5a347a0e92b08e",
+    "claimedAt": "2026-12-05T17:16:22.673Z",
+    "expiresAt": "2026-12-05T17:46:22.673Z"
+  },
+  "reason": "Exact manufacturer-indexed AD input table verified, but direct official PDF repeatedly404 with no stable exact-model input source recovered. No AB rating substitution or unknown-input publication. Retain draft/photo unpublished and continue independent eligible item.",
+  "productionChanged": false
+}
