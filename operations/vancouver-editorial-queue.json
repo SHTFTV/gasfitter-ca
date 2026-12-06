@@ -209,7 +209,10 @@
       "appliance": "water-heater",
       "bodyWords": 2173,
       "url": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/",
-      "productionVerification": "pending"
+      "productionVerification": "passed-article-with-existing-planner-visual-followup",
+      "commit": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
+      "deploymentId": "dpl_JBzMRouiF3EQnhYbcEKaHg6pw4oG",
+      "verifiedAt": "2026-12-06T17:22:00.050601+00:00"
     }
   ],
   "queue": [
@@ -495,7 +498,10 @@
       "slug": "killarney-water-heater-replacement-nameplate-manual-document-packet",
       "date": "2026-12-06",
       "bodyWords": 2173,
-      "url": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/"
+      "url": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/",
+      "commit": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
+      "verifiedAt": "2026-12-06T17:22:00.050601+00:00",
+      "productionVerification": "passed-article-with-existing-planner-visual-followup"
     },
     {
       "order": 20,
@@ -607,8 +613,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-06",
     "order": 19,
-    "outcome": "source-completion-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-06.json"
+    "outcome": "article-production-verified-with-planner-visual-followup",
+    "proofRef": "operations/publishing-run-2026-12-06.json",
+    "commit": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
+    "deploymentId": "dpl_JBzMRouiF3EQnhYbcEKaHg6pw4oG",
+    "verifiedAt": "2026-12-06T17:22:00.050601+00:00"
   },
   "featuredImageStandard": {
     "required": "real story-matching source/manufacturer photograph",

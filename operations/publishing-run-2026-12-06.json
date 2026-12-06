@@ -3,14 +3,53 @@
   "date": "2026-12-06",
   "automationId": "publish-daily-vancouver-gas-guide",
   "trigger": "2026-12-06T16:59:23.824Z",
-  "status": "source-completion-production-verification-pending",
+  "status": "article-production-verified-with-planner-visual-followup",
   "url": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/",
   "slug": "killarney-water-heater-replacement-nameplate-manual-document-packet",
   "bodyWordCount": 2173,
   "bodyWordsWhitespace": 2166,
   "claimCommit": "ddbcbec5890e0c7825e312a24de49ed203977d01",
-  "contentCommit": null,
-  "deployment": null,
+  "contentCommit": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
+  "deployment": {
+    "id": "dpl_JBzMRouiF3EQnhYbcEKaHg6pw4oG",
+    "name": "gasfitter-ca",
+    "url": "gasfitter-fg9sfp97s-colins-projects-208e3ca1.vercel.app",
+    "type": "LAMBDAS",
+    "state": "READY",
+    "createdAt": 1796577415776,
+    "creator": {
+      "uid": "LfvwNTzhMiqeoht0ax4Ztap1",
+      "username": "frameinsteel-1249"
+    },
+    "project": {
+      "id": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+      "name": "gasfitter-ca",
+      "framework": "vite"
+    },
+    "meta": {
+      "githubCommitRef": "main",
+      "githubCommitSha": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
+      "githubCommitMessage": "Publish Killarney water-heater replacement document guide under Dec6 owner lease",
+      "githubRepo": "gasfitter-ca",
+      "githubOrg": "SHTFTV"
+    },
+    "alias": [
+      "www.gasfitter.ca",
+      "gasfitter-ca.vercel.app",
+      "gasfitter.ca",
+      "gasfitter-ca-colins-projects-208e3ca1.vercel.app",
+      "gasfitter-ca-git-main-colins-projects-208e3ca1.vercel.app"
+    ],
+    "target": "production",
+    "regions": [
+      "iad1"
+    ],
+    "buildingAt": 1796577416727,
+    "ready": 1796577425730,
+    "readyState": "READY",
+    "source": "git",
+    "aliasError": null
+  },
   "lease": {
     "owner": "codex:publish-daily-vancouver-gas-guide",
     "jobId": "publish-daily-vancouver-gas-guide:2026-12-06T16:59:23.824Z",
@@ -337,7 +376,8 @@
     "sotBlob": "630a20c54a5159030461802631c55095fdfa30e7",
     "operatingStandardVersion": 2,
     "qualityPolicyVersion": 1,
-    "loadedFresh": true
+    "loadedFresh": true,
+    "standardBlob": "45109b27c8b2b5d10cf6ac21007b23a6c6133ab7"
   },
   "preview": "Static full body/schema/image/discovery and prior20 PASS;147routes",
   "editorial": {
@@ -849,8 +889,57 @@
       "desktop": "1440x900 whole exact photograph and own label inspected",
       "phone": "390x944 whole exact photograph and own label inspected"
     },
-    "production": "pending",
-    "screenshots": []
+    "production": {
+      "desktop": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "hero": "Whole product/brand/credit inspected on actual public article",
+        "homeCard": "Whole same photograph and label/date/title visible; followed exact card to article"
+      },
+      "phone": {
+        "viewport": [
+          390,
+          944
+        ],
+        "hero": "Whole product/brand/credit inspected on actual public article",
+        "blogCard": "Whole same photograph and label/date/title visible; followed exact card to article",
+        "FAQ": "Visible matching FAQs read in browser"
+      },
+      "sourceNavigation": "Followed Rinnai Canada citation to actualRX199iN page;15000minimum199000maximum read in actual Chrome.",
+      "social": "OG/Twitter exact hero URL bytes/hash verified; third-party cached preview untested."
+    },
+    "screenshots": [
+      {
+        "file": "outputs/gasfitter-daily-2026-12-06/production-desktop-1440.png",
+        "sourceDownload": "/Users/shtftv/Downloads/www.gasfitter.ca_killarney-water-heater-replacement-nameplate-manual-document-packet_.png",
+        "sha256": "f063304455083b33a90b2c51c2792376a14b04cd9a0a1334d5a07bbcaa20130f",
+        "decodedDimensions": [
+          2880,
+          16384
+        ],
+        "viewport": [
+          1440,
+          900
+        ],
+        "limitation": "Chrome capture capped at16384pixelheight; FAQ and cards independently inspected in browser beyond saved capture."
+      },
+      {
+        "file": "outputs/gasfitter-daily-2026-12-06/production-phone-390.png",
+        "sourceDownload": "/Users/shtftv/Downloads/www.gasfitter.ca_killarney-water-heater-replacement-nameplate-manual-document-packet_ (1).png",
+        "sha256": "37808790a2d45874a5871d74df4121b5650505e9d0c74004b2c8a3b101051c4d",
+        "decodedDimensions": [
+          780,
+          16384
+        ],
+        "viewport": [
+          390,
+          944
+        ],
+        "limitation": "Chrome capture capped at16384pixelheight; FAQ and cards independently inspected in browser beyond saved capture."
+      }
+    ]
   },
   "planner": {
     "url": "https://www.gasfitter.ca/gas-line-planner/",
@@ -864,15 +953,15 @@
   },
   "fourRoles": {
     "worker": {
-      "manualProof": "Actual existing-owner connector CAS claim and this guarded source commit",
+      "manualProof": "Actual existing sole-owner connector CAS claim ddbcbec5890e0c7825e312a24de49ed203977d01 followed by atomic publication fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2. Lease ended; no second writer.",
       "nativeUnattendedProof": "not established"
     },
     "checker": {
-      "manualProof": "Independent editorial/source checks, static validator and real browser preview; production pending",
+      "manualProof": "Independent source/editorial reviewer PASS; static and actual public full-body/schema/image/discovery audit PASS; root actual Chrome desktop1440x900andphone390x944 article/cards/FAQs/source navigation inspected. Saved screenshots capped16384height; additional sections inspected inline.",
       "nativeUnattendedProof": "not established"
     },
     "supervisor": {
-      "manualProof": "Root checked policy/lease/prior history/retained holds",
+      "manualProof": "Root verified exact owner/job/nonce/unexpired lease and unchanged SOT before connector CAS; prior20 dates/body preserved; oneDec6 completion; independent final invariants receipt retained locally.",
       "nativeUnattendedProof": "not established"
     },
     "externalWatchdog": {
@@ -896,5 +985,388 @@
     ],
     "reason": "Owner requires skipping retained blocked topics and continuing independent eligible research. Canonical queue, module guards and recorded failures/backoff unchanged."
   },
-  "localEvidenceDirectory": "outputs/gasfitter-daily-2026-12-06"
+  "localEvidenceDirectory": "outputs/gasfitter-daily-2026-12-06",
+  "verifiedAt": "2026-12-06T17:22:00.050601+00:00",
+  "production": {
+    "checkedAt": "2026-12-06T17:17:24.604989+00:00",
+    "mode": "production",
+    "url": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/",
+    "resources": [
+      {
+        "resource": "article",
+        "path": "/private/tmp/gasfitter-dec6/production-artifacts/article.html",
+        "sha256": "0e13c4137866c4a8ee2bbd857343a28fc42a616414493ad6a4dbdc00806b2b34",
+        "url": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/",
+        "finalURL": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/",
+        "status": 200
+      },
+      {
+        "resource": "home",
+        "path": "/private/tmp/gasfitter-dec6/production-artifacts/home.html",
+        "sha256": "dbd95205faf12f8989cd31dc4d86e3a135e8bfa2a0c4cd51dec4c670b565c31b",
+        "url": "https://www.gasfitter.ca/",
+        "finalURL": "https://www.gasfitter.ca/",
+        "status": 200
+      },
+      {
+        "resource": "blog",
+        "path": "/private/tmp/gasfitter-dec6/production-artifacts/blog.html",
+        "sha256": "7a86f22688aa1c981b8ed724729736398f42f5ed054739ead1c0557b768385a0",
+        "url": "https://www.gasfitter.ca/blog/",
+        "finalURL": "https://www.gasfitter.ca/blog/",
+        "status": 200
+      },
+      {
+        "resource": "feed",
+        "path": "/private/tmp/gasfitter-dec6/production-artifacts/feed.html",
+        "sha256": "43a8ed59dc7a7bc844010e3426c9d143e1798b89307af10ea84f2050f84a1704",
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "finalURL": "https://www.gasfitter.ca/feed.xml",
+        "status": 200
+      },
+      {
+        "resource": "sitemap",
+        "path": "/private/tmp/gasfitter-dec6/production-artifacts/sitemap.html",
+        "sha256": "82bd9e808220e25e1fc0fd38fc7a1a6f45122134b9e0593697a702f459ab555e",
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "finalURL": "https://www.gasfitter.ca/sitemap.xml",
+        "status": 200
+      },
+      {
+        "resource": "hero",
+        "path": "/private/tmp/gasfitter-dec6/production-artifacts/hero.jpg",
+        "sha256": "6aa7306e244938972b8a16bbb74727527e704fd86c1fef11497914b721ed5023",
+        "url": "https://www.gasfitter.ca/images/killarney-water-heater-replacement-nameplate-manual-document-packet.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/killarney-water-heater-replacement-nameplate-manual-document-packet.jpg",
+        "status": 200
+      }
+    ],
+    "bodyWordsWhitespace": 2166,
+    "bodyWordsRegex": 2173,
+    "fullBodyPresent": true,
+    "headingsPresent": true,
+    "sixFAQVisible": true,
+    "faqSchemaExact": true,
+    "canonicalDateHeadline": true,
+    "schema": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Replacing a Water Heater in Killarney? Prepare the Old and New Equipment Documents Before the Gas Enquiry",
+        "name": "Replacing a Water Heater in Killarney? Prepare the Old and New Equipment Documents Before the Gas Enquiry",
+        "description": "Prepare a Killarney water-heater replacement enquiry with old and proposed model records, natural-gas input evidence, matching instructions and clear assessment responsibilities.",
+        "url": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/",
+        "inLanguage": "en-CA",
+        "datePublished": "2026-12-06T17:12:18.713783Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca"
+        },
+        "image": "https://www.gasfitter.ca/images/killarney-water-heater-replacement-nameplate-manual-document-packet.jpg",
+        "mainEntityOfPage": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can the old heater’s rating describe the proposed replacement?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Keep the existing equipment record and exact proposed model separate. Confirm the actual supplied appliance, fuel configuration and applicable rating evidence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which RX199iN figure is used in the example?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The natural-gas example uses its published 199,000 BTU/h maximum gas consumption, not the 15,000 minimum. With a fictional 60,000 BTU/h retained furnace, the defined pair subtotal is 259,000 BTU/h, not supply approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a replacement mean the existing vent can be reused?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The exact replacement instructions and actual conditions require qualified review. A photograph or an older functioning appliance does not establish reuse suitability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do the hypothetical route totals mean?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Shared segments 12 and 16 feet total 28. The heater branch adds 24 for 52 feet; the furnace branch adds 9 for 37. The distinct network totals 61 feet. Adding both paths gives 89 by counting the shared 28 twice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the planner size piping or approve meter capacity?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It records technical information and sums entered lengths and known inputs. It does not calculate pressure loss, size piping, establish meter capacity or determine installation feasibility."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this a documented Killarney customer installation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The route, retained furnace input and replacement examples are hypothetical. The manufacturer equipment information is sourced separately, and the actual property requires its own permissions and professional assessment."
+            }
+          }
+        ]
+      }
+    ],
+    "discovery": {
+      "home": true,
+      "blog": true,
+      "feed": true,
+      "sitemap": true
+    },
+    "homeBlogImageSame": true,
+    "heroExpectedHashMatch": true,
+    "images": {
+      "og:image": {
+        "sha256": "6aa7306e244938972b8a16bbb74727527e704fd86c1fef11497914b721ed5023",
+        "expectedHashMatch": true,
+        "url": "https://www.gasfitter.ca/images/killarney-water-heater-replacement-nameplate-manual-document-packet.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/killarney-water-heater-replacement-nameplate-manual-document-packet.jpg",
+        "status": 200
+      },
+      "twitter:image": {
+        "sha256": "6aa7306e244938972b8a16bbb74727527e704fd86c1fef11497914b721ed5023",
+        "expectedHashMatch": true,
+        "url": "https://www.gasfitter.ca/images/killarney-water-heater-replacement-nameplate-manual-document-packet.jpg",
+        "finalURL": "https://www.gasfitter.ca/images/killarney-water-heater-replacement-nameplate-manual-document-packet.jpg",
+        "status": 200
+      }
+    },
+    "decodedDimensionsEvidence": "/private/tmp/gasfitter-dec6/production-artifacts/hero.jpg\n  pixelWidth: 1600\n  pixelHeight: 900\n",
+    "image1600x900": true,
+    "sourceAccessNote": "Client403 is access restriction, not outage. Primary verification separate. Browser/provider root-owned.",
+    "sources": [
+      {
+        "url": "https://www.rinnai.ca/residential/product-detail/rx199in",
+        "status": 200,
+        "finalURL": "https://www.rinnai.ca/residential/product-detail/rx199in"
+      },
+      {
+        "url": "https://rinnai.widen.net/content/o2yxhloki9/original/100000883%2803%29%20SENSEI%20RX%20Residential%20Condensing%20Spec%20Sheet-English.pdf?u=dayyv3&download=true",
+        "status": 200,
+        "finalURL": "https://cf-store.widencdn.net/rinnai/4/1/a/41a6cee6-bab8-4a78-8daf-acd23c8c80b1.pdf?response-content-disposition=attachment%3B%20filename%3D%22100000883%2803%29%20SENSEI%20RX%20Residential%20Condensing%20Spec%20Sheet-English.pdf%22&response-content-type=application%2Fpdf&Expires=1796583950&Signature=HjWv2Dp-C7HiPbVAcK14z3KNsXTqICjrlGv-ukr6YvMpuf7-t4wqTmPRzgDEvS-7U4MnuZFQr1vvPR6Sx4kS~tBrepDl6RdYsTvYNNpu8~LqjfJPz9WrCaTr2TucF~H6TnZVahIfSGw43JAN3yKBfarZem4B3bkA4UT5FeeWOxsaKRuxmd7Llkv4eiCA20VzaBbi8sikUaJhxE9SOu-9yxWFM6nT2h9kWl0q2KfrYW-51NonynQboJ2iFtJ38jYUVmsTR-zE52pVHDsAsOFgEhf2Z6UznnW6oWiKBYhzQ2QFvUAuDZqjLjMNiwYfj3kXqPqjI2mmvg8Fojg2uOsDGA__&Key-Pair-Id=APKAJD5XONOBVWWOA65A"
+      },
+      {
+        "url": "https://rinnai.widen.net/content/l2ijec4uvv/original/100000839%20SENSEI%20RX%20Residential%20Installation%20and%20Operation%20Manual.pdf?u=dayyv3&download=true",
+        "status": 200,
+        "finalURL": "https://cf-store.widencdn.net/rinnai/0/5/2/052e7217-545b-43b4-b5c0-fa9e5d67e694.pdf?response-content-disposition=attachment%3B%20filename%3D%22100000839%20SENSEI%20RX%20Residential%20Installation%20and%20Operation%20Manual.pdf%22&response-content-type=application%2Fpdf&Expires=1796583950&Signature=WQUTcMallIHRiWZ~geANtJs3CeCzTaUFTcpKCUrznV-lzlQRyBh2FP5o-JCevX4nDlTYmVrrNpbf39fGU5c~Ub4afw5dfGCn3jXo-QQoCW3IKsaZ2uOIqDbd5Llr-BJPKZVjGL2c8BW0vxSUjIMk1FOfAZ6Xin8fus56U190RmGYInavrkThKXt5QHHyYka0pCy5ksKakD23-VKjL1H0-VKB444MmxQHp31Z6PeuI6LiEIsgE-XBsOWWVAcu1QhGckPRpr-ML0Rbj4A4sP9mGw1JzlkhxPiIxSggsu4oHKrUZPFiS5SWgeSKd4CZ6SUt9-bOyi2Gq97z7QvMjH0~1g__&Key-Pair-Id=APKAJD5XONOBVWWOA65A"
+      },
+      {
+        "url": "https://vancouver.ca/news-calendar/killarney.aspx",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "status": 200,
+        "finalURL": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting"
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+        "status": 200,
+        "finalURL": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences"
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "status": 200,
+        "finalURL": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "status": 200,
+        "finalURL": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "url": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/",
+        "status": 200,
+        "finalURL": "https://www.gasfitter.ca/kensington-cedar-cottage-gas-cooktop-equipment-inventory/"
+      },
+      {
+        "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "status": 200,
+        "finalURL": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/"
+      }
+    ]
+  },
+  "sourceTransaction": {
+    "repository_full_name": "SHTFTV/gasfitter-ca",
+    "base": "5a792381587095d97151d5ad1b1c925c2219aff8",
+    "head": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
+    "status": "ahead",
+    "ahead_by": 2,
+    "behind_by": 0,
+    "total_commits": 2,
+    "too_large": null,
+    "base_commit": {
+      "sha": "5a792381587095d97151d5ad1b1c925c2219aff8",
+      "url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/commits/5a792381587095d97151d5ad1b1c925c2219aff8",
+      "html_url": "https://github.com/SHTFTV/gasfitter-ca/commit/5a792381587095d97151d5ad1b1c925c2219aff8"
+    },
+    "merge_base_commit": {
+      "sha": "5a792381587095d97151d5ad1b1c925c2219aff8",
+      "url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/commits/5a792381587095d97151d5ad1b1c925c2219aff8",
+      "html_url": "https://github.com/SHTFTV/gasfitter-ca/commit/5a792381587095d97151d5ad1b1c925c2219aff8"
+    },
+    "files": [
+      {
+        "filename": "operations/dec6-killarney/image-provenance.json",
+        "status": "added",
+        "additions": 62,
+        "deletions": 0,
+        "changes": 62,
+        "previous_filename": null
+      },
+      {
+        "filename": "operations/dec6-killarney/source-review.json",
+        "status": "added",
+        "additions": 128,
+        "deletions": 0,
+        "changes": 128,
+        "previous_filename": null
+      },
+      {
+        "filename": "operations/lease-claims/2026-12-06.json",
+        "status": "added",
+        "additions": 54,
+        "deletions": 0,
+        "changes": 54,
+        "previous_filename": null
+      },
+      {
+        "filename": "operations/publisher-state.json",
+        "status": "modified",
+        "additions": 10,
+        "deletions": 1,
+        "changes": 11,
+        "previous_filename": null
+      },
+      {
+        "filename": "operations/publishing-run-2026-12-06.json",
+        "status": "added",
+        "additions": 900,
+        "deletions": 0,
+        "changes": 900,
+        "previous_filename": null
+      },
+      {
+        "filename": "operations/vancouver-editorial-queue.json",
+        "status": "modified",
+        "additions": 23,
+        "deletions": 11,
+        "changes": 34,
+        "previous_filename": null
+      },
+      {
+        "filename": "public/images/killarney-water-heater-replacement-nameplate-manual-document-packet.jpg",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0,
+        "previous_filename": null
+      },
+      {
+        "filename": "src/vancouver-guides.json",
+        "status": "modified",
+        "additions": 198,
+        "deletions": 0,
+        "changes": 198,
+        "previous_filename": null
+      }
+    ]
+  },
+  "immediatePublicationBoundary": {
+    "head": "ddbcbec5890e0c7825e312a24de49ed203977d01",
+    "lease": {
+      "owner": "codex:publish-daily-vancouver-gas-guide",
+      "jobId": "publish-daily-vancouver-gas-guide:2026-12-06T16:59:23.824Z",
+      "nonce": "e08a3f44-97d0-4a68-a9e0-e0c1f18cc204",
+      "order": 19,
+      "date": "2026-12-06",
+      "expectedHead": "5a792381587095d97151d5ad1b1c925c2219aff8",
+      "claimedAt": "2026-12-06T17:01:30.620Z",
+      "expiresAt": "2026-12-06T17:31:30.620Z"
+    },
+    "sotSha": "630a20c54a5159030461802631c55095fdfa30e7",
+    "checkedAt": "2026-12-06T17:16:46.891Z"
+  },
+  "sourceBinding": {
+    "publicationMode": "source-writing",
+    "runtimeSourceCommit": "5a792381587095d97151d5ad1b1c925c2219aff8",
+    "deploymentSourceCommit": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
+    "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+    "providerVerified": true,
+    "changedPaths": [
+      "operations/dec6-killarney/image-provenance.json",
+      "operations/dec6-killarney/source-review.json",
+      "operations/lease-claims/2026-12-06.json",
+      "operations/publisher-state.json",
+      "operations/publishing-run-2026-12-06.json",
+      "operations/vancouver-editorial-queue.json",
+      "public/images/killarney-water-heater-replacement-nameplate-manual-document-packet.jpg",
+      "src/vancouver-guides.json"
+    ],
+    "protectedRuntimeAndSotUnchanged": true,
+    "actualExecution": "Existing Codex heartbeat, not GitHub Actions or independent cloud worker. No unattended role attestation invented."
+  },
+  "operationally_complete": false,
+  "remainingGates": [
+    "Existing phone planner horizontal clipping requires a separately verified repair; functions and arithmetic passed.",
+    "Native unattended worker/checker/supervisor/external-watchdog proof is not established.",
+    "Bing pending: no Webmaster API key configured in GSC Wizard; actual ownership/index status unknown."
+  ],
+  "sourceAccess": {
+    "municipal": "Direct HTTPS client received403forCityKillarney/gaspermit; currentofficialreaderverification retained in source-review. This is client access restriction, not a production outage.",
+    "otherCitations": "Current manufacturer page/spec/manual,TSBC,Fortis and internal related URLs all directHTTPS200."
+  },
+  "independentFinalInvariants": {
+    "checkedAt": "2026-12-06T17:22:17.869136+00:00",
+    "expectedProductionSource": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
+    "rootProviderReady": "dpl_JBzMRouiF3EQnhYbcEKaHg6pw4oG",
+    "basis": "Local prepared source/state and retained boundary plus static/HTTP receipts; provider and actual browser checked by root.",
+    "leaseNull": true,
+    "dec6CompletedExactlyOnce": true,
+    "oldCompletedDatesPreserved": true,
+    "soleOwnerUnchanged": true,
+    "oldHistoryExact": true,
+    "oneNewOrder19History": true,
+    "failuresExact": true,
+    "exceptionsExact": true,
+    "prior20GuidesExact": true,
+    "oneDec6Guide": true,
+    "oneDec6QueuePublished": true,
+    "order19QueuePublished": true,
+    "protectedExact": {
+      "operations/site-sot.json": true,
+      "operations/PUBLISHER-LEASE.md": true,
+      "scripts/publisher-lease.mjs": true
+    },
+    "staticReceiptReviewed": true,
+    "productionReceiptContentPass": true,
+    "productionDiscovery": {
+      "home": true,
+      "blog": true,
+      "feed": true,
+      "sitemap": true
+    },
+    "visualQA": "Root reports article/card/FAQ/source navigation desktop1440/phone390 passed; existing planner phone clipping remains explicitly unresolved.",
+    "canonicalMutations": false,
+    "verdict": "PASS_INVARIANTS_WITH_EXISTING_PLANNER_VISUAL_LIMIT"
+  }
 }
