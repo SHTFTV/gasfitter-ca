@@ -1,0 +1,62 @@
+{
+  "status": "PASS_MANUFACTURER_MEDIA_AND_TECHNICAL_SOURCE",
+  "model": "RinnaiRX199iN",
+  "configuredFuel": "Naturalgasexample;actualratingplate/configurationqualifiedassessmentrequired",
+  "canadianProductUrl": "https://www.rinnai.ca/residential/product-detail/rx199in",
+  "productRead": "CurrentofficialCanadianpageRX199iNminimum15000maximum199000BTU;NGorpropaneversions/configurationmustbeconfirmed",
+  "maximumGasInputBTUh": 199000,
+  "minimumGasInputBTUh": 15000,
+  "inputEvidence": "Specification100000883(03)10/2026printedp2TECHNICALSPECIFICATIONS:RX199iMaximumGasConsumptionBtu/h199000;Minimum15000. CanadianpageRX199iNcrossidentity. Notthermaloutputorflowguarantee.",
+  "specUrl": "https://rinnai.widen.net/content/o2yxhloki9/original/100000883%2803%29%20SENSEI%20RX%20Residential%20Condensing%20Spec%20Sheet-English.pdf?u=dayyv3&download=true",
+  "manualUrl": "https://rinnai.widen.net/content/l2ijec4uvv/original/100000839%20SENSEI%20RX%20Residential%20Installation%20and%20Operation%20Manual.pdf?u=dayyv3&download=true",
+  "specHTTP": 200,
+  "manualHTTP": 200,
+  "specSha256": "efe46655476981a9a4e97b2f785cd44b506b3d3ac622eb7059e4c7ada5df62bf",
+  "manualSha256": "e71b44361e54d3aede15b9501aeb74e4dd025ccddc86d9e18d8c41c1ed2c7ec6",
+  "photoUrl": "https://rinnai.widen.net/content/blzlu54nce/original/SENSEI%20RX%20and%20RXP_straight%20on.png?u=dayyv3&download=true",
+  "photoHTTP": 200,
+  "nativeDimensions": [
+    2236,
+    2990
+  ],
+  "originalSha256": "47096acbad2faafe8870619abbc4bdf0336aed2c53122a66168e63d7066d5e06",
+  "finalDimensions": [
+    1600,
+    900
+  ],
+  "finalSha256": "6aa7306e244938972b8a16bbb74727527e704fd86c1fef11497914b721ed5023",
+  "operation": "Exactbyte reuseofpreviousapprovedGasfitter.ca1600x900manufacturerRX/RXPpackshotcomposition,wholeunitandlegibleownlabelpreserved.Noresampling/generation/upscalingorstorytextchange.",
+  "credit": "Rinnai officialRX/RXPseriesproductphotograph linkedfromCanadianRX199iNpage; source-preservingGasfitter.ca composition. Not a Killarneycustomerinstallation. Owner-directedmanufacturereditorialuse; no licence/partnership/endorsementclaim.",
+  "rejectedTankMedia": [
+    {
+      "model": "BradfordWhiteRG240T6NCanada",
+      "photoNative": [
+        600,
+        600
+      ],
+      "photoUrl": "https://bradfordwhitecorp.s3.amazonaws.com/wp-content/uploads/thumb_product_canada_residential_gas_atmospheric_vent_RG240T6N_wr_spec_c1101.jpg",
+      "specOriginalPhotoNative": [
+        707,
+        1378
+      ],
+      "mediaGate": "FAILundersized"
+    },
+    {
+      "model": "RheemMaximus50gallonfamily",
+      "photoNative": [
+        2000,
+        1125
+      ],
+      "photoUrl": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/RhPROFPrestige_Maximus_SuperHiEff_Premium_50Gal_Basement_LoRes.jpg",
+      "sourcePage": "https://www.rheem.ca/maximus/",
+      "mediaGate": "NativepixelsPASS;visuallymanufacturerpromotionalcomposite/renderuncertainrealphotograph,rootreviewpending.Modelnotselected/inputnotassigned."
+    }
+  ],
+  "rheemDecision": "Rootvisuallyidentifiedrenderedscene;rejectedreal-photoevidence,notused.",
+  "localVisualQA": "PASSwholeappliance/ventcollarsandownlabelvisible;rootproductiondesktopphoneuntestedhere",
+  "boundaries": [
+    "No installationfeasibility,sizing,metercapacityapproval",
+    "No unlimitedfloworcapacitypromise",
+    "No generalizedpermitexemption;currentmunicipal/provincialcase-specificassessment"
+  ]
+}

@@ -1,0 +1,900 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-06",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "trigger": "2026-12-06T16:59:23.824Z",
+  "status": "source-completion-production-verification-pending",
+  "url": "https://www.gasfitter.ca/killarney-water-heater-replacement-nameplate-manual-document-packet/",
+  "slug": "killarney-water-heater-replacement-nameplate-manual-document-packet",
+  "bodyWordCount": 2173,
+  "bodyWordsWhitespace": 2166,
+  "claimCommit": "ddbcbec5890e0c7825e312a24de49ed203977d01",
+  "contentCommit": null,
+  "deployment": null,
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-06T16:59:23.824Z",
+    "nonce": "e08a3f44-97d0-4a68-a9e0-e0c1f18cc204",
+    "order": 19,
+    "date": "2026-12-06",
+    "expectedHead": "5a792381587095d97151d5ad1b1c925c2219aff8",
+    "claimedAt": "2026-12-06T17:01:30.620Z",
+    "expiresAt": "2026-12-06T17:31:30.620Z"
+  },
+  "sourceBoundary": {
+    "head": "ddbcbec5890e0c7825e312a24de49ed203977d01",
+    "state": {
+      "site": "gasfitter.ca",
+      "version": 1,
+      "soleOwner": "codex:publish-daily-vancouver-gas-guide",
+      "lease": {
+        "owner": "codex:publish-daily-vancouver-gas-guide",
+        "jobId": "publish-daily-vancouver-gas-guide:2026-12-06T16:59:23.824Z",
+        "nonce": "e08a3f44-97d0-4a68-a9e0-e0c1f18cc204",
+        "order": 19,
+        "date": "2026-12-06",
+        "expectedHead": "5a792381587095d97151d5ad1b1c925c2219aff8",
+        "claimedAt": "2026-12-06T17:01:30.620Z",
+        "expiresAt": "2026-12-06T17:31:30.620Z"
+      },
+      "completedDates": [
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "history": [
+        {
+          "owner": "codex:publish-daily-vancouver-gas-guide",
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-13T17:52:57.647Z",
+          "nonce": "0f7af384-3367-4c96-8b99-346002d42220",
+          "order": 6,
+          "date": "2026-11-13",
+          "expectedHead": "21534f649448254dec194df57980695c7b94898c",
+          "claimedAt": "2026-11-13T17:53:42.303Z",
+          "expiresAt": "2026-11-13T18:23:42.303Z",
+          "result": "reconciled-absent",
+          "finishedAt": "2026-11-17T03:38:51.059Z",
+          "proofRef": "operations/lease-recovery-2026-11-16.json",
+          "evidence": {
+            "sourceHead": "4e617b50ad28262442771a0db58979f395d4a6b1",
+            "writerStopped": true,
+            "proofRef": "operations/lease-recovery-2026-11-16.json",
+            "slug": "fairview-strata-gas-range-permissions-shared-load",
+            "publication": "absent",
+            "checkedAt": "2026-11-17T03:38:50.884400+00:00",
+            "sourceChecked": true,
+            "liveChecked": true,
+            "liveUrl": "https://www.gasfitter.ca/fairview-strata-gas-range-permissions-shared-load/",
+            "observedCanonical": "https://www.gasfitter.ca/",
+            "checkedDiscovery": [
+              "https://www.gasfitter.ca/blog/",
+              "https://www.gasfitter.ca/feed.xml",
+              "https://www.gasfitter.ca/sitemap.xml"
+            ],
+            "writerStatus": "target thread notLoaded; November13 source receipt explicitly stopped; unchanged main since November14"
+          }
+        },
+        {
+          "owner": "codex:publish-daily-vancouver-gas-guide",
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-17T19:46:10.781Z",
+          "nonce": "4a39cfd3-2c6b-4de6-9521-590cdb9390e1",
+          "order": 6,
+          "date": "2026-11-17",
+          "expectedHead": "471dc85f4e407a209fb36e290dbda1da2168b7e8",
+          "claimedAt": "2026-11-17T19:48:22.321Z",
+          "expiresAt": "2026-11-17T20:18:22.321Z",
+          "result": "reconciled-absent",
+          "finishedAt": "2026-11-17T20:30:08.960Z",
+          "proofRef": "operations/publishing-run-2026-11-17.json",
+          "evidence": {
+            "sourceHead": "5bac8f3afedac7131a7d09f29d60afb37a3c9fdb",
+            "writerStopped": true,
+            "proofRef": "operations/publishing-run-2026-11-17.json",
+            "slug": "fairview-strata-gas-range-permissions-shared-load",
+            "publication": "absent",
+            "checkedAt": "2026-11-17T20:30:08.254Z",
+            "sourceChecked": true,
+            "liveChecked": true,
+            "observedCanonical": "https://www.gasfitter.ca/",
+            "checkedDiscovery": [
+              "/blog/",
+              "/feed.xml",
+              "/sitemap.xml"
+            ],
+            "reason": "Real-browser createBrowserTab call took2375seconds, exceeding30minute lease; no expired-lease publication allowed."
+          }
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:manual-2026-11-23",
+          "order": 6,
+          "date": "2026-11-23",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-11-23.json",
+          "finishedAt": "2026-11-23T17:12:28.560Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-24T16:58:51.687Z",
+          "order": 7,
+          "date": "2026-11-24",
+          "result": "failed",
+          "proofRef": "operations/publishing-run-2026-11-24.json",
+          "finishedAt": "2026-11-24T17:02:03.886Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-24T16:58:51.687Z:retry1",
+          "order": 9,
+          "date": "2026-11-24",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-11-24.json",
+          "finishedAt": "2026-11-24T17:13:38.958Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:manual-recovery-2026-11-25",
+          "order": 7,
+          "date": "2026-11-25",
+          "result": "failed",
+          "proofRef": "operations/publishing-run-2026-11-25.json",
+          "finishedAt": "2026-11-26T04:26:47.024Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:manual-recovery-2026-11-25:retry1",
+          "order": 11,
+          "date": "2026-11-25",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-11-25.json",
+          "finishedAt": "2026-11-26T04:53:26.738Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-26T19:41:01.418Z",
+          "order": 5,
+          "date": "2026-11-26",
+          "result": "failed",
+          "proofRef": "operations/publishing-run-2026-11-26.json",
+          "finishedAt": "2026-11-26T19:50:17.417Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:owner-import-2026-11-26",
+          "order": 32,
+          "date": "2026-11-26",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-11-26.json",
+          "finishedAt": "2026-11-26T20:12:17.883Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-27T16:58:59.910Z",
+          "order": 4,
+          "date": "2026-11-27",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-11-27.json",
+          "finishedAt": "2026-11-27T17:27:07.610Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-28T17:23:20.403Z",
+          "order": 5,
+          "date": "2026-11-28",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-11-28.json",
+          "finishedAt": "2026-11-28T17:51:46.829Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z",
+          "order": 7,
+          "date": "2026-11-29",
+          "result": "failed",
+          "proofRef": "operations/furnace-media-hold-2026-11-29.json",
+          "finishedAt": "2026-11-29T17:11:04.932Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-29T17:03:45.557Z:eligible-retry1",
+          "order": 12,
+          "date": "2026-11-29",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-11-29.json",
+          "finishedAt": "2026-11-29T17:19:18.260Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-11-30T17:02:23.123Z",
+          "order": 13,
+          "date": "2026-11-30",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-11-30.json",
+          "finishedAt": "2026-11-30T17:15:18.219Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-12-01T17:04:48.590Z",
+          "order": 8,
+          "date": "2026-12-01",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-12-01.json",
+          "finishedAt": "2026-12-01T17:17:35.754Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-12-02T16:56:48.027Z",
+          "order": 14,
+          "date": "2026-12-02",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-12-02.json",
+          "finishedAt": "2026-12-02T17:17:32.845Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-12-03T17:57:30.303Z",
+          "order": 10,
+          "date": "2026-12-03",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-12-03.json",
+          "finishedAt": "2026-12-03T18:14:17.153Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-12-04T17:04:25.151Z",
+          "order": 15,
+          "date": "2026-12-04",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-12-04.json",
+          "finishedAt": "2026-12-04T17:17:36.890Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z",
+          "order": 16,
+          "date": "2026-12-05",
+          "result": "failed",
+          "proofRef": "operations/pool-heater-media-hold-2026-12-05.json",
+          "finishedAt": "2026-12-05T17:15:39.819Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry1",
+          "order": 17,
+          "date": "2026-12-05",
+          "result": "failed",
+          "proofRef": "operations/arbutus-furnace-source-hold-2026-12-05.json",
+          "finishedAt": "2026-12-05T17:28:59.389Z"
+        },
+        {
+          "jobId": "publish-daily-vancouver-gas-guide:2026-12-05T17:01:08.837Z:eligible-retry2",
+          "order": 18,
+          "date": "2026-12-05",
+          "result": "published",
+          "proofRef": "operations/publishing-run-2026-12-05.json",
+          "finishedAt": "2026-12-05T17:43:43.318Z"
+        }
+      ],
+      "failures": [
+        {
+          "order": 7,
+          "attempts": 3,
+          "nextAttemptAt": "2026-11-29T17:19:04.932Z",
+          "reasonRef": "operations/furnace-media-hold-2026-11-29.json"
+        },
+        {
+          "order": 5,
+          "attempts": 1,
+          "nextAttemptAt": "2026-11-26T19:52:17.417Z",
+          "reasonRef": "operations/publishing-run-2026-11-26.json"
+        },
+        {
+          "order": 16,
+          "attempts": 1,
+          "nextAttemptAt": "2026-12-05T17:17:39.819Z",
+          "reasonRef": "operations/pool-heater-media-hold-2026-12-05.json"
+        },
+        {
+          "order": 17,
+          "attempts": 1,
+          "nextAttemptAt": "2026-12-05T17:30:59.389Z",
+          "reasonRef": "operations/arbutus-furnace-source-hold-2026-12-05.json"
+        }
+      ],
+      "proofBoundary": "State and proposal guard prepared for existing Codex writer; production CAS claim/finish adoption requires actual run evidence. No native cloud writer implied.",
+      "exceptionHistory": [
+        {
+          "id": "gasfitter-ca:2026-11-29:how-to-get-a-gas-line-run-to-your-bbq",
+          "owner": "codex:publish-daily-vancouver-gas-guide",
+          "jobId": "publish-daily-vancouver-gas-guide:owner-exception:2026-11-29:bbq",
+          "date": "2026-11-29",
+          "slug": "how-to-get-a-gas-line-run-to-your-bbq",
+          "payloadHash": "691cce5053c421bd9222a00d6b1829d4341bda42c9061087f6ebede72f1f3f81",
+          "approvalRef": "owner-approved-nov29-prepared-batch-via-coordinator-01a1d11b-2167-7e91-9df6-f41587937551",
+          "claimHead": "3d9811c431a98c56439d62be57a92aca7c1f4746",
+          "finishHead": "585bb510155c69c501a0e05cb0448f047168f54f",
+          "proofRef": "operations/bbq-exception-release-2026-11-29.json",
+          "result": "source-committed",
+          "finishedAt": "2026-11-29T21:23:26.418Z"
+        },
+        {
+          "id": "gasfitter-ca:2026-11-30:carbon-monoxide-warning-signs-in-the-home",
+          "owner": "codex:publish-daily-vancouver-gas-guide",
+          "jobId": "owner-extra-co:2026-11-30:get-them-all-live",
+          "date": "2026-11-30",
+          "slug": "carbon-monoxide-warning-signs-in-the-home",
+          "payloadHash": "035cddd65dbd396133ecff64714685be0afd3fc5e81fe355f7136554df969f63",
+          "approvalRef": "owner-direct-2026-11-30-get-them-all-live-lets-keep-going-six-remaining-including-gas-co",
+          "claimHead": "32bacfe2761281b14549c8c423684faac1e18b50",
+          "finishHead": "ca36c1dc2c3489ee85a9ede1dc727d64c2b35c77",
+          "proofRef": "operations/co-extra-release-2026-11-30.json",
+          "result": "source-committed",
+          "finishedAt": "2026-11-30T19:56:27.916Z"
+        }
+      ]
+    },
+    "sotSha": "630a20c54a5159030461802631c55095fdfa30e7",
+    "checkedAt": "2026-12-06T17:14:19.780Z"
+  },
+  "canonicalPolicy": {
+    "sotRevision": 4,
+    "sotBlob": "630a20c54a5159030461802631c55095fdfa30e7",
+    "operatingStandardVersion": 2,
+    "qualityPolicyVersion": 1,
+    "loadedFresh": true
+  },
+  "preview": "Static full body/schema/image/discovery and prior20 PASS;147routes",
+  "editorial": {
+    "checkedAt": "2026-12-06T17:12:08.419388+00:00",
+    "verdict": "PASS_NO_FATAL_EDITORIAL_ISSUE",
+    "articleSHA256": "c60f92702a40a49709d1210ab7dd860aefe06d4a31d0c3d3f2fa1e988b74a299",
+    "bodyWordsWhitespace": 2166,
+    "bodyWordsRegex": 2173,
+    "faqCount": 6,
+    "priorGuidesCompared": 20,
+    "exactPriorParagraphDuplicates": [],
+    "originality": "Document-packet handover intent differs from Renfrew concealed-route planning and Kensington inventory-status guide. Common arithmetic/safety boundaries recur but document identity/revisions, oldinvoice-versus-nameplate, manual/spec distinctions and trade interfaces develop useful original examples.",
+    "modelEvidence": "Manufacturer reviewer receipt confirms CanadianRX199iN min15000 max199000 gasconsumption, exactOct2026spec andmanual. No independent fullPDFre-extraction here.",
+    "arithmetic": "12+16shared28;heater52;furnace37;network61;pathsum89 doublecounts28.199000max+fictional60000=259000 scopedpair only.",
+    "permitScope": "ActualCity/TSBCjurisdiction conditional, replacements/removals included; no blanket exemption, blanketmechanical/electricalpermitclaim or unverifiedcodeeditionassertion.",
+    "safetyAndClaims": "NoDIYtests/connections/ventdimensions,pipe sizing/pressureloss/capacity/feasibilityapproval. Gas/plumbing/water/electrical/vent/access responsibilities separate. No actual customer/property invention or unlimitedhotwater/flowpromise.",
+    "faq": "Sixanswers consistentwithbody and sourcedfacts.",
+    "canonicalMutations": false
+  },
+  "search": {
+    "property": {
+      "siteUrl": "sc-domain:gasfitter.ca",
+      "tags": [],
+      "dataSource": "GSC",
+      "ga4PropertyId": null,
+      "permissionLevel": "siteOwner",
+      "readable": true,
+      "activated": true,
+      "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+      "gscScope": "full"
+    },
+    "performance": {
+      "siteUrl": "sc-domain:gasfitter.ca",
+      "range": {
+        "startDate": "2026-11-06",
+        "endDate": "2026-12-03",
+        "days": 28
+      },
+      "comparison": {
+        "startDate": "2026-10-09",
+        "endDate": "2026-11-05"
+      },
+      "current": {
+        "clicks": 65,
+        "impressions": 13299,
+        "ctr": 0.4887585532746823,
+        "avgPosition": 26.546657643431836
+      },
+      "previous": {
+        "clicks": 59,
+        "impressions": 11313,
+        "ctr": 0.5215239105453903,
+        "avgPosition": 23.61168567135154
+      },
+      "deltas": {
+        "clicks": 6,
+        "impressions": 1986,
+        "ctrPoints": -0.03276535727070795,
+        "positionDelta": 2.9349719720802945
+      },
+      "ordering": {
+        "dailyRows": {
+          "sortedBy": "date",
+          "sortOrder": "asc"
+        },
+        "previousDailyRows": {
+          "sortedBy": "date",
+          "sortOrder": "asc"
+        }
+      },
+      "dailyRows": [
+        {
+          "date": "2026-11-06",
+          "clicks": 1,
+          "impressions": 410,
+          "ctr": 0.24390243902439024,
+          "position": 26.119512195121953
+        },
+        {
+          "date": "2026-11-07",
+          "clicks": 3,
+          "impressions": 292,
+          "ctr": 1.0273972602739725,
+          "position": 29.623287671232877
+        },
+        {
+          "date": "2026-11-08",
+          "clicks": 1,
+          "impressions": 318,
+          "ctr": 0.3144654088050315,
+          "position": 33.075471698113205
+        },
+        {
+          "date": "2026-11-09",
+          "clicks": 3,
+          "impressions": 490,
+          "ctr": 0.6122448979591837,
+          "position": 28.083673469387755
+        },
+        {
+          "date": "2026-11-10",
+          "clicks": 0,
+          "impressions": 391,
+          "ctr": 0,
+          "position": 25.25319693094629
+        },
+        {
+          "date": "2026-11-11",
+          "clicks": 2,
+          "impressions": 344,
+          "ctr": 0.5813953488372093,
+          "position": 28.561046511627907
+        },
+        {
+          "date": "2026-11-12",
+          "clicks": 0,
+          "impressions": 392,
+          "ctr": 0,
+          "position": 31.31122448979592
+        },
+        {
+          "date": "2026-11-13",
+          "clicks": 1,
+          "impressions": 436,
+          "ctr": 0.22935779816513763,
+          "position": 27.855504587155963
+        },
+        {
+          "date": "2026-11-14",
+          "clicks": 1,
+          "impressions": 376,
+          "ctr": 0.26595744680851063,
+          "position": 25.925531914893618
+        },
+        {
+          "date": "2026-11-15",
+          "clicks": 1,
+          "impressions": 378,
+          "ctr": 0.26455026455026454,
+          "position": 27.333333333333332
+        },
+        {
+          "date": "2026-11-16",
+          "clicks": 6,
+          "impressions": 572,
+          "ctr": 1.048951048951049,
+          "position": 25.903846153846153
+        },
+        {
+          "date": "2026-11-17",
+          "clicks": 3,
+          "impressions": 457,
+          "ctr": 0.6564551422319475,
+          "position": 18.9890590809628
+        },
+        {
+          "date": "2026-11-18",
+          "clicks": 1,
+          "impressions": 520,
+          "ctr": 0.19230769230769232,
+          "position": 22.95
+        },
+        {
+          "date": "2026-11-19",
+          "clicks": 3,
+          "impressions": 582,
+          "ctr": 0.5154639175257731,
+          "position": 25.61512027491409
+        },
+        {
+          "date": "2026-11-20",
+          "clicks": 3,
+          "impressions": 455,
+          "ctr": 0.6593406593406593,
+          "position": 25.094505494505494
+        },
+        {
+          "date": "2026-11-21",
+          "clicks": 0,
+          "impressions": 358,
+          "ctr": 0,
+          "position": 29.578212290502794
+        },
+        {
+          "date": "2026-11-22",
+          "clicks": 0,
+          "impressions": 397,
+          "ctr": 0,
+          "position": 29.15869017632242
+        },
+        {
+          "date": "2026-11-23",
+          "clicks": 6,
+          "impressions": 551,
+          "ctr": 1.0889292196007259,
+          "position": 24.297640653357533
+        },
+        {
+          "date": "2026-11-24",
+          "clicks": 1,
+          "impressions": 466,
+          "ctr": 0.2145922746781116,
+          "position": 25.78969957081545
+        },
+        {
+          "date": "2026-11-25",
+          "clicks": 6,
+          "impressions": 510,
+          "ctr": 1.1764705882352942,
+          "position": 27.67843137254902
+        },
+        {
+          "date": "2026-11-26",
+          "clicks": 3,
+          "impressions": 608,
+          "ctr": 0.4934210526315789,
+          "position": 25.467105263157894
+        },
+        {
+          "date": "2026-11-27",
+          "clicks": 5,
+          "impressions": 502,
+          "ctr": 0.9960159362549801,
+          "position": 28.03784860557769
+        },
+        {
+          "date": "2026-11-28",
+          "clicks": 1,
+          "impressions": 520,
+          "ctr": 0.19230769230769232,
+          "position": 28.559615384615384
+        },
+        {
+          "date": "2026-11-29",
+          "clicks": 0,
+          "impressions": 481,
+          "ctr": 0,
+          "position": 28.717255717255718
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 6,
+          "impressions": 763,
+          "ctr": 0.7863695937090431,
+          "position": 26.165137614678898
+        },
+        {
+          "date": "2026-12-01",
+          "clicks": 3,
+          "impressions": 559,
+          "ctr": 0.5366726296958855,
+          "position": 24.08944543828265
+        },
+        {
+          "date": "2026-12-02",
+          "clicks": 2,
+          "impressions": 580,
+          "ctr": 0.3448275862068966,
+          "position": 25.486206896551725
+        },
+        {
+          "date": "2026-12-03",
+          "clicks": 3,
+          "impressions": 591,
+          "ctr": 0.5076142131979695,
+          "position": 25.94077834179357
+        }
+      ],
+      "previousDailyRows": [
+        {
+          "date": "2026-10-09",
+          "clicks": 1,
+          "impressions": 362,
+          "ctr": 0.2762430939226519,
+          "position": 15.295580110497237
+        },
+        {
+          "date": "2026-10-10",
+          "clicks": 1,
+          "impressions": 261,
+          "ctr": 0.38314176245210724,
+          "position": 18.490421455938698
+        },
+        {
+          "date": "2026-10-11",
+          "clicks": 3,
+          "impressions": 241,
+          "ctr": 1.2448132780082988,
+          "position": 15.464730290456432
+        },
+        {
+          "date": "2026-10-12",
+          "clicks": 0,
+          "impressions": 284,
+          "ctr": 0,
+          "position": 18.22887323943662
+        },
+        {
+          "date": "2026-10-13",
+          "clicks": 5,
+          "impressions": 452,
+          "ctr": 1.1061946902654867,
+          "position": 17.059734513274336
+        },
+        {
+          "date": "2026-10-14",
+          "clicks": 3,
+          "impressions": 432,
+          "ctr": 0.6944444444444444,
+          "position": 20.939814814814813
+        },
+        {
+          "date": "2026-10-15",
+          "clicks": 0,
+          "impressions": 419,
+          "ctr": 0,
+          "position": 22.276849642004773
+        },
+        {
+          "date": "2026-10-16",
+          "clicks": 4,
+          "impressions": 464,
+          "ctr": 0.8620689655172413,
+          "position": 20.713362068965516
+        },
+        {
+          "date": "2026-10-17",
+          "clicks": 1,
+          "impressions": 317,
+          "ctr": 0.31545741324921134,
+          "position": 22.201892744479494
+        },
+        {
+          "date": "2026-10-18",
+          "clicks": 1,
+          "impressions": 346,
+          "ctr": 0.2890173410404624,
+          "position": 21.329479768786126
+        },
+        {
+          "date": "2026-10-19",
+          "clicks": 5,
+          "impressions": 458,
+          "ctr": 1.0917030567685588,
+          "position": 21.16157205240175
+        },
+        {
+          "date": "2026-10-20",
+          "clicks": 1,
+          "impressions": 440,
+          "ctr": 0.22727272727272727,
+          "position": 19.070454545454545
+        },
+        {
+          "date": "2026-10-21",
+          "clicks": 1,
+          "impressions": 510,
+          "ctr": 0.19607843137254902,
+          "position": 25.974509803921567
+        },
+        {
+          "date": "2026-10-22",
+          "clicks": 6,
+          "impressions": 541,
+          "ctr": 1.1090573012939002,
+          "position": 23.245841035120147
+        },
+        {
+          "date": "2026-10-23",
+          "clicks": 1,
+          "impressions": 417,
+          "ctr": 0.2398081534772182,
+          "position": 22.13429256594724
+        },
+        {
+          "date": "2026-10-24",
+          "clicks": 3,
+          "impressions": 337,
+          "ctr": 0.8902077151335311,
+          "position": 25.118694362017806
+        },
+        {
+          "date": "2026-10-25",
+          "clicks": 1,
+          "impressions": 357,
+          "ctr": 0.2801120448179272,
+          "position": 29.607843137254903
+        },
+        {
+          "date": "2026-10-26",
+          "clicks": 1,
+          "impressions": 413,
+          "ctr": 0.24213075060532688,
+          "position": 26.440677966101696
+        },
+        {
+          "date": "2026-10-27",
+          "clicks": 1,
+          "impressions": 404,
+          "ctr": 0.24752475247524752,
+          "position": 18.747524752475247
+        },
+        {
+          "date": "2026-10-28",
+          "clicks": 4,
+          "impressions": 419,
+          "ctr": 0.9546539379474941,
+          "position": 24.575178997613364
+        },
+        {
+          "date": "2026-10-29",
+          "clicks": 2,
+          "impressions": 489,
+          "ctr": 0.408997955010225,
+          "position": 27.8200408997955
+        },
+        {
+          "date": "2026-10-30",
+          "clicks": 2,
+          "impressions": 417,
+          "ctr": 0.4796163069544364,
+          "position": 24.796163069544363
+        },
+        {
+          "date": "2026-10-31",
+          "clicks": 1,
+          "impressions": 359,
+          "ctr": 0.2785515320334262,
+          "position": 27.473537604456826
+        },
+        {
+          "date": "2026-11-01",
+          "clicks": 2,
+          "impressions": 384,
+          "ctr": 0.5208333333333333,
+          "position": 30.572916666666668
+        },
+        {
+          "date": "2026-11-02",
+          "clicks": 1,
+          "impressions": 458,
+          "ctr": 0.21834061135371177,
+          "position": 28.4235807860262
+        },
+        {
+          "date": "2026-11-03",
+          "clicks": 1,
+          "impressions": 447,
+          "ctr": 0.22371364653243847,
+          "position": 26.787472035794185
+        },
+        {
+          "date": "2026-11-04",
+          "clicks": 3,
+          "impressions": 462,
+          "ctr": 0.6493506493506493,
+          "position": 28.636363636363637
+        },
+        {
+          "date": "2026-11-05",
+          "clicks": 4,
+          "impressions": 423,
+          "ctr": 0.9456264775413712,
+          "position": 30.735224586288417
+        }
+      ],
+      "dataSource": "api",
+      "settledThrough": "2026-12-04",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-12-05",
+        "settledThrough": "2026-12-04",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-11-27",
+          "endDate": "2026-12-06",
+          "dataState": "all"
+        }
+      }
+    },
+    "sitemap": [
+      {
+        "path": "https://www.gasfitter.ca/sitemap.xml",
+        "lastSubmitted": "2026-10-12T20:39:35.356Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-06T12:08:03.210Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "151",
+            "indexed": null
+          }
+        ]
+      }
+    ],
+    "bing": {
+      "notConfigured": true,
+      "hint": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "dataSource": "bing"
+    }
+  },
+  "visual": {
+    "preview": {
+      "desktop": "1440x900 whole exact photograph and own label inspected",
+      "phone": "390x944 whole exact photograph and own label inspected"
+    },
+    "production": "pending",
+    "screenshots": []
+  },
+  "planner": {
+    "url": "https://www.gasfitter.ca/gas-line-planner/",
+    "actualDesktop": "Added junctions/appliances, edited entered lengths and input, moved across/down. Actual259000BTUh,52ft longest.",
+    "actualPhone": "390x944 added temporary furnace, entered3ft/1000input, total260000/52ft; changedAcross729to728andDown534to533; deletedtemporaryrestored259000/52ft.",
+    "scope": "Arithmetic/recordkeeping only; no sizing/pressure loss/metercapacity/feasibility approval.",
+    "visualFollowup": {
+      "status": "yellow-existing-issue",
+      "reason": "Existing phone planner horizontal clipping persists in intro/summary/form; functional controls tested with keyboard; not repaired and not visual PASS."
+    }
+  },
+  "fourRoles": {
+    "worker": {
+      "manualProof": "Actual existing-owner connector CAS claim and this guarded source commit",
+      "nativeUnattendedProof": "not established"
+    },
+    "checker": {
+      "manualProof": "Independent editorial/source checks, static validator and real browser preview; production pending",
+      "nativeUnattendedProof": "not established"
+    },
+    "supervisor": {
+      "manualProof": "Root checked policy/lease/prior history/retained holds",
+      "nativeUnattendedProof": "not established"
+    },
+    "externalWatchdog": {
+      "manualProof": null,
+      "nativeUnattendedProof": "No independently delivered silence/failure alert and recovery proof established"
+    }
+  },
+  "preserved": "No central columns, valuations, publisher identity, cadence, SOT, ordinary lease script, prior20guides, exceptionhistory or failure/backoff changed.",
+  "retainedHolds": {
+    "excludedUnresolvedQualityHolds": [
+      {
+        "order": 16,
+        "reasonRef": "operations/pool-heater-media-hold-2026-12-05.json",
+        "status": "unresolved canonical quality hold; no verified recovery evidence; retain failures/backoff unchanged"
+      },
+      {
+        "order": 17,
+        "reasonRef": "operations/arbutus-furnace-source-hold-2026-12-05.json",
+        "status": "unresolved canonical quality hold; no verified recovery evidence; retain failures/backoff unchanged"
+      }
+    ],
+    "reason": "Owner requires skipping retained blocked topics and continuing independent eligible research. Canonical queue, module guards and recorded failures/backoff unchanged."
+  },
+  "localEvidenceDirectory": "outputs/gasfitter-daily-2026-12-06"
+}

@@ -1,0 +1,128 @@
+{
+  "local": {
+    "checkedAt": "2026-12-06T17:03:01.622485+00:00",
+    "topic": "Killarney gas-water-heater replacement enquiry and documents",
+    "sources": [
+      {
+        "url": "https://vancouver.ca/news-calendar/killarney.aspx",
+        "verified": "Current official web reader",
+        "claim": "Neighbourhood context only",
+        "limit": "No address-specific building, waterheater, gasroute, venting or completedcustomer project inference."
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "verified": "Current official web reader",
+        "claim": "NewNGinstallations/alterations needpermit; actual building/meterpressure/connectedload govern City/TSBC jurisdiction",
+        "limit": "No automatic like-for-like gaspermit exemption; gasapproval not othertradeapproval."
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "verified": "Current official web reader;July9,2025",
+        "claim": "Additions/replacements/removals require appropriate installationpermit beforeactualwork."
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+        "verified": "Current official web reader",
+        "claim": "Licensed/employedunderlicensedcontractor/authorizedregulatedgasscope; compliance, permits and approvedequipment duties."
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "verified": "Current official web reader",
+        "claim": "Fittercontact,requireddeliverypressure,totalload inform utility process; Fortisdeterminesneeds/process/timeline",
+        "limit": "Planner sum,oldworkingheater or meterlabeldoesnotapprovecapacity."
+      },
+      {
+        "url": "https://engage.technicalsafetybc.ca/2025-gas-codes-co-alarms/gas-codes",
+        "verified": "Current official web reader",
+        "claim": "2025codes described as proposedadoption,Current2020 contrasted",
+        "limit": "Do not infer legaladoptionfromlatestpublication/consultation; actualcurrentrequirements appliedbyqualifiedcontractor."
+      }
+    ],
+    "boundaries": [
+      "ExactCanadianmodel,fuel,gasINPUT not output/efficiency/storagecapacity; manufacturerproofseparate.",
+      "Old/proposed/retained/removedrecords dated; proposedremovalnotconfirmed; incompleteinputremainunknown,notzero.",
+      "Gaslineassessment separatewater/plumbing,vent/combustionair,condensateifapplicable,electrical/control andpermitresponsibilities; noDIYconnection/test/settings/clearance/pipe sizing.",
+      "No fixedprice,appointment,credential,energy-saving,capacity or installationfeasibilityclaim."
+    ],
+    "canonicalMutations": false
+  },
+  "model": {
+    "status": "PASS_MANUFACTURER_MEDIA_AND_TECHNICAL_SOURCE",
+    "model": "RinnaiRX199iN",
+    "configuredFuel": "Naturalgasexample;actualratingplate/configurationqualifiedassessmentrequired",
+    "canadianProductUrl": "https://www.rinnai.ca/residential/product-detail/rx199in",
+    "productRead": "CurrentofficialCanadianpageRX199iNminimum15000maximum199000BTU;NGorpropaneversions/configurationmustbeconfirmed",
+    "maximumGasInputBTUh": 199000,
+    "minimumGasInputBTUh": 15000,
+    "inputEvidence": "Specification100000883(03)10/2026printedp2TECHNICALSPECIFICATIONS:RX199iMaximumGasConsumptionBtu/h199000;Minimum15000. CanadianpageRX199iNcrossidentity. Notthermaloutputorflowguarantee.",
+    "specUrl": "https://rinnai.widen.net/content/o2yxhloki9/original/100000883%2803%29%20SENSEI%20RX%20Residential%20Condensing%20Spec%20Sheet-English.pdf?u=dayyv3&download=true",
+    "manualUrl": "https://rinnai.widen.net/content/l2ijec4uvv/original/100000839%20SENSEI%20RX%20Residential%20Installation%20and%20Operation%20Manual.pdf?u=dayyv3&download=true",
+    "specHTTP": 200,
+    "manualHTTP": 200,
+    "specSha256": "efe46655476981a9a4e97b2f785cd44b506b3d3ac622eb7059e4c7ada5df62bf",
+    "manualSha256": "e71b44361e54d3aede15b9501aeb74e4dd025ccddc86d9e18d8c41c1ed2c7ec6",
+    "photoUrl": "https://rinnai.widen.net/content/blzlu54nce/original/SENSEI%20RX%20and%20RXP_straight%20on.png?u=dayyv3&download=true",
+    "photoHTTP": 200,
+    "nativeDimensions": [
+      2236,
+      2990
+    ],
+    "originalSha256": "47096acbad2faafe8870619abbc4bdf0336aed2c53122a66168e63d7066d5e06",
+    "finalDimensions": [
+      1600,
+      900
+    ],
+    "finalSha256": "6aa7306e244938972b8a16bbb74727527e704fd86c1fef11497914b721ed5023",
+    "operation": "Exactbyte reuseofpreviousapprovedGasfitter.ca1600x900manufacturerRX/RXPpackshotcomposition,wholeunitandlegibleownlabelpreserved.Noresampling/generation/upscalingorstorytextchange.",
+    "credit": "Rinnai officialRX/RXPseriesproductphotograph linkedfromCanadianRX199iNpage; source-preservingGasfitter.ca composition. Not a Killarneycustomerinstallation. Owner-directedmanufacturereditorialuse; no licence/partnership/endorsementclaim.",
+    "rejectedTankMedia": [
+      {
+        "model": "BradfordWhiteRG240T6NCanada",
+        "photoNative": [
+          600,
+          600
+        ],
+        "photoUrl": "https://bradfordwhitecorp.s3.amazonaws.com/wp-content/uploads/thumb_product_canada_residential_gas_atmospheric_vent_RG240T6N_wr_spec_c1101.jpg",
+        "specOriginalPhotoNative": [
+          707,
+          1378
+        ],
+        "mediaGate": "FAILundersized"
+      },
+      {
+        "model": "RheemMaximus50gallonfamily",
+        "photoNative": [
+          2000,
+          1125
+        ],
+        "photoUrl": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/RhPROFPrestige_Maximus_SuperHiEff_Premium_50Gal_Basement_LoRes.jpg",
+        "sourcePage": "https://www.rheem.ca/maximus/",
+        "mediaGate": "NativepixelsPASS;visuallymanufacturerpromotionalcomposite/renderuncertainrealphotograph,rootreviewpending.Modelnotselected/inputnotassigned."
+      }
+    ],
+    "rheemDecision": "Rootvisuallyidentifiedrenderedscene;rejectedreal-photoevidence,notused.",
+    "localVisualQA": "PASSwholeappliance/ventcollarsandownlabelvisible;rootproductiondesktopphoneuntestedhere",
+    "boundaries": [
+      "No installationfeasibility,sizing,metercapacityapproval",
+      "No unlimitedfloworcapacitypromise",
+      "No generalizedpermitexemption;currentmunicipal/provincialcase-specificassessment"
+    ]
+  },
+  "editorial": {
+    "checkedAt": "2026-12-06T17:12:08.419388+00:00",
+    "verdict": "PASS_NO_FATAL_EDITORIAL_ISSUE",
+    "articleSHA256": "c60f92702a40a49709d1210ab7dd860aefe06d4a31d0c3d3f2fa1e988b74a299",
+    "bodyWordsWhitespace": 2166,
+    "bodyWordsRegex": 2173,
+    "faqCount": 6,
+    "priorGuidesCompared": 20,
+    "exactPriorParagraphDuplicates": [],
+    "originality": "Document-packet handover intent differs from Renfrew concealed-route planning and Kensington inventory-status guide. Common arithmetic/safety boundaries recur but document identity/revisions, oldinvoice-versus-nameplate, manual/spec distinctions and trade interfaces develop useful original examples.",
+    "modelEvidence": "Manufacturer reviewer receipt confirms CanadianRX199iN min15000 max199000 gasconsumption, exactOct2026spec andmanual. No independent fullPDFre-extraction here.",
+    "arithmetic": "12+16shared28;heater52;furnace37;network61;pathsum89 doublecounts28.199000max+fictional60000=259000 scopedpair only.",
+    "permitScope": "ActualCity/TSBCjurisdiction conditional, replacements/removals included; no blanket exemption, blanketmechanical/electricalpermitclaim or unverifiedcodeeditionassertion.",
+    "safetyAndClaims": "NoDIYtests/connections/ventdimensions,pipe sizing/pressureloss/capacity/feasibilityapproval. Gas/plumbing/water/electrical/vent/access responsibilities separate. No actual customer/property invention or unlimitedhotwater/flowpromise.",
+    "faq": "Sixanswers consistentwithbody and sourcedfacts.",
+    "canonicalMutations": false
+  }
+}
