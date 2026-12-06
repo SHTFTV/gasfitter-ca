@@ -1,0 +1,54 @@
+{
+  "trigger": "2026-12-06T16:59:23.824Z",
+  "authorization": "Existing daily Codex writer; one guide with unchanged source/media safety policy",
+  "sourceHead": "5a792381587095d97151d5ad1b1c925c2219aff8",
+  "sotBlob": "630a20c54a5159030461802631c55095fdfa30e7",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-06T16:59:23.824Z",
+    "nonce": "e08a3f44-97d0-4a68-a9e0-e0c1f18cc204",
+    "order": 19,
+    "date": "2026-12-06",
+    "expectedHead": "5a792381587095d97151d5ad1b1c925c2219aff8",
+    "claimedAt": "2026-12-06T17:01:30.620Z",
+    "expiresAt": "2026-12-06T17:31:30.620Z"
+  },
+  "selectionEvidence": {
+    "excludedUnresolvedQualityHolds": [
+      {
+        "order": 16,
+        "reasonRef": "operations/pool-heater-media-hold-2026-12-05.json",
+        "status": "unresolved canonical quality hold; no verified recovery evidence; retain failures/backoff unchanged"
+      },
+      {
+        "order": 17,
+        "reasonRef": "operations/arbutus-furnace-source-hold-2026-12-05.json",
+        "status": "unresolved canonical quality hold; no verified recovery evidence; retain failures/backoff unchanged"
+      }
+    ],
+    "reason": "Owner requires skipping retained blocked topics and continuing independent eligible research. Canonical queue, module guards and recorded failures/backoff unchanged."
+  },
+  "liveAbsence": {
+    "checkedAt": "2026-12-06T17:01:26.796621+00:00",
+    "results": [
+      {
+        "url": "https://www.gasfitter.ca/blog/",
+        "status": 200,
+        "sha256": "e55e7ad8f66260c57ebafef6a5ef36e9a852de80e23b588a30f281d87b21aea9",
+        "containsDate": false
+      },
+      {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "status": 200,
+        "sha256": "7cdbb90bdfa110ff637818341bd46b14915cb5fb987b0bb8c4e4bb0b81260bec",
+        "containsDate": false
+      },
+      {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "status": 200,
+        "sha256": "ae958d6d6e41b869c7c04fabb7229d34295e38c1982cd51d0f6370f106d5aee9",
+        "containsDate": false
+      }
+    ]
+  }
+}
