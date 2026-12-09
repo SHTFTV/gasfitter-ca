@@ -1,0 +1,40 @@
+{
+  "site": "gasfitter.ca",
+  "task": "CSS-only phone planner overflow repair",
+  "sourceBase": "be379fcd93c0d3e840926dbb611b24698511e6c7",
+  "checkedAt": "2026-12-09T05:11:13.594458+00:00",
+  "articlePublication": false,
+  "publisherLeaseAtBoundary": null,
+  "preserved": [
+    "article/queue/state/cadence/SOT/JS/calculation and canvasbehavior unchanged",
+    "No new publisher, schedule, article or date consumption"
+  ],
+  "preview": {
+    "phone": {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "overflowingControls": [],
+      "longLabel": "Proposed replacement tankless water heater with a long equipment label",
+      "functional": "Loadexample100000/45ft;editfurnace65000,length25+rise5:105000/50ft;Across660to659,Down150to149;addBBQ35000,length8:140000/50ft;deleteBBQ105000/50ft",
+      "visual": "Real IAB screenshot inspected, long summary wraps, entire intro/control columns fit."
+    },
+    "desktop": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "summary": "105000/50ft afterphoneadd/delete",
+      "visual": "Real IAB screenshot inspected; existing two-columnlayout preserved"
+    }
+  },
+  "beforeSHA256": "436e8e13dc7d881a5dae50af0bd3673208a2651a43f3b105f34257a7de83a03b",
+  "afterSHA256": "3d62b576e853bada9e81f5e2e877e1d1f24cbe63cee143b86d2d27aa9288b6e2",
+  "nonStyleBytesIdentical": true,
+  "production": "pending",
+  "nativeUnattendedProof": "not claimed"
+}
