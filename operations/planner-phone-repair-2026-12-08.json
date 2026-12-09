@@ -35,6 +35,41 @@
   "beforeSHA256": "436e8e13dc7d881a5dae50af0bd3673208a2651a43f3b105f34257a7de83a03b",
   "afterSHA256": "3d62b576e853bada9e81f5e2e877e1d1f24cbe63cee143b86d2d27aa9288b6e2",
   "nonStyleBytesIdentical": true,
-  "production": "pending",
-  "nativeUnattendedProof": "not claimed"
+  "production": "PASS",
+  "nativeUnattendedProof": "not claimed",
+  "productionURL": "https://www.gasfitter.ca/gas-line-planner/",
+  "productionCheckedAt": "2026-12-09T05:16:18.213990+00:00",
+  "contentCommit": "8203bbc8c206b7f81235ddf9a4162c6e0977c6da",
+  "deploymentId": "dpl_5zzPfJEVmPe2mkQWUYpwrx64AwwJ",
+  "productionBrowser": {
+    "phone": {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "overflowingControls": [],
+      "across": 659,
+      "down": 149,
+      "subtotal": 105000,
+      "longestFt": 50,
+      "temporaryAddSubtotal": 140000,
+      "deleteRestoredSubtotal": 105000
+    },
+    "desktop": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "subtotal": 105000,
+      "longestFt": 50
+    },
+    "screenshots": "Actual IAB screenshots emitted and inspected in this conversation; persisted JPEG path not available through selected browser export API. No fabricated screenshot file.",
+    "untested": [
+      "Physical phone hardware",
+      "Pan gesture outside unchanged canvas; JS/touch behavior byte-identical"
+    ]
+  }
 }
