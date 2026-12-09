@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "scope": "Dec 9 owner-requested manual recovery through the existing sole daily writer",
-  "status": "source-publication-pending-production-verification",
+  "status": "production-publication-verified",
   "sourceHead": "f8aa453998198dc2463476fd9dedaa623af550e7",
   "lease": {
     "owner": "codex:publish-daily-vancouver-gas-guide",
@@ -22,7 +22,7 @@
     "neighbourhood": "Shaughnessy",
     "publishedAt": "2026-12-09T17:05:22.513Z",
     "url": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
-    "productionVerification": "pending"
+    "productionVerification": "passed"
   },
   "sourceEvidence": {
     "manufacturerManual": "https://www.valorfireplaces.com/media/H6/English/1400MN-MP-Installation.pdf",
@@ -62,5 +62,49 @@
         "<link rel=\"canonical\" href=\"https://www.gasfitter.ca/blog/\"/>"
       ]
     }
-  ]
+  ],
+  "verification": {
+    "checkedAt": "2026-12-09T17:08:03.984Z",
+    "contentCommit": "6e9aed31e052e6c6cca321ed7bb49e01380e0e0c",
+    "deploymentId": "dpl_8vZHNYaPSgEeAMK95Z7FSeCGdgxa",
+    "state": "READY",
+    "target": "production",
+    "productionAlias": "www.gasfitter.ca",
+    "public200": [
+      "article",
+      "image",
+      "home",
+      "blog",
+      "feed",
+      "sitemap",
+      "planner"
+    ],
+    "checks": [
+      "exact canonical and December 9 Article structured date",
+      "visible FAQ and FAQPage schema for all 5 entries",
+      "source links and planner link",
+      "matching hero, Open Graph and Twitter image",
+      "correct 1600 by 900 image with matching SHA-256",
+      "homepage and blog listings, RSS item and sitemap entry"
+    ],
+    "sha256": {
+      "article": "c15c9e359ab2c2c53b588debbd3bc466156cc41e5e5649e588eaa93634b715e1",
+      "image": "4d824209494eac2a4231393570fc793e91a6e5afcf0bca150bed156454865ded",
+      "home": "de7dd8137ea67181450fa223effde030412f8d5c4f8af1c2ea4e5a8f25de590f",
+      "blog": "cf07c50d21aa5e1b5797442921dbbe9df8ff59f3b357a57d36b6b84261aecdcc",
+      "feed": "08bed88b51ab75bbe31891a817305f4b67739531345762018a8ef5468ceda543",
+      "sitemap": "3d09d64fc1fa309fa19d886c6e9ef518ae9454480d9231f280b029686c24e452",
+      "planner": "3d62b576e853bada9e81f5e2e877e1d1f24cbe63cee143b86d2d27aa9288b6e2"
+    },
+    "preReleaseArticleBrowser": {
+      "desktop": "verified",
+      "390pxPhone": "verified; image decoded to 1600 by 900, displayed without page overflow and visible credit"
+    },
+    "plannerPriorProductionProof": {
+      "ref": "operations/planner-phone-repair-2026-12-08.json",
+      "note": "Planner publication is byte-identical to the earlier desktop and phone interactive production receipt. Public HTTP and control presence were freshly checked during this release."
+    },
+    "listingImageAndDate": "Home and blog cards both contain the exact featured JPEG path and display the December 9 article date."
+  },
+  "unattendedRun": "This release was an owner-requested manual execution of the same daily writer and lease protocol."
 }

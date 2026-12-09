@@ -223,7 +223,11 @@
       "neighbourhood": "Shaughnessy",
       "publishedAt": "2026-12-09T17:05:22.513Z",
       "url": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
-      "productionVerification": "pending"
+      "productionVerification": "passed",
+      "sourceState": "production-verified",
+      "verifiedAt": "2026-12-09T17:08:03.984Z",
+      "commit": "6e9aed31e052e6c6cca321ed7bb49e01380e0e0c",
+      "deployment": "dpl_8vZHNYaPSgEeAMK95Z7FSeCGdgxa"
     }
   ],
   "queue": [
@@ -528,8 +532,11 @@
       "bodyWords": 2088,
       "publishedAt": "2026-12-09T17:05:22.513Z",
       "url": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
-      "productionVerification": "pending",
-      "sourceState": "leased-source-publication"
+      "productionVerification": "passed",
+      "sourceState": "production-verified",
+      "verifiedAt": "2026-12-09T17:08:03.984Z",
+      "commit": "6e9aed31e052e6c6cca321ed7bb49e01380e0e0c",
+      "deployment": "dpl_8vZHNYaPSgEeAMK95Z7FSeCGdgxa"
     },
     {
       "order": 21,
@@ -694,5 +701,12 @@
     "commit": "a9344c801dcd0f71525100edc1b9c60dcb202feb",
     "deployment": "dpl_AsKu5xryykJq1PcbmkETKbqKyRDL",
     "dailyCapResumes": "2026-11-13"
+  },
+  "lastOwnerRequestedDailyRecovery": {
+    "at": "2026-12-09T17:08:03.984Z",
+    "date": "2026-12-09",
+    "order": 20,
+    "proofRef": "operations/publishing-run-2026-12-09.json",
+    "outcome": "production-verified"
   }
 }
