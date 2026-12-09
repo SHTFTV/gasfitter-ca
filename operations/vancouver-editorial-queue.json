@@ -213,6 +213,17 @@
       "commit": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
       "deploymentId": "dpl_JBzMRouiF3EQnhYbcEKaHg6pw4oG",
       "verifiedAt": "2026-12-06T17:22:00.050601+00:00"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Adding a gas fireplace in Shaughnessy? Check the vent, shared gas line and exterior before opening the wall",
+      "slug": "shaughnessy-gas-fireplace-vent-shared-line-planning",
+      "bodyWords": 2088,
+      "appliance": "fireplace",
+      "neighbourhood": "Shaughnessy",
+      "publishedAt": "2026-12-09T17:05:22.513Z",
+      "url": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -507,10 +518,18 @@
       "order": 20,
       "neighbourhood": "Shaughnessy",
       "topic": "Gas fireplace replacement in Shaughnessy: assess the gas line, regulator and installation requirements",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "fireplace",
       "requiresLongestRunAndPlannerExample": true,
-      "editorialAngle": "Lead with the homeowner repair or installation need; exact model specifications support diagnosis or installation assessment, never a product lineup. No homeowner gas repair instructions."
+      "editorialAngle": "Lead with the homeowner repair or installation need; exact model specifications support diagnosis or installation assessment, never a product lineup. No homeowner gas repair instructions.",
+      "date": "2026-12-09",
+      "title": "Adding a gas fireplace in Shaughnessy? Check the vent, shared gas line and exterior before opening the wall",
+      "slug": "shaughnessy-gas-fireplace-vent-shared-line-planning",
+      "bodyWords": 2088,
+      "publishedAt": "2026-12-09T17:05:22.513Z",
+      "url": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
+      "productionVerification": "pending",
+      "sourceState": "leased-source-publication"
     },
     {
       "order": 21,

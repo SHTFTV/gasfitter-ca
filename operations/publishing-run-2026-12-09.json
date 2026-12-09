@@ -1,0 +1,66 @@
+{
+  "site": "gasfitter.ca",
+  "scope": "Dec 9 owner-requested manual recovery through the existing sole daily writer",
+  "status": "source-publication-pending-production-verification",
+  "sourceHead": "f8aa453998198dc2463476fd9dedaa623af550e7",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-09T17:04:26.781Z",
+    "nonce": "72a73e87-266b-4488-afba-34aaddc74439",
+    "order": 20,
+    "date": "2026-12-09",
+    "expectedHead": "c1b8ffd8429530af6e320e8a93da51e7473b29f0",
+    "claimedAt": "2026-12-09T17:04:26.781Z",
+    "expiresAt": "2026-12-09T17:34:26.781Z"
+  },
+  "article": {
+    "date": "2026-12-09",
+    "title": "Adding a gas fireplace in Shaughnessy? Check the vent, shared gas line and exterior before opening the wall",
+    "slug": "shaughnessy-gas-fireplace-vent-shared-line-planning",
+    "bodyWords": 2088,
+    "appliance": "fireplace",
+    "neighbourhood": "Shaughnessy",
+    "publishedAt": "2026-12-09T17:05:22.513Z",
+    "url": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
+    "productionVerification": "pending"
+  },
+  "sourceEvidence": {
+    "manufacturerManual": "https://www.valorfireplaces.com/media/H6/English/1400MN-MP-Installation.pdf",
+    "gasInputBTUh": 36000,
+    "imageProvenance": "operations/dec9-shaughnessy-image-provenance.json"
+  },
+  "prePublication": [
+    {
+      "file": "live-sitemap.xml",
+      "source": "https://www.gasfitter.ca/sitemap.xml",
+      "sha256": "82bd9e808220e25e1fc0fd38fc7a1a6f45122134b9e0593697a702f459ab555e",
+      "containsTodayPublication": false,
+      "canonical": []
+    },
+    {
+      "file": "live-feed.xml",
+      "source": "https://www.gasfitter.ca/feed.xml",
+      "sha256": "43a8ed59dc7a7bc844010e3426c9d143e1798b89307af10ea84f2050f84a1704",
+      "containsTodayPublication": false,
+      "canonical": []
+    },
+    {
+      "file": "live-shaughnessy-gas-fireplace-vent-shared-line-planning",
+      "source": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning",
+      "sha256": "dbd95205faf12f8989cd31dc4d86e3a135e8bfa2a0c4cd51dec4c670b565c31b",
+      "containsTodayPublication": false,
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://www.gasfitter.ca/\"/>"
+      ]
+    },
+    {
+      "file": "live-blog",
+      "source": "https://www.gasfitter.ca/blog",
+      "sha256": "7a86f22688aa1c981b8ed724729736398f42f5ed054739ead1c0557b768385a0",
+      "containsTodayPublication": false,
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://www.gasfitter.ca/blog/\"/>"
+      ]
+    }
+  ]
+}

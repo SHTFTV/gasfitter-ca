@@ -1,5 +1,154 @@
 [
   {
+    "slug": "shaughnessy-gas-fireplace-vent-shared-line-planning",
+    "title": "Adding a gas fireplace in Shaughnessy? Check the vent, shared gas line and exterior before opening the wall",
+    "description": "Planning a gas fireplace in Shaughnessy? Bring a vent sketch, shared gas-load records and an address-specific permit check to the contractor visit.",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T17:05:22.513Z",
+    "neighbourhood": "Shaughnessy",
+    "appliance": "fireplace",
+    "intent": "built-in-gas-fireplace-addition-heritage-exterior-vent-review-shared-branch",
+    "contentOrigin": "Original service-planning guide; route lengths and retained water-heater input are hypothetical.",
+    "intro": [
+      "If you want to add a built-in gas fireplace to a Shaughnessy home, have a licensed gas contractor assess the proposed firebox location, the vent route and the shared gas supply before you buy the unit or close up the wall. Where the project will change the exterior, confirm the address-specific permit and heritage requirements before choosing a termination location. A good first appointment ends with a marked-up route, a list of the details still to verify, and a clear division of work between the gas contractor and the renovation team.",
+      "This guide walks through what a homeowner can document for that appointment. It uses the Valor H6 1400MN natural gas fireplace as an example of a known model. Valor’s 1400MN/MP installation manual lists a maximum input of 36,000 BTU/h for natural gas at elevations of 0 to 4,500 feet. The installer should confirm the delivered unit's nameplate and applicable manual revision. The number belongs in an appliance inventory. The assessment still depends on the route, other served appliances, known system details, the venting options and any property-specific approvals."
+    ],
+    "sections": [
+      {
+        "heading": "Start with the wall and the exterior elevation together",
+        "paragraphs": [
+          "A room plan can make a fireplace position look settled while the exterior destination for the vent remains unresolved. Mark the room wall that you want to use, then take an exterior photograph that shows the corresponding elevation from a safe location. Show the area around the proposed location as well as the location itself. A photograph focused on a small circle of siding omits the windows, doors, corners and adjacent features the installer needs to see.",
+          "Include room photographs from opposite corners and identify finishes that will stay. Identify the fireplace opening only if an existing opening is visible. If the new fireplace would sit in front of a former fireplace, photograph the opening and any existing documentation you have. The installer can investigate whether the existing enclosure and venting situation have any bearing on the new work. The model in this example is a built-in direct-vent fireplace. A former chimney, a masonry opening and a modern listed direct-vent system are separate parts of the assessment.",
+          "Ask for a drawing with two labelled points. One marks the firebox location and the other marks the proposed exterior termination location. If the contractor needs a second option, ask them to mark it separately. During early quotation, identify any unknowns between those points, such as concealed framing or restrictions on working through an existing finish. Have the contractor review conditions and the manufacturer's requirements before anyone promises a route or starts opening finishes."
+        ]
+      },
+      {
+        "heading": "Check whether exterior changes need a property-specific review",
+        "paragraphs": [
+          "The City of Vancouver identifies First Shaughnessy as a heritage conservation area. The broader neighbourhood name alone does not establish what applies at a specific address. A project involving an exterior vent, a change to a visible elevation or alterations to a building feature should begin with the address and the proposed exterior drawings. Ask the City which requirements apply to that scope, and keep the answer with the project records.",
+          "Bring both sides of the vent question to the designer and the gas contractor. The gas contractor needs to know where the listed vent system could be assessed and whether the site conditions support it. The designer needs to know which exterior locations remain candidates and what parts of the existing building would change. If the preferred location changes following City review, go back to the contractor with the revised plan before assuming the quote still covers it.",
+          "Request a scope line for making good the finishes. The fireplace work can affect an interior wall, and the vent work can affect weather protection, cladding or other exterior finishes. Ask who is responsible for coordinating each area, what finish is included in the price and what remains the owner or general contractor's responsibility. Record assumptions about patching and repainting as explicitly as assumptions about equipment. That makes it easier to compare two bids even when both contractors specify the same model."
+        ]
+      },
+      {
+        "heading": "Build an inventory of what is already connected",
+        "paragraphs": [
+          "Start a list with every known gas appliance served by the same meter, even if it sits far from the fireplace room. For each one, record its purpose, whether it stays or will be removed, the model if available and the input directly from a safely visible nameplate or existing documentation. Record the unit printed beside the value. Only enter BTU/h in a BTU/h field, and keep a photograph of the source so the contractor can review any distinction between input and output.",
+          "Useful documents include a prior permit, installer invoice, equipment schedule, utility service correspondence and any existing piping drawing. Keep photos of the meter label and visible pipe markings if you can obtain them safely without touching equipment or removing anything. Write down where each photograph was taken, since two separate pipe labels may come from different parts of the property. If the meter delivery pressure or piping material remains unknown, say so. The licensed contractor can identify what needs to be confirmed on site.",
+          "For a replacement in the same room, also note the proposed treatment of the existing fireplace branch and the old appliance. The existing model's fuel and input belong in the record, and the revised scope should state whether the old appliance will be removed from the connected-load schedule. For an addition in another room, the existing fireplace may remain. Giving the contractor both scenarios separately prevents a quote intended for replacement from being used for an addition."
+        ]
+      },
+      {
+        "heading": "Sketch complete routes to the appliances",
+        "paragraphs": [
+          "Draw one line from the source to the first visible branch point, then draw the separate runs to each appliance. Mark which sections are confirmed and which disappear behind finished surfaces. The length the contractor needs to consider is the total route towards an appliance. A short final connection near the new fireplace can still sit beyond a long common section. On a sketch, label that common section once, then show it as part of each complete endpoint route when reviewing the table.",
+          "For illustration, suppose a documented common route measures 26 feet and the proposed extension from its branch point to the fireplace measures 38 feet along the intended path. That endpoint adds up to 64 feet. Suppose the route from that same branch point to an existing water heater measures 47 feet. The complete route to the water heater is then 73 feet, the longest of those two endpoints. These are hypothetical dimensions. In a real home, measure and document what can be observed safely, leave unavoidable gaps marked unknown and let the contractor verify both routes.",
+          "The Gas Line Planner gives you a place to keep those entered lengths alongside appliance names and known inputs. For an example with the proposed 36,000 BTU/h fireplace and a water heater whose documented input is 40,000 BTU/h, the two known inputs sum to 76,000 BTU/h. Add any other appliances actually served by that part of the sketch to the inventory. Tell the contractor if one label is missing or one connection is only suspected. A sum based on two entered appliances leaves unentered loads unknown.",
+          "Attach the building sketch to the planner summary and give each endpoint the same name on both. Include a date and version, particularly if the project has two possible room layouts. The planner adds entered route lengths and known inputs. The contractor determines pipe sizing, acceptable pressure at the appliance, the need for further tests and whether the existing service can support the proposed work."
+        ]
+      },
+      {
+        "heading": "Keep the vent and the gas route as separate drawings",
+        "paragraphs": [
+          "A gas supply sketch explains where the appliance would get fuel. A vent sketch explains how the appliance would take in combustion air and discharge combustion products using the approved system for that model. The drawings solve different problems. A location that is near an existing gas branch may still be a poor vent candidate. A location with a plausible exterior path may need a different gas branch or additional coordination.",
+          "Ask the installer to read the manual against the proposed firebox orientation and the actual building. If a designer has already drawn a mantel, surround or cabinetry, send those plans before the equipment is ordered. Identify anything sensitive to the installation envelope, such as a television, existing finish, adjacent built-in or an access requirement. The contractor should identify which dimensions and materials must be confirmed from the applicable manual and how the renovation trades will receive those requirements.",
+          "Keep exterior choices open until both reviews are complete. An alternate elevation may be less visible yet involve more interior work. Another location may be easy to discuss with the designer but have uncertain exterior or gas-path conditions. Ask each bidder to identify which proposal is priced and which site findings would trigger another option. A sketch with two unlabelled options makes it difficult to tell what a bid actually includes."
+        ]
+      },
+      {
+        "heading": "Ask for a quote with explicit permit, utility and inspection responsibilities",
+        "paragraphs": [
+          "Vancouver's gas permit page says new natural gas installations and alterations require a gas permit. It describes the conditions under which the City handles a permit and when the installation must go to Technical Safety BC. Ask the contractor to confirm the appropriate authority and name the person responsible for the application, any amended scope and each required inspection. Where a building permit is part of the project, ask how the permit sequence affects the proposed installation date.",
+          "Ask whether FortisBC needs to review the service. Its service-upgrade guidance asks for information such as connected load and pressure, and a service review can have its own timelines. Keep the contractor's assumed service and meter conditions in the quote and record any pending utility response. Distinguish work included in the contractor's price from work or timing still dependent on the utility. If the recommendation changes after inspection of the premises, get an updated scope before authorizing the difference.",
+          "For two competing quotes, compare the same scope in each. Check whether the stated price covers the same model and fuel, the listed vent materials, the gas connection and any proposed branch alterations, permit administration, inspection coordination, required electrical work, finish restoration and commissioning records. Ask how the contractor prices an inaccessible route, a changed exterior location or a service upgrade that was not in the base proposal. A complete comparison lets you decide how much investigation to authorize before placing an equipment order."
+        ]
+      },
+      {
+        "heading": "Give the contractor a short decision list",
+        "paragraphs": [
+          "Send one email or project note with the address, proposed room, project stage and any dates when walls might be open. Attach overall interior and exterior photos, the candidate model and manual, the dated route sketch, the appliance inventory and any City or utility correspondence. Identify the exact decision you need next. For example, you might need to decide whether the preferred wall location is worth further inspection before a designer finishes the millwork drawings.",
+          "Ask what can be answered from the documents and what requires access during the site visit. Request the likely investigation sequence, the names of the disciplines that need to coordinate and the information required before ordering the appliance. When a contractor recommends a different unit, ask how the changed depth, approved vent system, finish details and rated input affect the existing plan. Keep the alternative in a separate equipment line so the fuel and input from the original example do not carry forward by mistake.",
+          "Before the work is enclosed, ask how the contractor will record the final route and which inspection steps apply. At handover, keep the permit information, inspection record, final equipment model and serial number, manual, warranty documents, any service notes and the contractor's instructions about maintenance. Store that packet where a future owner or service technician can find it. A subsequent visit is easier to plan when the site record matches the appliance and route that were actually installed."
+        ]
+      },
+      {
+        "heading": "Decide what you want the quote to resolve first",
+        "paragraphs": [
+          "An early estimate may assume that the fireplace stays on the chosen wall, that access remains available during the renovation and that no utility upgrade is needed. Give the estimator a short list of those assumptions and ask which ones the first visit can confirm. If the first visit can determine access and vent options but leaves connected-load questions open, ask what document or visit resolves those questions. This separates an estimate you can use to budget from an installation scope you can sign.",
+          "Keep the fireplace decision on the renovation schedule alongside the wall, exterior and electrical decisions it affects. The installer may need different access while framing is open than after drywall or millwork goes in. Ask which decisions need to be made before each trade arrives, and identify the person who will update the plans if the preferred route changes. Share that revision with everyone working from the drawings."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I buy the fireplace before the gas fitter visits?",
+        "answer": "You can shortlist an exact model and send its specifications for review. Before ordering, confirm the fuel, fit, approved vent route, gas supply assessment and the property approvals relevant to the proposed location. Ask who will check the delivered appliance against the reviewed model and who bears the cost if the quote's assumptions change after purchase."
+      },
+      {
+        "question": "Does a fireplace in the same spot need the same vent route?",
+        "answer": "The installer must examine the existing equipment and the proposed new appliance. The old opening or termination is useful evidence for the assessment. Whether any part can remain depends on the listed systems, current condition and applicable requirements. Ask the installer to document what is retained, removed or replaced."
+      },
+      {
+        "question": "What if I cannot see the existing gas line behind a finished wall?",
+        "answer": "Mark the visible endpoints and the last verified point, then write that the intervening path is unknown. Provide old drawings or permit records if you have them. Ask what access the contractor needs, who will provide it and whether any exploratory opening and repair is included in the assessment price."
+      },
+      {
+        "question": "Does First Shaughnessy cover every address described as Shaughnessy?",
+        "answer": "The City identifies a specific First Shaughnessy heritage conservation area. Confirm your address and the exact proposed exterior scope with the City. Take an elevation photograph or drawing to that discussion, so the review concerns a specific change."
+      },
+      {
+        "question": "What does the longest route tell my gas contractor?",
+        "answer": "It gives the contractor a measured or estimated path to verify alongside other endpoints, the known appliance inputs and supply information. Include the common section in each full path it serves. Mark the limits of what you measured, and leave the engineering and compliance decisions with the qualified contractor."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valor H6 1400MN/MP installation manual, ratings table on page 6",
+        "url": "https://www.valorfireplaces.com/media/H6/English/1400MN-MP-Installation.pdf"
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "City of Vancouver heritage areas and First Shaughnessy",
+        "url": "https://vancouver.ca/home-property-development/vancouvers-heritage-areas.aspx"
+      },
+      {
+        "label": "Technical Safety BC gas installation permits",
+        "url": "https://www.technicalsafetybc.ca/technologies/gas/installation-permits"
+      },
+      {
+        "label": "FortisBC natural-gas service upgrades",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "Valor Fireplaces H6 manufacturer photograph",
+        "url": "https://valorfireplaces.smugmug.com/Zero-Clearance/H6-1400M/i-xDGjbXR"
+      }
+    ],
+    "bodyWordCount": 2088,
+    "image": "/images/shaughnessy-gas-fireplace-vent-shared-line-planning.jpg",
+    "imageAlt": "Valor H6 fireplace beside a seated area in an official manufacturer lifestyle photograph.",
+    "imageCredit": "Valor Fireplaces H6 manufacturer lifestyle photograph, cropped and labelled by Gasfitter.ca. The photograph illustrates the equipment family and depicts a manufacturer setting.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "rightsEvidence": "Standing owner instruction authorizes editorial use of an exact public official manufacturer photograph with source and credit. No manufacturer license, endorsement, partnership or Shaughnessy installation claimed.",
+    "imageProvenance": {
+      "sourcePage": "https://valorfireplaces.smugmug.com/Zero-Clearance/H6-1400M/i-xDGjbXR",
+      "photoUrl": "https://valorfireplaces.smugmug.com/Zero-Clearance/H6-1400M/i-xDGjbXR/1/KN8vjPrZjB7fjpC4C5Zgtw2wMNdWwttLXkXs85g3S/4K/Setting-LSK-Lifestyle%20with%20HS-Fixed-4K.jpg",
+      "originalDimensions": [
+        3840,
+        2560
+      ],
+      "originalSHA256": "1891879c8dde68648a0cce423d71ea3376cbb8a07376132aa788fca72b465c93",
+      "finalSHA256": "4d824209494eac2a4231393570fc793e91a6e5afcf0bca150bed156454865ded",
+      "operation": "Native 2400×1350 crop, downsampled to 1600×900 without upscaling, with a small publication label. Original manufacturer setting and fireplace preserved.",
+      "checkedAt": "2026-12-09T17:05:22.513Z"
+    }
+  },
+  {
     "slug": "killarney-water-heater-replacement-nameplate-manual-document-packet",
     "title": "Replacing a Water Heater in Killarney? Prepare the Old and New Equipment Documents Before the Gas Enquiry",
     "description": "Prepare a Killarney water-heater replacement enquiry with old and proposed model records, natural-gas input evidence, matching instructions and clear assessment responsibilities.",
