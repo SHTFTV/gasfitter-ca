@@ -1,7 +1,6 @@
 {
   "site": "gasfitter.ca",
   "scope": "December 10 manual recovery through the existing sole daily publisher after the scheduled GitHub ref-update failure",
-  "sourceState": "committed-awaiting-production-verification",
   "article": {
     "date": "2026-12-10",
     "title": "Replacing a Pool Heater in West Point Grey? Define the Gas, Water and Electrical Handover",
@@ -11,7 +10,11 @@
     "neighbourhood": "West Point Grey",
     "publishedAt": "2026-12-10T17:14:48.705Z",
     "url": "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
-    "sourceState": "committed-awaiting-production-verification"
+    "sourceState": "production-verified",
+    "productionVerification": "passed",
+    "verifiedAt": "2026-12-10T17:17:57.415366+00:00",
+    "commit": "5c56df96bab3380610a30b39634909479587a0bb",
+    "deployment": "dpl_6B3pjstJUhG8VM5PLJti1PVLFv9Y"
   },
   "lease": {
     "owner": "codex:publish-daily-vancouver-gas-guide",
@@ -90,5 +93,46 @@
       "plannerLink": true,
       "schemaAndDate": true
     }
-  ]
+  ],
+  "status": "production-publication-verified",
+  "verification": {
+    "checkedAt": "2026-12-10T17:17:57.415366+00:00",
+    "contentCommit": "5c56df96bab3380610a30b39634909479587a0bb",
+    "deploymentId": "dpl_6B3pjstJUhG8VM5PLJti1PVLFv9Y",
+    "productionAlias": "www.gasfitter.ca",
+    "liveUrl": "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
+    "note": "December 10 manual recovery used the existing daily publisher lease after its unattended ref update failed.",
+    "public200": [
+      "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
+      "https://www.gasfitter.ca/images/west-point-grey-pool-heater-handover.jpg",
+      "https://www.gasfitter.ca/",
+      "https://www.gasfitter.ca/blog/",
+      "https://www.gasfitter.ca/feed.xml",
+      "https://www.gasfitter.ca/sitemap.xml",
+      "https://www.gasfitter.ca/gas-line-planner/"
+    ],
+    "bodyWords": 2152,
+    "schemaFAQCount": 6,
+    "imageDimensions": [
+      1600,
+      900
+    ],
+    "sha256": {
+      "/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/": "9b532d189054fbbe02249f8089e620c377f3de85854dc81ea76ff1ade3e0f742",
+      "/images/west-point-grey-pool-heater-handover.jpg": "e020a3be5bd2bfbf231555dd7589196431cd7b293ff2d80eb0ba2628ccb04e6e",
+      "/": "f0783cf5fb1e703e18945e8adfc112585debf69171dfb72a581ad7499998f0b0",
+      "/blog/": "cf707c203eea5d79c4e9cfea837cb6a59dcb623819333596442adb5eaf80a73f",
+      "/feed.xml": "82920683ae68679b819f267d04c4c420d958ad99713ce0895f9fee48d4bb1daf",
+      "/sitemap.xml": "74bf93f09ed71d1a83ded9109d499d0ba98d6d293f4e9d9047fe6faab77a4610",
+      "/gas-line-planner/": "3d62b576e853bada9e81f5e2e877e1d1f24cbe63cee143b86d2d27aa9288b6e2"
+    },
+    "state": "READY",
+    "target": "production"
+  },
+  "recovery": {
+    "claimCommit": "c201f93e19d81f2bea27446153d9c8c5e9b30231",
+    "publicationCommit": "5c56df96bab3380610a30b39634909479587a0bb",
+    "transport": "Normal authenticated Git fast-forward, with both exact expected main and immediate parent verified for each push.",
+    "classification": "Manual recovery. Scheduled runner itself remained blocked at the connector."
+  }
 }

@@ -5,7 +5,7 @@
   "guides": [
     {
       "queueOrder": 16,
-      "status": "prepared",
+      "status": "published",
       "slug": "west-point-grey-pool-heater-replacement-gas-water-electrical-handover",
       "neighbourhood": "West Point Grey",
       "appliance": "pool-heater",
@@ -13,7 +13,8 @@
       "articleSHA256": "107b1b3c32eb5e1e97ffae732869352b398082e9a7bbb563e30d7439514d3590",
       "featuredImage": "operations/prepared-guides/16/west-point-grey-pool-heater-handover.jpg",
       "featuredSHA256": "e020a3be5bd2bfbf231555dd7589196431cd7b293ff2d80eb0ba2628ccb04e6e",
-      "plannerProof": "operations/prepared-guides/16/planner-browser-check.json"
+      "plannerProof": "operations/prepared-guides/16/planner-browser-check.json",
+      "publishedDate": "2026-12-10"
     },
     {
       "queueOrder": 17,

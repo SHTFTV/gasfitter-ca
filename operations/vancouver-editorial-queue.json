@@ -238,7 +238,11 @@
       "neighbourhood": "West Point Grey",
       "publishedAt": "2026-12-10T17:14:48.705Z",
       "url": "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
-      "sourceState": "committed-awaiting-production-verification"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-10T17:17:57.415366+00:00",
+      "commit": "5c56df96bab3380610a30b39634909479587a0bb",
+      "deployment": "dpl_6B3pjstJUhG8VM5PLJti1PVLFv9Y"
     }
   ],
   "queue": [
@@ -493,7 +497,11 @@
       "bodyWords": 2152,
       "publishedAt": "2026-12-10T17:14:48.705Z",
       "url": "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
-      "sourceState": "committed-awaiting-production-verification"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-10T17:17:57.415366+00:00",
+      "commit": "5c56df96bab3380610a30b39634909479587a0bb",
+      "deployment": "dpl_6B3pjstJUhG8VM5PLJti1PVLFv9Y"
     },
     {
       "order": 17,
@@ -669,20 +677,22 @@
     "verifiedAt": "2026-12-06T17:22:00.050601+00:00"
   },
   "featuredImageStandard": {
-    "required": "real story-matching source/manufacturer photograph",
+    "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
     "size": [
       1600,
       900
     ],
     "upscaling": false,
     "brand": "small Gasfitter.ca label",
+    "illustration": "Create for the article at native 1600×900 or larger. Put the word Illustration visibly on the artwork and include it in the alt text and caption. Identify Gasfitter.ca as the illustration credit. Distinguish concepts from exact equipment, local jobs, approved installation diagrams and verified configurations.",
+    "record": "New illustration records use imageProvenance.featuredType=illustration and record creation dimensions. Legacy photographs omit the type. Preserve credited source evidence for official photos. Verify both desktop and phone framing.",
     "qa": "decoded dimensions and desktop/phone framing",
     "disallowed": [
       "planner screenshot as featured image",
-      "generated concept artwork",
-      "stock filler"
+      "stock filler",
+      "an illustration presented as a manufacturer photo, exact product, or actual project"
     ],
-    "ownerInstructionDate": "2026-11-11"
+    "ownerInstructionDate": "2026-12-09"
   },
   "historicalMediaReview": {
     "status": "pending-backfill",
@@ -710,12 +720,12 @@
       "FortisBC service/pressure information where relevant"
     ],
     "reject": [
-      "Unverified media licence",
+      "Express restrictions on the selected asset that prevent reuse, unknown image sources, or invented rights claims",
       "Wrong fuel/market manual",
       "Invented local building conditions",
       "Run length as installation approval"
     ],
-    "photography": "Exact model real official source; native pixels sufficient for1600x900 crop, modest own-brand label, truthful credit and browser hero/card/social checks."
+    "photography": "Prefer a relevant real photograph from the official manufacturer's site or media library. Record the original asset, source page and manufacturer credit. Owner authorizes editorial use of suitable official manufacturer media. Record that basis without claiming a manufacturer licence, relationship or endorsement. Label a pictured product-family example when a photo does not establish the exact Canadian variant. Verify the article's exact Canadian model and manual separately."
   },
   "lastOwnerRequestedExtraRun": {
     "date": "2026-11-12",
@@ -726,10 +736,10 @@
     "dailyCapResumes": "2026-11-13"
   },
   "lastOwnerRequestedDailyRecovery": {
-    "at": "2026-12-09T17:08:03.984Z",
-    "date": "2026-12-09",
-    "order": 20,
-    "proofRef": "operations/publishing-run-2026-12-09.json",
+    "at": "2026-12-10T17:17:57.415366+00:00",
+    "date": "2026-12-10",
+    "order": 16,
+    "proofRef": "operations/publishing-run-2026-12-10.json",
     "outcome": "production-verified"
   }
 }
