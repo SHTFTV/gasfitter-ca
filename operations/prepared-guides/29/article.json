@@ -306,16 +306,15 @@
   "contentOrigin": "Original neighbourhood editorial planning guide. Manufacturer ratings are Canadian GSW examples. Route, remaining appliance inputs and site details are hypothetical.",
   "bodyWordCount": 2752,
   "image": "/images/hastings-sunrise-gas-water-heater-vent-replacement.jpg",
-  "imageAlt": "Editorial illustration comparing atmospheric and power vent gas water heaters using U.S. manufacturer photos.",
-  "imageCredit": "Gasfitter.ca editorial illustration based on official A. O. Smith U.S. ProLine product photographs. Canadian GSW models discussed in the guide are separate equipment examples.",
+  "imageAlt": "Original Gasfitter.ca editorial illustration comparing questions to review for an atmospheric-vent or power-vent water heater replacement.",
+  "imageCredit": "Original Gasfitter.ca editorial illustration. It shows planning questions without depicting a product, property or installation.",
   "imageWidth": 1600,
   "imageHeight": 900,
   "useOriginalImage": true,
-  "rightsEvidence": "Owner-authorized editorial use of credited official manufacturer images. No separate manufacturer republication licence, endorsement or installation claim established.",
+  "rightsEvidence": "Gasfitter.ca original editorial illustration drawn at 1600×900 in the owned workspace. Typography and geometric symbols only. No third-party artwork, manufacturer photography or model drawing.",
   "imageProvenance": {
+    "mediaType": "original-editorial-illustration",
     "featuredType": "illustration",
-    "sourcePage": "https://www.hotwater.com/product-literature/AOS2413_lt4_21.html",
-    "photoUrl": "https://assets.hotwater.com/damroot/Original/10001/Smith_ProLine_Atmospheric_Vent_Tall_Gas_Water_Heater.tif",
     "originalDimensions": [
       1600,
       900
@@ -324,30 +323,8 @@
       1600,
       900
     ],
-    "originalSHA256": "8c667b45c1429182664eb15b04874ce11e61c029701a63e65850d4ebdc8a75d3",
-    "finalSHA256": "8c667b45c1429182664eb15b04874ce11e61c029701a63e65850d4ebdc8a75d3",
-    "operation": "Original comparison illustration composed at 1600×900. Manufacturer source photos cropped and reduced without upscaling. On-art Illustration disclosure and Gasfitter.ca label.",
-    "sourceAssets": [
-      {
-        "sourcePage": "https://www.hotwater.com/product-literature/AOS2413_lt4_21.html",
-        "photoUrl": "https://assets.hotwater.com/damroot/Original/10001/Smith_ProLine_Atmospheric_Vent_Tall_Gas_Water_Heater.tif",
-        "credit": "A. O. Smith U.S. manufacturer media library",
-        "originalDimensions": [
-          2000,
-          3000
-        ],
-        "originalSHA256": "be305c5f1a226f470029a71eeb12ce6b9d0f8a08353b83908b65e2bf5046e837"
-      },
-      {
-        "sourcePage": "https://www.hotwater.com/product-literature/AOS1224_lt4_5.html",
-        "photoUrl": "https://assets.hotwater.com/damroot/Original/10001/Smith_ProLine_XE_Non_Condensing_Power_Vent_Gas_Water_Heater.tif",
-        "credit": "A. O. Smith U.S. manufacturer media library",
-        "originalDimensions": [
-          2000,
-          3000
-        ],
-        "originalSHA256": "53238754999c7235e373eb01cc947e3f58cf241e874df94e74bbf2ccbdd68329"
-      }
-    ]
+    "originalSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+    "finalSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+    "operation": "Original native 1600×900 raster with an on-image Editorial Illustration label and site credit."
   }
 }

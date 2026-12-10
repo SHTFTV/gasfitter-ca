@@ -58,9 +58,9 @@
       "neighbourhood": "Hastings-Sunrise",
       "appliance": "water-heater",
       "article": "operations/prepared-guides/29/article.json",
-      "articleSHA256": "602e1b875aa276ba4cab530427031468d93d9f0f8a2306a38069600464d6532e",
+      "articleSHA256": "b86d91d4ea980d0531d74ebd5297dc0593746a55f2c4e82d49530d9cd1f104bd",
       "featuredImage": "operations/prepared-guides/29/hastings-sunrise-gas-water-heater-vent-replacement.jpg",
-      "featuredSHA256": "8c667b45c1429182664eb15b04874ce11e61c029701a63e65850d4ebdc8a75d3",
+      "featuredSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
       "plannerProof": "operations/prepared-guides/29/planner-browser-check.json"
     }
   ]
