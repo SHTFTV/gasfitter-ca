@@ -1,0 +1,29 @@
+{
+  "url": "https://www.gasfitter.ca/gas-line-planner/",
+  "checkedAt": "2026-12-10T07:33:30.275Z",
+  "sample": "Hypothetical Grandview barbecue 40-ft and range 27-ft paths with 51-ft distinct network and unresolved range input",
+  "results": [
+    {
+      "device": "Desktop Chrome",
+      "status": 200,
+      "summary": "Known input: 31,000 BTU/h · 1 unknown appliance input(s). Longest entered route: 40.0 ft to Weber E-325 1500844.",
+      "sharedLongestSectionsHighlighted": 2,
+      "filename": "gasfitter-gas-project-brief.txt",
+      "exportedSeparateApplianceRecords": true,
+      "pageErrors": [],
+      "realPropertyDataUsed": false,
+      "externalSubmission": false
+    },
+    {
+      "device": "Emulated phone",
+      "status": 200,
+      "summary": "Known input: 31,000 BTU/h · 1 unknown appliance input(s). Longest entered route: 40.0 ft to Weber E-325 1500844.",
+      "sharedLongestSectionsHighlighted": 2,
+      "filename": "gasfitter-gas-project-brief.txt",
+      "exportedSeparateApplianceRecords": true,
+      "pageErrors": [],
+      "realPropertyDataUsed": false,
+      "externalSubmission": false
+    }
+  ]
+}

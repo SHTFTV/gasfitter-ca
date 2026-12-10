@@ -40,6 +40,18 @@
       "plannerProof": "operations/prepared-guides/23/planner-browser-check.json"
     },
     {
+      "queueOrder": 26,
+      "status": "prepared",
+      "slug": "grandview-woodland-bbq-range-equipment-input-records",
+      "neighbourhood": "Grandview-Woodland",
+      "appliance": "natural-gas-bbq",
+      "article": "operations/prepared-guides/26/article.json",
+      "articleSHA256": "f9ac71b919b4d6a582bcb8d80abc14278c7fa2be65fa94b1e958649beb9b76da",
+      "featuredImage": "operations/prepared-guides/26/grandview-woodland-bbq-and-range-inputs.jpg",
+      "featuredSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+      "plannerProof": "operations/prepared-guides/26/planner-browser-check.json"
+    },
+    {
       "queueOrder": 29,
       "status": "prepared",
       "slug": "hastings-sunrise-gas-water-heater-vent-replacement",

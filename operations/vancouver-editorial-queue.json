@@ -586,7 +586,8 @@
       "order": 26,
       "neighbourhood": "Grandview-Woodland",
       "topic": "Gas BBQ versus range inputs: reading the correct equipment record",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "prepared-for-publisher",
+      "preparedIndex": "operations/prepared-guides/index.json",
       "appliance": "natural-gas-bbq",
       "requiresLongestRunAndPlannerExample": true
     },

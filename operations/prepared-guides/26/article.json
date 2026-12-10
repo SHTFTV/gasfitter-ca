@@ -1,0 +1,193 @@
+{
+  "slug": "grandview-woodland-bbq-range-equipment-input-records",
+  "title": "Barbecue and Gas Range Inputs in Grandview-Woodland: Check the Equipment Records",
+  "description": "Identify which published ratings apply to a Grandview-Woodland barbecue and gas range, and document a shared gas route for qualified assessment.",
+  "neighbourhood": "Grandview-Woodland",
+  "appliance": "natural-gas-bbq",
+  "intent": "compare-manufacturer-rating-scope-bbq-and-range-equipment-records",
+  "contentOrigin": "Original Gasfitter.ca Editorial service-planning guide with a hypothetical route and a deliberately unresolved range input. No real property or installation is represented.",
+  "intro": [
+    "For a Grandview-Woodland barbecue enquiry that also involves an existing gas range, give your gas contractor the correct records for both appliances. Start with exact model, fuel, current status, gas input and source. A product page may describe a single burner, while an equipment label or appropriate technical documentation can help verify information for the full appliance."
+  ],
+  "sections": [
+    {
+      "heading": "Keep the barbecue and the range in separate equipment records",
+      "paragraphs": [
+        "When a Grandview-Woodland gas-line enquiry involves an outdoor barbecue and an indoor range, give the fitter a separate equipment record for each. Use the barbecue's gas-input specification for its matching model and fuel. An individual range burner rating describes that burner. Ask the contractor what evidence is needed to determine the input applicable to the range as an appliance, and leave the range figure unresolved until verified. A shared route brings the equipment records into the same discussion while keeping their sources and assumptions visible.",
+        "For the barbecue, assemble the full model number, fuel, Canadian product information, applicable guide and site status. An item sitting in its carton can be identified in a proposed equipment list. An installed barbecue can be identified from reliable visible information and existing records without moving or dismantling it. For the range, identify whether it will remain as it is, be retired, or be replaced during the same project. Those are different supply configurations and may need separate versions of the sketch."
+      ]
+    },
+    {
+      "heading": "Use a matching Canadian barbecue source",
+      "paragraphs": [
+        "Weber Canada identifies model 1500844 as a Spirit E-325 natural-gas grill and publishes a 31,000 BTU-per-hour figure for its main burners. That figure belongs to this named product and specification. It can be recorded as a manufacturer-supported example for an enquiry, with the scope of the figure retained. A similar Spirit model may use propane or have different equipment features. Have the appliance identified under the actual supplied documentation before assuming the same number is appropriate for a real installation.",
+        "Keep the useful source language next to the rating. Record whether it says main burners, each burner or a different scope. If the unit order, rating label and product information seem to disagree, send the documents to the supplier or contractor and keep the issue visible. Tiny changes to a model identifier can matter more than visual differences between photos. A photo of a cabinet, front panel or badge can help someone recognize an appliance but cannot establish the version on its own."
+      ]
+    },
+    {
+      "heading": "Read the range page in terms of what it measures",
+      "paragraphs": [
+        "LG Canada publishes individual cooking-burner information for the LSGS6338F slide-in gas range. The product is useful as an example of how a range record is structured. Preserve the headings beside any numbers you record so a contractor can tell whether the value describes a burner, oven function or complete appliance rating. A large front-burner figure does not have the same scope as Weber's main-burner figure. Keep an unverified whole-range input blank.",
+        "The range instructions and the rating information for the fitted product can help identify its exact configuration. An appliance family may have options that require the applicable instructions to be checked, including fuel-related differences. When the household has only a retail screenshot or an invoice with incomplete identification, explain that to the contractor. Let the qualified person identify the correct documentation and confirm what belongs in the equipment record. Do not attempt to inspect or alter hidden connections in order to fill in a blank field."
+      ]
+    },
+    {
+      "heading": "Preserve a clear difference between input, output and marketing features",
+      "paragraphs": [
+        "Input is the rate associated with fuel use under the stated rating conditions. Descriptions of heat delivered or available cooking performance can answer a different question. A feature name or percentage in marketing materials may refer to a specific function, and it is not a separate input to add unless the manufacturer's applicable information supports that treatment. Write the published value, its units, its stated scope and the source on the same line.",
+        "Ask the provider to explain what figure they actually need for the assessment. If their record is based on a different version or configuration, put that difference where the homeowner and other contractors can see it. A purchasing decision may create a new equipment record even if the general appliance category remains the same. Revise the file when the order is confirmed and check the documentation again if an alternative model is delivered."
+      ]
+    },
+    {
+      "heading": "Ask which existing loads belong in the same discussion",
+      "paragraphs": [
+        "When preparing an enquiry, tell the contractor about the known equipment relevant to the supply being assessed. Do not assume that appliances belong to separate systems just because they are in different rooms or across a wall. Conversely, the fact that a barbecue and range are physically near one another does not prove their paths converge at a particular point. Separate what you know about the equipment from what you know about the route.",
+        "A single drawing can show the portions verified by a contractor, the portions drawn from an older record, and any concealed sections that are unknown. Keep the source and date for the records. If the drawings show an outlet in a different location than you expected, explain the difference without deciding which route is correct. This is especially useful in strata or renovation planning, where the people arranging access may have their own drawings or restrictions."
+      ]
+    },
+    {
+      "heading": "Enter a fictional shared route and leave the range input unresolved",
+      "paragraphs": [
+        "For a teaching example, use a fictional meter reference M and a junction J. Enter 16 feet for the shared section from M to J. From J, enter a 24-foot branch to the proposed Weber barbecue and an 11-foot branch to the retained LG range. The barbecue path is 40 feet. The range path is 27 feet. The network adds to 51 feet when each entered segment is counted once. Adding both complete paths would give 67 feet and would count the same shared section twice.",
+        "These figures describe entered lengths only. The route has not been surveyed, and no actual Grandview-Woodland home, fittings or supply conditions are represented. Do not use the example to select piping, determine pressure loss or approve capacity. The case illustrates why a contractor may want both appliance paths and an explanation of which portions are shared. A missing segment belongs in the list of uncertainties, even when the rest of the worksheet is complete.",
+        "Enter the known 31,000 BTU-per-hour main-burner figure for the barbecue, with its scope recorded in the notes you supply. Leave the range rating open in the teaching record because its complete applicable input has not been established. The known figure is not the total for both appliances or for the home. Describe the exact question to resolve instead of assigning an amount from the range's largest burner, copying a rating from a similar product, or filling the field with a number solely to remove a warning."
+      ]
+    },
+    {
+      "heading": "Use the planner to prepare one consistent enquiry",
+      "paragraphs": [
+        "Open the Gasfitter.ca gas-line planner to enter separate appliance names and distinguish known lengths from missing ones. Review the summary and export the briefing document if it suits your purpose. Keep equipment links and manuals alongside it, especially where a label or product-page figure needs clarification. Describe the known partial input in the accompanying note so anyone receiving the export knows which value remains to be checked.",
+        "If the booking or appliance changes, save a new version of the worksheet and note what changed. A contractor can then tell whether a different range rating or a revised outdoor location was already considered before referring to an older assessment. Do not include private access codes or unnecessary personal records in a plan shared more widely than the immediate project team. Ask the professional which extra information is needed and how best to send it."
+      ]
+    },
+    {
+      "heading": "Coordinate distinct responsibilities before the project expands",
+      "paragraphs": [
+        "A patio renovation can bring a barbecue, electrical controls, cabinet installation and structural work into the same schedule. Ask who will confirm the equipment records, assess the gas supply, identify any applicable utility coordination, and handle the permit and handover. A contractor quoting the barbecue branch may have excluded work on the retained range or larger building. Request a statement of scope that identifies relevant retained loads without implying a commitment to unrelated work.",
+        "FortisBC's service-upgrade information sets out what it asks for in that process. A fitter can identify when it is relevant and assist with the necessary technical information. The City of Vancouver also describes gas permit jurisdiction. Ask the contractor which authority handles the actual project and what approval needs to be in place. Neither the model name nor the planner output decides these questions. Follow the applicable instructions for the specific work and keep copies of the documents that affect your responsibilities."
+      ]
+    },
+    {
+      "heading": "Handle existing and replacement equipment as different states",
+      "paragraphs": [
+        "When the indoor range will be retired, confirm which equipment the final plan assumes will be operating. An item shown as removed in a proposed plan may still exist while the work is being arranged. Label the dates and statuses so the contractor knows which version applies at each stage. A model still under consideration stays proposed until the order and identification can be confirmed. Give advisers the latest version instead of editing figures in a file that others are already relying on.",
+        "If someone proposes replacing a damaged or unsuitable outdoor appliance with a different version, repeat the equipment-document check. Compare the applicable configuration with the original record and give the contractor both versions if the distinction explains the change. Changes can also affect installation or operation requirements outside the input figure. The person reviewing the work needs the actual model documents and current site information, not just the updated number."
+      ]
+    },
+    {
+      "heading": "Ask what the final handover should include",
+      "paragraphs": [
+        "Review what work was performed and what information each contractor supplied. The owner may need the model and fuel records, relevant permit or assessment details, operation instructions, and a named contact for anything outstanding. If a note still lists an input as unknown, ask which adviser can address it before relying on a complete system total. Keep the record together with the dated worksheet and any new equipment or route documents.",
+        "If future work involves the patio or kitchen, start with that file while checking what has changed. A contractor can use the drawings and appliance identification to ask more focused questions. The drawings should retain their limits and dates, particularly where earlier records include assumed or concealed routing. A homeowner can maintain a helpful history of known changes and referrals without treating the archived material as authorization for the next project."
+      ]
+    },
+    {
+      "heading": "Compare the two claims before acting on a quote",
+      "paragraphs": [
+        "Suppose an owner receives one quote that mentions a barbecue model and another that assumes a generic outlet for future equipment. Ask each contractor what supply assessment is included and which appliances or branches their quote covers. One quote might expect a verified retained range record before proceeding, while another may defer that check until a site visit. That difference affects what the quoted work actually represents. Get clarification on equipment and assessment scope before comparing amounts.",
+        "Also ask how the contractor would communicate a finding that changes the proposed work. A discrepancy in the range identity, a concealed section or a change in the selected barbecue can all require another decision. Agree who receives those findings and who can authorize adjustments. These details help the owner avoid treating a proposal as a confirmed outcome and help the professionals to review the most recent information."
+      ]
+    },
+    {
+      "heading": "Make sure each record can be read outside the original conversation",
+      "paragraphs": [
+        "Give the equipment list a title and date before sending it. Identify the property only as needed for the recipient and use consistent descriptions across the equipment list, route sketch and available paperwork. If one file says outdoor appliance while another says grill, add a note linking them unless it could be more than one unit. Names on old records may reflect a previous layout or a different owner. Ask the contractor whether those records can be reconciled during the assessment.",
+        "If a source document has several tables, flag the section the value came from and preserve the complete source so the contractor can see qualifying notes. A number copied from a comparison card or screenshot is hard to evaluate without its scope. Use fields such as model, fuel, status, stated rating, source and question to confirm. That format leaves room for a documented rating for one item and a clearly unanswered question for another.",
+        "Check that everyone preparing the work knows what information is current. A showroom representative may know what model was sold, the owner may know what is usually in use, and the gas contractor can assess the connected system. The relevant responsibilities differ even though all three can supply useful information. Put finished decisions and open questions in their own columns. Retain both the original source and the dated correction if a provider supplies new information after the first enquiry."
+      ]
+    },
+    {
+      "heading": "Keep changes traceable if work is postponed",
+      "paragraphs": [
+        "If the outdoor work moves to a different season, note whether the proposed barbecue is still the same and whether any other changes have been made since the first discussion. A future contractor can use the history to determine which observations need repeating. Verify that any prior approvals, quotes or assessments still relate to the intended work before setting a date."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What input should I enter for the Weber barbecue example?",
+      "answer": "Weber Canada lists 31,000 BTU per hour for the main burners of the Spirit E-325 natural-gas model 1500844. Document the stated scope and verify your actual model and fuel."
+    },
+    {
+      "question": "Can I copy the highest burner rating from a range product page?",
+      "answer": "Ask the gas contractor to verify the applicable full appliance input. An individual cooking burner has a different scope."
+    },
+    {
+      "question": "How long is the barbecue route in this teaching example?",
+      "answer": "The barbecue branch is 24 feet beyond a shared 16-foot section, so the barbecue route totals 40 feet. The alternative range path is 27 feet."
+    },
+    {
+      "question": "What is the total distinct entered network length?",
+      "answer": "Adding the shared section once and the two branches separately gives 51 feet. Both full paths add to 67 feet because each includes the shared section."
+    },
+    {
+      "question": "What if the range input is still unverified?",
+      "answer": "Mark it as unresolved. Treat the known 31,000 BTU-per-hour barbecue input as a partial record while your adviser checks the range."
+    },
+    {
+      "question": "Does the planner show whether the new barbecue can be connected?",
+      "answer": "It helps organize route and equipment records for qualified assessment. Actual capacity, permit, material and installation decisions require the appropriate professionals."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Weber Canada Spirit E-325 natural gas 1500844 and main burner input",
+      "url": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844"
+    },
+    {
+      "label": "Weber manufacturer Spirit natural gas owner manual",
+      "url": "https://digital-assets.weber.com/documents/8653810_062024.pdf?fm=pdf"
+    },
+    {
+      "label": "LG Canada LSGS6338F cooking-burner specifications",
+      "url": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgs6338f/"
+    },
+    {
+      "label": "LG Canada LSGS6338 manual",
+      "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q6P1o3iOilA4ERMOucnFHw"
+    },
+    {
+      "label": "City of Vancouver Grandview-Woodland neighbourhood",
+      "url": "https://vancouver.ca/news-calendar/grandview-woodland.aspx"
+    },
+    {
+      "label": "City of Vancouver gas permit and jurisdiction guidance",
+      "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+    },
+    {
+      "label": "Technical Safety BC gas licences",
+      "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences"
+    },
+    {
+      "label": "FortisBC natural gas service upgrades",
+      "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+    },
+    {
+      "label": "Gasfitter.ca gas-line planner",
+      "url": "https://www.gasfitter.ca/gas-line-planner/"
+    },
+    {
+      "label": "Related Grandview-Woodland barbecue longest-route guide",
+      "url": "https://www.gasfitter.ca/grandview-woodland-natural-gas-bbq-longest-run/"
+    }
+  ],
+  "bodyWordCount": 2110,
+  "image": "/images/grandview-woodland-bbq-and-range-inputs.jpg",
+  "imageAlt": "Editorial illustration comparing barbecue, range and shared-route records.",
+  "imageCredit": "Original Gasfitter.ca editorial illustration. No customer equipment or installation is depicted.",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "useOriginalImage": true,
+  "rightsEvidence": "Workspace-authored native editorial illustration approved in principle by owner.",
+  "imageProvenance": {
+    "featuredType": "illustration",
+    "mediaType": "original-editorial-illustration",
+    "originalDimensions": [
+      1600,
+      900
+    ],
+    "originalSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+    "finalSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+    "operation": "Original illustration at 1600 by 900 labelled Editorial Illustration."
+  }
+}
