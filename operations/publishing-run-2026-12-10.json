@@ -1,0 +1,94 @@
+{
+  "site": "gasfitter.ca",
+  "scope": "December 10 manual recovery through the existing sole daily publisher after the scheduled GitHub ref-update failure",
+  "sourceState": "committed-awaiting-production-verification",
+  "article": {
+    "date": "2026-12-10",
+    "title": "Replacing a Pool Heater in West Point Grey? Define the Gas, Water and Electrical Handover",
+    "slug": "west-point-grey-pool-heater-replacement-gas-water-electrical-handover",
+    "bodyWords": 2152,
+    "appliance": "pool-heater",
+    "neighbourhood": "West Point Grey",
+    "publishedAt": "2026-12-10T17:14:48.705Z",
+    "url": "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
+    "sourceState": "committed-awaiting-production-verification"
+  },
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:manual-recovery-2026-12-10",
+    "nonce": "d6dddaa3-ecb4-41fa-bf49-ad1ca21f2bca",
+    "order": 16,
+    "date": "2026-12-10",
+    "expectedHead": "5f984830d0676a72978ab784c2207a22a4099a87",
+    "claimedAt": "2026-12-10T17:12:56.174Z",
+    "expiresAt": "2026-12-10T17:42:56.174Z"
+  },
+  "reviewedPreparedPair": {
+    "queueOrder": 16,
+    "status": "prepared",
+    "slug": "west-point-grey-pool-heater-replacement-gas-water-electrical-handover",
+    "neighbourhood": "West Point Grey",
+    "appliance": "pool-heater",
+    "article": "operations/prepared-guides/16/article.json",
+    "articleSHA256": "107b1b3c32eb5e1e97ffae732869352b398082e9a7bbb563e30d7439514d3590",
+    "featuredImage": "operations/prepared-guides/16/west-point-grey-pool-heater-handover.jpg",
+    "featuredSHA256": "e020a3be5bd2bfbf231555dd7589196431cd7b293ff2d80eb0ba2628ccb04e6e",
+    "plannerProof": "operations/prepared-guides/16/planner-browser-check.json",
+    "checkedAt": "2026-12-10T17:16:27.255Z"
+  },
+  "sourceEvidence": {
+    "model": "Hayward H250FDN natural gas",
+    "inputBTUh": 250000,
+    "manual": "https://hayward.com/media/akeneo_connector/asset_files/U/H/UHS_Service_Installation_011717_RevT_6fd9.pdf#page=21",
+    "currentMunicipalPermit": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+    "media": {
+      "mediaType": "original-editorial-illustration",
+      "originalDimensions": [
+        1600,
+        900
+      ],
+      "originalSHA256": "e020a3be5bd2bfbf231555dd7589196431cd7b293ff2d80eb0ba2628ccb04e6e",
+      "finalSHA256": "e020a3be5bd2bfbf231555dd7589196431cd7b293ff2d80eb0ba2628ccb04e6e",
+      "operation": "Original raster created natively at 1600×900 with a visible Editorial Illustration label. No third-party photo, part image, or fabricated installation scene.",
+      "featuredType": "illustration"
+    }
+  },
+  "scheduledAttempt": {
+    "startedAt": "2026-12-10T17:01:40.000Z",
+    "endedAt": "2026-12-10T17:12:08.000Z",
+    "failedStep": "Authenticated GitHub expected-head ref update for the lease",
+    "failureCode": "UNKNOWN",
+    "refUpdateAttempts": 3,
+    "articlePublished": false
+  },
+  "preReleaseBrowser": [
+    {
+      "mode": "desktop",
+      "article": 200,
+      "canonical": "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
+      "decoded": {
+        "width": 1600,
+        "height": 900
+      },
+      "mediaMatches": true,
+      "illustrationLabel": true,
+      "overflow": false,
+      "plannerLink": true,
+      "schemaAndDate": true
+    },
+    {
+      "mode": "phone",
+      "article": 200,
+      "canonical": "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
+      "decoded": {
+        "width": 1600,
+        "height": 900
+      },
+      "mediaMatches": true,
+      "illustrationLabel": true,
+      "overflow": false,
+      "plannerLink": true,
+      "schemaAndDate": true
+    }
+  ]
+}

@@ -228,6 +228,17 @@
       "verifiedAt": "2026-12-09T17:08:03.984Z",
       "commit": "6e9aed31e052e6c6cca321ed7bb49e01380e0e0c",
       "deployment": "dpl_8vZHNYaPSgEeAMK95Z7FSeCGdgxa"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Replacing a Pool Heater in West Point Grey? Define the Gas, Water and Electrical Handover",
+      "slug": "west-point-grey-pool-heater-replacement-gas-water-electrical-handover",
+      "bodyWords": 2152,
+      "appliance": "pool-heater",
+      "neighbourhood": "West Point Grey",
+      "publishedAt": "2026-12-10T17:14:48.705Z",
+      "url": "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
+      "sourceState": "committed-awaiting-production-verification"
     }
   ],
   "queue": [
@@ -472,10 +483,17 @@
       "order": 16,
       "neighbourhood": "West Point Grey",
       "topic": "Pool equipment replacement: separating gas supply from other trades",
-      "status": "prepared-for-publisher",
+      "status": "published",
       "preparedIndex": "operations/prepared-guides/index.json",
       "appliance": "pool-heater",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-10",
+      "title": "Replacing a Pool Heater in West Point Grey? Define the Gas, Water and Electrical Handover",
+      "slug": "west-point-grey-pool-heater-replacement-gas-water-electrical-handover",
+      "bodyWords": 2152,
+      "publishedAt": "2026-12-10T17:14:48.705Z",
+      "url": "https://www.gasfitter.ca/west-point-grey-pool-heater-replacement-gas-water-electrical-handover/",
+      "sourceState": "committed-awaiting-production-verification"
     },
     {
       "order": 17,
