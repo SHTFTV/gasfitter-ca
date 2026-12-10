@@ -9,6 +9,25 @@ const routes=server.getRoutes();
 const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const plain=value=>value.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim().replaceAll('&amp;','&').replaceAll('&#x27;',"'");
 const wrap=(text,max)=>{const lines=[];let line='';for(const word of text.split(/\s+/)){if((line+' '+word).trim().length>max&&line){lines.push(line);line=word;}else line+=(line?' ':'')+word;}if(line)lines.push(line);return lines;};
+
+async function checkFeaturedImage(guide) {
+ const imagePath=path.join(dist,guide.image);
+ if(!fs.existsSync(imagePath)) throw new Error(`Missing featured image for ${guide.slug}`);
+ const provenance=guide.imageProvenance;
+ if(!provenance) return;
+
+ const {width,height}=await sharp(imagePath).metadata();
+ if(width!==1600||height!==900) throw new Error(`Featured image for ${guide.slug} must decode to 1600×900`);
+ const [originalWidth,originalHeight]=provenance.originalDimensions??[];
+ if(!(originalWidth>=1600&&originalHeight>=900)) throw new Error(`Featured image source too small for ${guide.slug}`);
+ if(provenance.featuredType==='illustration') {
+  const labels=[guide.imageAlt,guide.imageCredit];
+  if(!labels.every(label=>/\billustration\b/i.test(label??''))) {
+   throw new Error(`Featured illustration for ${guide.slug} needs an illustration label in its alt text and caption`);
+  }
+ }
+}
+
 fs.mkdirSync(path.join(dist,'share'),{recursive:true});
 for(const route of routes){
  const html=server.render(route);const canonical=`https://www.gasfitter.ca${route}`;
@@ -20,7 +39,7 @@ for(const route of routes){
  const key=route==='/'?'home':route.replace(/^\/+|\/+$/g,'').replaceAll('/','-');
  const ownImage=editorial?.useOriginalImage&&editorial.image;
  const share=route==='/'?'https://www.gasfitter.ca/share/home-v4.jpg':ownImage?`https://www.gasfitter.ca${editorial.image}`:`https://www.gasfitter.ca/share/${key}.jpg`;
- const shareAlt=route==='/'?'Gasfitter.ca — Gas lines. Fireplaces. Outdoor connections.':`${heading} — planning guide`;
+ const shareAlt=route==='/'?'Gasfitter.ca — Gas lines. Fireplaces. Outdoor connections.':(ownImage&&editorial.imageAlt)||`${heading} — planning guide`;
  const byline=editorial?(editorial.date||'2026-09-29'):null;
  const points=server.planningPoints(heading);
  const lines=wrap(heading,36).slice(0,4);
@@ -29,8 +48,7 @@ for(const route of routes){
   fs.copyFileSync('public/images/gasfitter-home-share-v4.jpg',path.join(dist,'share','home-v4.jpg'));
   fs.copyFileSync('public/images/gasfitter-home-share-v4.jpg',path.join(dist,'share','home.jpg'));
  }else if(ownImage){
-  if(!fs.existsSync(path.join(dist,editorial.image)))throw new Error('Missing original guide image');
-  if(editorial.imageProvenance){const m=await sharp(path.join(dist,editorial.image)).metadata();if(m.width!==1600||m.height!==900)throw new Error('Featured photograph must decode to1600x900');if(editorial.imageProvenance.originalDimensions[0]<1600||editorial.imageProvenance.originalDimensions[1]<900)throw new Error('Source photograph too small');}
+  await checkFeaturedImage(editorial);
  }else if(editorial?.slug==='fireplace-service-enquiry-observations-records'){
   fs.copyFileSync('public/images/fireplace-enquiry-records-share.jpg',path.join(dist,'share',key+'.jpg'));
  }else if(['bc-heat-pump-gas-furnace-planning','fortisbc-dual-fuel-rebate-gas-work'].includes(editorial?.slug)){

@@ -1,0 +1,31 @@
+{
+  "site": "gasfitter.ca",
+  "reviewedUnderSiteSotRevision": 5,
+  "selection": "Preference order. Require current daily, local and appliance eligibility.",
+  "guides": [
+    {
+      "queueOrder": 16,
+      "status": "prepared",
+      "slug": "west-point-grey-pool-heater-replacement-gas-water-electrical-handover",
+      "neighbourhood": "West Point Grey",
+      "appliance": "pool-heater",
+      "article": "operations/prepared-guides/16/article.json",
+      "articleSHA256": "e1cdbfd5a43c2a13291bb81852769c400db299b9b19b68aa9a3400a1d7d7c456",
+      "featuredImage": "operations/prepared-guides/16/west-point-grey-pool-heater-handover.jpg",
+      "featuredSHA256": "e020a3be5bd2bfbf231555dd7589196431cd7b293ff2d80eb0ba2628ccb04e6e",
+      "plannerProof": "operations/prepared-guides/16/planner-browser-check.json"
+    },
+    {
+      "queueOrder": 23,
+      "status": "prepared",
+      "slug": "kitsilano-gas-fireplace-not-working-repair-enquiry",
+      "neighbourhood": "Kitsilano",
+      "appliance": "fireplace",
+      "article": "operations/prepared-guides/23/article.json",
+      "articleSHA256": "90ed3a38b71bc21da39c70cc81e205b75e922278637b4743823744f8756028c6",
+      "featuredImage": "operations/prepared-guides/23/kitsilano-gas-fireplace-not-working-repair-enquiry.jpg",
+      "featuredSHA256": "0b7476289307a24a9632c9edfadb1730e4466ac47fc2a41568a6ea05b8e09944",
+      "plannerProof": "operations/prepared-guides/23/planner-browser-check.json"
+    }
+  ]
+}

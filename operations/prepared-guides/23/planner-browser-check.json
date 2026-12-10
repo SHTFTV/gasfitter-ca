@@ -1,0 +1,19 @@
+{
+  "url": "https://www.gasfitter.ca/gas-line-planner/",
+  "checkedAt": "2026-12-10T07:25:23.922Z",
+  "scope": "Fictional Kitsilano worked example in browser. No external submission.",
+  "results": [
+    {
+      "device": "Chrome desktop",
+      "status": 200,
+      "summary": "Known input: 131,000 BTU/h. Longest entered route: 40.0 ft to Example Valor LX2 2200KN.",
+      "exportChecked": true
+    },
+    {
+      "device": "Emulated iPhone",
+      "status": 200,
+      "summary": "Known input: 131,000 BTU/h. Longest entered route: 40.0 ft to Example Valor LX2 2200KN.",
+      "exportChecked": true
+    }
+  ]
+}

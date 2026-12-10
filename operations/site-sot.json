@@ -1,8 +1,8 @@
 {
   "site": "gasfitter.ca",
-  "revision": 4,
+  "revision": 5,
   "approved": true,
-  "source": "Standing owner requirements plus explicit November12 appliance rotation request",
+  "source": "Standing owner requirements, November 12 appliance rotation and December 9 featured-image direction",
   "repository": "SHTFTV/gasfitter-ca",
   "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
   "operatingStandardVersion": 2,
@@ -16,7 +16,7 @@
     "minimumBodyWords": 2000,
     "requiredAngle": "Can I add this exact appliance? Longest measured route, shared loads, known material/pressure/meter records, verified existing planner flow and qualified assessment.",
     "planner": "Naturally link the working national planner and verify desktop/phone interaction. No pipe sizing, pressure drop or capacity approval claims.",
-    "selection": "Select next researched eligible item whose neighbourhood AND appliance differ from last publication. Never create doorway copies. Skip/retain blocked item with reason; continue independent eligible research.",
+    "selection": "Check operations/prepared-guides/index.json and the canonical editorial queue. Prefer a prepared payload for an eligible item whose neighbourhood AND appliance differ from the last publication. Check the staged hashes, evidence and live route before materializing the article under the existing lease. Never create doorway copies. Skip and retain blocked items with reasons and continue independent eligible research.",
     "exception": "November12 extra Grandview-Woodland BBQ guide explicitly requested after Mount Pleasant scheduled guide; daily cap resumes November13."
   },
   "sourceDiscovery": {
@@ -27,28 +27,30 @@
       "FortisBC service/pressure information where relevant"
     ],
     "reject": [
-      "Unverified media licence",
+      "Express restrictions on the selected asset that prevent reuse, unknown image sources, or invented rights claims",
       "Wrong fuel/market manual",
       "Invented local building conditions",
       "Run length as installation approval"
     ],
-    "photography": "Exact model real official source; native pixels sufficient for1600x900 crop, modest own-brand label, truthful credit and browser hero/card/social checks."
+    "photography": "Prefer a relevant real photograph from the official manufacturer's site or media library. Record the original asset, source page and manufacturer credit. Owner authorizes editorial use of suitable official manufacturer media. Record that basis without claiming a manufacturer licence, relationship or endorsement. Label a pictured product-family example when a photo does not establish the exact Canadian variant. Verify the article's exact Canadian model and manual separately."
   },
   "visualPolicy": {
-    "required": "real story-matching source/manufacturer photograph",
+    "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
     "size": [
       1600,
       900
     ],
     "upscaling": false,
     "brand": "small Gasfitter.ca label",
+    "illustration": "Create for the article at native 1600×900 or larger. Put the word Illustration visibly on the artwork and include it in the alt text and caption. Identify Gasfitter.ca as the illustration credit. Distinguish concepts from exact equipment, local jobs, approved installation diagrams and verified configurations.",
+    "record": "New illustration records use imageProvenance.featuredType=illustration and record creation dimensions. Legacy photographs omit the type. Preserve credited source evidence for official photos. Verify both desktop and phone framing.",
     "qa": "decoded dimensions and desktop/phone framing",
     "disallowed": [
       "planner screenshot as featured image",
-      "generated concept artwork",
-      "stock filler"
+      "stock filler",
+      "an illustration presented as a manufacturer photo, exact product, or actual project"
     ],
-    "ownerInstructionDate": "2026-11-11"
+    "ownerInstructionDate": "2026-12-09"
   },
   "operationally_complete": false,
   "remainingGates": [

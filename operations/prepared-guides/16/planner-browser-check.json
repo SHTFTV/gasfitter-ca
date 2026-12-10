@@ -1,0 +1,29 @@
+{
+  "url": "https://www.gasfitter.ca/gas-line-planner/",
+  "checkedAt": "2026-12-10T07:23:57.953Z",
+  "sample": "Hypothetical West Point Grey pool heater, 60-ft and 41-ft branches, 68-ft distinct network",
+  "results": [
+    {
+      "device": "Desktop Chrome",
+      "status": 200,
+      "summary": "Known input: 310,000 BTU/h. Longest entered route: 60.0 ft to Hayward H250FDN pool heater.",
+      "sharedLongestSectionsHighlighted": 3,
+      "filename": "gasfitter-gas-project-brief.txt",
+      "exportedSeparateApplianceRecords": true,
+      "pageErrors": [],
+      "realPropertyDataUsed": false,
+      "externalSubmission": false
+    },
+    {
+      "device": "Emulated phone",
+      "status": 200,
+      "summary": "Known input: 310,000 BTU/h. Longest entered route: 60.0 ft to Hayward H250FDN pool heater.",
+      "sharedLongestSectionsHighlighted": 3,
+      "filename": "gasfitter-gas-project-brief.txt",
+      "exportedSeparateApplianceRecords": true,
+      "pageErrors": [],
+      "realPropertyDataUsed": false,
+      "externalSubmission": false
+    }
+  ]
+}

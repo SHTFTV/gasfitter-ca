@@ -20,6 +20,14 @@ assert.equal(proposeClaim(state,unordered,{jobId:'chronological',date:'2026-11-2
 console.log('Chronological latest publication regression passed despite older extra post at queue end.');
 
 const { test } = await import('node:test');
+test('prepared guides have priority inside the daily eligibility rules', () => {
+  const options = {jobId:'prepared', date:'2026-11-13', expectedHead:head, now:at};
+  const prepared = {...q, queue:q.queue.map(row => [2, 3, 5].includes(row.order)
+    ? {...row, status:'prepared-for-publisher'} : row)};
+  assert.equal(proposeClaim(state, prepared, options).item.order, 5);
+  const backedOff = {...state, failures:[{order:5, attempts:3}]};
+  assert.equal(proposeClaim(backedOff, prepared, options).item.order, 4);
+});
 const { owner } = await import('./publisher-lease.mjs');
 const { scope, hashExceptionPayload, proposeExceptionClaim, proposeExceptionFinish } =
   await import('./nov29-bbq-exception.mjs');
