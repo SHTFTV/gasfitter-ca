@@ -481,7 +481,8 @@
       "order": 17,
       "neighbourhood": "Arbutus Ridge",
       "topic": "Comparing quotes for a gas addition: exclusions and assessment scope",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "prepared-for-publisher",
+      "preparedIndex": "operations/prepared-guides/index.json",
       "appliance": "furnace",
       "requiresLongestRunAndPlannerExample": true
     },
@@ -609,7 +610,8 @@
       "order": 29,
       "neighbourhood": "Hastings-Sunrise",
       "topic": "Gas appliance retirement: planning disconnection and handover responsibilities",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "prepared-for-publisher",
+      "preparedIndex": "operations/prepared-guides/index.json",
       "appliance": "water-heater",
       "requiresLongestRunAndPlannerExample": true
     },

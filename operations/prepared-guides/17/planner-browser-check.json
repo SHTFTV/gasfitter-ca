@@ -1,0 +1,29 @@
+{
+  "url": "https://www.gasfitter.ca/gas-line-planner/",
+  "checkedAt": "2026-12-10T07:28:27.992Z",
+  "sample": "Hypothetical Arbutus Ridge furnace, 52-ft and 44-ft branches, 62-ft distinct network",
+  "results": [
+    {
+      "device": "Desktop Chrome",
+      "status": 200,
+      "summary": "Known input: 140,000 BTU/h. Longest entered route: 52.0 ft to Carrier 59TP6B100V21--20 furnace.",
+      "sharedLongestSectionsHighlighted": 3,
+      "filename": "gasfitter-gas-project-brief.txt",
+      "exportedSeparateApplianceRecords": true,
+      "pageErrors": [],
+      "realPropertyDataUsed": false,
+      "externalSubmission": false
+    },
+    {
+      "device": "Emulated phone",
+      "status": 200,
+      "summary": "Known input: 140,000 BTU/h. Longest entered route: 52.0 ft to Carrier 59TP6B100V21--20 furnace.",
+      "sharedLongestSectionsHighlighted": 3,
+      "filename": "gasfitter-gas-project-brief.txt",
+      "exportedSeparateApplianceRecords": true,
+      "pageErrors": [],
+      "realPropertyDataUsed": false,
+      "externalSubmission": false
+    }
+  ]
+}

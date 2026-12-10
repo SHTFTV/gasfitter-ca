@@ -1,0 +1,19 @@
+{
+  "url": "https://www.gasfitter.ca/gas-line-planner/",
+  "checkedAt": "2026-12-10T07:26:51.501Z",
+  "scope": "Fictional Hastings-Sunrise worked example in browser. No external submission.",
+  "results": [
+    {
+      "device": "Chrome desktop",
+      "status": 200,
+      "summary": "Known input: 164,000 BTU/h. Longest entered route: 47.0 ft to Example GSW G650S40N-PV-ES2.",
+      "exportChecked": true
+    },
+    {
+      "device": "Emulated iPhone",
+      "status": 200,
+      "summary": "Known input: 164,000 BTU/h. Longest entered route: 47.0 ft to Example GSW G650S40N-PV-ES2.",
+      "exportChecked": true
+    }
+  ]
+}
