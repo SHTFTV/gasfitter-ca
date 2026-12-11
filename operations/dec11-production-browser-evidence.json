@@ -1,0 +1,122 @@
+{
+  "checkedAt": "2026-12-11T17:10:39.906Z",
+  "base": "https://www.gasfitter.ca",
+  "phase": "production",
+  "plannerOnly": false,
+  "status": "production-browser-and-visual-review-passed",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        "desktop-hero.png",
+        "desktop-article.png",
+        "desktop-blog-card.png",
+        "desktop-home-card.png",
+        "desktop-planner.png"
+      ],
+      "featuredSHA256": "33009654eefc2b97726d89f79530432e717ff74979fe047d243e46c96c3a9639",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 140,000 BTU/h. Longest entered route: 52.0 ft to Carrier 59TP6B100V21--20 furnace.",
+        "networkFeet": 62,
+        "longestFeet": 52,
+        "knownBTUh": 140000,
+        "applianceRecords": 2,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        "phone-hero.png",
+        "phone-article.png",
+        "phone-blog-card.png",
+        "phone-home-card.png",
+        "phone-planner.png"
+      ],
+      "featuredSHA256": "33009654eefc2b97726d89f79530432e717ff74979fe047d243e46c96c3a9639",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 140,000 BTU/h. Longest entered route: 52.0 ft to Carrier 59TP6B100V21--20 furnace.",
+        "networkFeet": 62,
+        "longestFeet": 52,
+        "knownBTUh": 140000,
+        "applianceRecords": 2,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": true,
+  "mechanicalStatus": "mechanical-pass-visual-review-required",
+  "visualReview": {
+    "reviewedAt": "2026-12-11T17:11:54.167715+00:00",
+    "observer": "existing sole daily publisher",
+    "screenshotsInspected": [
+      "desktop-hero.png",
+      "phone-hero.png",
+      "desktop-home-card.png",
+      "phone-blog-card.png",
+      "desktop-planner.png",
+      "phone-planner.png"
+    ],
+    "result": "Full illustration and own-site label visible on desktop/phone, matching hero/card social identity; readable article/card typography, no page overflow or broken new asset. Planner add/edit/position/export verified on both layouts with62ft network/52ft longest/140000BTUh.",
+    "limits": "Browser phone viewport emulation, not a physical handset. Social metadata and exact image asset checked, external social-network cache refresh not tested.",
+    "existingFloatingCard": "May overlap lower content until a reader scrolls; centered hero is fully accessible. No contact-card UI change in this release."
+  },
+  "screenshots": [
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-article.png",
+      "sha256": "80537e2c81b50b9b14ff04017b4e54320799d983796b432a516d06883310007b"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-blog-card.png",
+      "sha256": "07ac88e3672ba1d0f53d0548c94e63f680765128b91026a1d6c7d7f4791e2489"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-hero.png",
+      "sha256": "178ae44305d82d8ee3cb614c079cafab840ea02d5a4963b534b7a119c4c0ba9b"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-home-card.png",
+      "sha256": "9bf61715a818666003b5155c1623cf031b5e0f33567faa1c792f792fa8ae6d9c"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-planner.png",
+      "sha256": "9799cfac09d6735e7432956efbb22efe02e79ef27df1d3b6c34b3500c2c29ee8"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-article.png",
+      "sha256": "e02b51926efa9cb08868a1fdd9a300a02664e70f1fc81e2161aadb42d5522263"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-blog-card.png",
+      "sha256": "7ed3e21d9d8161ac290f281715d283dfe41e29c02b74bcbbd9140d1a850d319f"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-hero.png",
+      "sha256": "e6d625c6a62a4dd5cc594d5cfaa28298626dd761f33c48b08f207df0dccdc9b0"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-home-card.png",
+      "sha256": "7ed3e21d9d8161ac290f281715d283dfe41e29c02b74bcbbd9140d1a850d319f"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-planner.png",
+      "sha256": "09cb19d5469a161799e72d491bba40c0f44e49e1e390b58e3194766f89500375"
+    }
+  ],
+  "sourceCommit": "0aa49be2f3530fce99b2274900a17005df6ace8f",
+  "deploymentId": "dpl_FQarBabVvdJPwSd8daWxnJX98aVj"
+}

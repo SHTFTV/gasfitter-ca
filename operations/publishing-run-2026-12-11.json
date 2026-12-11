@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "scope": "December 11 scheduled Codex daily guide through the existing sole writer",
-  "status": "source-completion-production-verification-pending",
+  "status": "production-publication-verified",
   "sourceHead": "86d11ecc8cad6248e8cf04f92a2994791a876163",
   "lease": {
     "owner": "codex:publish-daily-vancouver-gas-guide",
@@ -28,8 +28,11 @@
     "neighbourhood": "Arbutus Ridge",
     "publishedAt": "2026-12-11T17:03:45.527340+00:00",
     "url": "https://www.gasfitter.ca/arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover/",
-    "sourceState": "source-completion-production-verification-pending",
-    "productionVerification": "pending"
+    "sourceState": "production-verified",
+    "productionVerification": "passed",
+    "verifiedAt": "2026-12-11T17:11:54.167715+00:00",
+    "commit": "0aa49be2f3530fce99b2274900a17005df6ace8f",
+    "deployment": "dpl_FQarBabVvdJPwSd8daWxnJX98aVj"
   },
   "preparedEvidence": {
     "queueOrder": 17,
@@ -45,10 +48,133 @@
     "publishedDate": "2026-12-11"
   },
   "verification": {
-    "contentCommit": null,
-    "deploymentId": null,
-    "production": false,
-    "screenshots": []
+    "checkedAt": "2026-12-11T17:11:54.167715+00:00",
+    "contentCommit": "0aa49be2f3530fce99b2274900a17005df6ace8f",
+    "deploymentId": "dpl_FQarBabVvdJPwSd8daWxnJX98aVj",
+    "state": "READY",
+    "target": "production",
+    "productionAlias": "www.gasfitter.ca",
+    "production": true,
+    "httpEvidence": {
+      "checkedAt": "2026-12-11T17:10:43.729459+00:00",
+      "status": "pass",
+      "sourceCommit": "0aa49be2f3530fce99b2274900a17005df6ace8f",
+      "deploymentId": "dpl_FQarBabVvdJPwSd8daWxnJX98aVj",
+      "resources": {
+        "article": {
+          "url": "https://www.gasfitter.ca/arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover/",
+          "http": 200,
+          "sha256": "3182db83bc7f8887d65d71f8e31eee7fb22c59c974dd1809bd8feae0b1e87600"
+        },
+        "image": {
+          "url": "https://www.gasfitter.ca/images/arbutus-ridge-furnace-quote-scope.jpg",
+          "http": 200,
+          "sha256": "33009654eefc2b97726d89f79530432e717ff74979fe047d243e46c96c3a9639"
+        },
+        "home": {
+          "url": "https://www.gasfitter.ca/",
+          "http": 200,
+          "sha256": "a3c6eba0178cfd2c329af04f1bb605437e85e921ce7d8893466c5110a6baabe3"
+        },
+        "blog": {
+          "url": "https://www.gasfitter.ca/blog/",
+          "http": 200,
+          "sha256": "68e45a29fa36da755a64d072c44f1977de079d0824011e2832f0ca54ce8a2ef9"
+        },
+        "feed": {
+          "url": "https://www.gasfitter.ca/feed.xml",
+          "http": 200,
+          "sha256": "e6d5b9e8025fd7780dc3262fe630ac0715ebe813086e5f947385ce1091c0585f"
+        },
+        "sitemap": {
+          "url": "https://www.gasfitter.ca/sitemap.xml",
+          "http": 200,
+          "sha256": "3e53af08196ea646fc7622b8f18a1c13a51c3cacfc87e43d9f24d0bfcfc462fd"
+        },
+        "planner": {
+          "url": "https://www.gasfitter.ca/gas-line-planner/",
+          "http": 200,
+          "sha256": "3d62b576e853bada9e81f5e2e877e1d1f24cbe63cee143b86d2d27aa9288b6e2"
+        },
+        "identity": {
+          "url": "https://www.gasfitter.ca/release-identity.json",
+          "http": 200,
+          "sha256": "63275de682ac4d0727529e7044b3ca6f4563d1bf52a4f62f3c74b1e155825cf9"
+        }
+      },
+      "canonical": "https://www.gasfitter.ca/arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover/",
+      "publishedAt": "2026-12-11T17:03:45.527340+00:00",
+      "date": "2026-12-11",
+      "allSubstantiveParagraphsPresent": true,
+      "faqsVisibleAndSchemaMatched": 6,
+      "allSourceAndInternalLinksPresent": 11,
+      "featuredIdentity": "hero,home-card,blog-card,OpenGraph,Twitter same exact bytes",
+      "decodedImage": [
+        1600,
+        900
+      ],
+      "feedEntries": 1,
+      "sitemapEntries": 1,
+      "plannerHTTP200": true,
+      "browserProofSeparate": true
+    },
+    "browserEvidence": "operations/dec11-production-browser-evidence.json",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-article.png",
+        "sha256": "80537e2c81b50b9b14ff04017b4e54320799d983796b432a516d06883310007b"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-blog-card.png",
+        "sha256": "07ac88e3672ba1d0f53d0548c94e63f680765128b91026a1d6c7d7f4791e2489"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-hero.png",
+        "sha256": "178ae44305d82d8ee3cb614c079cafab840ea02d5a4963b534b7a119c4c0ba9b"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-home-card.png",
+        "sha256": "9bf61715a818666003b5155c1623cf031b5e0f33567faa1c792f792fa8ae6d9c"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/desktop-planner.png",
+        "sha256": "9799cfac09d6735e7432956efbb22efe02e79ef27df1d3b6c34b3500c2c29ee8"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-article.png",
+        "sha256": "e02b51926efa9cb08868a1fdd9a300a02664e70f1fc81e2161aadb42d5522263"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-blog-card.png",
+        "sha256": "7ed3e21d9d8161ac290f281715d283dfe41e29c02b74bcbbd9140d1a850d319f"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-hero.png",
+        "sha256": "e6d625c6a62a4dd5cc594d5cfaa28298626dd761f33c48b08f207df0dccdc9b0"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-home-card.png",
+        "sha256": "7ed3e21d9d8161ac290f281715d283dfe41e29c02b74bcbbd9140d1a850d319f"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-11/evidence/browser-production/phone-planner.png",
+        "sha256": "09cb19d5469a161799e72d491bba40c0f44e49e1e390b58e3194766f89500375"
+      }
+    ],
+    "sourceImage": "same exact original1600x900 illustration bytes for hero/card/OG/Twitter",
+    "FAQPairs": 6,
+    "plannerProductionControls": "Both viewports actual appliance add/edit/position/export passed; knowninput140000/network62/longest52",
+    "unverified": "Physical handset and external social cache refresh not tested; separate native cloud Four Roles remain unverified as listed in dec11-search-role-evidence."
   },
   "execution": "Scheduled Codex heartbeat. This follows the separately recorded December 10 manual transport recovery and is not an independent website cron or four-role unattended proof.",
   "validation": {
@@ -117,5 +243,12 @@
         "todayPresent": false
       }
     ]
+  },
+  "scheduledRecovery": {
+    "trigger": "publish-daily-vancouver-gas-guide scheduled Codex heartbeat Dec11 17:00:49.879Z",
+    "claimConnectorCAS": "success",
+    "publicationConnectorCAS": "success",
+    "transportFallbackUsed": false,
+    "distinction": "This current scheduled publication succeeded through the normal connector; Dec10 manual Git HTTPS recovery remains separate and historical. No second publisher or schedule."
   }
 }

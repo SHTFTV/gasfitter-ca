@@ -253,8 +253,11 @@
       "neighbourhood": "Arbutus Ridge",
       "publishedAt": "2026-12-11T17:03:45.527340+00:00",
       "url": "https://www.gasfitter.ca/arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover/",
-      "sourceState": "source-completion-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-11T17:11:54.167715+00:00",
+      "commit": "0aa49be2f3530fce99b2274900a17005df6ace8f",
+      "deployment": "dpl_FQarBabVvdJPwSd8daWxnJX98aVj"
     }
   ],
   "queue": [
@@ -685,8 +688,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-11",
     "order": 17,
-    "outcome": "source-completion-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-11.json"
+    "outcome": "article-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-11.json",
+    "commit": "0aa49be2f3530fce99b2274900a17005df6ace8f",
+    "deploymentId": "dpl_FQarBabVvdJPwSd8daWxnJX98aVj",
+    "verifiedAt": "2026-12-11T17:11:54.167715+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
