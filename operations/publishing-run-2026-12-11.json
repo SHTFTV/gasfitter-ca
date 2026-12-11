@@ -1,0 +1,121 @@
+{
+  "site": "gasfitter.ca",
+  "scope": "December 11 scheduled Codex daily guide through the existing sole writer",
+  "status": "source-completion-production-verification-pending",
+  "sourceHead": "86d11ecc8cad6248e8cf04f92a2994791a876163",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-11T17:02:35.322Z",
+    "nonce": "f62f62b4-ccdd-46f3-a776-2a446fff78b2",
+    "order": 17,
+    "date": "2026-12-11",
+    "expectedHead": "ad5e18aa8777e7a1c89227e3f1c763815f2963a0",
+    "claimedAt": "2026-12-11T17:02:35.322Z",
+    "expiresAt": "2026-12-11T17:32:35.322Z"
+  },
+  "claim": {
+    "commit": "86d11ecc8cad6248e8cf04f92a2994791a876163",
+    "expectedSHA": "ad5e18aa8777e7a1c89227e3f1c763815f2963a0",
+    "connectorCAS": "success",
+    "transportRecoveryUsed": false
+  },
+  "article": {
+    "date": "2026-12-11",
+    "title": "Comparing Gas-Furnace Quotes in Arbutus Ridge? Compare the Assessment and Exclusions First",
+    "slug": "arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover",
+    "bodyWords": 2428,
+    "appliance": "furnace",
+    "neighbourhood": "Arbutus Ridge",
+    "publishedAt": "2026-12-11T17:03:45.527340+00:00",
+    "url": "https://www.gasfitter.ca/arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover/",
+    "sourceState": "source-completion-production-verification-pending",
+    "productionVerification": "pending"
+  },
+  "preparedEvidence": {
+    "queueOrder": 17,
+    "status": "published",
+    "slug": "arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover",
+    "neighbourhood": "Arbutus Ridge",
+    "appliance": "furnace",
+    "article": "operations/prepared-guides/17/article.json",
+    "articleSHA256": "4e02bd269775bc13eb676110de0bbfd46b4304d21091e016e0f97f11800341b4",
+    "featuredImage": "operations/prepared-guides/17/arbutus-ridge-furnace-quote-scope.jpg",
+    "featuredSHA256": "33009654eefc2b97726d89f79530432e717ff74979fe047d243e46c96c3a9639",
+    "plannerProof": "operations/prepared-guides/17/planner-browser-check.json",
+    "publishedDate": "2026-12-11"
+  },
+  "verification": {
+    "contentCommit": null,
+    "deploymentId": null,
+    "production": false,
+    "screenshots": []
+  },
+  "execution": "Scheduled Codex heartbeat. This follows the separately recorded December 10 manual transport recovery and is not an independent website cron or four-role unattended proof.",
+  "validation": {
+    "build": "PASS using exact package build stages directly through installed Node/Vite after pnpm refused shared-cache symlink reinstall",
+    "routesPrerendered": 150,
+    "leaseRegression": "PASS: fencing/family rotation/item isolation/dedup/expiry/prepared priority; four Node subtests passed",
+    "wordCount": {
+      "preparedDeclared": 2428,
+      "independentNarrative": 2432,
+      "method": "Count whitespace-delimited tokens containing an ASCII letter from intro and section paragraphs only; headings, FAQs, sources and credits excluded.",
+      "excludes": "headings, FAQs, sources, credits"
+    },
+    "preparedRawArticleHashMatches": true,
+    "preparedImageHashMatches": true,
+    "imageDecoded": [
+      1600,
+      900
+    ],
+    "sourceEvidence": "operations/dec11-source-evidence.json",
+    "searchAndRoles": "operations/dec11-search-role-evidence.json",
+    "previewBrowserEvidence": "operations/dec11-preview-browser-evidence.json",
+    "plannerTotals": {
+      "networkFeet": 62,
+      "longestFeet": 52,
+      "knownInputBTUh": 140000,
+      "qualification": "Hypothetical entered arithmetic only, no sizing/capacity/feasibility approval"
+    }
+  },
+  "prepublicationAbsence": {
+    "checkedAt": "2026-12-11T17:02:19.623125+00:00",
+    "results": [
+      {
+        "name": "article",
+        "url": "https://www.gasfitter.ca/arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover/",
+        "http": 200,
+        "canonical": [
+          "<link rel=\"canonical\" href=\"https://www.gasfitter.ca/\"/>"
+        ],
+        "selectedPresent": false,
+        "todayPresent": false
+      },
+      {
+        "name": "blog",
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "canonical": [
+          "<link rel=\"canonical\" href=\"https://www.gasfitter.ca/blog/\"/>"
+        ],
+        "selectedPresent": false,
+        "todayPresent": false
+      },
+      {
+        "name": "feed",
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "canonical": [],
+        "selectedPresent": false,
+        "todayPresent": false
+      },
+      {
+        "name": "sitemap",
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "canonical": [],
+        "selectedPresent": false,
+        "todayPresent": false
+      }
+    ]
+  }
+}

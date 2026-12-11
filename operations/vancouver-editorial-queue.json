@@ -243,6 +243,18 @@
       "verifiedAt": "2026-12-10T17:17:57.415366+00:00",
       "commit": "5c56df96bab3380610a30b39634909479587a0bb",
       "deployment": "dpl_6B3pjstJUhG8VM5PLJti1PVLFv9Y"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Comparing Gas-Furnace Quotes in Arbutus Ridge? Compare the Assessment and Exclusions First",
+      "slug": "arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover",
+      "bodyWords": 2428,
+      "appliance": "furnace",
+      "neighbourhood": "Arbutus Ridge",
+      "publishedAt": "2026-12-11T17:03:45.527340+00:00",
+      "url": "https://www.gasfitter.ca/arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover/",
+      "sourceState": "source-completion-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -507,10 +519,13 @@
       "order": 17,
       "neighbourhood": "Arbutus Ridge",
       "topic": "Comparing quotes for a gas addition: exclusions and assessment scope",
-      "status": "prepared-for-publisher",
+      "status": "published",
       "preparedIndex": "operations/prepared-guides/index.json",
       "appliance": "furnace",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-11",
+      "slug": "arbutus-ridge-gas-furnace-quotes-assessment-exclusions-handover",
+      "bodyWords": 2428
     },
     {
       "order": 18,
@@ -666,15 +681,12 @@
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-06T17:15:44.193213+00:00",
+    "at": "2026-12-11T17:03:45.527340+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-06",
-    "order": 19,
-    "outcome": "article-production-verified-with-planner-visual-followup",
-    "proofRef": "operations/publishing-run-2026-12-06.json",
-    "commit": "fd73a7dae7ea93728cb1e6eca57f1fa89c9a80c2",
-    "deploymentId": "dpl_JBzMRouiF3EQnhYbcEKaHg6pw4oG",
-    "verifiedAt": "2026-12-06T17:22:00.050601+00:00"
+    "date": "2026-12-11",
+    "order": 17,
+    "outcome": "source-completion-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-11.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

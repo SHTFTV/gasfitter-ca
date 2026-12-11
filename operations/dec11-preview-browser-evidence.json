@@ -1,0 +1,73 @@
+{
+  "checkedAt": "2026-12-11T17:05:14.041Z",
+  "base": "http://127.0.0.1:8791",
+  "phase": "preview",
+  "plannerOnly": false,
+  "status": "mechanical-pass-visual-review-required",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        "desktop-article.png",
+        "desktop-blog-card.png",
+        "desktop-home-card.png",
+        "desktop-planner.png"
+      ],
+      "featuredSHA256": "33009654eefc2b97726d89f79530432e717ff74979fe047d243e46c96c3a9639",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 140,000 BTU/h. Longest entered route: 52.0 ft to Carrier 59TP6B100V21--20 furnace.",
+        "networkFeet": 62,
+        "longestFeet": 52,
+        "knownBTUh": 140000,
+        "applianceRecords": 2,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        "phone-article.png",
+        "phone-blog-card.png",
+        "phone-home-card.png",
+        "phone-planner.png"
+      ],
+      "featuredSHA256": "33009654eefc2b97726d89f79530432e717ff74979fe047d243e46c96c3a9639",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 140,000 BTU/h. Longest entered route: 52.0 ft to Carrier 59TP6B100V21--20 furnace.",
+        "networkFeet": 62,
+        "longestFeet": 52,
+        "knownBTUh": 140000,
+        "applianceRecords": 2,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": true,
+  "visualReview": {
+    "reviewedAt": "2026-12-11T17:09:00.525595+00:00",
+    "observer": "existing publisher",
+    "desktopAndPhone": "Actual Chrome screenshots inspected: all hero panels and site/illustration labels visible after normal centered scroll; phone and desktop card display full image, matching title/date, no document overflow. Full article has one H1/header/article in actual DOM.",
+    "framingScreenshots": [
+      "desktop-hero-centered.png",
+      "phone-hero-centered.png",
+      "desktop-blog-card.png",
+      "phone-blog-card.png"
+    ],
+    "scope": "Local preview only; production verification follows source release.",
+    "note": "Existing fixed planner card can overlay a lower-on-screen image until the reader scrolls; centered hero remains fully accessible. No site UI changes."
+  }
+}

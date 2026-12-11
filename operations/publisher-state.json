@@ -2,16 +2,7 @@
   "site": "gasfitter.ca",
   "version": 1,
   "soleOwner": "codex:publish-daily-vancouver-gas-guide",
-  "lease": {
-    "owner": "codex:publish-daily-vancouver-gas-guide",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-12-11T17:02:35.322Z",
-    "nonce": "f62f62b4-ccdd-46f3-a776-2a446fff78b2",
-    "order": 17,
-    "date": "2026-12-11",
-    "expectedHead": "ad5e18aa8777e7a1c89227e3f1c763815f2963a0",
-    "claimedAt": "2026-12-11T17:02:35.322Z",
-    "expiresAt": "2026-12-11T17:32:35.322Z"
-  },
+  "lease": null,
   "completedDates": [
     "2026-11-09",
     "2026-11-10",
@@ -32,7 +23,8 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "history": [
     {
@@ -271,6 +263,14 @@
       "result": "published",
       "proofRef": "operations/publishing-run-2026-12-10.json",
       "finishedAt": "2026-12-10T17:16:27.255Z"
+    },
+    {
+      "jobId": "publish-daily-vancouver-gas-guide:2026-12-11T17:02:35.322Z",
+      "order": 17,
+      "date": "2026-12-11",
+      "result": "published",
+      "proofRef": "operations/publishing-run-2026-12-11.json",
+      "finishedAt": "2026-12-11T17:09:00.598Z"
     }
   ],
   "failures": [

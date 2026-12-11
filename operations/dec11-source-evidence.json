@@ -1,0 +1,136 @@
+{
+  "checkedAt": "2026-12-11T17:02:36.560245+00:00",
+  "completedAt": "2026-12-11T17:04:00.846391+00:00",
+  "articleSha256": "4e02bd269775bc13eb676110de0bbfd46b4304d21091e016e0f97f11800341b4",
+  "materialDefects": [],
+  "sources": [
+    {
+      "label": "City of Vancouver: Arbutus Ridge neighbourhood",
+      "url": "https://vancouver.ca/news-calendar/arbutus-ridge.aspx",
+      "http": 403,
+      "finalUrl": "https://vancouver.ca/news-calendar/arbutus-ridge.aspx",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5659,
+      "sha256": "e4d18bf643147c90ce3e746dcf9ea5d1bef34206b6e3d4989051a6b8faef1f03",
+      "checkedAt": "2026-12-11T17:02:34.396403+00:00"
+    },
+    {
+      "label": "City of Vancouver: gas permits and jurisdiction",
+      "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+      "http": 403,
+      "finalUrl": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5659,
+      "sha256": "c62f750ecd108ceddb324f422d3da1567bf8ab01538cef28091e825196d5bdeb",
+      "checkedAt": "2026-12-11T17:02:34.418632+00:00"
+    },
+    {
+      "label": "Technical Safety BC: gas equipment or system alteration permitting",
+      "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+      "http": 200,
+      "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 121642,
+      "sha256": "fad15e5cbe6634313512572a8d0ca3e75331c46900ceb727ecece3188c61108e",
+      "checkedAt": "2026-12-11T17:02:35.714221+00:00"
+    },
+    {
+      "label": "Technical Safety BC: gas licences",
+      "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+      "http": 200,
+      "finalUrl": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 167972,
+      "sha256": "b2f16767efd890441f6f5db25c77072f2fb9101dc591f83a1fdd40f5b55ab2de",
+      "checkedAt": "2026-12-11T17:02:35.466255+00:00"
+    },
+    {
+      "label": "FortisBC: upgrade your natural-gas service",
+      "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+      "http": 200,
+      "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 283486,
+      "sha256": "2ff5f68b68007a3adaa672e2cdb3c9ce72d409f8b04a6dcba6e88f9875e56a28",
+      "checkedAt": "2026-12-11T17:02:34.695674+00:00"
+    },
+    {
+      "label": "Carrier Canada: Performance 96 59TP6 gas furnace product family",
+      "url": "https://www.carrier.com/residential/en/ca/products/furnaces/59tp6/",
+      "http": 200,
+      "finalUrl": "https://www.carrier.com/residential/en/ca/products/furnaces/59tp6/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 93898,
+      "sha256": "5ac2752b7d6b70f36fc4226d1a9638ddd7f4bc0a265cf13a34b19ee5bedc2c46",
+      "checkedAt": "2026-12-11T17:02:36.559345+00:00"
+    },
+    {
+      "label": "Carrier 59TP6B product data: exact high-heat input for size 100V21--20, page 5",
+      "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/59TP6B-05PD.pdf#page=5",
+      "http": 200,
+      "finalUrl": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/59TP6B-05PD.pdf",
+      "contentType": "application/pdf",
+      "bytes": 1698992,
+      "sha256": "a6d4e5830b32cd223bef5fec871a6a3a6d6acd4501394619643c8216f539b69c",
+      "checkedAt": "2026-12-11T17:02:34.979655+00:00"
+    },
+    {
+      "label": "Carrier 59TP6B installation and service instructions with Canadian provisions",
+      "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0C/59TP6B_04SI.pdf",
+      "http": 200,
+      "finalUrl": "https://www.shareddocs.com/hvac/docs/1009/Public/0C/59TP6B_04SI.pdf",
+      "contentType": "application/pdf",
+      "bytes": 15617812,
+      "sha256": "50e466dde0acd05e26dfc423ef058b9149de4bff7fce1858ca7ebbac109685fe",
+      "checkedAt": "2026-12-11T17:02:35.675587+00:00"
+    }
+  ],
+  "technicalReview": {
+    "status": "PASS_BOUNDED_PREPARED_CLAIMS",
+    "model": "Carrier Performance96 59TP6B100V21--20",
+    "fuel": "factory natural gas configuration",
+    "inputHighHeatBTUPerHour": 100000,
+    "inputLowHeatBTUPerHour": 65000,
+    "outputHighHeatBTUPerHour": 97000,
+    "inputBasis": "59TP6B-05PD productdata printed/PDFpage5 specifications: exact size100V21--20 column, input vs output distinct. Local pdfplumber extraction retained.",
+    "canadianBasis": "Current Canada productfamily page; productdata p1 Canadian design certification; installation59TP6B_04SI first8pages local extraction includes factoryNG pages3–5 and Canadian requirements page6.",
+    "arithmetic": "100000 furnace + fictional40000 retainedwaterheater =140000 scoped entered pair, not verified wholeproperty or capacity approval.",
+    "documentHttp": "Both manufacturerPDFs current directHTTPS200; webreader could notopeninstallationPDF but local downloaded PDF extracted successfully, no outage."
+  },
+  "scopeReview": [
+    {
+      "source": "City gaspermits",
+      "finding": "Current official web content supports permits for newNGinstallations/alterations and jurisdiction tied to building/meterpressure/load. Contractor determines actual process.",
+      "automatedDirectHttp": 403,
+      "alternativePrimaryReader": "success",
+      "outageClaimed": false
+    },
+    {
+      "source": "City ArbutusRidge",
+      "finding": "Official neighbourhood identity read; no property layout/system inference.",
+      "automatedDirectHttp": 403,
+      "alternativePrimaryReader": "success"
+    },
+    {
+      "source": "TSBC alterationbulletin",
+      "finding": "Current2025bulletin explicitly covers additions/replacements/removals and appropriate permit before work; no blanket replacement exemption.",
+      "http": 200
+    },
+    {
+      "source": "TSBC licences",
+      "finding": "Official licencesresource accessible; no invented servicecredential/authorizedscope claim.",
+      "http": 200
+    },
+    {
+      "source": "Fortis upgrade",
+      "finding": "Gasfitter contact/deliverypressure/totalBTUload requested conditionally where utilityupgrade is needed; utility determines requirements. No meter capacity approval from planner.",
+      "http": 200
+    }
+  ],
+  "limitations": [
+    "Read-only source refresh; no browser/planner/publication verification performed.",
+    "City automated403 responses are access restrictions, not established outages; current official web content read successfully.",
+    "General manufacturer model documentation does not establish actual unit/site suitability or authorize DIY work."
+  ],
+  "localFullEvidence": "work/gas-daily-2026-12-11/evidence/source-refresh.json"
+}
