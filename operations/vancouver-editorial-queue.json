@@ -268,8 +268,11 @@
       "neighbourhood": "Kitsilano",
       "publishedAt": "2026-12-12T17:04:38.101293+00:00",
       "url": "https://www.gasfitter.ca/kitsilano-gas-fireplace-not-working-repair-enquiry/",
-      "sourceState": "source-completion-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-12T17:12:27.083599+00:00",
+      "commit": "21e12caa80c1c2b2dd73b93c967b940787cb78fb",
+      "deployment": "dpl_13anEqyrQs5AwE7CLRkTsrAMffmj"
     }
   ],
   "queue": [
@@ -703,8 +706,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-12",
     "order": 23,
-    "outcome": "source-completion-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-12.json"
+    "outcome": "article-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-12.json",
+    "commit": "21e12caa80c1c2b2dd73b93c967b940787cb78fb",
+    "deploymentId": "dpl_13anEqyrQs5AwE7CLRkTsrAMffmj",
+    "verifiedAt": "2026-12-12T17:12:27.083599+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

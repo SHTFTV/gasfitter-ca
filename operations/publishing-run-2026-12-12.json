@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "scope": "December12 scheduled Codex daily guide through the existing sole writer",
-  "status": "source-completion-production-verification-pending",
+  "status": "production-publication-verified",
   "sourceHead": "be6550391a08e7fd6285d5ac549dd26fd295258c",
   "lease": {
     "owner": "codex:publish-daily-vancouver-gas-guide",
@@ -28,8 +28,11 @@
     "neighbourhood": "Kitsilano",
     "publishedAt": "2026-12-12T17:04:38.101293+00:00",
     "url": "https://www.gasfitter.ca/kitsilano-gas-fireplace-not-working-repair-enquiry/",
-    "sourceState": "source-completion-production-verification-pending",
-    "productionVerification": "pending"
+    "sourceState": "production-verified",
+    "productionVerification": "passed",
+    "verifiedAt": "2026-12-12T17:12:27.083599+00:00",
+    "commit": "21e12caa80c1c2b2dd73b93c967b940787cb78fb",
+    "deployment": "dpl_13anEqyrQs5AwE7CLRkTsrAMffmj"
   },
   "preparedEvidence": {
     "queueOrder": 23,
@@ -45,10 +48,165 @@
     "publishedDate": "2026-12-12"
   },
   "verification": {
-    "contentCommit": null,
-    "deploymentId": null,
-    "production": false,
-    "screenshots": []
+    "checkedAt": "2026-12-12T17:12:27.083599+00:00",
+    "contentCommit": "21e12caa80c1c2b2dd73b93c967b940787cb78fb",
+    "deploymentId": "dpl_13anEqyrQs5AwE7CLRkTsrAMffmj",
+    "state": "READY",
+    "target": "production",
+    "productionAlias": "www.gasfitter.ca",
+    "production": true,
+    "httpEvidence": {
+      "checkedAt": "2026-12-12T17:10:37.366072+00:00",
+      "status": "pass",
+      "sourceCommit": "21e12caa80c1c2b2dd73b93c967b940787cb78fb",
+      "deploymentId": "dpl_13anEqyrQs5AwE7CLRkTsrAMffmj",
+      "resources": {
+        "article": {
+          "url": "https://www.gasfitter.ca/kitsilano-gas-fireplace-not-working-repair-enquiry/",
+          "http": 200,
+          "sha256": "eeafe589caee721229435a1aa2a9c3e74153d755387e99d3a767400ffaa776a5"
+        },
+        "image": {
+          "url": "https://www.gasfitter.ca/images/kitsilano-gas-fireplace-not-working-repair-enquiry.jpg",
+          "http": 200,
+          "sha256": "0b7476289307a24a9632c9edfadb1730e4466ac47fc2a41568a6ea05b8e09944"
+        },
+        "home": {
+          "url": "https://www.gasfitter.ca/",
+          "http": 200,
+          "sha256": "d996ce07dba4dfc365ae7d91cdb98e25303891f39ecf14fa05c63328b55c02ee"
+        },
+        "blog": {
+          "url": "https://www.gasfitter.ca/blog/",
+          "http": 200,
+          "sha256": "6690466379282e856ad2e784571941926a79f347a0ad6cce30dcd82932c4b8ed"
+        },
+        "feed": {
+          "url": "https://www.gasfitter.ca/feed.xml",
+          "http": 200,
+          "sha256": "3007e0d1f39dd47db1d6c04a750b50a10ad92282840a451f26f21e3018dce3f7"
+        },
+        "sitemap": {
+          "url": "https://www.gasfitter.ca/sitemap.xml",
+          "http": 200,
+          "sha256": "f7daf5f1790f4bea455f41c1b96da22f488e7fea84aa1abc24509f7a67edabb1"
+        },
+        "planner": {
+          "url": "https://www.gasfitter.ca/gas-line-planner/",
+          "http": 200,
+          "sha256": "3d62b576e853bada9e81f5e2e877e1d1f24cbe63cee143b86d2d27aa9288b6e2"
+        },
+        "identity": {
+          "url": "https://www.gasfitter.ca/release-identity.json",
+          "http": 200,
+          "sha256": "4072b15cca52d66a1efbf9f3766d17595554e91d64a6532ac39c9a3ce1aaea0e"
+        },
+        "relatedQuotes": {
+          "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+          "http": 200,
+          "sha256": "4623f38a109e09f6fd5285f02de7099ade261ddb870ee0010ddd7a5ca19baa05"
+        },
+        "relatedRecords": {
+          "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+          "http": 200,
+          "sha256": "89123e930da3f594a8080931b5a04883658ed56780a5683a4c13d7a0c3340a41"
+        }
+      },
+      "canonical": "https://www.gasfitter.ca/kitsilano-gas-fireplace-not-working-repair-enquiry/",
+      "publishedAt": "2026-12-12T17:04:38.101293+00:00",
+      "date": "2026-12-12",
+      "bodyWords": 2086,
+      "allSubstantiveParagraphsPresent": true,
+      "faqsVisibleAndSchemaMatched": 6,
+      "allSourceLinksPresent": 12,
+      "relatedGuidesCanonicalVerified": 2,
+      "featuredIdentity": "hero/home-card/blog-card/OpenGraph/Twitter use exactsame credited source-family photo bytes",
+      "decodedImage": [
+        1600,
+        900
+      ],
+      "feedEntries": 1,
+      "sitemapEntries": 1,
+      "plannerHTTP200": true,
+      "browserProofSeparate": true
+    },
+    "browserEvidence": "operations/dec12-production-browser-evidence.json",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/desktop-article-top.png",
+        "sha256": "d45792e7b20d72c7d209f9ef3bc2c9ab1df48ca3168f2bdcd4ba064f0c484cce"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/desktop-article.png",
+        "sha256": "cab43920d885e7a17f80b9ad6d503ac581103761b060b214cc690ee5f13c7a3a"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/desktop-blog-card.png",
+        "sha256": "61a71b1fc9f0be7ba79acba17d69312285d72cc4dd75ffe26b6fcb573d80f4c4"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/desktop-hero.png",
+        "sha256": "3266d5a8410fa53863fb3f5f1e277867e3dd7d4828b74e3e22df20d6f7022f81"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/desktop-home-card.png",
+        "sha256": "fff6815ac8ee0d4baa1cf0bb32acf10ad421166305abc6a39c891ca947ca2def"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/desktop-planner.png",
+        "sha256": "53bb8f5d2e38fcfab4f2bf1a778d65511f0cc10586d88c035563c92e3485f359"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/desktop-worked-example.png",
+        "sha256": "c5dca0a0163075907a77c418a910047b059aa886ae51f73ec01bde4059ef106d"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/phone-article-top.png",
+        "sha256": "00f3f32cb146dcf8a29282a34c580ae50144c1d1d4c3c143abbe2369e046fc3e"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/phone-article.png",
+        "sha256": "7f64b5c95d214733f4a9ba9cb3ff3748109469cd18aeddfa3ad363c921c9822f"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/phone-blog-card.png",
+        "sha256": "593d3fb14f1e36c58f013d42ea4b2b511fe093c363fe3b2e907bcf265b8f65b3"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/phone-hero.png",
+        "sha256": "0812c5c47fbdad74c4865f69039d7ff5d3ed423a1f91ae9e4699cdd5ab7436bc"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/phone-home-card.png",
+        "sha256": "1e1a1bdd05cd071ea0bf44f0f8aa6a979810ebbe6ffc9ecb35883d1f872be74a"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/phone-planner.png",
+        "sha256": "4fe35b21c7e0f01e8834f45e4f2b73ee1ef5b735a05c97fcbde9cb15397c1783"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-production/phone-worked-example.png",
+        "sha256": "3a5ffabdc324cd6ce8e926f98d93f43d73f11757b2d33c0e3efddf794046ad04"
+      }
+    ],
+    "sourceImage": "Exact existing1600x900 credited official ValorLX2 family photo; no new generation or exact fuel/engine/local-installation claim",
+    "FAQPairs": 6,
+    "plannerProductionControls": "Both viewports actual add/edit/position/export passed;131000BTUh/40ftlongest/60ftnetwork",
+    "unverified": [
+      "Physical handset",
+      "External social-network cache refresh",
+      "Separate native cloud FourRoles as detailed in dec12-search-role-evidence.json"
+    ]
   },
   "execution": "Scheduled Codex heartbeat; no second publisher or independent website cron. Separate native FourRoles proof remains distinct.",
   "materializationDelta": {
@@ -140,5 +298,13 @@
         "todayPresent": false
       }
     ]
+  },
+  "scheduledExecution": {
+    "trigger": "publish-daily-vancouver-gas-guide scheduled Codex heartbeat Dec12 17:01:20.188Z",
+    "claimConnectorCAS": "success",
+    "publicationConnectorCAS": "success",
+    "transportFallbackUsed": false,
+    "noSecondWriterOrSchedule": true,
+    "proofBoundary": "This actual Codexscheduledpublication/interactiveQA is separate from independent native cloudworker/checker/supervisor/watchdog proof."
   }
 }
