@@ -1,0 +1,78 @@
+{
+  "checkedAt": "2026-12-12T17:07:06.181Z",
+  "base": "http://127.0.0.1:8792",
+  "phase": "preview",
+  "plannerOnly": false,
+  "status": "mechanical-pass-visual-review-required",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        "desktop-hero.png",
+        "desktop-article.png",
+        "desktop-blog-card.png",
+        "desktop-home-card.png",
+        "desktop-planner.png"
+      ],
+      "featuredSHA256": "0b7476289307a24a9632c9edfadb1730e4466ac47fc2a41568a6ea05b8e09944",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 131,000 BTU/h. Longest entered route: 40.0 ft to Example Valor LX2 2200KN.",
+        "enteredNetworkFeet": 60,
+        "longestFeet": 40,
+        "knownBTUh": 131000,
+        "applianceRecords": 3,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        "phone-hero.png",
+        "phone-article.png",
+        "phone-blog-card.png",
+        "phone-home-card.png",
+        "phone-planner.png"
+      ],
+      "featuredSHA256": "0b7476289307a24a9632c9edfadb1730e4466ac47fc2a41568a6ea05b8e09944",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 131,000 BTU/h. Longest entered route: 40.0 ft to Example Valor LX2 2200KN.",
+        "enteredNetworkFeet": 60,
+        "longestFeet": 40,
+        "knownBTUh": 131000,
+        "applianceRecords": 3,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": true,
+  "visualReview": {
+    "reviewedAt": "2026-12-12T17:08:45.733740+00:00",
+    "observer": "existing sole daily publisher",
+    "screenshotsInspected": [
+      "desktop-hero.png",
+      "phone-hero.png",
+      "desktop-blog-card.png",
+      "phone-blog-card.png"
+    ],
+    "result": "Actual manufacturer family photograph and Gasfitter.ca label visible in desktop and phone hero/card without additional layout cropping. Source family/setting credit does not claim exact depicted engine or local project. No page overflow or broken new asset.",
+    "scope": "Local preview; production checks pending."
+  }
+}

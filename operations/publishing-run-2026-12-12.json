@@ -1,0 +1,144 @@
+{
+  "site": "gasfitter.ca",
+  "scope": "December12 scheduled Codex daily guide through the existing sole writer",
+  "status": "source-completion-production-verification-pending",
+  "sourceHead": "be6550391a08e7fd6285d5ac549dd26fd295258c",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-12T17:03:02.194Z",
+    "nonce": "0e4ac7e3-5a17-4724-8906-f6ac448efe6b",
+    "order": 23,
+    "date": "2026-12-12",
+    "expectedHead": "5767182b8ce8372f95bb31f9578d9821566e9c97",
+    "claimedAt": "2026-12-12T17:03:02.194Z",
+    "expiresAt": "2026-12-12T17:33:02.194Z"
+  },
+  "claim": {
+    "commit": "be6550391a08e7fd6285d5ac549dd26fd295258c",
+    "expectedSHA": "5767182b8ce8372f95bb31f9578d9821566e9c97",
+    "connectorCAS": "success",
+    "transportRecoveryUsed": false
+  },
+  "article": {
+    "date": "2026-12-12",
+    "title": "Gas Fireplace Not Working in Kitsilano? What to Give the Fitter and Strata",
+    "slug": "kitsilano-gas-fireplace-not-working-repair-enquiry",
+    "bodyWords": 2086,
+    "appliance": "fireplace",
+    "neighbourhood": "Kitsilano",
+    "publishedAt": "2026-12-12T17:04:38.101293+00:00",
+    "url": "https://www.gasfitter.ca/kitsilano-gas-fireplace-not-working-repair-enquiry/",
+    "sourceState": "source-completion-production-verification-pending",
+    "productionVerification": "pending"
+  },
+  "preparedEvidence": {
+    "queueOrder": 23,
+    "status": "published",
+    "slug": "kitsilano-gas-fireplace-not-working-repair-enquiry",
+    "neighbourhood": "Kitsilano",
+    "appliance": "fireplace",
+    "article": "operations/prepared-guides/23/article.json",
+    "articleSHA256": "90ed3a38b71bc21da39c70cc81e205b75e922278637b4743823744f8756028c6",
+    "featuredImage": "operations/prepared-guides/23/kitsilano-gas-fireplace-not-working-repair-enquiry.jpg",
+    "featuredSHA256": "0b7476289307a24a9632c9edfadb1730e4466ac47fc2a41568a6ea05b8e09944",
+    "plannerProof": "operations/prepared-guides/23/planner-browser-check.json",
+    "publishedDate": "2026-12-12"
+  },
+  "verification": {
+    "contentCommit": null,
+    "deploymentId": null,
+    "production": false,
+    "screenshots": []
+  },
+  "execution": "Scheduled Codex heartbeat; no second publisher or independent website cron. Separate native FourRoles proof remains distinct.",
+  "materializationDelta": {
+    "reason": "Actual planner correctly requires every appliance section length before reporting a longest complete route. The staged text/proof did not specify the other two branch lengths.",
+    "preparedRawArticleUnchanged": true,
+    "preparedRawSHA256": "90ed3a38b71bc21da39c70cc81e205b75e922278637b4743823744f8756028c6",
+    "addedText": "For this complete teaching sketch, the water-heater branch adds 8 feet and the range branch adds 12 feet. Their full routes are therefore 26 and 30 feet, both shorter than the fireplace route. The distinct entered network totals 60 feet: 18 plus 22 plus 8 plus 12.",
+    "scope": "Wholly hypothetical teaching data only; no real property/appliance evidence invented. Same exact model36000 and fictional otherinputs40000/55000.",
+    "workedTotals": {
+      "sharedFeet": 18,
+      "fireplaceBranchFeet": 22,
+      "waterHeaterBranchFeet": 8,
+      "rangeBranchFeet": 12,
+      "routesFeet": [
+        40,
+        26,
+        30
+      ],
+      "distinctNetworkFeet": 60,
+      "knownInputBTUh": 131000
+    },
+    "countMethod": "ASCII-letter-containing whitespace tokens from intro and section paragraphs only; headings/FAQ/sources/credits excluded.",
+    "publishedBodyWords": 2086
+  },
+  "validation": {
+    "build": "PASS exact existing build stages withcachedNode/Vite",
+    "routesPrerendered": 151,
+    "leaseRegression": "PASS existing suite including fencing, familyrotation, dailycap, backoff, expiry, preparedpriority;4Node subtests passed",
+    "wordCount": {
+      "preparedDeclared": 2074,
+      "preparedIndependent": 2048,
+      "publishedIndependent": 2086,
+      "method": "ASCII-letter-containing whitespace tokens from intro/section paragraphs only; headings/FAQ/sources/credits excluded"
+    },
+    "preparedRawArticleHashMatches": true,
+    "preparedImageHashMatches": true,
+    "imageDecoded": [
+      1600,
+      900
+    ],
+    "sourceEvidence": "operations/dec12-source-evidence.json",
+    "searchAndRoles": "operations/dec12-search-role-evidence.json",
+    "previewBrowserEvidence": "operations/dec12-preview-browser-evidence.json",
+    "previewCorrection": "operations/dec12-preview-recovery.json",
+    "plannerTotals": {
+      "networkFeet": 60,
+      "longestFeet": 40,
+      "knownInputBTUh": 131000,
+      "qualification": "Wholly hypothetical entered data; no sizing,pressureloss,capacity orfeasibility approval"
+    }
+  },
+  "prepublicationAbsence": {
+    "checkedAt": "2026-12-12T17:02:36.380616+00:00",
+    "results": [
+      {
+        "name": "article",
+        "url": "https://www.gasfitter.ca/kitsilano-gas-fireplace-not-working-repair-enquiry/",
+        "http": 200,
+        "canonical": [
+          "<link rel=\"canonical\" href=\"https://www.gasfitter.ca/\"/>"
+        ],
+        "selectedPresent": false,
+        "todayPresent": false
+      },
+      {
+        "name": "blog",
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "canonical": [
+          "<link rel=\"canonical\" href=\"https://www.gasfitter.ca/blog/\"/>"
+        ],
+        "selectedPresent": false,
+        "todayPresent": false
+      },
+      {
+        "name": "feed",
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "canonical": [],
+        "selectedPresent": false,
+        "todayPresent": false
+      },
+      {
+        "name": "sitemap",
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "canonical": [],
+        "selectedPresent": false,
+        "todayPresent": false
+      }
+    ]
+  }
+}

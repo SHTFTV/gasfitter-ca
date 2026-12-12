@@ -1,0 +1,61 @@
+{
+  "failedAttempt": {
+    "checkedAt": "2026-12-12T17:05:05.925Z",
+    "base": "http://127.0.0.1:8792",
+    "phase": "preview",
+    "plannerOnly": false,
+    "status": "failed",
+    "browser": "Installed Google Chrome through Playwright",
+    "devices": [],
+    "externalSubmission": false,
+    "realPropertyDataUsed": false,
+    "publicationClaim": false,
+    "visualJudgementRequired": true,
+    "error": "The input did not match the regular expression /41\\.0 ft/. Input:\n\n'Known input: 131,000 BTU/h. Longest route incomplete: connect appliances and enter every section length.'\n"
+  },
+  "reason": "Zero/unmeasured shorter branches correctly prevented the planner from asserting a complete longest route.",
+  "correction": "Under the existing lease, clarified fictional branches as8ft and12ft in the materialized teaching example; retained rawpreparedarticle/index unchanged.",
+  "peerReview": {
+    "recordedAt": "2026-12-12T17:06:45.135121+00:00",
+    "status": "narrow-materialization-clarification-peer-review-passed-browser-rerun-pending",
+    "scope": "Only isolated helper edited. Native article, prepared payload/index, lease and publication not edited by reviewer. Parent is materializing the clarification under its existing lease.",
+    "review": {
+      "editorial": "Adding explicitly fictional 8ft and12ft shorter branches clarifies the hypothetical replacement teaching example. It does not claim surveyed Kitsilano measurements or diagnose an installed fireplace. The repair-enquiry service intent remains intact.",
+      "math": {
+        "sharedFeet": 18,
+        "fireplaceBranchFeet": 22,
+        "fictionalWaterHeaterBranchFeet": 8,
+        "fictionalRangeBranchFeet": 12,
+        "routesFeet": {
+          "fireplace": 40,
+          "waterHeater": 26,
+          "range": 30
+        },
+        "longestEnteredFeet": 40,
+        "distinctEnteredNetworkFeet": 60,
+        "knownInputBTUh": 131000
+      },
+      "capacityLimits": "Complete entered routes are an example-record condition, not pipe sizing, pressure loss, meter capacity or installation approval.",
+      "originalFailure": "Planner correctly refused a longest-route number when the two branch lengths were0/unmeasured. The failed assertion was a helper/example mismatch, not a planner defect.",
+      "rawPreparedArticleSHA256": "90ed3a38b71bc21da39c70cc81e205b75e922278637b4743823744f8756028c6",
+      "rawPreparedArticleAndIndexUnchanged": true
+    },
+    "retainedFailedPreviewReceipt": {
+      "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/evidence/browser-preview/receipt-failed-incomplete-route-2026-12-12T17-05-05.925Z.json",
+      "sha256": "4e96b8d9302050fc32ea290e638096678525850beead96b27245b9bc3bdf5134",
+      "error": "The input did not match the regular expression /41\\.0 ft/. Input:\n\n'Known input: 131,000 BTU/h. Longest route incomplete: connect appliances and enter every section length.'\n",
+      "observedAt": "2026-12-12T17:05:05.925Z"
+    },
+    "helper": {
+      "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-12/gas-browser-qa.mjs",
+      "oldSHA256": "d355c12418ef2121cc9a00c62f655fbbfa0268ed0552b8dfe4a16e140756f1e9",
+      "newSHA256": "8a8a7e1e04cefb9141e8c15796607c092a1d45708013f278b723b968a57b72ce",
+      "update": "Uses fictional8ft/12ft branches, complete entered network60ft, longest40ft and131000BTU/h; edit/position/export checks retained.",
+      "syntaxCheck": "PASS node --check",
+      "browserRerun": "NOT RUN by reviewer"
+    },
+    "originalPreparedReview": "evidence/prepared-review.json remains the historical pre-clarification review. This addendum supersedes its unspecified-branch/partial-network helper assumptions only.",
+    "publicationClaim": false
+  },
+  "correctedPreviewPassed": true
+}

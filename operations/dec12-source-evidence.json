@@ -1,0 +1,235 @@
+{
+  "articleSha256": "90ed3a38b71bc21da39c70cc81e205b75e922278637b4743823744f8756028c6",
+  "checkedAt": "2026-12-12T17:02:54.294051+00:00",
+  "completedAt": "2026-12-12T17:03:35.577655+00:00",
+  "technicalReview": {
+    "status": "PASS_BOUNDED_PREPARED_CLAIMS",
+    "model": "Valor LX2 2200KN three-sided",
+    "fuel": "natural gas",
+    "maximumInputBTUPerHour": 36000,
+    "minimumInputBTUPerHour": 19000,
+    "inputEvidence": "Current official 2200K-3S manual, PDF page 6: exact 2200KN/natural-gas and input rows; local extraction retained.",
+    "canadianEvidence": "Manualpage6 Canadian/USA certification and Canadian gas/electrical provisions;2026 manufacturer imprint onpage2.",
+    "productFamily": "Current official LX2 page distinguishes three-sided 2200K and corner variants; HeatShift is required. Caption does not identify depicted engine/fuel or local installation.",
+    "arithmetic": "36000+fictional40000+fictional55000=131000 scoped enteredtotal, not supplyapproval.",
+    "manualNotDIY": "Article asksforrecords/qualifiedassessment anddoesnotgive ignition,gasadjustment,testingorrepairprocedure."
+  },
+  "scopeReview": [
+    {
+      "source": "Fortis gasleak response",
+      "http": 200,
+      "finding": "Exit, avoid ignition sources and call FortisBC or 911 from outside; no need to reproduce the fault."
+    },
+    {
+      "source": "Fortis COsafety",
+      "http": 200,
+      "finding": "Evacuate and call 911 for a CO alarm or suspected exposure; absence of smell is not reassurance."
+    },
+    {
+      "source": "City Kitsilano",
+      "directHttp": 403,
+      "officialWebReader": "CURRENT_PRIMARY_CONTENT_READ",
+      "finding": "Official history describes apartment and duplex/conversion areas. No actual property conditions inferred.",
+      "outage": false
+    },
+    {
+      "source": "City gaspermits",
+      "directHttp": 403,
+      "officialWebReader": "CURRENT_PRIMARY_CONTENT_READ",
+      "finding": "Gas installations and alterations require permits under published jurisdiction criteria. A service enquiry is not automatically an alteration.",
+      "outage": false
+    },
+    {
+      "source": "BCStandardBylaws",
+      "http": 200,
+      "currentTo": "2026-11-24",
+      "finding": "Standard Bylaws sections 5–6 cover listed alterations and written approval; article asks for the actual amended bylaws and does not infer ownership from appearance."
+    },
+    {
+      "source": "TSBC obsoleteparts directive",
+      "http": 200,
+      "revisionDate": "2026-08-18",
+      "finding": "Repair must retain design/certification standards; operational equivalence and certified upgrade rules support bounded professional assessment."
+    },
+    {
+      "source": "TSBC alterationbulletin",
+      "http": 200,
+      "revisionDate": "2025-07-09",
+      "finding": "Appropriate permits are required for additions, replacements and removals before work; service and alteration scopes remain distinct."
+    },
+    {
+      "source": "Fortis upgradeprocess",
+      "http": 200,
+      "finding": "Utility upgrade process conditionally asks for fitter details, delivery pressure and total load; no meter capacity guarantee."
+    }
+  ],
+  "materialDefects": [],
+  "limitations": [
+    "Sourcecheckeronly; no browser/planner/publicationverificationperformed.",
+    "Cityautomated403accessrestrictionsretained; currentofficialwebcontentaccesssucceeded, notanoutage.",
+    "No manufacturerphotographfuelvariant/localinstallation/endorsement orlicenceinferred."
+  ],
+  "sources": [
+    {
+      "url": "https://www.fortisbc.com/safety-outages/energy-safety/natural-gas-safety/gas-leaks-and-odour",
+      "label": "FortisBC, natural gas leak response",
+      "http": 200,
+      "finalUrl": "https://www.fortisbc.com/safety-outages/energy-safety/natural-gas-safety/gas-leaks-and-odour",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 287154,
+      "sha256": "d6f086a4485cc3a19adfd4805a8b752e17a4e49ed9fb12cbbce980b92a6ebac3",
+      "checkedAt": "2026-12-12T17:02:51.635049+00:00"
+    },
+    {
+      "url": "https://www.fortisbc.com/safety-outages/energy-safety/natural-gas-safety/carbon-monoxide-safety",
+      "label": "FortisBC, carbon monoxide safety",
+      "http": 200,
+      "finalUrl": "https://www.fortisbc.com/safety-outages/energy-safety/natural-gas-safety/carbon-monoxide-safety",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 290630,
+      "sha256": "3c96f9506ff5a9cd587e4cb99448642aa617157b4704d154f9c931abb8d5bb7f",
+      "checkedAt": "2026-12-12T17:02:51.480966+00:00"
+    },
+    {
+      "url": "https://www.valorfireplaces.com/media/LX2/English/2200K-3S-Installation.pdf",
+      "label": "Valor 2200KN/2200KP three-sided installation manual and model-specific ratings",
+      "http": 200,
+      "finalUrl": "https://www.valorfireplaces.com/media/LX2/English/2200K-3S-Installation.pdf",
+      "contentType": "application/pdf",
+      "bytes": 8637096,
+      "sha256": "887a528369036cde5809365ce1aeade5137c9b76eebff23005871e961a13e6c1",
+      "checkedAt": "2026-12-12T17:02:54.293504+00:00"
+    },
+    {
+      "url": "https://vancouver.ca/news-calendar/kitsilano.aspx",
+      "label": "City of Vancouver, Kitsilano neighbourhood history",
+      "http": 403,
+      "finalUrl": "https://vancouver.ca/news-calendar/kitsilano.aspx",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5659,
+      "sha256": "3019c9d3b7f22560fa1b007f8c86d8f578f19f41b696740818c1a1fa42804a5d",
+      "checkedAt": "2026-12-12T17:02:51.352694+00:00"
+    },
+    {
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_18",
+      "label": "BC Strata Property Act, Schedule of Standard Bylaws",
+      "http": 200,
+      "finalUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_18",
+      "contentType": "text/html;charset=utf-8",
+      "bytes": 41542,
+      "sha256": "62a6c620091a2c9df31af4969df0196975919dac069a7d63ea6dff5650781315",
+      "checkedAt": "2026-12-12T17:02:51.403212+00:00"
+    },
+    {
+      "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+      "label": "City of Vancouver, gas permit jurisdiction",
+      "http": 403,
+      "finalUrl": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5659,
+      "sha256": "759bc328dd50aa9401c7fbf70bdbaae56a8c7d11ce80ca98b7aade238e2dc2f6",
+      "checkedAt": "2026-12-12T17:02:51.357452+00:00"
+    },
+    {
+      "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+      "label": "Technical Safety BC, gas equipment or system alteration permitting",
+      "http": 200,
+      "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 121642,
+      "sha256": "fad15e5cbe6634313512572a8d0ca3e75331c46900ceb727ecece3188c61108e",
+      "checkedAt": "2026-12-12T17:02:51.637865+00:00"
+    },
+    {
+      "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/directive-obsolete-gas-appliance-replacement-partscomponents",
+      "label": "Technical Safety BC, obsolete gas appliance replacement parts",
+      "http": 200,
+      "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/directive-obsolete-gas-appliance-replacement-partscomponents",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 122403,
+      "sha256": "81e745b6d5dbdd400316dce968a9d85fae20ff9937e43132702ca91386bcfca3",
+      "checkedAt": "2026-12-12T17:02:51.616163+00:00"
+    },
+    {
+      "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+      "label": "FortisBC, gas service upgrade requirements",
+      "http": 200,
+      "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 283486,
+      "sha256": "59bc95661878714ede77e7b21d88cf0a6c339f9871be51345fc7d0a88d14db80",
+      "checkedAt": "2026-12-12T17:02:51.655284+00:00"
+    },
+    {
+      "url": "https://www.valorfireplaces.com/gas-fireplaces/linear-fireplaces/lx2.php",
+      "label": "Valor LX2 product variants and official manufacturer photograph",
+      "http": 200,
+      "finalUrl": "https://www.valorfireplaces.com/gas-fireplaces/linear-fireplaces/lx2.php",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 93741,
+      "sha256": "e25f5b28a41a7a5dfbc01f7d0e6b069a0abfd4b697e11ae085b21d19af96aa82",
+      "checkedAt": "2026-12-12T17:02:52.413442+00:00"
+    }
+  ],
+  "featuredMedia": {
+    "decodedOriginalDimensions": [
+      1835,
+      935
+    ],
+    "recordedOriginalDimensions": [
+      1835,
+      935
+    ],
+    "matchesRecordedOriginalSha256": true,
+    "review": {
+      "status": "PASS_EXACT_OFFICIAL_SOURCE_IDENTITY",
+      "officialOrigin": "Valor product page HTML directly references bg-lx2.jpg on the same manufacturer domain.",
+      "nativeDimensions": [
+        1835,
+        935
+      ],
+      "nativeDimensionsMatchRecorded": true,
+      "sourceShaMatchesRecorded": true,
+      "reuseBasis": "Existing owner direction to use credited official manufacturer imagery. No separate manufacturer licence or endorsement asserted.",
+      "explicitReuseRestrictionFound": false,
+      "termsReviewed": [
+        "https://www.valorfireplaces.com/legal/website-disclaimer.php",
+        "https://www.valorfireplaces.com/legal/"
+      ],
+      "termsLimits": "Linked disclaimer has copyright reservation and an internet-sales restriction for authorized dealers, not an explicit editorial-photo-reuse prohibition. No affirmative reusable-media licence found. This article is not an online product sale.",
+      "imageDisclaimer": "Manufacturer warns that some website images may be altered from original room settings and display appearance can vary. Do not describe image as an unaltered customer installation, exact engine/fuel proof or local property.",
+      "captionBoundary": "Official LX2 manufacturer product-family setting, exact depicted engine/fuel not established.",
+      "imageEditedByChecker": false
+    },
+    "completedAt": "2026-12-12T17:04:47.008400+00:00",
+    "sources": [
+      {
+        "url": "https://www.valorfireplaces.com/media/responsive/product-banners/bg-lx2.jpg",
+        "http": 200,
+        "finalUrl": "https://www.valorfireplaces.com/media/responsive/product-banners/bg-lx2.jpg",
+        "contentType": "image/jpeg",
+        "bytes": 77802,
+        "sha256": "5f148e3a7725078a48b5b4ae0ffc11d6820451d54c9a382fc68c5292e7877aa9",
+        "checkedAt": "2026-12-12T17:04:11.652271+00:00"
+      },
+      {
+        "url": "https://www.valorfireplaces.com/legal/website-disclaimer.php",
+        "http": 200,
+        "finalUrl": "https://www.valorfireplaces.com/legal/website-disclaimer.php",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 53398,
+        "sha256": "235ebaa0b438f9f723198b6cb58389f105bc56ac7c07cc4872c69788a7995b65",
+        "checkedAt": "2026-12-12T17:04:11.837271+00:00"
+      },
+      {
+        "url": "https://www.valorfireplaces.com/legal/",
+        "http": 200,
+        "finalUrl": "https://www.valorfireplaces.com/legal/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 52415,
+        "sha256": "6428e7eef3478b1b084334a629dd2ef07b9dd691f72b6e0c844d2b5a34434924",
+        "checkedAt": "2026-12-12T17:04:12.030403+00:00"
+      }
+    ]
+  }
+}

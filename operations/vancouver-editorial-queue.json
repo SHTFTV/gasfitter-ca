@@ -258,6 +258,18 @@
       "verifiedAt": "2026-12-11T17:11:54.167715+00:00",
       "commit": "0aa49be2f3530fce99b2274900a17005df6ace8f",
       "deployment": "dpl_FQarBabVvdJPwSd8daWxnJX98aVj"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Gas Fireplace Not Working in Kitsilano? What to Give the Fitter and Strata",
+      "slug": "kitsilano-gas-fireplace-not-working-repair-enquiry",
+      "bodyWords": 2086,
+      "appliance": "fireplace",
+      "neighbourhood": "Kitsilano",
+      "publishedAt": "2026-12-12T17:04:38.101293+00:00",
+      "url": "https://www.gasfitter.ca/kitsilano-gas-fireplace-not-working-repair-enquiry/",
+      "sourceState": "source-completion-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -604,11 +616,14 @@
       "order": 23,
       "neighbourhood": "Kitsilano",
       "topic": "Gas fireplace not working in Kitsilano: preparing a repair enquiry, symptoms and service records",
-      "status": "prepared-for-publisher",
+      "status": "published",
       "preparedIndex": "operations/prepared-guides/index.json",
       "appliance": "fireplace",
       "requiresLongestRunAndPlannerExample": true,
-      "editorialAngle": "Lead with the homeowner repair or installation need; exact model specifications support diagnosis or installation assessment, never a product lineup. No homeowner gas repair instructions."
+      "editorialAngle": "Lead with the homeowner repair or installation need; exact model specifications support diagnosis or installation assessment, never a product lineup. No homeowner gas repair instructions.",
+      "date": "2026-12-12",
+      "slug": "kitsilano-gas-fireplace-not-working-repair-enquiry",
+      "bodyWords": 2086
     },
     {
       "order": 24,
@@ -684,15 +699,12 @@
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-11T17:03:45.527340+00:00",
+    "at": "2026-12-12T17:04:38.101293+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-11",
-    "order": 17,
-    "outcome": "article-production-verified",
-    "proofRef": "operations/publishing-run-2026-12-11.json",
-    "commit": "0aa49be2f3530fce99b2274900a17005df6ace8f",
-    "deploymentId": "dpl_FQarBabVvdJPwSd8daWxnJX98aVj",
-    "verifiedAt": "2026-12-11T17:11:54.167715+00:00"
+    "date": "2026-12-12",
+    "order": 23,
+    "outcome": "source-completion-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-12.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
