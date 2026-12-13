@@ -1,0 +1,80 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-13T16:58:35.428792+00:00",
+  "canonicalStandard": {
+    "url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "gitBlobSha": "45109b27c8b2b5d10cf6ac21007b23a6c6133ab7",
+    "sha256": "b44415c607e1e60af80df1dc56019309155ec22e119d2f8dcd59ae1b02886d75",
+    "version": 2,
+    "freshAuthenticatedRead": true,
+    "requirements": "Nativeworker+canonicalSOT/lease; actualdesktopphonechecker; source/API/deployment/publicationsupervisor; independentworkerANDsupervisor-silencewatchdog+delivery/recovery. Configured/push/Codexscheduledreleaseareseparateproofscopes."
+  },
+  "search": {
+    "gsc": {
+      "color": "green",
+      "status": "current-authenticated-read-success",
+      "property": "sc-domain:gasfitter.ca",
+      "current": {
+        "clicks": 71,
+        "impressions": 13934,
+        "ctr": 0.5095449978469929,
+        "avgPosition": 26.573991675039473
+      },
+      "metricsWindow": {
+        "startDate": "2026-11-13",
+        "endDate": "2026-12-10",
+        "days": 28
+      },
+      "sitewideIndexedPages": null,
+      "indexCountReason": "Per-sitemapindexedcountdeprecated;ownership/processedmapnotwholeindexcount."
+    },
+    "bing": {
+      "color": "yellow",
+      "status": "access-unverified-api-not-configured",
+      "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "ownershipVerified": null,
+      "sitemapAcceptance": null,
+      "indexedPages": null,
+      "retainedAccountInventory": {
+        "listed": true,
+        "checkedAt": "2026-12-09T05:27:33.566Z",
+        "scope": "Inspected signed-in Bing account selector only; absence is not global absence",
+        "status": "authenticated-ui-listed"
+      },
+      "meaning": "HistoricalUIlistingnotfreshownership/indexproof;noAPIkeydoesnotmeanpropertyabsent.",
+      "nextAction": "ExistingsearchownercheckcurrentBingproperty/sitemapthroughexistingauthorizedaccount.",
+      "launchBlocking": false
+    }
+  },
+  "fourRoles": {
+    "worker": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual worker receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    },
+    "visual-checker": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual visual-checker receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    },
+    "supervisor": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual supervisor receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    },
+    "independent-watchdog": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual independent-watchdog receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    }
+  },
+  "scope": "Freshread-onlysearch/roles. Current scheduled Codexpublication and actualbrowserQA are distinct from nativecloudworker/checker/supervisor/watchdogproof."
+}

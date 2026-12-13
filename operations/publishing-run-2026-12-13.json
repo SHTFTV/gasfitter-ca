@@ -1,0 +1,122 @@
+{
+  "site": "gasfitter.ca",
+  "scope": "December13 scheduled Codex daily guide through the existing sole writer",
+  "status": "source-completion-production-verification-pending",
+  "sourceHead": "d62ffde98afcc9c267e2cae6ffa18b43a23617e5",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-13T16:59:35.247Z",
+    "nonce": "9aced3d4-1bec-4eb4-ae35-1abb9324ff71",
+    "order": 26,
+    "date": "2026-12-13",
+    "expectedHead": "cca34865407452c132b935dd3278037bb625b99d",
+    "claimedAt": "2026-12-13T16:59:35.247Z",
+    "expiresAt": "2026-12-13T17:29:35.247Z"
+  },
+  "claim": {
+    "commit": "d62ffde98afcc9c267e2cae6ffa18b43a23617e5",
+    "expectedSHA": "cca34865407452c132b935dd3278037bb625b99d",
+    "connectorCAS": "success",
+    "transportRecoveryUsed": false
+  },
+  "article": {
+    "date": "2026-12-13",
+    "title": "Barbecue and Gas Range Inputs in Grandview-Woodland: Check the Equipment Records",
+    "slug": "grandview-woodland-bbq-range-equipment-input-records",
+    "bodyWords": 2110,
+    "appliance": "natural-gas-bbq",
+    "neighbourhood": "Grandview-Woodland",
+    "publishedAt": "2026-12-13T17:00:54.845218+00:00",
+    "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+    "sourceState": "source-completion-production-verification-pending",
+    "productionVerification": "pending"
+  },
+  "preparedEvidence": {
+    "queueOrder": 26,
+    "status": "published",
+    "slug": "grandview-woodland-bbq-range-equipment-input-records",
+    "neighbourhood": "Grandview-Woodland",
+    "appliance": "natural-gas-bbq",
+    "article": "operations/prepared-guides/26/article.json",
+    "articleSHA256": "f9ac71b919b4d6a582bcb8d80abc14278c7fa2be65fa94b1e958649beb9b76da",
+    "featuredImage": "operations/prepared-guides/26/grandview-woodland-bbq-and-range-inputs.jpg",
+    "featuredSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+    "plannerProof": "operations/prepared-guides/26/planner-browser-check.json",
+    "publishedDate": "2026-12-13"
+  },
+  "verification": {
+    "contentCommit": null,
+    "deploymentId": null,
+    "production": false,
+    "screenshots": []
+  },
+  "execution": "Scheduled Codex heartbeat; no second publisher or independent website cron. Separate native FourRoles proof remains distinct.",
+  "validation": {
+    "build": "PASS exact existing buildstages withcachedNode/Vite",
+    "routesPrerendered": 152,
+    "leaseRegression": "PASS existing fencing/familyrotation/dailycap/backoff/expiry/preparedpriority suite;4Node subtests passed",
+    "wordCount": {
+      "preparedDeclared": 2110,
+      "independentNarrative": 2111,
+      "method": "Whitespace-delimited tokens containing an ASCII letter in intro and section paragraphs only; headings, FAQs, sources and credits excluded."
+    },
+    "preparedRawArticleHashMatches": true,
+    "preparedImageHashMatches": true,
+    "imageDecoded": [
+      1600,
+      900
+    ],
+    "sourceEvidence": "operations/dec13-source-evidence.json",
+    "searchAndRoles": "operations/dec13-search-role-evidence.json",
+    "previewBrowserEvidence": "operations/dec13-preview-browser-evidence.json",
+    "plannerTotals": {
+      "networkFeet": 51,
+      "longestFeet": 40,
+      "knownInputBTUh": 31000,
+      "unknownApplianceInputs": 1,
+      "completeLoadKnown": false,
+      "rangeInput": "blank/unverified in UI and export",
+      "qualification": "Wholly hypothetical enteredpaths, exactBBQmain-burner rating, unresolvedwholerangeinput; no sizing/pressureloss/capacity/feasibility approval"
+    }
+  },
+  "prepublicationAbsence": {
+    "checkedAt": "2026-12-13T16:58:40.724554+00:00",
+    "initialProbeNote": "Expected article absence returned404; followup handles404 as absence, not production outage.",
+    "results": [
+      {
+        "name": "article",
+        "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+        "http": 404,
+        "canonical": [],
+        "selectedPresent": false,
+        "todayPresent": false
+      },
+      {
+        "name": "blog",
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "canonical": [
+          "<link rel=\"canonical\" href=\"https://www.gasfitter.ca/blog/\"/>"
+        ],
+        "selectedPresent": false,
+        "todayPresent": false
+      },
+      {
+        "name": "feed",
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "canonical": [],
+        "selectedPresent": false,
+        "todayPresent": false
+      },
+      {
+        "name": "sitemap",
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "canonical": [],
+        "selectedPresent": false,
+        "todayPresent": false
+      }
+    ]
+  }
+}

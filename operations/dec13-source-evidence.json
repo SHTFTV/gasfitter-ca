@@ -1,0 +1,164 @@
+{
+  "articleSha256": "f9ac71b919b4d6a582bcb8d80abc14278c7fa2be65fa94b1e958649beb9b76da",
+  "checkedAt": "2026-12-13T16:58:29.265713+00:00",
+  "completedAt": "2026-12-13T16:59:32.944897+00:00",
+  "technicalReview": {
+    "status": "PASS_BOUNDED_PREPARED_CLAIMS",
+    "barbecue": {
+      "model": "Weber Spirit E-325 natural gas 1500844",
+      "inputBTUPerHour": 31000,
+      "scope": "Main burners: BTU-per-hour input, exact Canadian product specification. No extra Boost percentage added.",
+      "currentPrimaryRead": "Official Canadian product reader confirms exact part/model/fuel/input; direct HTTP429 recorded as rate limit, not outage.",
+      "manual": "Current official document direct200; local first page explicitly NG Owner manual/E-325, page3 natural-gas supply. Filename2024 currently serves document revision012026; preserve currentbytes/hash, not assumed oldrevision."
+    },
+    "range": {
+      "model": "LG STUDIO LSGS6338F Canadian product page",
+      "individualBurner": "20K BTU Power Burner is an individual cooking feature, not whole-unit input.",
+      "wholeInputVerified": false,
+      "wholeInputTreatment": "Correctly left unknown; known31000 BBQ figure is partial, not both appliances or wholehome.",
+      "manual": "Official download current200, LSGS6338 family owner manual MFL68920539 Rev13_071526. It does not by itself prove exact supplied Canadian full-suffix applicability; contractor should match unit documents."
+    },
+    "routeArithmetic": "16shared+24BBQ=40;16shared+11range=27;unique16+24+11=51;pathsum67 counts shared twice. Hypothetical, not sizing/pressure/capacity approval."
+  },
+  "scopeReview": [
+    {
+      "source": "City Grandview-Woodland",
+      "directHttp": 403,
+      "officialReader": "Current primary content read",
+      "finding": "Official neighbourhood identity supported; no particular property conditions inferred.",
+      "outageClaimed": false
+    },
+    {
+      "source": "City gaspermit jurisdiction",
+      "directHttp": 403,
+      "officialReader": "Current primary content read",
+      "finding": "New gas installations/alterations and published building/pressure/load jurisdiction support contractor authority check; no permit approval from planner.",
+      "outageClaimed": false
+    },
+    {
+      "source": "TSBC gaslicences",
+      "http": 200,
+      "finding": "Regulated work qualification and contractor obligations supported. No invented credentials."
+    },
+    {
+      "source": "Fortis serviceupgrade",
+      "http": 200,
+      "finding": "Conditional utility process requests fitter contact/deliverypressure/totalBTUload; article leaves relevance and utilitydecision qualified."
+    }
+  ],
+  "materialDefects": [],
+  "minorSourcePrecision": "LG download is a manufacturer LSGS6338 family manual. Exact Canadian supplied-unit applicability was not independently established; no whole-range rating relies on it.",
+  "limitations": [
+    "Source-only refresh; no browser/planner/visual/publication verification by this checker.",
+    "Weber direct429 and City403 access restrictions retained; alternate official primary reads succeed, not outages."
+  ],
+  "sources": [
+    {
+      "label": "Weber Canada Spirit E-325 natural gas 1500844 and main burner input",
+      "url": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+      "http": 429,
+      "finalUrl": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+      "contentType": "text/plain",
+      "bytes": 18,
+      "sha256": "fa2dd01ed96d38758e89e354653c39f366bc7a34e485772c8aa2174b53a465d3",
+      "checkedAt": "2026-12-13T16:58:27.270105+00:00"
+    },
+    {
+      "label": "Weber manufacturer Spirit natural gas owner manual",
+      "url": "https://digital-assets.weber.com/documents/8653810_062024.pdf?fm=pdf",
+      "http": 200,
+      "finalUrl": "https://digital-assets.weber.com/documents/8653810_062024.pdf?fm=pdf",
+      "contentType": "application/pdf",
+      "bytes": 1402934,
+      "sha256": "25a5d96c8bcd13e2b17c150d8012eed128f2a8f5f0ff85888ff8b8af1e02baea",
+      "checkedAt": "2026-12-13T16:58:27.429957+00:00"
+    },
+    {
+      "label": "LG Canada LSGS6338F cooking-burner specifications",
+      "url": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgs6338f/",
+      "http": 200,
+      "finalUrl": "https://www.lg.com/ca_en/cooking-appliances/ranges/lsgs6338f/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 2229607,
+      "sha256": "15af09ce663d28c75313d0320c1cdcb63201bbdf626d8bd391d802dff61621a0",
+      "checkedAt": "2026-12-13T16:58:29.265270+00:00"
+    },
+    {
+      "label": "LG Canada LSGS6338 manual",
+      "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q6P1o3iOilA4ERMOucnFHw",
+      "http": 200,
+      "finalUrl": "https://gscs-b2c.lge.com/open/downloadFile?fileId=q6P1o3iOilA4ERMOucnFHw",
+      "contentType": "application/pdf",
+      "bytes": 7724665,
+      "sha256": "b8ff39d64d6218024878c0ece1d7da1080198407c576d67587a0f5c6ec4a09c1",
+      "checkedAt": "2026-12-13T16:58:29.201328+00:00"
+    },
+    {
+      "label": "City of Vancouver Grandview-Woodland neighbourhood",
+      "url": "https://vancouver.ca/news-calendar/grandview-woodland.aspx",
+      "http": 403,
+      "finalUrl": "https://vancouver.ca/news-calendar/grandview-woodland.aspx",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5659,
+      "sha256": "36ed55c9b41be4a5acc57c2faa4781149455caa16e728a87b7d4d7daafbd5310",
+      "checkedAt": "2026-12-13T16:58:27.235450+00:00"
+    },
+    {
+      "label": "City of Vancouver gas permit and jurisdiction guidance",
+      "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+      "http": 403,
+      "finalUrl": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5659,
+      "sha256": "e62331c5e5fb669802721489d6d94014cedd9198088456d331ca9a984022de6c",
+      "checkedAt": "2026-12-13T16:58:27.240085+00:00"
+    },
+    {
+      "label": "Technical Safety BC gas licences",
+      "url": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+      "http": 200,
+      "finalUrl": "https://www.technicalsafetybc.ca/technologies/gas/gas-licences",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 167972,
+      "sha256": "b2f16767efd890441f6f5db25c77072f2fb9101dc591f83a1fdd40f5b55ab2de",
+      "checkedAt": "2026-12-13T16:58:27.302314+00:00"
+    },
+    {
+      "label": "FortisBC natural gas service upgrades",
+      "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+      "http": 200,
+      "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 283486,
+      "sha256": "2372ee0c20e6709e5b9dea16687b7e8f1428ded68fe511fe70667ec84a8abbb1",
+      "checkedAt": "2026-12-13T16:58:27.481693+00:00"
+    }
+  ],
+  "featuredMedia": {
+    "type": "workspace-authored editorial illustration",
+    "path": "work/gas-daily-2026-12-13/site/operations/prepared-guides/26/grandview-woodland-bbq-and-range-inputs.jpg",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "format": "JPEG",
+    "sha256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+    "recordedSha256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+    "hashMatchesRecorded": true,
+    "provenance": {
+      "featuredType": "illustration",
+      "mediaType": "original-editorial-illustration",
+      "originalDimensions": [
+        1600,
+        900
+      ],
+      "originalSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+      "finalSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+      "operation": "Original illustration at 1600 by 900 labelled Editorial Illustration."
+    },
+    "externalManufacturerPhotoClaimed": false,
+    "permittedUseBasis": "Owner permits labelled original editorial illustrations; no separate manufacturer licence or customer installation asserted.",
+    "visualBrandBrowserCheck": "Root owns actual visual/browser QA; not checked by this source-only pass.",
+    "mutations": false
+  }
+}

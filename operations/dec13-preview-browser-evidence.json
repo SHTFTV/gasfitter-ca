@@ -1,0 +1,82 @@
+{
+  "checkedAt": "2026-12-13T17:01:26.594Z",
+  "base": "http://127.0.0.1:8793",
+  "phase": "preview",
+  "plannerOnly": false,
+  "status": "mechanical-pass-visual-review-required",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        "desktop-hero.png",
+        "desktop-article.png",
+        "desktop-blog-card.png",
+        "desktop-home-card.png",
+        "desktop-planner.png"
+      ],
+      "featuredSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 31,000 BTU/h · 1 unknown appliance input(s). Longest entered route: 40.0 ft to Weber E-325 1500844 — main-burner input.",
+        "enteredNetworkFeet": 51,
+        "longestFeet": 40,
+        "knownBTUh": 31000,
+        "applianceRecords": 2,
+        "unknownApplianceInputs": 1,
+        "completeLoadKnown": false,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        "phone-hero.png",
+        "phone-article.png",
+        "phone-blog-card.png",
+        "phone-home-card.png",
+        "phone-planner.png"
+      ],
+      "featuredSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 31,000 BTU/h · 1 unknown appliance input(s). Longest entered route: 40.0 ft to Weber E-325 1500844 — main-burner input.",
+        "enteredNetworkFeet": 51,
+        "longestFeet": 40,
+        "knownBTUh": 31000,
+        "applianceRecords": 2,
+        "unknownApplianceInputs": 1,
+        "completeLoadKnown": false,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": true,
+  "visualReview": {
+    "reviewedAt": "2026-12-13T17:03:00.877445+00:00",
+    "observer": "existing sole daily publisher",
+    "screenshotsInspected": [
+      "desktop-hero.png",
+      "phone-hero.png",
+      "desktop-blog-card.png",
+      "phone-blog-card.png"
+    ],
+    "result": "Actual original illustration and Gasfitter.ca/EditorialIllustration labels visible in desktop and phone hero/card; full image withinframe, matching title/date, no page overflow or broken new asset.",
+    "scope": "Local preview; production checks pending."
+  }
+}
