@@ -32,10 +32,12 @@ fs.mkdirSync(path.join(dist,'share'),{recursive:true});
 for(const route of routes){
  const html=server.render(route);const canonical=`https://www.gasfitter.ca${route}`;
  const heading=plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1]||'Gas Fitter Canada');
- const title=`${heading} | Gas Fitter Canada`;
+ const metadata=server.corePageMetadata[route];
+ const seoHeading=metadata?.title||heading;
+ const title=`${seoHeading} | Gas Fitter Canada`;
  const editorial=server.editorialPosts.find(p=>`/${p.slug}/`===route);
  const isCity=heading.startsWith('Gas Fitter ');
- const description=editorial?.description||plain(html.match(/<p class="lede">([\s\S]*?)<\/p>/)?.[1]||'Gas-project planning, independent guides and direct enquiry contacts. Confirm the scope and availability with the business accepting the work.');
+ const description=metadata?.description||editorial?.description||plain(html.match(/<p class="lede">([\s\S]*?)<\/p>/)?.[1]||'Gas-project planning, independent guides and direct enquiry contacts. Confirm the scope and availability with the business accepting the work.');
  const key=route==='/'?'home':route.replace(/^\/+|\/+$/g,'').replaceAll('/','-');
  const ownImage=editorial?.useOriginalImage&&editorial.image;
  const share=route==='/'?'https://www.gasfitter.ca/share/home-v4.jpg':ownImage?`https://www.gasfitter.ca${editorial.image}`:`https://www.gasfitter.ca/share/${key}.jpg`;
@@ -56,14 +58,24 @@ for(const route of routes){
  }else if(editorial?.slug==='older-boiler-no-heat-burnaby-repair-assessment'){
   fs.copyFileSync('public/images/burnaby-boiler-service-share.jpg',path.join(dist,'share',key+'.jpg'));
  }else await sharp(Buffer.from(art)).jpeg({quality:88}).toFile(path.join(dist,'share',key+'.jpg'));
- const schema={'@context':'https://schema.org','@type':editorial?'Article':'WebPage',headline:heading,name:heading,description,url:canonical,inLanguage:'en-CA',...(editorial?{datePublished:editorial.publishedAt||byline,author:{'@type':'Organization',name:'Gasfitter.ca'},image:share,mainEntityOfPage:canonical}:{})};
+ const schema={'@context':'https://schema.org','@type':editorial?'Article':'WebPage',headline:seoHeading,name:seoHeading,description,url:canonical,inLanguage:'en-CA',...(editorial?{datePublished:editorial.publishedAt||byline,author:{'@type':'Organization',name:'Gasfitter.ca'},image:share,mainEntityOfPage:canonical}:{})};
  let page=template.replace('<!--app-html-->',html).replace(/<meta\s+(?:name="(?:description|twitter:[^"]+)"|property="og:[^"]+")[^>]*>/g,'').replace(/<title>[\s\S]*?<\/title>/,`<title>${esc(title)}</title>`)
- .replace('<!--app-head-->',`<link rel="canonical" href="${canonical}"/><meta name="description" content="${esc(description)}"/><meta property="og:url" content="${canonical}"/><meta property="og:site_name" content="Gas Fitter Canada"/><meta property="og:type" content="${editorial?'article':'website'}"/><meta property="og:title" content="${esc(heading)}"/><meta property="og:description" content="${esc(description)}"/><meta property="og:image" content="${share}"/><meta property="og:image:type" content="${ownImage&&editorial.image.endsWith('.png')?'image/png':'image/jpeg'}"/><meta property="og:image:width" content="${ownImage?(editorial.imageWidth||1280):1200}"/><meta property="og:image:height" content="${ownImage?(editorial.imageHeight||720):630}"/><meta property="og:image:alt" content="${esc(shareAlt)}"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${esc(heading)}"/><meta name="twitter:description" content="${esc(description)}"/><meta name="twitter:image" content="${share}"/><meta name="twitter:image:alt" content="${esc(shareAlt)}"/><script type="application/ld+json">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script>`);
+ .replace('<!--app-head-->',`<link rel="canonical" href="${canonical}"/><meta name="description" content="${esc(description)}"/><meta property="og:url" content="${canonical}"/><meta property="og:site_name" content="Gas Fitter Canada"/><meta property="og:type" content="${editorial?'article':'website'}"/><meta property="og:title" content="${esc(seoHeading)}"/><meta property="og:description" content="${esc(description)}"/><meta property="og:image" content="${share}"/><meta property="og:image:type" content="${ownImage&&editorial.image.endsWith('.png')?'image/png':'image/jpeg'}"/><meta property="og:image:width" content="${ownImage?(editorial.imageWidth||1280):1200}"/><meta property="og:image:height" content="${ownImage?(editorial.imageHeight||720):630}"/><meta property="og:image:alt" content="${esc(shareAlt)}"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${esc(seoHeading)}"/><meta name="twitter:description" content="${esc(description)}"/><meta name="twitter:image" content="${share}"/><meta name="twitter:image:alt" content="${esc(shareAlt)}"/><script type="application/ld+json">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script>`);
  if(editorial?.slug==='fireplace-service-enquiry-observations-records') page=page.replace('</head>',`<meta property="article:published_time" content="${editorial.publishedAt}"/></head>`);
  if(editorial?.faqs?.length){const faq={'@context':'https://schema.org','@type':'FAQPage',mainEntity:editorial.faqs.map(x=>({'@type':'Question',name:x.question,acceptedAnswer:{'@type':'Answer',text:x.answer}}))};page=page.replace('</head>',`<script type="application/ld+json">${JSON.stringify(faq).replaceAll('<','\\u003c')}</script></head>`);}
  page=page.replace('</head>','<link rel="alternate" type="application/rss+xml" title="Gasfitter.ca journal updates" href="https://www.gasfitter.ca/feed.xml"/></head>');
  const target=path.join(dist,route==='/'?'':route);fs.mkdirSync(target,{recursive:true});fs.writeFileSync(path.join(target,'index.html'),page);
 }
+// Unknown URLs receive this static document with HTTP 404 after filesystem routing.
+// Keep it outside getRoutes()/sitemap and omit a canonical to any real content page.
+const notFoundTitle='Page not found | Gas Fitter Canada';
+const notFoundDescription='This address could not be found. Explore gas-work planning, city guides, articles or the gas-line sketch planner.';
+const notFoundPage=template.replace('<!--app-html-->',server.render('/404/'))
+ .replace(/<meta\s+(?:name="(?:description|twitter:[^"]+)"|property="og:[^"]+")[^>]*>/g,'')
+ .replace(/<title>[\s\S]*?<\/title>/,`<title>${esc(notFoundTitle)}</title>`)
+ .replace('<!--app-head-->',`<meta name="robots" content="noindex,follow"/><meta name="description" content="${esc(notFoundDescription)}"/><meta property="og:title" content="${esc(notFoundTitle)}"/><meta property="og:description" content="${esc(notFoundDescription)}"/><meta property="og:type" content="website"/><meta property="og:image" content="https://www.gasfitter.ca/share/home-v4.jpg"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${esc(notFoundTitle)}"/><meta name="twitter:description" content="${esc(notFoundDescription)}"/><meta name="twitter:image" content="https://www.gasfitter.ca/share/home-v4.jpg"/>`);
+fs.writeFileSync(path.join(dist,'404.html'),notFoundPage);
+
 const sitemap=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',...[...routes,"/gas-line-planner/"].map(route=>`<url><loc>https://www.gasfitter.ca${route}</loc></url>`),'</urlset>'].join('\n');
 fs.writeFileSync(path.join(dist,'sitemap.xml'),sitemap);
 const heroSource=JSON.parse(fs.readFileSync('markett/gasfitter-hero-v4.json','utf8'));fs.mkdirSync(path.join(dist,'images'),{recursive:true});fs.writeFileSync(path.join(dist,'images',heroSource.file),Buffer.from(heroSource.data,'base64'));

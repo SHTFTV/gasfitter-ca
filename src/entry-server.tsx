@@ -5,3 +5,4 @@ export function getRoutes():string[]{const core=['/blog/','/','/app/','/contact/
 export function render(url:string):string{return renderToString(<App pathName={url}/>);}
 export { editorialPosts } from './editorial';
 export { planningPoints } from './planning-visual';
+export { corePageMetadata } from './page-metadata';
