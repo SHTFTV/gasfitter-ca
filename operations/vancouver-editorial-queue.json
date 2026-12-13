@@ -283,8 +283,11 @@
       "neighbourhood": "Grandview-Woodland",
       "publishedAt": "2026-12-13T17:00:54.845218+00:00",
       "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
-      "sourceState": "source-completion-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-13T17:07:07.243691+00:00",
+      "commit": "7bb87203ce4435853ca8676390509203a7daf66f",
+      "deployment": "dpl_CvL73NcuZoLiwMZyzoNyX5jAyGuH"
     }
   ],
   "queue": [
@@ -721,8 +724,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-13",
     "order": 26,
-    "outcome": "source-completion-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-13.json"
+    "outcome": "article-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-13.json",
+    "commit": "7bb87203ce4435853ca8676390509203a7daf66f",
+    "deploymentId": "dpl_CvL73NcuZoLiwMZyzoNyX5jAyGuH",
+    "verifiedAt": "2026-12-13T17:07:07.243691+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

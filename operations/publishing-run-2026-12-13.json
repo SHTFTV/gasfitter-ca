@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "scope": "December13 scheduled Codex daily guide through the existing sole writer",
-  "status": "source-completion-production-verification-pending",
+  "status": "production-publication-verified",
   "sourceHead": "d62ffde98afcc9c267e2cae6ffa18b43a23617e5",
   "lease": {
     "owner": "codex:publish-daily-vancouver-gas-guide",
@@ -28,8 +28,11 @@
     "neighbourhood": "Grandview-Woodland",
     "publishedAt": "2026-12-13T17:00:54.845218+00:00",
     "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
-    "sourceState": "source-completion-production-verification-pending",
-    "productionVerification": "pending"
+    "sourceState": "production-verified",
+    "productionVerification": "passed",
+    "verifiedAt": "2026-12-13T17:07:07.243691+00:00",
+    "commit": "7bb87203ce4435853ca8676390509203a7daf66f",
+    "deployment": "dpl_CvL73NcuZoLiwMZyzoNyX5jAyGuH"
   },
   "preparedEvidence": {
     "queueOrder": 26,
@@ -45,10 +48,170 @@
     "publishedDate": "2026-12-13"
   },
   "verification": {
-    "contentCommit": null,
-    "deploymentId": null,
-    "production": false,
-    "screenshots": []
+    "checkedAt": "2026-12-13T17:07:07.243691+00:00",
+    "contentCommit": "7bb87203ce4435853ca8676390509203a7daf66f",
+    "deploymentId": "dpl_CvL73NcuZoLiwMZyzoNyX5jAyGuH",
+    "state": "READY",
+    "target": "production",
+    "productionAlias": "www.gasfitter.ca",
+    "production": true,
+    "httpEvidence": {
+      "checkedAt": "2026-12-13T17:05:06.909295+00:00",
+      "status": "pass",
+      "sourceCommit": "7bb87203ce4435853ca8676390509203a7daf66f",
+      "deploymentId": "dpl_CvL73NcuZoLiwMZyzoNyX5jAyGuH",
+      "resources": {
+        "article": {
+          "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+          "http": 200,
+          "sha256": "d72ee522578d1ec4ea5361ed1660b34d61f0b6b8c24d27b946b316466d81f8a3"
+        },
+        "image": {
+          "url": "https://www.gasfitter.ca/images/grandview-woodland-bbq-and-range-inputs.jpg",
+          "http": 200,
+          "sha256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3"
+        },
+        "home": {
+          "url": "https://www.gasfitter.ca/",
+          "http": 200,
+          "sha256": "e2846632e1cc7b8f430cfa346b8a4e456c9249e18d4fdaeff6c0341af46060b8"
+        },
+        "blog": {
+          "url": "https://www.gasfitter.ca/blog/",
+          "http": 200,
+          "sha256": "7f0ab53113083326b588bd518695c1eb084c88b62df56155161721a2e1fd851c"
+        },
+        "feed": {
+          "url": "https://www.gasfitter.ca/feed.xml",
+          "http": 200,
+          "sha256": "a525a38027b63f880d6dfe0434cb7a1f787bd6cc481e493f25a42facdab611b7"
+        },
+        "sitemap": {
+          "url": "https://www.gasfitter.ca/sitemap.xml",
+          "http": 200,
+          "sha256": "eb86bd32134c076e673a2a934c440bc55808f81b69667fba8d4a221d00a32946"
+        },
+        "planner": {
+          "url": "https://www.gasfitter.ca/gas-line-planner/",
+          "http": 200,
+          "sha256": "3d62b576e853bada9e81f5e2e877e1d1f24cbe63cee143b86d2d27aa9288b6e2"
+        },
+        "identity": {
+          "url": "https://www.gasfitter.ca/release-identity.json",
+          "http": 200,
+          "sha256": "c20f8b6a17d878aab270e2e67d41ec5e25c55082b657c55053575ac6fde78c9d"
+        },
+        "relatedPrevious": {
+          "url": "https://www.gasfitter.ca/grandview-woodland-natural-gas-bbq-longest-run/",
+          "http": 200,
+          "sha256": "2bb84386e091a3dc6f935f017e5f7c05a728c80aac8d82fb0ef685358ef7e47e"
+        },
+        "relatedQuotes": {
+          "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+          "http": 200,
+          "sha256": "e9eda492e0cbf2d49e072b506f00b965bdeea494450475a13ad5fffe355e302e"
+        },
+        "relatedRecords": {
+          "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+          "http": 200,
+          "sha256": "e437da064346bb7a1cbe838c9d1557c6c90d1402a3ca54461ba03aa3aaecb60b"
+        }
+      },
+      "canonical": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+      "publishedAt": "2026-12-13T17:00:54.845218+00:00",
+      "date": "2026-12-13",
+      "bodyWords": 2110,
+      "allSubstantiveParagraphsPresent": true,
+      "faqsVisibleAndSchemaMatched": 6,
+      "allSourceLinksPresent": 10,
+      "relatedGuidesCanonicalVerified": 3,
+      "featuredIdentity": "hero/home-card/blog-card/OpenGraph/Twitter same exact original illustration bytes and truthful labels",
+      "decodedImage": [
+        1600,
+        900
+      ],
+      "feedEntries": 1,
+      "sitemapEntries": 1,
+      "plannerHTTP200": true,
+      "browserProofSeparate": true
+    },
+    "browserEvidence": "operations/dec13-production-browser-evidence.json",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-article-top.png",
+        "sha256": "ab68cebf47658f605a694d2f183a7ae44ca8ccbcde1cf5916c37e527efe2b471"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-article.png",
+        "sha256": "4bea38586a003863aea723acab2ca16d7cf912d3240b8343e14b2ab60ff663ad"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-blog-card.png",
+        "sha256": "ee9dd9a66143f7c9ea259a9ef7924de9b7b0182c0f47b7e22a7029ee03f9f0f1"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-hero.png",
+        "sha256": "3c751e0650130b5504d00d8a6774913cf31e8ec5fa592ecebc0d202229ec2f02"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-home-card.png",
+        "sha256": "0f7b1eef4758aa70b4acd1adda684595616df0f95108fe19c607bac842c3ebee"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-planner.png",
+        "sha256": "fc8b62e8d9b64e8215d4ad419d677b809d5989deb1bddc098268764c38beb0ac"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-worked-example.png",
+        "sha256": "58d1dad747e6e96e4f48bb63f982bce4ae2ba2b2aa75f65dbbf094e83d0f4fe3"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-article-top.png",
+        "sha256": "c53da6e927fd4a672d0d1714886b123e4ce51da8848ace48d8aa5abaf0424e2e"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-article.png",
+        "sha256": "c11b943b7ce343a5dabf68254355052bc1789e31da66f3da28831812ac8a5632"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-blog-card.png",
+        "sha256": "b9f082e1778512b6de811e19e0524b0b38a0373bf82b5ffeb074a2bf1e312d85"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-hero.png",
+        "sha256": "fb59e2aa60bf7db3c03b7e48e6dfbc14e027e0c23842d1f1e3d4ca3fa0c60929"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-home-card.png",
+        "sha256": "b9f082e1778512b6de811e19e0524b0b38a0373bf82b5ffeb074a2bf1e312d85"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-planner.png",
+        "sha256": "fd34e6180e442ef1341b99d7b0b43025ada51203d6b7ca3b37b3ab5764086e9e"
+      },
+      {
+        "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-worked-example.png",
+        "sha256": "7a66288fe9093eb8d934383b07521efdf37f60daed59599e03923d3cbbd0228e"
+      }
+    ],
+    "featuredImage": "The existing original 1600×900 editorial illustration is labelled in the artwork, alt text and caption. No new image was generated.",
+    "FAQPairs": 6,
+    "plannerProductionControls": "Desktop and phone controls passed. The known input is 31,000 BTU/h, with one unknown appliance input. The longest entered route is 40 feet and the distinct network is 51 feet. The range input remains blank in the UI and export; the known subtotal is explicitly partial.",
+    "unverified": [
+      "Physicalhandset",
+      "Externalsocialnetworkcacherefresh",
+      "Separate nativecloudFourRoles asdetailedindec13-search-role-evidence.json"
+    ]
   },
   "execution": "Scheduled Codex heartbeat; no second publisher or independent website cron. Separate native FourRoles proof remains distinct.",
   "validation": {
@@ -118,5 +281,13 @@
         "todayPresent": false
       }
     ]
+  },
+  "scheduledExecution": {
+    "trigger": "publish-daily-vancouver-gas-guide scheduled Codex heartbeat, December 13 at 16:56:58.006Z",
+    "claimConnectorCAS": "success",
+    "publicationConnectorCAS": "success",
+    "transportFallbackUsed": false,
+    "noSecondWriterOrSchedule": true,
+    "proofBoundary": "This actual scheduled Codex publication and browser review are separate from native cloud worker, checker, supervisor and watchdog proof."
   }
 }

@@ -1,0 +1,148 @@
+{
+  "checkedAt": "2026-12-13T17:05:02.637Z",
+  "base": "https://www.gasfitter.ca",
+  "phase": "production",
+  "plannerOnly": false,
+  "status": "production-browser-and-visual-review-passed",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        "desktop-hero.png",
+        "desktop-article.png",
+        "desktop-blog-card.png",
+        "desktop-home-card.png",
+        "desktop-planner.png"
+      ],
+      "featuredSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 31,000 BTU/h · 1 unknown appliance input(s). Longest entered route: 40.0 ft to Weber E-325 1500844 — main-burner input.",
+        "enteredNetworkFeet": 51,
+        "longestFeet": 40,
+        "knownBTUh": 31000,
+        "applianceRecords": 2,
+        "unknownApplianceInputs": 1,
+        "completeLoadKnown": false,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        "phone-hero.png",
+        "phone-article.png",
+        "phone-blog-card.png",
+        "phone-home-card.png",
+        "phone-planner.png"
+      ],
+      "featuredSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 31,000 BTU/h · 1 unknown appliance input(s). Longest entered route: 40.0 ft to Weber E-325 1500844 — main-burner input.",
+        "enteredNetworkFeet": 51,
+        "longestFeet": 40,
+        "knownBTUh": 31000,
+        "applianceRecords": 2,
+        "unknownApplianceInputs": 1,
+        "completeLoadKnown": false,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": true,
+  "mechanicalStatus": "mechanical-pass-visual-review-required",
+  "sourceCommit": "7bb87203ce4435853ca8676390509203a7daf66f",
+  "deploymentId": "dpl_CvL73NcuZoLiwMZyzoNyX5jAyGuH",
+  "visualReview": {
+    "reviewedAt": "2026-12-13T17:07:07.243691+00:00",
+    "observer": "existing sole daily publisher",
+    "screenshotsInspected": [
+      "desktop-hero.png",
+      "phone-hero.png",
+      "phone-blog-card.png",
+      "desktop-planner.png",
+      "phone-planner.png",
+      "desktop-article-top.png",
+      "phone-article-top.png",
+      "desktop-worked-example.png",
+      "phone-worked-example.png"
+    ],
+    "result": "The original illustration and Gasfitter.ca / Illustration labels are fully visible on desktop and phone. Hero, card and social references use the same bytes. Article and worked-example text is readable, with no document overflow or broken new asset. Planner add, edit, position and export controls passed: 40-foot longest route, 51-foot network, 31,000 BTU/h known input and one unknown range input. The exported range input remains blank.",
+    "limits": "Phone viewport emulation was used, not a physical handset. External social-network cache refresh was not tested. The existing floating planner card can overlap lower content until scrolling; the centered hero is fully visible. This release makes no contact-card or layout changes."
+  },
+  "screenshots": [
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-article-top.png",
+      "sha256": "ab68cebf47658f605a694d2f183a7ae44ca8ccbcde1cf5916c37e527efe2b471"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-article.png",
+      "sha256": "4bea38586a003863aea723acab2ca16d7cf912d3240b8343e14b2ab60ff663ad"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-blog-card.png",
+      "sha256": "ee9dd9a66143f7c9ea259a9ef7924de9b7b0182c0f47b7e22a7029ee03f9f0f1"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-hero.png",
+      "sha256": "3c751e0650130b5504d00d8a6774913cf31e8ec5fa592ecebc0d202229ec2f02"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-home-card.png",
+      "sha256": "0f7b1eef4758aa70b4acd1adda684595616df0f95108fe19c607bac842c3ebee"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-planner.png",
+      "sha256": "fc8b62e8d9b64e8215d4ad419d677b809d5989deb1bddc098268764c38beb0ac"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/desktop-worked-example.png",
+      "sha256": "58d1dad747e6e96e4f48bb63f982bce4ae2ba2b2aa75f65dbbf094e83d0f4fe3"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-article-top.png",
+      "sha256": "c53da6e927fd4a672d0d1714886b123e4ce51da8848ace48d8aa5abaf0424e2e"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-article.png",
+      "sha256": "c11b943b7ce343a5dabf68254355052bc1789e31da66f3da28831812ac8a5632"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-blog-card.png",
+      "sha256": "b9f082e1778512b6de811e19e0524b0b38a0373bf82b5ffeb074a2bf1e312d85"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-hero.png",
+      "sha256": "fb59e2aa60bf7db3c03b7e48e6dfbc14e027e0c23842d1f1e3d4ca3fa0c60929"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-home-card.png",
+      "sha256": "b9f082e1778512b6de811e19e0524b0b38a0373bf82b5ffeb074a2bf1e312d85"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-planner.png",
+      "sha256": "fd34e6180e442ef1341b99d7b0b43025ada51203d6b7ca3b37b3ab5764086e9e"
+    },
+    {
+      "file": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-13/evidence/browser-production/phone-worked-example.png",
+      "sha256": "7a66288fe9093eb8d934383b07521efdf37f60daed59599e03923d3cbbd0228e"
+    }
+  ]
+}
