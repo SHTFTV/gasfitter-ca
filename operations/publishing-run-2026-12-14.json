@@ -1,0 +1,111 @@
+{
+  "site": "gasfitter.ca",
+  "scope": "December14 scheduled Codex daily guide through the existing sole writer",
+  "status": "source-completion-production-verification-pending",
+  "sourceHead": "e792f554577a7416cc53687bf259170f9045d153",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-14T17:00:13.573Z",
+    "nonce": "3ddfc1c1-9787-4f54-8ba3-cbd049ff32d3",
+    "order": 29,
+    "date": "2026-12-14",
+    "expectedHead": "4cfbec34a8dcfd0bb3a071272bda14134ae67de3",
+    "claimedAt": "2026-12-14T17:00:13.573Z",
+    "expiresAt": "2026-12-14T17:30:13.573Z"
+  },
+  "claim": {
+    "commit": "e792f554577a7416cc53687bf259170f9045d153",
+    "expectedSHA": "4cfbec34a8dcfd0bb3a071272bda14134ae67de3",
+    "connectorCAS": "success",
+    "transportRecoveryUsed": false
+  },
+  "article": {
+    "date": "2026-12-14",
+    "title": "Replacing a Gas Hot Water Tank in Hastings-Sunrise: Power Vent or Atmospheric?",
+    "slug": "hastings-sunrise-gas-water-heater-vent-replacement",
+    "bodyWords": 2764,
+    "appliance": "water-heater",
+    "neighbourhood": "Hastings-Sunrise",
+    "publishedAt": "2026-12-14T17:02:41.020392+00:00",
+    "url": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+    "sourceState": "source-completion-production-verification-pending",
+    "productionVerification": "pending"
+  },
+  "preparedEvidence": {
+    "queueOrder": 29,
+    "status": "published",
+    "slug": "hastings-sunrise-gas-water-heater-vent-replacement",
+    "neighbourhood": "Hastings-Sunrise",
+    "appliance": "water-heater",
+    "article": "operations/prepared-guides/29/article.json",
+    "articleSHA256": "b86d91d4ea980d0531d74ebd5297dc0593746a55f2c4e82d49530d9cd1f104bd",
+    "featuredImage": "operations/prepared-guides/29/hastings-sunrise-gas-water-heater-vent-replacement.jpg",
+    "featuredSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+    "plannerProof": "operations/prepared-guides/29/planner-browser-check.json",
+    "publishedDate": "2026-12-14"
+  },
+  "materializationDelta": {
+    "preparedRawArticleUnchanged": true,
+    "preparedRawSHA256": "b86d91d4ea980d0531d74ebd5297dc0593746a55f2c4e82d49530d9cd1f104bd",
+    "changes": [
+      "Added current Vancouver eligibility and renovation checks to the answer-first introduction.",
+      "Reframed atmospheric selection as qualified assessment and removed generic outage/noise assurances.",
+      "Reframed power-vent selection triggers as questions for assessment, not feasibility approval.",
+      "Replaced unsupported generic noise reassurance and quieter-model claims with documented model/location questions.",
+      "Replaced six FAQs with bounded, consistent model/site/eligibility answers; schema is derived from the same native row.",
+      "Removed an obsolete unused Rheem404 citation and two unrelated A.O.Smith citations; no GSW rating relies on them."
+    ],
+    "removedSources": [
+      {
+        "url": "https://www.rheem.ca/product/rheem-professional-classic-series-atmospheric-prog40-38n-rh62/",
+        "reason": "Unused obsolete404 citation"
+      },
+      {
+        "url": "https://www.hotwatercanada.ca/proline-xe-power-vent/",
+        "reason": "Unrelated to the exact GSW comparison; not claimed unavailable"
+      },
+      {
+        "url": "https://www.hotwatercanada.ca/proline-proline-master-atmospheric-vent/",
+        "reason": "Unrelated to the exact GSW comparison; not claimed unavailable"
+      }
+    ],
+    "publishedBodyWords": 2764,
+    "countMethod": "ASCII-letter-containing whitespace tokens from intro and section paragraphs only; headings/FAQs/sources/credits excluded.",
+    "basis": "Current primary-source editorial review; no installer or professional certification claimed."
+  },
+  "verification": {
+    "contentCommit": null,
+    "deploymentId": null,
+    "production": false,
+    "screenshots": []
+  },
+  "execution": "Scheduled Codex heartbeat; no second publisher or independent website cron. Separate native Four Roles proof remains distinct.",
+  "validation": {
+    "build": "PASS: client and SSR build;153 routes prerendered",
+    "leaseRegression": "PASS:4 local subtests; no native cloud proof inferred",
+    "bodyWords": 2764,
+    "editorialReview": "operations/dec14-source-evidence.json",
+    "previewBrowser": "operations/dec14-preview-browser-evidence.json",
+    "searchAndRoles": "operations/dec14-search-role-evidence.json",
+    "prepublicationLive": {
+      "checkedAt": "2026-12-14T17:07:58.208941+00:00",
+      "url": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+      "httpStatus": 404,
+      "finalUrl": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+      "existingPublication": false
+    },
+    "planner": {
+      "longestEnteredRouteFt": 47,
+      "uniqueNetworkFt": 69,
+      "knownInputBTUh": 164000,
+      "scope": "Entered-input record and sums only; no sizing, pressure-drop or capacity approval."
+    },
+    "sharedGuidelines": {
+      "operatingStandardBlob": "7db7fb95b4e5adb940debf1e195eff4f56e6bb37",
+      "brandingBlob": "d82a583e1ae856fa1e3f3eb067fb5ef4f39b8b9a",
+      "brandingSHA256": "87707067c02bdd5f1a37afab0465b90cefbc5dbcaa52364ea665203e1217dc35",
+      "currentSOTUnchangedDuringLease": true,
+      "scope": "Existing base4cf templates consumed; metadata pin after lease finish; rendered scoped review tracked separately."
+    }
+  }
+}

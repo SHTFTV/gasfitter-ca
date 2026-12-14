@@ -288,6 +288,18 @@
       "verifiedAt": "2026-12-13T17:07:07.243691+00:00",
       "commit": "7bb87203ce4435853ca8676390509203a7daf66f",
       "deployment": "dpl_CvL73NcuZoLiwMZyzoNyX5jAyGuH"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Replacing a Gas Hot Water Tank in Hastings-Sunrise: Power Vent or Atmospheric?",
+      "slug": "hastings-sunrise-gas-water-heater-vent-replacement",
+      "bodyWords": 2764,
+      "appliance": "water-heater",
+      "neighbourhood": "Hastings-Sunrise",
+      "publishedAt": "2026-12-14T17:02:41.020392+00:00",
+      "url": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+      "sourceState": "source-completion-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -691,10 +703,13 @@
       "order": 29,
       "neighbourhood": "Hastings-Sunrise",
       "topic": "Gas appliance retirement: planning disconnection and handover responsibilities",
-      "status": "prepared-for-publisher",
+      "status": "published",
       "preparedIndex": "operations/prepared-guides/index.json",
       "appliance": "water-heater",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-14",
+      "slug": "hastings-sunrise-gas-water-heater-vent-replacement",
+      "bodyWords": 2764
     },
     {
       "order": 30,
@@ -720,15 +735,12 @@
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-13T17:00:54.845218+00:00",
+    "at": "2026-12-14T17:02:41.020392+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-13",
-    "order": 26,
-    "outcome": "article-production-verified",
-    "proofRef": "operations/publishing-run-2026-12-13.json",
-    "commit": "7bb87203ce4435853ca8676390509203a7daf66f",
-    "deploymentId": "dpl_CvL73NcuZoLiwMZyzoNyX5jAyGuH",
-    "verifiedAt": "2026-12-13T17:07:07.243691+00:00"
+    "date": "2026-12-14",
+    "order": 29,
+    "outcome": "source-completion-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-14.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

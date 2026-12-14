@@ -1,0 +1,229 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-14T16:58:52.655721+00:00",
+  "scope": "Read-onlyDec14search/FourRolesrefresh;noexternalmutations.",
+  "sourceHeadFromCoordinator": "4cfbec34a8dcfd0bb3a071272bda14134ae67de3",
+  "canonicalStandard": {
+    "url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "gitBlobSha": "7db7fb95b4e5adb940debf1e195eff4f56e6bb37",
+    "sha256": "b34b85bf368c4349f6cb883225c5466b821df6a30132652bf71bdb939f16ffb1",
+    "version": 2,
+    "freshAuthenticatedRead": true,
+    "changedSinceDec13": true,
+    "changeEvidence": "operating-standard-changes.diff",
+    "rules": "Nativeworkingbot/SOT/lease,exactpagedesktopphonechecker,source/API/deployment/publicationsupervisor,independentworkerANDsupervisor-silencewatchdog+delivery/recovery. Configured/push/Codexscheduleproofsremainseparate.",
+    "newLinkedGuidelines": {
+      "url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/portfolio-branding.md",
+      "gitBlobSha": "d82a583e1ae856fa1e3f3eb067fb5ef4f39b8b9a",
+      "evidence": "portfolio-branding-current.md",
+      "scope": "Newbuild/templateupdates;sitespecificrules/runtimeproofremainseparate;nochangesperformed."
+    }
+  },
+  "search": {
+    "gsc": {
+      "color": "green",
+      "status": "current-authenticated-read-success",
+      "property": "sc-domain:gasfitter.ca",
+      "matchingProperties": [
+        {
+          "siteUrl": "http://gasfitter.ca/",
+          "tags": [],
+          "dataSource": "GSC",
+          "ga4PropertyId": null,
+          "permissionLevel": "siteOwner",
+          "readable": true,
+          "activated": false,
+          "inactiveReason": "not_shown",
+          "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+          "gscScope": "full",
+          "property": "http://gasfitter.ca/",
+          "status": "Not activated",
+          "tagList": ""
+        },
+        {
+          "siteUrl": "https://gasfitter.ca/",
+          "tags": [],
+          "dataSource": "GSC",
+          "ga4PropertyId": null,
+          "permissionLevel": "siteOwner",
+          "readable": true,
+          "activated": false,
+          "inactiveReason": "not_shown",
+          "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+          "gscScope": "full",
+          "property": "https://gasfitter.ca/",
+          "status": "Not activated",
+          "tagList": ""
+        },
+        {
+          "siteUrl": "sc-domain:gasfitter.ca",
+          "tags": [],
+          "dataSource": "GSC",
+          "ga4PropertyId": null,
+          "permissionLevel": "siteOwner",
+          "readable": true,
+          "activated": true,
+          "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+          "gscScope": "full",
+          "property": "sc-domain:gasfitter.ca",
+          "status": "",
+          "tagList": ""
+        }
+      ],
+      "current": {
+        "clicks": 72,
+        "impressions": 13955,
+        "ctr": 0.5159441060551774,
+        "avgPosition": 26.508061626657113
+      },
+      "previous": {
+        "clicks": 53,
+        "impressions": 11471,
+        "ctr": 0.46203469619039317,
+        "avgPosition": 26.144712753901143
+      },
+      "deltas": {
+        "clicks": 19,
+        "impressions": 2484,
+        "ctrPoints": 0.05390940986478421,
+        "positionDelta": 0.36334887275597083
+      },
+      "metricsWindow": {
+        "startDate": "2026-11-14",
+        "endDate": "2026-12-11",
+        "days": 28
+      },
+      "comparisonWindow": {
+        "startDate": "2026-10-17",
+        "endDate": "2026-11-13"
+      },
+      "settledThrough": "2026-12-12",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-12-13",
+        "settledThrough": "2026-12-12",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-12-05",
+          "endDate": "2026-12-14",
+          "dataState": "all"
+        }
+      },
+      "canonicalSitemap": {
+        "path": "https://www.gasfitter.ca/sitemap.xml",
+        "lastSubmitted": "2026-12-13T00:30:34.523Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-13T00:30:35.420Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "156",
+            "indexed": null
+          }
+        ]
+      },
+      "sitewideIndexedPages": null,
+      "indexCountReason": "Processedmap/ownershipnotindexingtotal;deprecatedGoogleindexedfieldnotzero.",
+      "sourceURL": "https://search.google.com/search-console"
+    },
+    "bing": {
+      "color": "yellow",
+      "status": "access-unverified-api-not-configured",
+      "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "ownershipVerified": null,
+      "sitemapAcceptance": null,
+      "indexedPages": null,
+      "retainedAccountInventory": {
+        "listed": true,
+        "checkedAt": "2026-12-09T05:27:33.566Z",
+        "scope": "Inspected signed-in Bing account selector only; absence is not global absence",
+        "status": "authenticated-ui-listed"
+      },
+      "meaning": "HistoricalUIlistingnotfreshownership/indexproof;noAPIkeydoesnotmeanpropertyabsent.",
+      "nextAction": "ExistingsearchownerverifycurrentBingproperty/sitemapwithalready-authorizedaccess.",
+      "launchBlocking": false
+    }
+  },
+  "fourRoles": {
+    "worker": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual worker receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    },
+    "visual-checker": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual visual-checker receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    },
+    "supervisor": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual supervisor receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    },
+    "independent-watchdog": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual independent-watchdog receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    }
+  },
+  "latestObservedPublication": {
+    "id": "gasfitter.ca:https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+    "site": "gasfitter.ca",
+    "brand": "Gasfitter.ca",
+    "title": "Barbecue and Gas Range Inputs in Grandview-Woodland: Check the Equipment Records",
+    "publishedAt": "2026-12-13T17:00:54.000Z",
+    "verifiedAt": "2026-12-14T16:58:20.261Z",
+    "checkedAt": "2026-12-14T16:58:20.261Z",
+    "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+    "status": "done",
+    "resolvedAt": null,
+    "runUrl": null,
+    "cause": null,
+    "blockedSince": null,
+    "owner": null,
+    "impact": null,
+    "nextAction": null,
+    "recoveryVerified": false,
+    "featuredImageUrl": null,
+    "featuredImageCredit": null,
+    "featuredImageType": "unknown",
+    "featuredImageStatus": "unknown",
+    "sotVersion": null,
+    "policyVersion": null,
+    "runTrigger": "unknown",
+    "receiptState": "independently-live-canonical-feed-verified"
+  },
+  "existingCodexScheduledRelease": {
+    "date": "2026-12-13",
+    "article": "Grandview-Woodlandguide",
+    "sourceCommit": "4cfbec34a8dcfd0bb3a071272bda14134ae67de3",
+    "basis": "Coordinatorconfirmedcanonicalmain;actualCodexscheduledpublicationdoesnotprovenativecloudFourRoles.",
+    "nativeCloudFourRolesProven": false
+  },
+  "centralEvidence": {
+    "url": "https://markett-ca.vercel.app/api/command-center-status",
+    "assembledAt": "2026-12-14T16:58:22.250Z",
+    "freshAssemblyNotFreshUnderlyingEvidence": true
+  },
+  "operationally_complete": false,
+  "mutations": false,
+  "preserved": [
+    "centralcolumns/row",
+    "sourcedvaluation",
+    "source/SOT/queue/publisherstate",
+    "credentials/timers/workflowpermissions"
+  ]
+}

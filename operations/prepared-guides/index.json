@@ -57,7 +57,7 @@
     },
     {
       "queueOrder": 29,
-      "status": "prepared",
+      "status": "published",
       "slug": "hastings-sunrise-gas-water-heater-vent-replacement",
       "neighbourhood": "Hastings-Sunrise",
       "appliance": "water-heater",
@@ -65,7 +65,8 @@
       "articleSHA256": "b86d91d4ea980d0531d74ebd5297dc0593746a55f2c4e82d49530d9cd1f104bd",
       "featuredImage": "operations/prepared-guides/29/hastings-sunrise-gas-water-heater-vent-replacement.jpg",
       "featuredSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
-      "plannerProof": "operations/prepared-guides/29/planner-browser-check.json"
+      "plannerProof": "operations/prepared-guides/29/planner-browser-check.json",
+      "publishedDate": "2026-12-14"
     }
   ]
 }

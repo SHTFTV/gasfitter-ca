@@ -1,0 +1,365 @@
+{
+  "primaryRefresh": {
+    "articleSha256": "b86d91d4ea980d0531d74ebd5297dc0593746a55f2c4e82d49530d9cd1f104bd",
+    "checkedAt": "2026-12-14T16:58:38.162849+00:00",
+    "sources": [
+      {
+        "url": "https://vancouver.ca/news-calendar/hastings-sunrise.aspx",
+        "label": "City of Vancouver, Hastings-Sunrise neighbourhood history",
+        "http": 403,
+        "finalUrl": "https://vancouver.ca/news-calendar/hastings-sunrise.aspx",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 5659,
+        "sha256": "1a324c644ba4ac1123032fd187b9dddb9ffd4f158889d7369fc03a125ea4ac46",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-0.html",
+        "checkedAt": "2026-12-14T16:58:37.148255+00:00"
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "label": "City of Vancouver gas permit guidance",
+        "http": 403,
+        "finalUrl": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 5659,
+        "sha256": "163ead6cf07af038c495478dd19ffbee84a27da034745f52af0485d34fa97da9",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-1.html",
+        "checkedAt": "2026-12-14T16:58:37.148210+00:00"
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "label": "Technical Safety BC gas equipment alteration bulletin",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 121642,
+        "sha256": "fad15e5cbe6634313512572a8d0ca3e75331c46900ceb727ecece3188c61108e",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-2.html",
+        "checkedAt": "2026-12-14T16:58:37.435223+00:00"
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "label": "FortisBC natural gas service upgrade process",
+        "http": 200,
+        "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 283486,
+        "sha256": "c25dc5cd866c7b16db613bae50281939614220e95bc5be685c879abffea33cdc",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-3.html",
+        "checkedAt": "2026-12-14T16:58:37.347573+00:00"
+      },
+      {
+        "url": "https://vancouver.ca/green-vancouver/green-home-retrofits.aspx",
+        "label": "City of Vancouver water-heater replacement requirements and effective date",
+        "http": 403,
+        "finalUrl": "https://vancouver.ca/green-vancouver/green-home-retrofits.aspx",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 5659,
+        "sha256": "fffa643190d6e2d6bbf01522f2865390356bd32312fc37e60d8c094fb30fe9d8",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-4.html",
+        "checkedAt": "2026-12-14T16:58:37.147693+00:00"
+      },
+      {
+        "url": "https://gsw-wh.com/atmospheric-vent-gas-water-heater/",
+        "label": "GSW atmospheric-vent product family",
+        "http": 403,
+        "finalUrl": "https://gsw-wh.com/atmospheric-vent-gas-water-heater/",
+        "contentType": "text/html",
+        "bytes": 146,
+        "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-5.html",
+        "checkedAt": "2026-12-14T16:58:37.200552+00:00"
+      },
+      {
+        "url": "https://gsw-wh.com/power-vent-gas-water-heater/",
+        "label": "GSW power-vent product family",
+        "http": 403,
+        "finalUrl": "https://gsw-wh.com/power-vent-gas-water-heater/",
+        "contentType": "text/html",
+        "bytes": 146,
+        "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-6.html",
+        "checkedAt": "2026-12-14T16:58:37.230120+00:00"
+      },
+      {
+        "url": "https://gsw-wh.com/wp-content/uploads/2024/06/gsw-residential-gas-av-spec-sheet-english.pdf",
+        "label": "GSW atmospheric-vent Canadian specification sheet",
+        "http": 403,
+        "finalUrl": "https://gsw-wh.com/wp-content/uploads/2024/06/gsw-residential-gas-av-spec-sheet-english.pdf",
+        "contentType": "text/html",
+        "bytes": 146,
+        "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-7.html",
+        "checkedAt": "2026-12-14T16:58:37.212651+00:00"
+      },
+      {
+        "url": "https://gsw-wh.com/wp-content/uploads/2024/06/gsw-residential-gas-pv-spec-sheet-english.pdf",
+        "label": "GSW power-vent Canadian specification sheet",
+        "http": 403,
+        "finalUrl": "https://gsw-wh.com/wp-content/uploads/2024/06/gsw-residential-gas-pv-spec-sheet-english.pdf",
+        "contentType": "text/html",
+        "bytes": 146,
+        "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-8.html",
+        "checkedAt": "2026-12-14T16:58:37.291472+00:00"
+      },
+      {
+        "url": "https://gsw-wh.com/wp-content/uploads/2022/11/gsw-standard-atmospheric-vent-manual-english-100264194_compressed.pdf",
+        "label": "GSW atmospheric-vent manual",
+        "http": 403,
+        "finalUrl": "https://gsw-wh.com/wp-content/uploads/2022/11/gsw-standard-atmospheric-vent-manual-english-100264194_compressed.pdf",
+        "contentType": "text/html",
+        "bytes": 146,
+        "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-9.html",
+        "checkedAt": "2026-12-14T16:58:37.283705+00:00"
+      },
+      {
+        "url": "https://gsw-wh.com/wp-content/uploads/2023/05/gsw-residential-gas-pv-manual-english.pdf",
+        "label": "GSW power-vent manual",
+        "http": 403,
+        "finalUrl": "https://gsw-wh.com/wp-content/uploads/2023/05/gsw-residential-gas-pv-manual-english.pdf",
+        "contentType": "text/html",
+        "bytes": 146,
+        "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-10.html",
+        "checkedAt": "2026-12-14T16:58:37.297907+00:00"
+      },
+      {
+        "url": "https://www.rheem.ca/product/rheem-professional-classic-series-atmospheric-prog40-38n-rh62/",
+        "label": "Rheem Canada PROG40-38N RH62 atmospheric model and Canadian documentation",
+        "http": 404,
+        "finalUrl": "https://www.rheem.ca/product/rheem-professional-classic-series-atmospheric-prog40-38n-rh62/",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 209145,
+        "sha256": "5369c5832e5dbb497ad9ef9312f30ad1bbc8c15a446c95022157358e1198705b",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-11.html",
+        "checkedAt": "2026-12-14T16:58:38.161930+00:00"
+      },
+      {
+        "url": "https://www.hotwatercanada.ca/proline-xe-power-vent/",
+        "label": "A. O. Smith Canada ProLine XE Power Vent models and manuals",
+        "http": 403,
+        "finalUrl": "https://www.hotwatercanada.ca/proline-xe-power-vent/",
+        "contentType": "text/html",
+        "bytes": 1260,
+        "sha256": "6ee5a3437b58f156f2171fa95cca39d79c9bb1d0d255602769ee0decba669ce0",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-12.html",
+        "checkedAt": "2026-12-14T16:58:37.453597+00:00"
+      },
+      {
+        "url": "https://www.hotwatercanada.ca/proline-proline-master-atmospheric-vent/",
+        "label": "A. O. Smith Canada ProLine Master atmospheric models and manuals",
+        "http": 403,
+        "finalUrl": "https://www.hotwatercanada.ca/proline-proline-master-atmospheric-vent/",
+        "contentType": "text/html",
+        "bytes": 1260,
+        "sha256": "47863a0b122ed2da22e6ac5a276d8d626650a0d1584796f07209c152135d3e91",
+        "saved": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/evidence/source-13.html",
+        "checkedAt": "2026-12-14T16:58:37.443732+00:00"
+      }
+    ],
+    "canonicalMutations": false,
+    "technicalReview": {
+      "status": "EXACT_MODEL_RATINGS_VERIFIED_WITH_BOUNDED_COPY_CORRECTIONS_REQUIRED",
+      "atmospheric": {
+        "model": "GSW G650T40N-AV",
+        "series": 400,
+        "fuel": "natural gas",
+        "USGallons": 50,
+        "litres": 189,
+        "inputBTUPerHour": 40000,
+        "firstHourUSGallons": 88,
+        "firstHourLitres": 333,
+        "evidence": "Official atmospheric Canadian spec PDF page2 exact natural-gas row, viewed through official web extraction."
+      },
+      "powerVent": {
+        "model": "GSW G650S40N-PV-ES2",
+        "series": 200,
+        "fuel": "natural gas",
+        "USGallons": 50,
+        "litres": 189,
+        "inputBTUPerHour": 40000,
+        "firstHourUSGallons": 90,
+        "firstHourLitres": 341,
+        "evidence": "Official power-vent Canadian spec PDF page2 exact natural-gas row, viewed through official web extraction."
+      },
+      "manuals": "Official GSW atmospheric and power-vent manuals readable through primary web extraction. Direct automated requests403 retained, not outages. PV manual printed11 requires120VAC; printed24–26 addresses venting/noise; AV printed14 common-vent reassessment after another appliance removal.",
+      "plannerArithmetic": "21+26=47 longest entered water-heater path;40000+fictional72000+fictional52000=164000 scoped sum; no gas/vent/capacity approval."
+    },
+    "initialSandboxDnsDenials": [
+      {
+        "url": "https://vancouver.ca/news-calendar/hastings-sunrise.aspx",
+        "label": "City of Vancouver, Hastings-Sunrise neighbourhood history",
+        "error": "ConnectionError: HTTPSConnectionPool(host='vancouver.ca', port=443): Max retries exceeded with url: /news-calendar/hastings-sunrise.aspx (Caused by NameResolutionError(\"HTTPSConnection(host='vancouver.ca', port=443): Failed to resolve 'vancouver.ca' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "label": "City of Vancouver gas permit guidance",
+        "error": "ConnectionError: HTTPSConnectionPool(host='vancouver.ca', port=443): Max retries exceeded with url: /home-property-development/gas-permit.aspx (Caused by NameResolutionError(\"HTTPSConnection(host='vancouver.ca', port=443): Failed to resolve 'vancouver.ca' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "label": "Technical Safety BC gas equipment alteration bulletin",
+        "error": "ConnectionError: HTTPSConnectionPool(host='www.technicalsafetybc.ca', port=443): Max retries exceeded with url: /regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting (Caused by NameResolutionError(\"HTTPSConnection(host='www.technicalsafetybc.ca', port=443): Failed to resolve 'www.technicalsafetybc.ca' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "label": "FortisBC natural gas service upgrade process",
+        "error": "ConnectionError: HTTPSConnectionPool(host='www.fortisbc.com', port=443): Max retries exceeded with url: /services/natural-gas-services/upgrade-your-natural-gas-service (Caused by NameResolutionError(\"HTTPSConnection(host='www.fortisbc.com', port=443): Failed to resolve 'www.fortisbc.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://vancouver.ca/green-vancouver/green-home-retrofits.aspx",
+        "label": "City of Vancouver water-heater replacement requirements and effective date",
+        "error": "ConnectionError: HTTPSConnectionPool(host='vancouver.ca', port=443): Max retries exceeded with url: /green-vancouver/green-home-retrofits.aspx (Caused by NameResolutionError(\"HTTPSConnection(host='vancouver.ca', port=443): Failed to resolve 'vancouver.ca' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://gsw-wh.com/atmospheric-vent-gas-water-heater/",
+        "label": "GSW atmospheric-vent product family",
+        "error": "ConnectionError: HTTPSConnectionPool(host='gsw-wh.com', port=443): Max retries exceeded with url: /atmospheric-vent-gas-water-heater/ (Caused by NameResolutionError(\"HTTPSConnection(host='gsw-wh.com', port=443): Failed to resolve 'gsw-wh.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://gsw-wh.com/power-vent-gas-water-heater/",
+        "label": "GSW power-vent product family",
+        "error": "ConnectionError: HTTPSConnectionPool(host='gsw-wh.com', port=443): Max retries exceeded with url: /power-vent-gas-water-heater/ (Caused by NameResolutionError(\"HTTPSConnection(host='gsw-wh.com', port=443): Failed to resolve 'gsw-wh.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://gsw-wh.com/wp-content/uploads/2024/06/gsw-residential-gas-av-spec-sheet-english.pdf",
+        "label": "GSW atmospheric-vent Canadian specification sheet",
+        "error": "ConnectionError: HTTPSConnectionPool(host='gsw-wh.com', port=443): Max retries exceeded with url: /wp-content/uploads/2024/06/gsw-residential-gas-av-spec-sheet-english.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='gsw-wh.com', port=443): Failed to resolve 'gsw-wh.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://gsw-wh.com/wp-content/uploads/2024/06/gsw-residential-gas-pv-spec-sheet-english.pdf",
+        "label": "GSW power-vent Canadian specification sheet",
+        "error": "ConnectionError: HTTPSConnectionPool(host='gsw-wh.com', port=443): Max retries exceeded with url: /wp-content/uploads/2024/06/gsw-residential-gas-pv-spec-sheet-english.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='gsw-wh.com', port=443): Failed to resolve 'gsw-wh.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://gsw-wh.com/wp-content/uploads/2022/11/gsw-standard-atmospheric-vent-manual-english-100264194_compressed.pdf",
+        "label": "GSW atmospheric-vent manual",
+        "error": "ConnectionError: HTTPSConnectionPool(host='gsw-wh.com', port=443): Max retries exceeded with url: /wp-content/uploads/2022/11/gsw-standard-atmospheric-vent-manual-english-100264194_compressed.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='gsw-wh.com', port=443): Failed to resolve 'gsw-wh.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://gsw-wh.com/wp-content/uploads/2023/05/gsw-residential-gas-pv-manual-english.pdf",
+        "label": "GSW power-vent manual",
+        "error": "ConnectionError: HTTPSConnectionPool(host='gsw-wh.com', port=443): Max retries exceeded with url: /wp-content/uploads/2023/05/gsw-residential-gas-pv-manual-english.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='gsw-wh.com', port=443): Failed to resolve 'gsw-wh.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://www.rheem.ca/product/rheem-professional-classic-series-atmospheric-prog40-38n-rh62/",
+        "label": "Rheem Canada PROG40-38N RH62 atmospheric model and Canadian documentation",
+        "error": "ConnectionError: HTTPSConnectionPool(host='www.rheem.ca', port=443): Max retries exceeded with url: /product/rheem-professional-classic-series-atmospheric-prog40-38n-rh62/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.rheem.ca', port=443): Failed to resolve 'www.rheem.ca' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://www.hotwatercanada.ca/proline-xe-power-vent/",
+        "label": "A. O. Smith Canada ProLine XE Power Vent models and manuals",
+        "error": "ConnectionError: HTTPSConnectionPool(host='www.hotwatercanada.ca', port=443): Max retries exceeded with url: /proline-xe-power-vent/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.hotwatercanada.ca', port=443): Failed to resolve 'www.hotwatercanada.ca' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      },
+      {
+        "url": "https://www.hotwatercanada.ca/proline-proline-master-atmospheric-vent/",
+        "label": "A. O. Smith Canada ProLine Master atmospheric models and manuals",
+        "error": "ConnectionError: HTTPSConnectionPool(host='www.hotwatercanada.ca', port=443): Max retries exceeded with url: /proline-proline-master-atmospheric-vent/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.hotwatercanada.ca', port=443): Failed to resolve 'www.hotwatercanada.ca' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      }
+    ],
+    "approvedEscalatedRetry": true,
+    "completedAt": "2026-12-14T16:59:58.370266+00:00",
+    "municipalReview": {
+      "status": "CURRENT_PRIMARY_CONTENT_SUPPORTS_BOUNDED_RULES_PARAGRAPH",
+      "url": "https://vancouver.ca/green-vancouver/green-home-retrofits.aspx",
+      "bylaw": 14578,
+      "enacted": "2026-12-01",
+      "effective": "2028-01-01",
+      "scope": "Qualifying detached-home/duplex water-heater replacements; exceptions and existing major-renovation requirements are distinct. Actual eligibility needs current authority/contractor assessment.",
+      "directHttp": 403,
+      "officialWebReader": "successful current primary content",
+      "outageClaimed": false
+    },
+    "otherScopeReview": {
+      "TSBC": "Direct200 alteration bulletin covers additions/replacements/removals; contractor must identify actual authority/scope.",
+      "Fortis": "Direct200 upgrade process asks contractor details,deliverypressure,total load where relevant; not automatic required upgrade.",
+      "HastingsSunrise": "Official reader neighbourhood history live; building age does not establish actual vent/gas/roof condition."
+    },
+    "correctionsRequired": [
+      {
+        "area": "Atmospheric choice/outage FAQ",
+        "recommendation": "Remove generic no-power promise. Ask for exact selected-model documented outage operation and actual supporting-system conditions."
+      },
+      {
+        "area": "Power-vent choice and conversion FAQ",
+        "recommendation": "Present location/vent changes as reasons for qualified assessment. Replace categorical Yes/as-long-as with exact-model/site/vent/gas/air/electrical/current Vancouver rules and permissions checks."
+      },
+      {
+        "area": "Noise",
+        "recommendation": "Keep manufacturer-supported operational noise and location questions; remove normally-not-a-problem and unsupported quieter-model generalizations."
+      },
+      {
+        "area": "Cost FAQ",
+        "recommendation": "Use itemized comparable-scope quotes instead of universal purchase-price ranking."
+      },
+      {
+        "area": "Unused citations",
+        "recommendation": "Remove obsolete Rheem404 and unrelated A.O.Smith family citations; named ratings use GSW primary sources."
+      }
+    ],
+    "extraCitationFindings": {
+      "RheemCanadaExactUrl": "Direct HTTP404; no related named body rating.",
+      "AOSmithPowerVent": "Direct403, official web-reader page readable; not an outage, unnecessary to namedGSW comparison.",
+      "AOSmithAtmospheric": "Direct403, official web-reader page readable; not an outage, unnecessary to namedGSW comparison."
+    },
+    "featuredMediaRefresh": "evidence/featured-source-refresh.json",
+    "limitations": [
+      "Source checker did not change article or canonical state. Root owns reviewed materialized-row corrections and real browser/planner verification.",
+      "Direct403 limits retained for City/GSW/A.O.Smith; current primary reader content distinguishes access restrictions from source outages.",
+      "Original prepared source remains provenance; this receipt is not a publication or visual-pass receipt."
+    ]
+  },
+  "featuredMedia": {
+    "checkedAt": "2026-12-14T16:59:58.368730+00:00",
+    "kind": "original editorial illustration",
+    "path": "work/gas-daily-2026-12-14/site/operations/prepared-guides/29/hastings-sunrise-gas-water-heater-vent-replacement.jpg",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "format": "JPEG",
+    "sha256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+    "recordedSha256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+    "matchesRecordedHash": true,
+    "permittedUseBasis": "Owner permits labelled workspace-authored editorial illustrations. No manufacturer product photo or customer installation is claimed.",
+    "provenance": {
+      "mediaType": "original-editorial-illustration",
+      "featuredType": "illustration",
+      "originalDimensions": [
+        1600,
+        900
+      ],
+      "creationDimensions": [
+        1600,
+        900
+      ],
+      "originalSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+      "finalSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+      "operation": "Original native 1600×900 raster with an on-image Editorial Illustration label and site credit."
+    },
+    "visualOrBrowserPassClaimed": false,
+    "mutations": false
+  },
+  "materializationReview": {
+    "checkedAt": "2026-12-14T17:04:26.628919+00:00",
+    "status": "PASS_BOUNDED_MATERIALIZED_CORRECTIONS",
+    "slug": "hastings-sunrise-gas-water-heater-vent-replacement",
+    "preparedRawUnchanged": true,
+    "preparedRawSHA256": "b86d91d4ea980d0531d74ebd5297dc0593746a55f2c4e82d49530d9cd1f104bd",
+    "materializedRowSHA256": "323bb3ccd89c173f8ddb5809b13e37675828731f7c48eb37e26f0231fac04423",
+    "findings": {
+      "intro": "Current Vancouver eligibility and renovation checks now precede equipment selection.",
+      "atmosphericDecision": "Framed as qualified model/site/rules assessment; no generic outage or quieter-unit promise.",
+      "powerVentDecision": "Situations explicitly prompt assessment, not confirmation of feasibility or eligibility.",
+      "noise": "Manufacturer operating-noise issue retained; unsupported room reassurance and quieter-model claims removed.",
+      "sixFAQs": "All six now use bounded model/site/eligibility framing. No universal atmospheric no-electricity statement, automatic conversion permission or unsupported price ranking remains.",
+      "sources": "Obsolete unrelated three citations removed exactly as recorded; all six GSW family/spec/manual URLs retained.",
+      "nativeFaqSchema": "One native six-FAQ row retained for renderer-derived schema. This review does not independently inspect rendered production schema."
+    },
+    "materialOverclaimsRemaining": [],
+    "reFetchPerformed": false,
+    "articleOrCanonicalMutations": false,
+    "browserOrPublicationVerified": false
+  }
+}

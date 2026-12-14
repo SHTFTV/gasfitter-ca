@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-12-14T17:03:14.694Z",
+  "base": "http://127.0.0.1:8794",
+  "phase": "preview",
+  "plannerOnly": false,
+  "articleBinding": {
+    "kind": "materialized",
+    "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/site/src/vancouver-guides.json",
+    "slug": "hastings-sunrise-gas-water-heater-vent-replacement",
+    "preparedRawSHA256": "b86d91d4ea980d0531d74ebd5297dc0593746a55f2c4e82d49530d9cd1f104bd",
+    "payloadSHA256": "92447541393210fd8ac7bf496cac9b6fafbfea74039aed21838a0fd7638794bb"
+  },
+  "status": "mechanical-pass-visual-review-required",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        "desktop-hero.png",
+        "desktop-article.png",
+        "desktop-blog-card.png",
+        "desktop-home-card.png",
+        "desktop-planner.png"
+      ],
+      "featuredSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 164,000 BTU/h. Longest entered route: 47.0 ft to Example storage heater GSW G650S40N-PV-ES2.",
+        "enteredNetworkFeet": 69,
+        "longestFeet": 47,
+        "knownBTUh": 164000,
+        "applianceRecords": 3,
+        "unknownApplianceInputs": 0,
+        "completeLoadKnown": true,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        "phone-hero.png",
+        "phone-article.png",
+        "phone-blog-card.png",
+        "phone-home-card.png",
+        "phone-planner.png"
+      ],
+      "featuredSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 164,000 BTU/h. Longest entered route: 47.0 ft to Example storage heater GSW G650S40N-PV-ES2.",
+        "enteredNetworkFeet": 69,
+        "longestFeet": 47,
+        "knownBTUh": 164000,
+        "applianceRecords": 3,
+        "unknownApplianceInputs": 0,
+        "completeLoadKnown": true,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": true,
+  "visualReview": {
+    "checkedAt": "2026-12-14T17:07:58.351140+00:00",
+    "observer": "existing Codex scheduled writer",
+    "status": "pass",
+    "imagesReviewed": [
+      "desktop-hero.png",
+      "phone-hero.png",
+      "desktop-blog-card.png",
+      "phone-blog-card.png"
+    ],
+    "findings": "Story-specific original editorial illustration, visible Gasfitter.ca label and illustration disclosure, complete uncropped artwork at both widths; readable title/date/card layout; no equipment or customer-project photo claim. Small explanatory artwork text is supplementary to accessible body and alt text."
+  }
+}
