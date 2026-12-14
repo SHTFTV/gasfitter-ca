@@ -65,5 +65,34 @@
     "stoves": "Lead with gas-line assessment and installation for a customer-selected stove; no appliance sales/supply implication. Electrical-panel constraints are a project trigger, not a guaranteed way to avoid electrical work; verify exact electrical requirements.",
     "fireplaces": "Lead with a specific repair, replacement or installation need, including gas-line work where relevant. Model details support the service intent; no product-lineup-only articles.",
     "scope": "Gasfitter.ca; carry this owner requirement to other fireplace service sites when next edited."
+  },
+  "sharedSiteGuidelines": {
+    "url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/portfolio-branding.md#iam-site-guidelines",
+    "reviewedRevision": "d82a583e1ae856fa1e3f3eb067fb5ef4f39b8b9a",
+    "contentSHA256": "87707067c02bdd5f1a37afab0465b90cefbc5dbcaa52364ea665203e1217dc35",
+    "reviewedAt": "2026-12-14T17:13:26.187710+00:00",
+    "actualResponsiblePublication": "Gasfitter.ca",
+    "organizationProfileReference": "https://www.gasfitter.ca/",
+    "contributorPattern": "Native editorial organization byline; no named professional or invented credentials.",
+    "reviewScope": [
+      "new guide",
+      "homepage",
+      "blog",
+      "existing static planner"
+    ],
+    "proofRef": "operations/dec14-guidelines-review.json",
+    "limitations": [
+      "No dedicated contributor-profile page or complete portfolio attribution audit claimed.",
+      "Other static exports and ad templates were not re-audited in this daily release."
+    ],
+    "metadataAddedAfterLeaseFinish": true,
+    "publicationAndVisualRulesChanged": false
+  },
+  "canonicalStandardReview": {
+    "reviewedRevision": "7db7fb95b4e5adb940debf1e195eff4f56e6bb37",
+    "contentSHA256": "b34b85bf368c4349f6cb883225c5466b821df6a30132652bf71bdb939f16ffb1",
+    "reviewedAt": "2026-12-14T17:13:26.187710+00:00",
+    "version": 2,
+    "runtimeAdoptionClaim": false
   }
 }

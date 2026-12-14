@@ -1,0 +1,632 @@
+{
+  "policy": "https://github.com/SHTFTV/markett-ca/blob/main/docs/portfolio-branding.md#iam-site-guidelines",
+  "scope": "New guide/home/blog/planner; bounded desktop and phone check. Prior observations preserved; current identity correction separately verified.",
+  "preview": {
+    "observedAt": "2026-12-14T17:08:19.553Z",
+    "status": "footer-and-editorial-byline-verified-publisher-profile-gaps-retained",
+    "base": "http://127.0.0.1:8794",
+    "scope": "Only rendered new guide, homepage, /blog/ and /gas-line-planner/, on installed Chrome desktop1440x1000 and emulated phone390x844. Attribution and identity checks only.",
+    "policy": {
+      "path": "evidence/portfolio-branding-current.md",
+      "sha256": "87707067c02bdd5f1a37afab0465b90cefbc5dbcaa52364ea665203e1217dc35",
+      "effectiveDate": "2026-12-14"
+    },
+    "routeResults": [
+      {
+        "device": "desktop",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "route": "/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "desktop-branding-article.png"
+      },
+      {
+        "device": "desktop",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "route": "/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "desktop-branding-home.png"
+      },
+      {
+        "device": "desktop",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "route": "/blog/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "desktop-branding-blog.png"
+      },
+      {
+        "device": "desktop",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "route": "/gas-line-planner/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "desktop-branding-planner.png",
+        "blockedExternalRequests": 8
+      },
+      {
+        "device": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "route": "/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "phone-branding-article.png"
+      },
+      {
+        "device": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "route": "/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "phone-branding-home.png"
+      },
+      {
+        "device": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "route": "/blog/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "phone-branding-blog.png"
+      },
+      {
+        "device": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "route": "/gas-line-planner/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "phone-branding-planner.png",
+        "blockedExternalRequests": 8
+      }
+    ],
+    "articleIdentity": [
+      {
+        "device": "desktop",
+        "articles": [
+          {
+            "type": "Article",
+            "headline": "Replacing a Gas Hot Water Tank in Hastings-Sunrise: Power Vent or Atmospheric?",
+            "author": {
+              "@type": "Organization",
+              "name": "Gasfitter.ca"
+            },
+            "publisher": null,
+            "publisherPresent": false
+          }
+        ],
+        "visibleBylines": [],
+        "canonical": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "visibleBylineSelectorScope": "[rel=author], .byline, class containing byline, itemprop=author. Empty results do not exclude unmarked plain text elsewhere.",
+        "visibleEditorialByline": {
+          "text": "Gasfitter.ca Editorial · 2026-12-14",
+          "tag": "small",
+          "visible": true,
+          "linkedHref": null,
+          "html": "<small>Gasfitter.ca Editorial · 2026-12-14</small>",
+          "screenshot": "preview-desktop-article-byline.png",
+          "observedAt": "2026-12-14T17:11:43.600Z"
+        },
+        "authorBylineConsistency": "Visible Gasfitter.ca Editorial is consistent with Article.author Organization Gasfitter.ca. No separate Person is claimed.",
+        "authorProfileURL": null
+      },
+      {
+        "device": "phone",
+        "articles": [
+          {
+            "type": "Article",
+            "headline": "Replacing a Gas Hot Water Tank in Hastings-Sunrise: Power Vent or Atmospheric?",
+            "author": {
+              "@type": "Organization",
+              "name": "Gasfitter.ca"
+            },
+            "publisher": null,
+            "publisherPresent": false
+          }
+        ],
+        "visibleBylines": [],
+        "canonical": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "visibleBylineSelectorScope": "[rel=author], .byline, class containing byline, itemprop=author. Empty results do not exclude unmarked plain text elsewhere.",
+        "visibleEditorialByline": {
+          "text": "Gasfitter.ca Editorial · 2026-12-14",
+          "tag": "small",
+          "visible": true,
+          "linkedHref": null,
+          "html": "<small>Gasfitter.ca Editorial · 2026-12-14</small>",
+          "screenshot": "preview-phone-article-byline.png",
+          "observedAt": "2026-12-14T17:11:45.041Z"
+        },
+        "authorBylineConsistency": "Visible Gasfitter.ca Editorial is consistent with Article.author Organization Gasfitter.ca. No separate Person is claimed.",
+        "authorProfileURL": null
+      }
+    ],
+    "noExternalSubmission": true,
+    "sourceEdits": false,
+    "publicationClaim": false,
+    "exclusions": [
+      "Production deployment and live domains",
+      "Other site routes/templates/portfolio sites",
+      "External source truth or technical/legal content review",
+      "Full visual-quality, accessibility, ad/sponsored-link or contributor-profile audit",
+      "Native worker adoption, timers and unattended publication"
+    ],
+    "footerAttributionPassed": true,
+    "identityFindings": {
+      "articleAuthor": {
+        "type": "Organization",
+        "name": "Gasfitter.ca"
+      },
+      "articlePublisherPresent": false,
+      "visibleBylineVerified": true,
+      "visibleByline": "Gasfitter.ca Editorial · 2026-12-14",
+      "bylineAuthorConsistent": true,
+      "bylineLinkedProfilePresent": false,
+      "articleAuthorProfileURLPresent": false,
+      "finding": "Visible organization editorial byline and date verified at both sizes. Article.publisher is absent. The byline is not linked and Article.author provides no profile URL; a dedicated profile was not crawled beyond this bounded scope.",
+      "sourceEditsMade": false
+    },
+    "externalAccess": "Browser page requests were restricted to the localhost8794 origin; other network resource requests were blocked. No external IAM destination or source verification was performed.",
+    "completeGuidelineConformanceClaim": false,
+    "footerScreenshotInspection": {
+      "reviewed": [
+        "desktop-branding-article.png",
+        "phone-branding-planner.png"
+      ],
+      "observation": "Both credit link texts are legible. Phone planner credit wraps without clipping. In the existing desktop article footer, Powered by and the IAM link are spatially separated by the footer layout; DOM wording/link-token checks pass, but no full footer-design conformance is claimed.",
+      "sourceChangesMade": false
+    },
+    "bylineFollowup": "Generic selectors initially missed the actual small editorial credit; this followup directly inspects that rendered element. Earlier empty selector results did not establish absence."
+  },
+  "initialProduction": {
+    "observedAt": "2026-12-14T17:10:40.284Z",
+    "status": "production-footer-and-editorial-byline-verified-publisher-profile-gaps-retained",
+    "base": "https://www.gasfitter.ca",
+    "scope": "Only rendered new guide, homepage, /blog/ and /gas-line-planner/, on installed Chrome desktop1440x1000 and emulated phone390x844. Footer attribution and Article identity only.",
+    "releaseContext": {
+      "sourceCommit": "2483c79342ad45c39db7d9d3de727d2302d73c1a",
+      "deployment": "dpl_Hn8J2YjYGar8owLPh5wBVYQRMZAE",
+      "attribution": "Reported READY by sole publisher; this reviewer independently checks production page results, not deployment API."
+    },
+    "policy": {
+      "path": "evidence/portfolio-branding-current.md",
+      "sha256": "87707067c02bdd5f1a37afab0465b90cefbc5dbcaa52364ea665203e1217dc35",
+      "effectiveDate": "2026-12-14"
+    },
+    "routeResults": [
+      {
+        "device": "desktop",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "route": "/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "production-desktop-branding-article.png"
+      },
+      {
+        "device": "desktop",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "route": "/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "production-desktop-branding-home.png"
+      },
+      {
+        "device": "desktop",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "route": "/blog/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "production-desktop-branding-blog.png"
+      },
+      {
+        "device": "desktop",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "route": "/gas-line-planner/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "production-desktop-branding-planner.png",
+        "blockedOffOriginRequests": 8
+      },
+      {
+        "device": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "route": "/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "production-phone-branding-article.png"
+      },
+      {
+        "device": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "route": "/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "production-phone-branding-home.png"
+      },
+      {
+        "device": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "route": "/blog/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "production-phone-branding-blog.png"
+      },
+      {
+        "device": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "route": "/gas-line-planner/",
+        "httpStatus": 200,
+        "visibleFooterIAMCreditCount": 1,
+        "credit": {
+          "text": "Industry Army Marketing",
+          "href": "https://www.industryarmymarketing.com/",
+          "absoluteHref": "https://www.industryarmymarketing.com/",
+          "rel": "nofollow",
+          "visible": true
+        },
+        "poweredByWording": true,
+        "screenshot": "production-phone-branding-planner.png",
+        "blockedOffOriginRequests": 8
+      }
+    ],
+    "articleIdentity": [
+      {
+        "device": "desktop",
+        "articles": [
+          {
+            "type": "Article",
+            "headline": "Replacing a Gas Hot Water Tank in Hastings-Sunrise: Power Vent or Atmospheric?",
+            "author": {
+              "@type": "Organization",
+              "name": "Gasfitter.ca"
+            },
+            "publisher": null,
+            "publisherPresent": false
+          }
+        ],
+        "visibleBylineSelectorMatches": [],
+        "canonical": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "visibleEditorialByline": {
+          "text": "Gasfitter.ca Editorial · 2026-12-14",
+          "tag": "small",
+          "visible": true,
+          "linkedHref": null,
+          "html": "<small>Gasfitter.ca Editorial · 2026-12-14</small>",
+          "screenshot": "production-desktop-article-byline.png",
+          "observedAt": "2026-12-14T17:11:46.622Z"
+        },
+        "authorBylineConsistency": "Visible Gasfitter.ca Editorial is consistent with Article.author Organization Gasfitter.ca. No separate Person is claimed.",
+        "authorProfileURL": null
+      },
+      {
+        "device": "phone",
+        "articles": [
+          {
+            "type": "Article",
+            "headline": "Replacing a Gas Hot Water Tank in Hastings-Sunrise: Power Vent or Atmospheric?",
+            "author": {
+              "@type": "Organization",
+              "name": "Gasfitter.ca"
+            },
+            "publisher": null,
+            "publisherPresent": false
+          }
+        ],
+        "visibleBylineSelectorMatches": [],
+        "canonical": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "visibleEditorialByline": {
+          "text": "Gasfitter.ca Editorial · 2026-12-14",
+          "tag": "small",
+          "visible": true,
+          "linkedHref": null,
+          "html": "<small>Gasfitter.ca Editorial · 2026-12-14</small>",
+          "screenshot": "production-phone-article-byline.png",
+          "observedAt": "2026-12-14T17:11:48.629Z"
+        },
+        "authorBylineConsistency": "Visible Gasfitter.ca Editorial is consistent with Article.author Organization Gasfitter.ca. No separate Person is claimed.",
+        "authorProfileURL": null
+      }
+    ],
+    "noExternalSubmission": true,
+    "sourceEdits": false,
+    "completeGuidelineConformanceClaim": false,
+    "publicationClaim": false,
+    "exclusions": [
+      "Other routes/templates/portfolio sites",
+      "External destination/source correctness or technical/legal review",
+      "Full visual-quality/accessibility/advertising/contributor-profile audit",
+      "Native worker adoption/timers/unattended publication",
+      "Deployment API or git commit provenance verification"
+    ],
+    "footerAttributionPassed": true,
+    "identityFindings": {
+      "articleAuthor": {
+        "type": "Organization",
+        "name": "Gasfitter.ca"
+      },
+      "articlePublisherPresent": false,
+      "visibleBylineVerified": true,
+      "visibleByline": "Gasfitter.ca Editorial · 2026-12-14",
+      "bylineAuthorConsistent": true,
+      "bylineLinkedProfilePresent": false,
+      "articleAuthorProfileURLPresent": false,
+      "finding": "Visible organization editorial byline and date verified at both sizes. Article.publisher is absent. The byline is not linked and Article.author provides no profile URL; a dedicated profile was not crawled beyond this bounded scope.",
+      "sourceEditsMade": false
+    },
+    "networkScope": "Only production www.gasfitter.ca origin permitted for page requests; off-origin resources blocked. No external IAM destination verification.",
+    "bylineFollowup": "Generic selectors initially missed the actual small editorial credit; this followup directly inspects that rendered element. Earlier empty selector results did not establish absence.",
+    "footerScreenshotInspection": {
+      "reviewed": [
+        "production-desktop-branding-article.png",
+        "production-phone-branding-planner.png"
+      ],
+      "observation": "Both credit link texts are legible. Phone planner credit wraps without clipping. In the existing desktop article footer, Powered by and the IAM link are spatially separated by the footer layout; DOM wording/link-token checks pass, but no full footer-design conformance is claimed.",
+      "sourceChangesMade": false
+    }
+  },
+  "identityCorrectionPreview": {
+    "observedAt": "2026-12-14T17:13:27.668Z",
+    "status": "preview-organization-byline-and-article-identities-verified",
+    "base": "http://127.0.0.1:8794",
+    "scope": "Only new guide rendered editorial byline/link and its one Article identity block, desktop1440x1000 and emulated phone390x844. Fresh local rebuild reported complete17:12:44UTC by sole writer.",
+    "results": [
+      {
+        "device": "desktop",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "httpStatus": 200,
+        "byline": {
+          "text": "Gasfitter.ca Editorial · 2026-12-14",
+          "linkText": "Gasfitter.ca Editorial",
+          "rawHref": "https://www.gasfitter.ca/",
+          "resolvedCanonicalDestination": "https://www.gasfitter.ca/",
+          "rel": "author",
+          "visible": true,
+          "screenshot": "identity-correction-preview-desktop-byline.png"
+        },
+        "canonical": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "articles": [
+          {
+            "type": "Article",
+            "headline": "Replacing a Gas Hot Water Tank in Hastings-Sunrise: Power Vent or Atmospheric?",
+            "datePublished": "2026-12-14T17:02:41.020392+00:00",
+            "author": {
+              "@type": "Organization",
+              "name": "Gasfitter.ca",
+              "url": "https://www.gasfitter.ca/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Gasfitter.ca",
+              "url": "https://www.gasfitter.ca/"
+            }
+          }
+        ]
+      },
+      {
+        "device": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "httpStatus": 200,
+        "byline": {
+          "text": "Gasfitter.ca Editorial · 2026-12-14",
+          "linkText": "Gasfitter.ca Editorial",
+          "rawHref": "https://www.gasfitter.ca/",
+          "resolvedCanonicalDestination": "https://www.gasfitter.ca/",
+          "rel": "author",
+          "visible": true,
+          "screenshot": "identity-correction-preview-phone-byline.png"
+        },
+        "canonical": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "articles": [
+          {
+            "type": "Article",
+            "headline": "Replacing a Gas Hot Water Tank in Hastings-Sunrise: Power Vent or Atmospheric?",
+            "datePublished": "2026-12-14T17:02:41.020392+00:00",
+            "author": {
+              "@type": "Organization",
+              "name": "Gasfitter.ca",
+              "url": "https://www.gasfitter.ca/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Gasfitter.ca",
+              "url": "https://www.gasfitter.ca/"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceEdits": false,
+    "leaseEdits": false,
+    "publicationClaim": false,
+    "priorReceiptsPreserved": true,
+    "exclusions": [
+      "Production deployment/live identity",
+      "Other routes/templates",
+      "Full homepage contributor-profile requirements or credentials",
+      "Other branding/visual/content/source checks",
+      "Worker adoption/schedules"
+    ],
+    "limit": "Actual organization homepage is linked; this does not assert a new dedicated profile, person, credential, reviewed relationship or full guideline conformance.",
+    "screenshotInspection": {
+      "reviewed": "identity-correction-preview-phone-byline.png",
+      "observation": "Linked Gasfitter.ca Editorial text and date are legible and unclipped in the captured phone byline. No full-page visual claim."
+    }
+  },
+  "remainingLimits": [
+    "Organization homepage is the profile reference; no dedicated contributor biography created.",
+    "Other static exports, ads and all portfolio sites outside this bounded release remain unreviewed.",
+    "No licensed reviewer or native worker role inferred."
+  ]
+}

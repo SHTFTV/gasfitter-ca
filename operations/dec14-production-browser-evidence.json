@@ -1,0 +1,247 @@
+{
+  "browser": {
+    "checkedAt": "2026-12-14T17:09:58.564Z",
+    "base": "https://www.gasfitter.ca",
+    "phase": "production",
+    "plannerOnly": false,
+    "articleBinding": {
+      "kind": "materialized",
+      "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-14/site/src/vancouver-guides.json",
+      "slug": "hastings-sunrise-gas-water-heater-vent-replacement",
+      "preparedRawSHA256": "b86d91d4ea980d0531d74ebd5297dc0593746a55f2c4e82d49530d9cd1f104bd",
+      "payloadSHA256": "92447541393210fd8ac7bf496cac9b6fafbfea74039aed21838a0fd7638794bb"
+    },
+    "status": "mechanical-pass-visual-review-required",
+    "browser": "Installed Google Chrome through Playwright",
+    "devices": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "pageErrors": [],
+        "screenshots": [
+          "desktop-hero.png",
+          "desktop-article.png",
+          "desktop-blog-card.png",
+          "desktop-home-card.png",
+          "desktop-planner.png"
+        ],
+        "featuredSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+        "articleMetadataAndDiscovery": true,
+        "planner": {
+          "summary": "Known input: 164,000 BTU/h. Longest entered route: 47.0 ft to Example storage heater GSW G650S40N-PV-ES2.",
+          "enteredNetworkFeet": 69,
+          "longestFeet": 47,
+          "knownBTUh": 164000,
+          "applianceRecords": 3,
+          "unknownApplianceInputs": 0,
+          "completeLoadKnown": true,
+          "unmeasuredBranches": 0,
+          "completeNetworkLengthKnown": true,
+          "addEditPositionControlsPassed": true
+        },
+        "status": "mechanical-pass-visual-review-required"
+      },
+      {
+        "name": "phone",
+        "width": 390,
+        "height": 844,
+        "pageErrors": [],
+        "screenshots": [
+          "phone-hero.png",
+          "phone-article.png",
+          "phone-blog-card.png",
+          "phone-home-card.png",
+          "phone-planner.png"
+        ],
+        "featuredSHA256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+        "articleMetadataAndDiscovery": true,
+        "planner": {
+          "summary": "Known input: 164,000 BTU/h. Longest entered route: 47.0 ft to Example storage heater GSW G650S40N-PV-ES2.",
+          "enteredNetworkFeet": 69,
+          "longestFeet": 47,
+          "knownBTUh": 164000,
+          "applianceRecords": 3,
+          "unknownApplianceInputs": 0,
+          "completeLoadKnown": true,
+          "unmeasuredBranches": 0,
+          "completeNetworkLengthKnown": true,
+          "addEditPositionControlsPassed": true
+        },
+        "status": "mechanical-pass-visual-review-required"
+      }
+    ],
+    "externalSubmission": false,
+    "realPropertyDataUsed": false,
+    "publicationClaim": false,
+    "visualJudgementRequired": true,
+    "visualReview": {
+      "checkedAt": "2026-12-14T17:13:26.187710+00:00",
+      "observer": "existing Codex scheduled writer",
+      "status": "pass",
+      "viewports": [
+        "1440x1000",
+        "390x844"
+      ],
+      "reviewed": [
+        "desktop/phone hero",
+        "desktop/phone home card",
+        "desktop/phone blog card",
+        "desktop/phone opening",
+        "desktop/phone worked example",
+        "desktop/phone planner"
+      ],
+      "findings": [
+        "Own site label and editorial illustration disclosure retained; complete1600x900 artwork visible when centered in viewport.",
+        "Article headings/body and journal cards fit both widths. Fixed existing planner launcher occupies a viewport corner; scrolling exposes underlying text; no source redesign.",
+        "Actual planner controls and export retain47ft longest entered path,69ft unique network and164000BTU/h known inputs. No pipe-sizing or capacity approval."
+      ],
+      "limits": [
+        "Phone is emulated viewport in real installed Chrome, not a physical-device touch test.",
+        "No full portfolio/legacy template or licensed professional certification review claimed."
+      ]
+    }
+  },
+  "http": {
+    "checkedAt": "2026-12-14T17:11:17.514655+00:00",
+    "status": "pass",
+    "sourceCommit": "2483c79342ad45c39db7d9d3de727d2302d73c1a",
+    "deploymentId": "dpl_Hn8J2YjYGar8owLPh5wBVYQRMZAE",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+        "sha256": "6dbf3e0df1121ed26e8149248187b393a4ecd2b2d456ad7298f12f5945ef6b87"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/hastings-sunrise-gas-water-heater-vent-replacement.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/hastings-sunrise-gas-water-heater-vent-replacement.jpg",
+        "sha256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "cdf31900653b15a95031ddf943095a66334114c577636840226812b9908e9fdb"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "06b4d6c94c4c4c3cc117679afcff0dd071dc9a04edd4ffc83e54f2b5c18101ab"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "3902f719a3a3c4c41e78ad8cbce31fa778f662edb4db3f6974b4a881c5325789"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "2fa2df506d68ab5c62b1679eb52c6da3bb3be33240c0e194358632d43549ffff"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "afc93d943eef5761f274e501dfdc2b3536811b92297ce1b21e3066819c5cec84"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "3b3f711879c97db401d0a813d8ff87e2f49c11b54ec872b2e32cb29d3ba8e67d"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "67f6aed09c017aba776e77c7207a2de16fb54fd9d8cccdb1b11aa54378c1242f"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+    "articlePublishedAt": "2026-12-14T17:02:41.020392+00:00",
+    "bodyWords": 2764,
+    "allBodyParagraphsPresent": 87,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 13,
+    "heroCardSocialIdentity": "same exact local1600x900 illustration bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "2483c79342ad45c39db7d9d3de727d2302d73c1a",
+      "builtAt": "2026-12-14T17:09:07.853Z"
+    },
+    "publisherSchema": null,
+    "bylineScope": "Separate bounded rendered branding review records missing visible byline/publisher field as an existing-template gap."
+  },
+  "screenshots": [
+    {
+      "path": "evidence/browser-production/desktop-article-opening.png",
+      "sha256": "9784bb8f0e84bb3bac6f5097ef1b5f4e7e5c77211788104f1cc25bd0799f339c"
+    },
+    {
+      "path": "evidence/browser-production/desktop-article.png",
+      "sha256": "1ecb66ff029a03e192fc6ea02436e2d060ec8b4a10f2ed7196a6b6141af18616"
+    },
+    {
+      "path": "evidence/browser-production/desktop-blog-card.png",
+      "sha256": "b195ba7140337c796b67afc155680d7a1c04d608b2555795c1375cf70e2d37b6"
+    },
+    {
+      "path": "evidence/browser-production/desktop-hero.png",
+      "sha256": "c63f48acd5a00f55dfaa27876d84ff5be6278f0a0d73d856ea7699eb37b4d87a"
+    },
+    {
+      "path": "evidence/browser-production/desktop-home-card.png",
+      "sha256": "6cd21089d29ea495baa776d0a8880d6e8e9e8cfb1aa031a23bfc98badcaef685"
+    },
+    {
+      "path": "evidence/browser-production/desktop-planner.png",
+      "sha256": "848ce07808d352fa9a245611ed8c37191556ba8277f83c1b28dde0615c0dd2ed"
+    },
+    {
+      "path": "evidence/browser-production/desktop-worked-example.png",
+      "sha256": "6e575b4f0211e7722d5f2f47310936de04f4b47418fd396aaa2c677b1e0c3957"
+    },
+    {
+      "path": "evidence/browser-production/phone-article-opening.png",
+      "sha256": "1d8249e2a8f60cb5130071f41ce56bc52d2ca99892b595ed6c5baebd3886e949"
+    },
+    {
+      "path": "evidence/browser-production/phone-article.png",
+      "sha256": "c131ab71df65b261629f3a4b14f4fffd4e4a762ab2667c258813363ec1b7d7d9"
+    },
+    {
+      "path": "evidence/browser-production/phone-blog-card.png",
+      "sha256": "bdfe83b2d9586f3559fee1a079cfa2f2d2218c1bed699dbea37d39ac46edc042"
+    },
+    {
+      "path": "evidence/browser-production/phone-hero.png",
+      "sha256": "b4f92c16827a65ac65dd095ee7fb28f274bf7c000552a4ed55f0e2e054f1bd06"
+    },
+    {
+      "path": "evidence/browser-production/phone-home-card.png",
+      "sha256": "53ebf0eb1e85b84e4e34f2cfbac6e9afca7644825f665d56349f985109b01650"
+    },
+    {
+      "path": "evidence/browser-production/phone-planner.png",
+      "sha256": "d6e15087bee2ab5ef16fadfe80d2a65074fd5b87b0bd88ac83658219a10a7155"
+    },
+    {
+      "path": "evidence/browser-production/phone-worked-example.png",
+      "sha256": "7aa0024ce3b6aa5aba667d8509bbae6d9e882723f891bbaa34a247c6f9dba01c"
+    }
+  ]
+}

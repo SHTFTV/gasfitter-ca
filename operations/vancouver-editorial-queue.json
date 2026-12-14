@@ -298,8 +298,11 @@
       "neighbourhood": "Hastings-Sunrise",
       "publishedAt": "2026-12-14T17:02:41.020392+00:00",
       "url": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
-      "sourceState": "source-completion-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "published",
+      "productionVerification": "pass",
+      "verifiedAt": "2026-12-14T17:13:26.187710+00:00",
+      "contentCommit": "2483c79342ad45c39db7d9d3de727d2302d73c1a",
+      "deploymentId": "dpl_Hn8J2YjYGar8owLPh5wBVYQRMZAE"
     }
   ],
   "queue": [
@@ -739,8 +742,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-14",
     "order": 29,
-    "outcome": "source-completion-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-14.json"
+    "outcome": "production-verified",
+    "proofRef": "operations/publishing-run-2026-12-14.json",
+    "verifiedAt": "2026-12-14T17:13:26.187710+00:00",
+    "contentCommit": "2483c79342ad45c39db7d9d3de727d2302d73c1a",
+    "deploymentId": "dpl_Hn8J2YjYGar8owLPh5wBVYQRMZAE"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
