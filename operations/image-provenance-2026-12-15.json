@@ -33,7 +33,10 @@
   "copyRequest": {
     "text": "Please submit copies",
     "emailOrOtherOutboundSend": false,
-    "publicationUrlToBeRecordedAfterRelease": true
+    "publicationUrlToBeRecordedAfterRelease": true,
+    "publishedCopyUrl": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+    "copyFileReference": "operations/publishing-run-2026-12-15.json",
+    "outboundDelivery": "Not sent; the source requests copies. Publication URL retained without claiming manufacturer receipt."
   },
   "generatedFallbackUsed": false
 }

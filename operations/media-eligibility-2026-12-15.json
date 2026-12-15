@@ -151,5 +151,178 @@
     "conclusion": "Fallback prerequisites unverified; no generation attempted. This is not a website outage or a statement that every possible external store lacks a key."
   },
   "candidate25Alternative": "Miele2018asset-specificeditorialgrant; currentCanadianKM2032Gtechnicalexample source separate. No publication until exact framing/caption, source, browser and live gates pass.",
-  "preflightHolds": "Item21and24media holds get one-hour reconsideration backoff in current source state;24preflight attempts0 records no leased failure. No fake completedDates or publication history."
+  "preflightHolds": "Item21and24media holds get one-hour reconsideration backoff in current source state;24preflight attempts0 records no leased failure. No fake completedDates or publication history.",
+  "remainingCandidateReviews": {
+    "site": "gasfitter.ca",
+    "date": "2026-12-15",
+    "checkedAt": "2026-12-15T17:14:52.935021+00:00",
+    "status": "no-verified-eligible-featured-asset-among-bounded-27-28-30",
+    "scope": "Canonical Gasfitter repository image/provenance records, relevant retained workspace media hold and current primary manufacturer legal/asset pages via web reader. No source/article/lease/runtime/provider or existing-public-content changes. No publication.",
+    "permissionStandard": "A stored photograph/hash/manufacturer credit or publisher-directed editorial-use note does not itself establish rights-holder consent where current source terms require permission. Specific written permission/licence could resolve a hold; none was present in the inspected provenance. No legal-exception determination is made.",
+    "priorReviewCorrection": "Earlier integration-review.json accurately verified LG bytes/provenance but did not establish manufacturer consent. Root subsequently retained strathcona-media-hold.json. That hold supersedes any reading of the earlier image fit assessment as new-release clearance.",
+    "items": [
+      {
+        "order": 27,
+        "neighbourhood": "Dunbar-Southlands",
+        "applianceFamily": "bbq",
+        "topic": "Saving and restoring a gas sketch for a contractor conversation",
+        "candidate": {
+          "path": "public/images/dunbar-southlands-weber-summit-sb38-s-outdoor-kitchen.jpg",
+          "model": "Weber Summit SB38 S Built-In Natural Gas 1500043",
+          "actualSHA256": "1381e6ecc8dd3f097d7d479e1980fe67caeedee6cf39d5520a32139061c901ed",
+          "decodedDimensions": [
+            1600,
+            900
+          ],
+          "provenanceReceipt": "operations/image-provenance-2026-11-28.json",
+          "receiptHashMatches": true,
+          "sourcePage": "https://amer.weber.com/en-ca/products/summit-sb38-s-built-in-gas-grill-natural-gas-stainlesssteel-1500043",
+          "sourceImage": "https://amer.weber.com/cdn/shop/files/1500043_B_1800x1800_sync_85e420bb-6de3-4d6b-ac10-c3a0b4257ded.png?v=1783623370",
+          "brandEvidence": "Existing receipt describes small Gasfitter.ca mark and whole manufacturer appliance photograph; no new browser framing run."
+        },
+        "eligibility": "hold-permission-not-demonstrated",
+        "permission": {
+          "url": "https://amer.weber.com/en-ca/policies/legal-notice",
+          "section": "Terms5; related2/11",
+          "excerpt": "public or commercial purposes without Weber’s written permission",
+          "finding": "Current Canadian legal notice restricts public/commercial reuse without written permission. Retained owner-directed note does not supply Weber consent.",
+          "retrieval": "Primary page opened with web reader; no direct-HTTP-status claim."
+        },
+        "contentLimit": "Use only if exact Canadian natural-gas model remains relevant or caption accurately establishes a permitted family example. Outdoor kitchen is the BBQ appliance family, not a distinct rotation family."
+      },
+      {
+        "order": 28,
+        "neighbourhood": "Fairview",
+        "applianceFamily": "range",
+        "topic": "Shared property records: what to send and what to keep private",
+        "candidate": {
+          "path": "public/images/fairview-strata-gas-range-1600x900.jpg",
+          "model": "Frigidaire GCFG3060BF",
+          "actualSHA256": "5367333241711a22c9b0f79c3162f2fb9e9392d22f4d50b039df48077dc1c737",
+          "decodedDimensions": [
+            1600,
+            900
+          ],
+          "provenanceReceipt": "src/vancouver-guides.json / Fairview entry; operations/publishing-run-2026-11-23.json",
+          "receiptHashMatches": true,
+          "sourcePage": "https://www.frigidaire.ca/Kitchen/Ranges/Gas-Ranges/GCFG3060BF/",
+          "sourceImage": "https://frigidaire.bynder.com/transform/1989455a-8823-4f4d-b1e5-9d03cdad785c/GCFG3060BF_LSH-psd",
+          "brandEvidence": "Retained transform record specifies small Gasfitter.ca label; no new browser crop approval."
+        },
+        "eligibility": "hold-permission-not-demonstrated",
+        "permission": {
+          "url": "https://www.frigidaire.ca/Terms-Of-Use-And-Sale/",
+          "section": "4 and11",
+          "excerpt": "You may not use content from the Services unless you obtain permission",
+          "finding": "Current Canadian terms reserve copyrighted site materials and require owner permission or an applicable legal basis. No asset-specific permission or licensing exception was shown in the inspected record; none is inferred from public Bynder delivery.",
+          "retrieval": "Primary page opened/read with web reader; no direct-HTTP-status claim."
+        },
+        "alternativeChecked": {
+          "path": "public/images/mount-pleasant-gas-stove-renovation-1600x900.jpg",
+          "actualSHA256": "17ad727715e71cf2c07a05757b422194e19262fc471d5cbce0b10cec278fe595",
+          "decodedDimensions": [
+            1600,
+            900
+          ],
+          "sourcePage": "https://pressroom.geappliances.com/file?fid=5c76d7482cfac258307a61ae",
+          "asset": "CAFE2019KBIS Matte White Kitchen Suite",
+          "termsURL": "https://www.geappliances.com/privacy/terms.htm",
+          "excerpt": "does not include consent to republish Content on any other Internet",
+          "finding": "Pressroom asset download page links these GE terms. Download access does not establish website-republication permission; no separate grant verified. Archival kitchen photo also does not establish exact Canadian range model/current availability.",
+          "eligibility": "hold-permission-not-demonstrated"
+        }
+      },
+      {
+        "order": 30,
+        "neighbourhood": "Riley Park",
+        "applianceFamily": "dryer",
+        "topic": "Longest run versus biggest load: a worked software example",
+        "candidate": {
+          "path": "public/images/grandview-woodland-lg-dlg3601w-gas-dryer.jpg",
+          "model": "LG DLG3601W",
+          "actualSHA256": "85372853a4e15956840fe61e034edc9360735117bb8e1d20826a5bfe131bc274",
+          "decodedDimensions": [
+            1600,
+            900
+          ],
+          "provenanceReceipt": "operations/image-provenance-2026-11-27.json",
+          "receiptHashMatches": true,
+          "sourcePage": "https://www.lg.com/ca_en/laundry/dryers/dlg3601w/",
+          "sourceImage": "https://www.lg.com/content/dam/channel/wcms/ca_en/images/dryers/dlg3601w_abweeci_enci_ca_en_c/gallery/DZ01.jpg",
+          "brandEvidence": "Local raster previously reviewed whole white dryer and Gasfitter.ca mark; no new Riley Park browser framing run."
+        },
+        "eligibility": "hold-permission-not-demonstrated",
+        "permission": {
+          "url": "https://www.lg.com/ca_en/legal/",
+          "section": "Copyright/site-use terms, displayed lines585–586",
+          "excerpt": "without the express written consent of LG Electronics Inc.",
+          "finding": "Current LG Canada legal page limits commercial copying/distribution/transmission without written consent. Reusing exact prior derivative does not resolve that consent requirement. The alternate Oakridge DLGX5501V photograph shares the same unresolved manufacturer-permission basis and depicts a different exact model.",
+          "retrieval": "Primary legal page read with web reader; consistent with root retained Strathcona hold."
+        }
+      }
+    ],
+    "ownedAssetAlternatives": [
+      {
+        "path": "public/images/grandview-woodland-bbq-and-range-inputs.jpg",
+        "actualSHA256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+        "decodedDimensions": [
+          1600,
+          900
+        ],
+        "type": "Original editorial illustration",
+        "eligibleExactReuse": false,
+        "reason": "Artwork explicitly labels Grandview-Woodland and its BBQ/range input-record topic. Exact bytes would mislabel Dunbar/Fairview/Riley, and they do not depict a dryer. Do not erase/repurpose labels or call it a cleared story match."
+      },
+      {
+        "paths": [
+          "public/images/arbutus-ridge-furnace-quote-scope.jpg",
+          "public/images/hastings-sunrise-gas-water-heater-vent-replacement.jpg"
+        ],
+        "eligibleExactReuse": false,
+        "reason": "Story-specific original illustrations have wrong neighbourhood/appliance/intent labels."
+      },
+      {
+        "paths": [
+          "public/images/gas-services-bbq-v1.webp",
+          "public/images/gas-services-range-v1.webp"
+        ],
+        "decodedDimensions": [
+          1280,
+          720
+        ],
+        "eligibleExactReuse": false,
+        "reason": "Existing category assets are undersized for1600x900 exact reuse and do not prove story-specific relevance/provenance."
+      },
+      {
+        "path": "public/images/vancouver-lmr-planner.png",
+        "decodedDimensions": [
+          1280,
+          720
+        ],
+        "eligibleExactReuse": false,
+        "reason": "Undersized generic planner screenshot; SOT5 expressly disallows planner screenshot as featured image."
+      },
+      {
+        "paths": [
+          "public/images/article-compare-gas-fitting-quotes-bc.svg",
+          "public/images/article-gas-work-handover-records-bc.svg",
+          "public/images/article-adding-a-gas-appliance-how-to-plan-gas-line-capacity-safely.svg"
+        ],
+        "viewBox": "0 0 600 338",
+        "eligibleExactReuse": false,
+        "reason": "Existing generic planning-note SVGs are not matching1600x900 featured raster bytes; labels/topics differ. No new conversion or relabelling was performed."
+      }
+    ],
+    "recovery": "Retain per-item media holds; an applicable documented rights-holder grant or an independently verified owned/licensed story-specific image could resolve one. Generation requires the existing site-scoped approved provider/endpoint/budget prerequisites; no provider connection or spend authority is inferred here. Other user stores/permissions were not exhaustively searched.",
+    "unperformed": [
+      "New image creation or image editing/conversion",
+      "Provider/model/FAL calls, credentials or budget changes",
+      "Source/article/lease/timer/publication changes",
+      "Fresh new-article desktop/phone/production image QA",
+      "Messages to manufacturers or anyone else",
+      "Fleet-wide rights determination or deletion of earlier media"
+    ],
+    "outageClaimed": false,
+    "publicationClaim": false
+  }
 }

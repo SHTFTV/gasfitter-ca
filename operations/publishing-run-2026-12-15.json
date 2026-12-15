@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-15",
-  "status": "source-completion-production-verification-pending",
+  "status": "production-verified",
   "automationId": "publish-daily-vancouver-gas-guide",
   "triggeredAt": "2026-12-15T17:04:52.289Z",
   "execution": "Actual scheduled Codex sole writer; not a native website cron or separate Four Roles runtime.",
@@ -67,8 +67,85 @@
     }
   },
   "verification": {
-    "contentCommit": null,
-    "deploymentId": null,
-    "production": false
+    "contentCommit": "14041b6a31d58fc5e09e0b3a204efbe88ffe04c6",
+    "deploymentId": "dpl_Bmo9ttrTgUacHknidxSdwnL1WMNv",
+    "production": true,
+    "verifiedAt": "2026-12-15T17:24:25.024616+00:00",
+    "proofRef": "operations/dec15-production-browser-evidence.json",
+    "screenshots": [
+      {
+        "path": "evidence/browser-production/desktop-article-opening.png",
+        "sha256": "98ba15fa28a53eda5ef17db7042c17e8f7d3e03ed8ff010ae5333a02e1495688"
+      },
+      {
+        "path": "evidence/browser-production/desktop-article.png",
+        "sha256": "33bbf19774d009a538f4465f55792493ce676a426bc30bce66451c955d725cc4"
+      },
+      {
+        "path": "evidence/browser-production/desktop-blog-card.png",
+        "sha256": "b06a2515d85d3b644b582dcdf2c6e820b71560a9659af9c2130cad9c920519d3"
+      },
+      {
+        "path": "evidence/browser-production/desktop-hero.png",
+        "sha256": "201e91b3d79023673363b895ef3fd06b01caab3cba7de34c4ab3dcf0852c722d"
+      },
+      {
+        "path": "evidence/browser-production/desktop-home-card.png",
+        "sha256": "4e30ba4054afc62416ab40272d744c31306fcd817ef2b1c89414fe23b93b2108"
+      },
+      {
+        "path": "evidence/browser-production/desktop-planner.png",
+        "sha256": "f31b0714dff1315e7911e05bb2015b321c6a07e288acea68cddf88ae2c46357d"
+      },
+      {
+        "path": "evidence/browser-production/desktop-worked-example.png",
+        "sha256": "af1295925c10326720040b63746bd2c19aacdd58bfbe887677dff1ed248b58d3"
+      },
+      {
+        "path": "evidence/browser-production/phone-article-opening.png",
+        "sha256": "4091ff7926afd7afb3cb8d27c715e2dd9c03789f12f5ac3ac92acbbfb44a12e7"
+      },
+      {
+        "path": "evidence/browser-production/phone-article.png",
+        "sha256": "f77a318df03669f9a095b3d33ca748b5e47bda682293e83c38a1fff3c1ede2b2"
+      },
+      {
+        "path": "evidence/browser-production/phone-blog-card.png",
+        "sha256": "7525fe3dfe8d86427508e9a3a900c5c4af1467011031f08c2412a7376fd1972d"
+      },
+      {
+        "path": "evidence/browser-production/phone-hero.png",
+        "sha256": "3b520456aadb9f443863fccec98d03aa1ca63a6b2400b2167ed3c6c5da5df19f"
+      },
+      {
+        "path": "evidence/browser-production/phone-home-card.png",
+        "sha256": "7525fe3dfe8d86427508e9a3a900c5c4af1467011031f08c2412a7376fd1972d"
+      },
+      {
+        "path": "evidence/browser-production/phone-planner.png",
+        "sha256": "9bc61c6c3de378a65a275af081f1a639e5faca312c0d3836e2d722699378afce"
+      },
+      {
+        "path": "evidence/browser-production/phone-worked-example.png",
+        "sha256": "5e22852db1bcdb75d6826dada55f2142d60a59e70eac8917b87aec8c2e1d5495"
+      }
+    ],
+    "leaseFinishedInSameCommit": true,
+    "transportRecoveryUsed": false,
+    "allPriorArticleObjectsAndDatesPreserved": true
+  },
+  "releaseRefs": {
+    "sourceBase": "6ea1ebcf1aba427dd79a943c4831a1d893897dfc",
+    "claim21": "66da8c0403569c3fbe55577ce992c031b7ec8ea3",
+    "finish21Claim22": "5e805b2d15b882eeeca45103bb59ca1aa5b7978b",
+    "finish22Claim25": "f7f1a1f8bf42a6fc9af911e85b9e8cbbc4924bd3",
+    "publication": "14041b6a31d58fc5e09e0b3a204efbe88ffe04c6",
+    "imageBlob": "e8866b2b8185b6c93d8afd91312871a03fb08852",
+    "publicationCAS": {
+      "success": true
+    },
+    "claim25CAS": {
+      "success": true
+    }
   }
 }

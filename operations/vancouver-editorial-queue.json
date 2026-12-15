@@ -313,8 +313,11 @@
       "appliance": "range",
       "bodyWords": 2449,
       "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
-      "sourceState": "source-completion-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "production-verified",
+      "productionVerification": "passed",
+      "verifiedAt": "2026-12-15T17:24:25.024616+00:00",
+      "commit": "14041b6a31d58fc5e09e0b3a204efbe88ffe04c6",
+      "deployment": "dpl_Bmo9ttrTgUacHknidxSdwnL1WMNv"
     }
   ],
   "queue": [
@@ -758,8 +761,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-15",
     "order": 25,
-    "outcome": "source-completion-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-15.json"
+    "outcome": "production-verified",
+    "proofRef": "operations/publishing-run-2026-12-15.json",
+    "verifiedAt": "2026-12-15T17:24:25.024616+00:00",
+    "contentCommit": "14041b6a31d58fc5e09e0b3a204efbe88ffe04c6",
+    "deploymentId": "dpl_Bmo9ttrTgUacHknidxSdwnL1WMNv"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

@@ -1,0 +1,318 @@
+{
+  "browser": {
+    "checkedAt": "2026-12-15T17:22:30.584Z",
+    "base": "https://www.gasfitter.ca",
+    "phase": "production",
+    "plannerOnly": false,
+    "articleBinding": {
+      "kind": "materialized",
+      "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-15/site/src/vancouver-guides.json",
+      "slug": "mount-pleasant-kitchen-changes-update-gas-line-brief",
+      "payloadSHA256": "47e2969465132a69d96cccd7fa15be358d9540d2e970da31bbeeb06ad9265568"
+    },
+    "status": "mechanical-pass-visual-review-required",
+    "browser": "Installed Google Chrome through Playwright",
+    "devices": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "pageErrors": [],
+        "screenshots": [
+          "desktop-hero.png",
+          "desktop-article.png",
+          "desktop-blog-card.png",
+          "desktop-home-card.png",
+          "desktop-planner.png"
+        ],
+        "articleIdentity": {
+          "author": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "datePublished": "2026-12-15T17:19:02.658547+00:00",
+          "visibleByline": "Gasfitter.ca Editorial · 2026-12-15",
+          "authorLink": "https://www.gasfitter.ca/"
+        },
+        "featuredSHA256": "58a50a72db64aad9d50c5b3af20baa6840e66e0708abf9d7444c3ce53a7af3cd",
+        "articleMetadataAndDiscovery": true,
+        "planner": {
+          "summary": "Known input: 142,700 BTU/h. Longest entered route: 44.0 ft to Fictional retained furnace.",
+          "enteredNetworkFeet": 71,
+          "longestFeet": 44,
+          "knownBTUh": 142700,
+          "applianceRecords": 3,
+          "unknownApplianceInputs": 0,
+          "completeLoadKnown": true,
+          "unmeasuredBranches": 0,
+          "completeNetworkLengthKnown": true,
+          "addEditPositionControlsPassed": true
+        },
+        "status": "mechanical-pass-visual-review-required"
+      },
+      {
+        "name": "phone",
+        "width": 390,
+        "height": 844,
+        "pageErrors": [],
+        "screenshots": [
+          "phone-hero.png",
+          "phone-article.png",
+          "phone-blog-card.png",
+          "phone-home-card.png",
+          "phone-planner.png"
+        ],
+        "articleIdentity": {
+          "author": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "datePublished": "2026-12-15T17:19:02.658547+00:00",
+          "visibleByline": "Gasfitter.ca Editorial · 2026-12-15",
+          "authorLink": "https://www.gasfitter.ca/"
+        },
+        "featuredSHA256": "58a50a72db64aad9d50c5b3af20baa6840e66e0708abf9d7444c3ce53a7af3cd",
+        "articleMetadataAndDiscovery": true,
+        "planner": {
+          "summary": "Known input: 142,700 BTU/h. Longest entered route: 44.0 ft to Fictional retained furnace.",
+          "enteredNetworkFeet": 71,
+          "longestFeet": 44,
+          "knownBTUh": 142700,
+          "applianceRecords": 3,
+          "unknownApplianceInputs": 0,
+          "completeLoadKnown": true,
+          "unmeasuredBranches": 0,
+          "completeNetworkLengthKnown": true,
+          "addEditPositionControlsPassed": true
+        },
+        "status": "mechanical-pass-visual-review-required"
+      }
+    ],
+    "externalSubmission": false,
+    "realPropertyDataUsed": false,
+    "publicationClaim": false,
+    "visualJudgementRequired": true,
+    "visualReview": {
+      "checkedAt": "2026-12-15T17:24:25.024616+00:00",
+      "observer": "existing Codex scheduled writer",
+      "status": "pass",
+      "viewports": [
+        "1440x1000",
+        "390x844"
+      ],
+      "reviewedScreens": [
+        "desktop/phone hero",
+        "desktop/phone home card",
+        "desktop/phone blog card",
+        "desktop/phone opening",
+        "desktop/phone worked example",
+        "desktop/phone planner"
+      ],
+      "findings": [
+        "Complete archival gas-module photograph, own site label and Miele2018source label fit both sizes; no clipped subject or invented Canadian-product/local-job identity.",
+        "Article/card typography and layout fit viewport; existing fixed launcher remains dismissible/collapsible and does not cause document overflow.",
+        "Real controls/exports retain34/44/27ft entered routes,71ft unique network and142700BTU/h known entered total.",
+        "Existing flame favicon servedHTTP200 and raster visually verified."
+      ],
+      "limits": [
+        "Phone viewport is emulated in installed Chrome; no physical-device interaction claimed.",
+        "No named licensed professional certification, fleet-wide media audit, full-site coverage or native Four Roles proof inferred."
+      ]
+    }
+  },
+  "http": {
+    "checkedAt": "2026-12-15T17:22:30.835104+00:00",
+    "status": "pass",
+    "sourceCommit": "14041b6a31d58fc5e09e0b3a204efbe88ffe04c6",
+    "deploymentId": "dpl_Bmo9ttrTgUacHknidxSdwnL1WMNv",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+        "sha256": "0115c1b306896b434b1c20ba18dee2bd362b5453096627055438067c4b02d29a"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/mount-pleasant-kitchen-brief-update-miele-smartline.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/mount-pleasant-kitchen-brief-update-miele-smartline.jpg",
+        "sha256": "58a50a72db64aad9d50c5b3af20baa6840e66e0708abf9d7444c3ce53a7af3cd"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "3b4af34218d096286c6c3b0d7ff047cbf7c730d271c361dc491f2825e5dd9a84"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "7e9b48f567f989078d26cbe12a1b68c6cad18f520f45903685f81b484650d7b9"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "3b4b6d1fdb8a8328ed975f998c1ca8bfe70355abc98c4c781b783fddaa7b1b97"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "3cd9b0bc78213169d2302c07fcac906e10e0b299044ff44f04fbf3699750ce4d"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "de7a1a8ed12c3aaa8d8bd84590c5ddea9519dde0685b82aa6d26e47e36fd7207"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "ee3c660f7bbd93fc14e0760234e0a23e23428458f630ad63576cb733df4779eb"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "e5968259359c77c24de75375dc9843c92d69d6f9df0482788b7013b623064a6f"
+      },
+      "internalSource9": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "internalSource10": {
+        "url": "https://www.gasfitter.ca/mount-pleasant-gas-stove-kitchen-renovation-planning/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/mount-pleasant-gas-stove-kitchen-renovation-planning/",
+        "sha256": "478bd861c569bc6cc2dfe67263c30efff94fb1bc5c93e12af8ea79eef87be781"
+      },
+      "internalSource11": {
+        "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "sha256": "6a56004d70df13eff313ec77c7557f3cb21cf1f24da4206e564df0fb7fefec54"
+      },
+      "internalSource12": {
+        "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+        "sha256": "825fa0343b3d47d1ca925aa7b0651b6f881d6ba811392ae6fb27a9f2011790a7"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+    "articlePublishedAt": "2026-12-15T17:19:02.658547+00:00",
+    "bodyWords": 2449,
+    "allBodyParagraphsPresent": 29,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 13,
+    "heroCardSocialIdentity": "same exact local1600x900 illustration bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "14041b6a31d58fc5e09e0b3a204efbe88ffe04c6",
+      "builtAt": "2026-12-15T17:22:13.631Z"
+    },
+    "publisherSchema": {
+      "@type": "Organization",
+      "name": "Gasfitter.ca",
+      "url": "https://www.gasfitter.ca/"
+    },
+    "bylineScope": "Actual organization byline and schema author/publisher URL verified; no invented person or credentials."
+  },
+  "favicon": {
+    "checkedAt": "2026-12-15T17:23:48.949475+00:00",
+    "declaration": "<link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/icons/gasfitter-icon-48-v1.png\" />",
+    "url": "https://www.gasfitter.ca/icons/gasfitter-icon-48-v1.png",
+    "http": 200,
+    "sha256": "ed5ca4138653b827f036cb61b445350b75990f347f62101586587d709de5faaf",
+    "decodedDimensions": [
+      48,
+      48
+    ],
+    "format": "PNG",
+    "publicSiteBrandVerification": "Actual raster retained for visual inspection; no favicon edits."
+  },
+  "screenshots": [
+    {
+      "path": "evidence/browser-production/desktop-article-opening.png",
+      "sha256": "98ba15fa28a53eda5ef17db7042c17e8f7d3e03ed8ff010ae5333a02e1495688"
+    },
+    {
+      "path": "evidence/browser-production/desktop-article.png",
+      "sha256": "33bbf19774d009a538f4465f55792493ce676a426bc30bce66451c955d725cc4"
+    },
+    {
+      "path": "evidence/browser-production/desktop-blog-card.png",
+      "sha256": "b06a2515d85d3b644b582dcdf2c6e820b71560a9659af9c2130cad9c920519d3"
+    },
+    {
+      "path": "evidence/browser-production/desktop-hero.png",
+      "sha256": "201e91b3d79023673363b895ef3fd06b01caab3cba7de34c4ab3dcf0852c722d"
+    },
+    {
+      "path": "evidence/browser-production/desktop-home-card.png",
+      "sha256": "4e30ba4054afc62416ab40272d744c31306fcd817ef2b1c89414fe23b93b2108"
+    },
+    {
+      "path": "evidence/browser-production/desktop-planner.png",
+      "sha256": "f31b0714dff1315e7911e05bb2015b321c6a07e288acea68cddf88ae2c46357d"
+    },
+    {
+      "path": "evidence/browser-production/desktop-worked-example.png",
+      "sha256": "af1295925c10326720040b63746bd2c19aacdd58bfbe887677dff1ed248b58d3"
+    },
+    {
+      "path": "evidence/browser-production/phone-article-opening.png",
+      "sha256": "4091ff7926afd7afb3cb8d27c715e2dd9c03789f12f5ac3ac92acbbfb44a12e7"
+    },
+    {
+      "path": "evidence/browser-production/phone-article.png",
+      "sha256": "f77a318df03669f9a095b3d33ca748b5e47bda682293e83c38a1fff3c1ede2b2"
+    },
+    {
+      "path": "evidence/browser-production/phone-blog-card.png",
+      "sha256": "7525fe3dfe8d86427508e9a3a900c5c4af1467011031f08c2412a7376fd1972d"
+    },
+    {
+      "path": "evidence/browser-production/phone-hero.png",
+      "sha256": "3b520456aadb9f443863fccec98d03aa1ca63a6b2400b2167ed3c6c5da5df19f"
+    },
+    {
+      "path": "evidence/browser-production/phone-home-card.png",
+      "sha256": "7525fe3dfe8d86427508e9a3a900c5c4af1467011031f08c2412a7376fd1972d"
+    },
+    {
+      "path": "evidence/browser-production/phone-planner.png",
+      "sha256": "9bc61c6c3de378a65a275af081f1a639e5faca312c0d3836e2d722699378afce"
+    },
+    {
+      "path": "evidence/browser-production/phone-worked-example.png",
+      "sha256": "5e22852db1bcdb75d6826dada55f2142d60a59e70eac8917b87aec8c2e1d5495"
+    }
+  ]
+}
