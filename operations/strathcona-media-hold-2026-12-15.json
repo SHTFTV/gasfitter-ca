@@ -1,0 +1,25 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-15",
+  "item": 21,
+  "slug": "strathcona-gas-dryer-mixed-use-access-permit-responsibility",
+  "status": "item-blocked-not-published",
+  "checkedAt": "2026-12-15T17:11:01.065562+00:00",
+  "reason": "Current LG Canada legal terms expressly limit commercial reuse of its site content without written consent. Existing owner-directed editorial-use receipt does not establish that consent.",
+  "source": "https://www.lg.com/ca_en/legal/",
+  "retainedPreviousImage": "/images/grandview-woodland-lg-dlg3601w-gas-dryer.jpg",
+  "oldContentChanged": false,
+  "fallback": {
+    "status": "prerequisites-unverified",
+    "sitePolicyAllowsLabelledIllustration": true,
+    "verifiedSiteScopedFalConnection": false,
+    "approvedEndpointAndBudget": null,
+    "scopeInspected": "Existing canonical repository and Gasfitter Vercel non-decrypted environment metadata; no secrets requested or printed. Other stores are not claimed absent.",
+    "generationAttempted": false
+  },
+  "technicalResearch": "evidence/source-research.json",
+  "draft": "article-draft.json,2351bodywords,privateunpublishedworkspacecandidate",
+  "recovery": "Obtain an applicable manufacturer permission or a rights-cleared story-specific asset; alternatively use a verified existing site-scoped Fal connection and approved budget under the current policy. Continue next independently eligible candidate now.",
+  "livePublication": false,
+  "outageClaimed": false
+}
