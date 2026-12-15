@@ -1,0 +1,246 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-15T17:07:31.034576+00:00",
+  "scope": "Read-onlyDec15search/operatingevidence+localprimarysourceenquiry;notpublication.",
+  "canonicalStandard": {
+    "url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "gitBlobSha": "7db7fb95b4e5adb940debf1e195eff4f56e6bb37",
+    "sha256": "b34b85bf368c4349f6cb883225c5466b821df6a30132652bf71bdb939f16ffb1",
+    "version": 2,
+    "freshAuthenticatedRead": true,
+    "rules": "Workingbot/SOT/lease,actualdesktopphonechecker,receiptsupervisor,independentworkerANDsupervisor-silencewatchdog+delivery/recovery;configured/push/Codexscheduledpublicationseparate."
+  },
+  "sharedGuidelines": {
+    "url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/portfolio-branding.md#iam-site-guidelines",
+    "gitBlobSha": "d82a583e1ae856fa1e3f3eb067fb5ef4f39b8b9a",
+    "sha256": "87707067c02bdd5f1a37afab0465b90cefbc5dbcaa52364ea665203e1217dc35",
+    "siteSOTReview": {
+      "url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/portfolio-branding.md#iam-site-guidelines",
+      "reviewedRevision": "d82a583e1ae856fa1e3f3eb067fb5ef4f39b8b9a",
+      "contentSHA256": "87707067c02bdd5f1a37afab0465b90cefbc5dbcaa52364ea665203e1217dc35",
+      "reviewedAt": "2026-12-14T17:13:26.187710+00:00",
+      "actualResponsiblePublication": "Gasfitter.ca",
+      "organizationProfileReference": "https://www.gasfitter.ca/",
+      "contributorPattern": "Native editorial organization byline; no named professional or invented credentials.",
+      "reviewScope": [
+        "new guide",
+        "homepage",
+        "blog",
+        "existing static planner"
+      ],
+      "proofRef": "operations/dec14-guidelines-review.json",
+      "limitations": [
+        "No dedicated contributor-profile page or complete portfolio attribution audit claimed.",
+        "Other static exports and ad templates were not re-audited in this daily release."
+      ],
+      "metadataAddedAfterLeaseFinish": true,
+      "publicationAndVisualRulesChanged": false
+    },
+    "runtimeAdoptionClaim": false
+  },
+  "search": {
+    "gsc": {
+      "color": "green",
+      "status": "current-authenticated-read-success",
+      "property": "sc-domain:gasfitter.ca",
+      "matchingProperties": [
+        {
+          "siteUrl": "http://gasfitter.ca/",
+          "tags": [],
+          "dataSource": "GSC",
+          "ga4PropertyId": null,
+          "permissionLevel": "siteOwner",
+          "readable": true,
+          "activated": false,
+          "inactiveReason": "not_shown",
+          "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+          "gscScope": "full",
+          "property": "http://gasfitter.ca/",
+          "status": "Not activated",
+          "tagList": ""
+        },
+        {
+          "siteUrl": "https://gasfitter.ca/",
+          "tags": [],
+          "dataSource": "GSC",
+          "ga4PropertyId": null,
+          "permissionLevel": "siteOwner",
+          "readable": true,
+          "activated": false,
+          "inactiveReason": "not_shown",
+          "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+          "gscScope": "full",
+          "property": "https://gasfitter.ca/",
+          "status": "Not activated",
+          "tagList": ""
+        },
+        {
+          "siteUrl": "sc-domain:gasfitter.ca",
+          "tags": [],
+          "dataSource": "GSC",
+          "ga4PropertyId": null,
+          "permissionLevel": "siteOwner",
+          "readable": true,
+          "activated": true,
+          "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+          "gscScope": "full",
+          "property": "sc-domain:gasfitter.ca",
+          "status": "",
+          "tagList": ""
+        }
+      ],
+      "current": {
+        "clicks": 73,
+        "impressions": 14008,
+        "ctr": 0.5211307824100514,
+        "avgPosition": 26.60172758423758
+      },
+      "previous": {
+        "clicks": 53,
+        "impressions": 11530,
+        "ctr": 0.45967042497831745,
+        "avgPosition": 26.24596704249783
+      },
+      "deltas": {
+        "clicks": 20,
+        "impressions": 2478,
+        "ctrPoints": 0.06146035743173395,
+        "positionDelta": 0.35576054173974825
+      },
+      "metricsWindow": {
+        "startDate": "2026-11-15",
+        "endDate": "2026-12-12",
+        "days": 28
+      },
+      "comparisonWindow": {
+        "startDate": "2026-10-18",
+        "endDate": "2026-11-14"
+      },
+      "settledThrough": "2026-12-13",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-12-14",
+        "settledThrough": "2026-12-13",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-12-06",
+          "endDate": "2026-12-15",
+          "dataState": "all"
+        }
+      },
+      "canonicalSitemap": {
+        "path": "https://www.gasfitter.ca/sitemap.xml",
+        "lastSubmitted": "2026-12-13T00:30:34.523Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-13T00:30:35.420Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "156",
+            "indexed": null
+          }
+        ]
+      },
+      "sitewideIndexedPages": null,
+      "indexCountReason": "Processedmap/ownershipnotindexingtotal;deprecatedper-sitemapindexedcountnullnotzero.",
+      "sourceURL": "https://search.google.com/search-console"
+    },
+    "bing": {
+      "color": "yellow",
+      "status": "access-unverified-api-not-configured",
+      "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "ownershipVerified": null,
+      "sitemapAcceptance": null,
+      "indexedPages": null,
+      "retainedAccountInventory": {
+        "listed": true,
+        "checkedAt": "2026-12-09T05:27:33.566Z",
+        "scope": "Inspected signed-in Bing account selector only; absence is not global absence",
+        "status": "authenticated-ui-listed"
+      },
+      "meaning": "HistoricalUIlistingnotfreshownership/indexproof;APIkeyabsenceisnotpropertyabsence.",
+      "nextAction": "ExistingsearchownercheckregisteredBingproperty/sitemapwithcurrentauthorizedaccess.",
+      "launchBlocking": false
+    }
+  },
+  "fourRoles": {
+    "worker": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual worker receipt missing from site adapter.",
+      "nativeUnattendedVerified": false,
+      "CodexScheduledPublicationNotNativeCloudProof": true
+    },
+    "visual-checker": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual visual-checker receipt missing from site adapter.",
+      "nativeUnattendedVerified": false,
+      "CodexScheduledPublicationNotNativeCloudProof": true
+    },
+    "supervisor": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual supervisor receipt missing from site adapter.",
+      "nativeUnattendedVerified": false,
+      "CodexScheduledPublicationNotNativeCloudProof": true
+    },
+    "independent-watchdog": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-10T15:59:06.578Z",
+      "proofAt": null,
+      "gap": "Actual independent-watchdog receipt missing from site adapter.",
+      "nativeUnattendedVerified": false,
+      "CodexScheduledPublicationNotNativeCloudProof": true
+    }
+  },
+  "latestObservedPublication": {
+    "id": "gasfitter.ca:https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+    "site": "gasfitter.ca",
+    "brand": "Gasfitter.ca",
+    "title": "Replacing a Gas Hot Water Tank in Hastings-Sunrise: Power Vent or Atmospheric?",
+    "publishedAt": "2026-12-14T17:02:41.000Z",
+    "verifiedAt": "2026-12-15T17:06:48.326Z",
+    "checkedAt": "2026-12-15T17:06:48.326Z",
+    "url": "https://www.gasfitter.ca/hastings-sunrise-gas-water-heater-vent-replacement/",
+    "status": "done",
+    "resolvedAt": null,
+    "runUrl": null,
+    "cause": null,
+    "blockedSince": null,
+    "owner": null,
+    "impact": null,
+    "nextAction": null,
+    "recoveryVerified": false,
+    "featuredImageUrl": null,
+    "featuredImageCredit": null,
+    "featuredImageType": "unknown",
+    "featuredImageStatus": "unknown",
+    "sotVersion": null,
+    "policyVersion": null,
+    "runTrigger": "unknown",
+    "receiptState": "independently-live-canonical-feed-verified"
+  },
+  "centralEvidence": {
+    "url": "https://markett-ca.vercel.app/api/command-center-status",
+    "assembledAt": "2026-12-15T17:06:49.789Z",
+    "freshAssemblyNotFreshUnderlyingEvidence": true
+  },
+  "operationally_complete": false,
+  "localPrimaryReview": "strathcona-local-primary-review.json",
+  "mutations": false,
+  "preserved": [
+    "centralcolumns/row",
+    "sourcedvaluation",
+    "source/SOT/queue/publisherstate",
+    "credentials/timers/workflowpermissions"
+  ]
+}

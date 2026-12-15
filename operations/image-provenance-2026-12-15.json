@@ -1,0 +1,39 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-15T17:16:22.256279+00:00",
+  "sourcePage": "https://www.miele.de/en/m/modular-elegance-for-creative-chefs-4407.htm",
+  "sourceUrl": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028_03.zip",
+  "asset": "2018-028_03.jpg",
+  "originalDimensions": [
+    2835,
+    1939
+  ],
+  "originalSHA256": "caed1319b1bc495531060f32c466bc99981fc4f44135860d897c39320acdcc43",
+  "derivative": {
+    "path": "/images/mount-pleasant-kitchen-brief-update-miele-smartline.jpg",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "58a50a72db64aad9d50c5b3af20baa6840e66e0708abf9d7444c3ce53a7af3cd",
+    "bytes": 259113,
+    "crop": [
+      0,
+      80,
+      2835,
+      1675
+    ],
+    "operation": "Mechanical crop/downsample and site/source labels only; no appliance retouching, no upscaling or AI image generation."
+  },
+  "credit": "Miele",
+  "rightsSource": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028-smartline-from-miele-individual-cooking-centre-for-the-discerning.pdf",
+  "rightsWording": "Free for editorial use",
+  "rightsScope": "Asset-specific archival manufacturer press photograph; preserve credit and actual subject. No licence/endorsement/customer-project/Canadian-variant claim.",
+  "picturedSubject": "Miele2018EuropeanSmartLinekitchensetting,two-flamegasmodulewithTeppanYakianddowndraft; notCanadianKM2032G",
+  "copyRequest": {
+    "text": "Please submit copies",
+    "emailOrOtherOutboundSend": false,
+    "publicationUrlToBeRecordedAfterRelease": true
+  },
+  "generatedFallbackUsed": false
+}

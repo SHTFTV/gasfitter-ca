@@ -1,0 +1,240 @@
+{
+  "selectedTechnicalResearch": {
+    "checkedAt": "2026-12-15T17:14:15.708545+00:00",
+    "order": 25,
+    "candidate": "Miele KM 2032 G",
+    "canadianModelSource": "https://ca.miele.ca/project/en/Product/Details/1645",
+    "manual": "https://media.miele.com/downloads/94/37/04_F61547C6F7151EEBA38CE0C8D30D9437.pdf",
+    "manualCover": "en-US, CA; M.-Nr.10 810 470",
+    "rating": {
+      "page": 48,
+      "manufacturerLabel": "Burner ratings / Nominal ratings KM2032 / Total Natural gas NG",
+      "value": 34700,
+      "units": "BTU/hr",
+      "kW": 10.17,
+      "propaneDistinct": 35600,
+      "scope": "Whole cooktop total nominal natural-gas rating; do not call electrical consumption or interchange propane; manual does not literally label this INPUT."
+    },
+    "electrical": {
+      "canadianProductPage": "120V/60Hz/15A"
+    },
+    "intendedUse": {
+      "page": 6,
+      "scope": "Domestic food preparation; not outdoor use"
+    },
+    "smartLineCanadianStatus": "CS7102/CS7102-1 Canadian availability not confirmed; searched results are GB/AU variants, no assumed Canadian rating",
+    "media": {
+      "pressPage": "https://www.miele.de/en/m/modular-elegance-for-creative-chefs-4407.htm",
+      "scope": "Parent/construction recovering asset-specific editorial grant and high-res2018SmartLine photo; pictured European family must not be claimed exact Canadian KM2032 model or customer installation. No asset edited/downloaded by this checker."
+    },
+    "status": "technical_candidate_exact_nominal_rating_found_media_parent_review_pending",
+    "canonicalMutation": false
+  },
+  "finalEditorialReview": {
+    "checkedAt": "2026-12-15T17:18:42.688207+00:00",
+    "file": "work/gas-daily-2026-12-15/mount-pleasant-draft.json",
+    "sha256": "e08fa125d225cd2a96c6c2ef38ca57fb5d3e70f5c03e1a49045d5fd051233f8c",
+    "slug": "mount-pleasant-kitchen-changes-update-gas-line-brief",
+    "verdict": "PASS_bounded_editorial_review",
+    "bodyWords": 2449,
+    "countMethod": "Whitespace-delimited tokens containing at least one ASCII letter, intro and section paragraphs only; numeric-only tokens excluded; headings/FAQ/metadata/credits/sources excluded",
+    "faqCount": 6,
+    "checks": {
+      "exactCanadianModel": true,
+      "ratingWording": "34,700 BTU/hour total nominal natural-gas rating, not falsely explicit input or propane",
+      "photoIdentity": "Archival2018EuropeanSmartLine explicitly distinct from CanadianKM2032G/localjob",
+      "routeArithmetic": {
+        "cooktop": 34,
+        "furnace": 44,
+        "waterHeater": 27,
+        "uniqueNetwork": 71,
+        "pass": true
+      },
+      "loadArithmetic": {
+        "nominalCooktop": 34700,
+        "fictionalFurnace": 70000,
+        "fictionalWaterHeater": 38000,
+        "sum": 142700,
+        "pass": true
+      },
+      "regulatoryScope": "Conditional authority/building/development review; no blanket jurisdiction or permit finding",
+      "safety": "No DIY gas work, pressure-loss, pipe-sizing, meter-capacity or feasibility approval",
+      "distinctIntent": "Document revision control after equipment/layout/cabinet/exhaust/electrical changes",
+      "faqs": "Six consistent with body and manufacturer rating/photo limitations"
+    },
+    "requiredCorrections": [],
+    "optionalCopyPolish": [
+      "Replace typography en-USCA with en-US, CA in body/FAQ/source label to match manual cover."
+    ],
+    "limitations": [
+      "No browser/render/schema equality verification in this research review; root owns materialization and production QA.",
+      "Image bytes and rights checked separately by root; image remains null pending integration."
+    ],
+    "paragraphCount": 29,
+    "supersedesPartialReview": true,
+    "finalAdditionsReviewed": [
+      "Separate model-change versus location-change log entries and scoped replies",
+      "Drawing rotation versus actual proposed position change",
+      "Handover email and unresolved dependency example"
+    ],
+    "fortisSource": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+    "alternateCountIncludingNumericTokens": 2470
+  },
+  "localPrimaryReview": {
+    "checkedAt": "2026-12-15T17:07:31.034576+00:00",
+    "scope": "Boundedofficiallocalfactsforenquiryarticle;notproperty/legal/permitadvice.",
+    "sources": [
+      {
+        "title": "Citygaspermit",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "checkedAt": "2026-12-15T17:07:31.034576+00:00",
+        "method": "Currentofficialpagewebread",
+        "supported": [
+          "Newnaturalgasinstallationsandalterationsrequiregaspermit.",
+          "Foranon-fully-detachedbuildingtheCitylistsmeterpressureatmost2psigandtotalconnectedloadatmost409600BTU/h120kW;otherinstallationsaredirectedtoTSBC.",
+          "Homeownerpermitexceptionsarenotgeneralpermissionforstrata/non-strataduplex/businesspremises;usequalifiedlicensedcontractor.",
+          "Ifbuildingpermitrequired,gasmaynotissuebeforeit."
+        ],
+        "limits": [
+          "Do notassignjurisdictionfromdryeraloneorunknownmeterpressure/totalbuildingload.",
+          "Do notinterpretownership/accesspermissionasgaspermit/installationapproval.",
+          "NoDIYgaswork/pressuretesting/pipe-sizinginstructions."
+        ]
+      },
+      {
+        "title": "Buildingpermit/changeofuse",
+        "url": "https://vancouver.ca/home-property-development/building-permit.aspx",
+        "checkedAt": "2026-12-15T17:07:31.034576+00:00",
+        "method": "Currentofficialpagewebread",
+        "supported": [
+          "Cityidentifiesconstructionandlanduse/occupancychangesasbuildingpermitscope.",
+          "Separatebuilding/development/tradeapprovalscandependontheactualproposal."
+        ],
+        "limits": [
+          "Do notstateeverydryerswapchangesoccupancyorrequiresseparatebuildingpermit.",
+          "AskCity/projectprofessionalwhatpermittedexistinguseandproposedchangeapplytotheexactaddress.",
+          "No inventedfees/turnaround/same-dayissuance."
+        ]
+      },
+      {
+        "title": "Developmentpermit/property-specificlanduse",
+        "url": "https://vancouver.ca/home-property-development/development-permit.aspx",
+        "checkedAt": "2026-12-15T17:07:31.034576+00:00",
+        "method": "Currentofficialpagewebread",
+        "supported": [
+          "Developmentcoversconstruction/renovationandchangesinbuildingorpart-buildinguse.",
+          "SeparateDPbeforebuildingapplicationisconditionalonprojectscale,zoningrelaxationsorlanduse;Citydirectspropertyzoningresearchandstaffadvice."
+        ],
+        "limits": [
+          "Notblanketrequirementforeverydryer.",
+          "Nozoning/occupancyapprovalinferredfromneighbourhoodname."
+        ]
+      },
+      {
+        "title": "Strathconaneighbourhood",
+        "url": "https://vancouver.ca/news-calendar/strathcona.aspx",
+        "checkedAt": "2026-12-15T17:07:31.034576+00:00",
+        "method": "Currentofficialpagewebread",
+        "supported": [
+          "CityidentifiesStrathconaanddescribesmixedlanduses/architectureanddifferenthousingforms."
+        ],
+        "limits": [
+          "Notproofthatallbuildingsaremixed-useoraparticularaddresshasagasdryer/sharedmeter/commerciallaundry.",
+          "Do notinventtenant/strata/heritagestatusoraccessrightsforanuninspectedproperty."
+        ]
+      }
+    ],
+    "practicalBoundary": "Identifywhoauthorizesaccess,actualpermitteduse,applianceownership,meter/serviceaccountandpermitapplicant. Keepunknownsunknown;qualifiedassessmentconfirmsjurisdiction/scope."
+  },
+  "featuredProvenance": {
+    "site": "gasfitter.ca",
+    "checkedAt": "2026-12-15T17:16:22.256279+00:00",
+    "sourcePage": "https://www.miele.de/en/m/modular-elegance-for-creative-chefs-4407.htm",
+    "sourceUrl": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028_03.zip",
+    "asset": "2018-028_03.jpg",
+    "originalDimensions": [
+      2835,
+      1939
+    ],
+    "originalSHA256": "caed1319b1bc495531060f32c466bc99981fc4f44135860d897c39320acdcc43",
+    "derivative": {
+      "path": "/images/mount-pleasant-kitchen-brief-update-miele-smartline.jpg",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "sha256": "58a50a72db64aad9d50c5b3af20baa6840e66e0708abf9d7444c3ce53a7af3cd",
+      "bytes": 259113,
+      "crop": [
+        0,
+        80,
+        2835,
+        1675
+      ],
+      "operation": "Mechanical crop/downsample and site/source labels only; no appliance retouching, no upscaling or AI image generation."
+    },
+    "credit": "Miele",
+    "rightsSource": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028-smartline-from-miele-individual-cooking-centre-for-the-discerning.pdf",
+    "rightsWording": "Free for editorial use",
+    "rightsScope": "Asset-specific archival manufacturer press photograph; preserve credit and actual subject. No licence/endorsement/customer-project/Canadian-variant claim.",
+    "picturedSubject": "Miele2018EuropeanSmartLinekitchensetting,two-flamegasmodulewithTeppanYakianddowndraft; notCanadianKM2032G",
+    "copyRequest": {
+      "text": "Please submit copies",
+      "emailOrOtherOutboundSend": false,
+      "publicationUrlToBeRecordedAfterRelease": true
+    },
+    "generatedFallbackUsed": false
+  },
+  "policyLoad": {
+    "site": "gasfitter.ca",
+    "executionProvider": "Codex scheduled heartbeat",
+    "automationId": "publish-daily-vancouver-gas-guide",
+    "triggeredAt": "2026-12-15T17:04:52.289Z",
+    "loadedAt": "2026-12-15T17:17:32.743189+00:00",
+    "canonicalSOT": "https://github.com/SHTFTV/gasfitter-ca/blob/main/operations/site-sot.json",
+    "approved": true,
+    "revision": 5,
+    "contentSHA256": "6e6c35569e01b5cc01935d61ead5c35c568f38f050a55fd430501f0c20c42997",
+    "qualityPolicyVersion": 1,
+    "operatingStandardVersion": 2,
+    "runtimeCodeBase": "6ea1ebcf1aba427dd79a943c4831a1d893897dfc",
+    "scope": "Actual source/code/SOT loaded by existing Codex sole writer; no separate native cloud role adoption inferred.",
+    "sameProtectedSOTRequiredAtPublication": true
+  },
+  "selectedPrimaryRefresh": {
+    "checkedAt": "2026-12-15T17:21:37.997734+00:00",
+    "mode": "Current official primary web reader plus previously retained direct download evidence",
+    "sources": [
+      {
+        "url": "https://vancouver.ca/news-calendar/mount-pleasant.aspx",
+        "scope": "Actual Vancouver neighbourhood identity; no property-specific conditions inferred."
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "scope": "New/altered gas permit, authority routing, building-permit dependency and existing permit-amendment process."
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "scope": "Actual2025-07-09 alteration-permit bulletin before additions/replacement/removal."
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "scope": "Conditional utility service upgrade process; no project approval."
+      },
+      {
+        "url": "https://ca.miele.ca/project/en/Product/Details/1645",
+        "scope": "Exact Canadian KM2032G,120V60Hz15A; separate from archive photograph."
+      },
+      {
+        "url": "https://media.miele.com/downloads/94/37/04_F61547C6F7151EEBA38CE0C8D30D9437.pdf",
+        "scope": "US/CA manual and exact total nominal natural-gas rating; no DIY procedure reproduced."
+      },
+      {
+        "url": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028-smartline-from-miele-individual-cooking-centre-for-the-discerning.pdf",
+        "scope": "Actual2018Photo3subject and asset-specific editorial grant."
+      }
+    ],
+    "photoAssetSpecificPermissionOverridesGenericCandidateHold": true,
+    "noManufacturerEndorsementOrLocalJobClaim": true
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-15",
+  "status": "source-completion-production-verification-pending",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "triggeredAt": "2026-12-15T17:04:52.289Z",
+  "execution": "Actual scheduled Codex sole writer; not a native website cron or separate Four Roles runtime.",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-15T17:04:52.289Z:eligible-retry2",
+    "nonce": "c876a6f6-008c-416f-b294-f5ee8358b0d1",
+    "order": 25,
+    "date": "2026-12-15",
+    "expectedHead": "5e805b2d15b882eeeca45103bb59ca1aa5b7978b",
+    "claimedAt": "2026-12-15T17:15:21.121Z",
+    "expiresAt": "2026-12-15T17:45:21.121Z"
+  },
+  "selectedOrder": 25,
+  "article": {
+    "slug": "mount-pleasant-kitchen-changes-update-gas-line-brief",
+    "title": "Changed the Kitchen Plan in Mount Pleasant? Update the Gas-Line Brief Before Cabinets Are Final",
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T17:19:02.658547+00:00",
+    "neighbourhood": "Mount Pleasant",
+    "appliance": "range",
+    "bodyWordCount": 2449
+  },
+  "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+  "sourcePolicy": "operations/site-sot.json revision5 unchanged across leased source transaction",
+  "sourceEvidence": "operations/dec15-editorial-source-evidence.json",
+  "imageEvidence": "operations/image-provenance-2026-12-15.json",
+  "previewEvidence": "operations/dec15-preview-browser-evidence.json",
+  "searchAndRoles": "operations/dec15-search-role-evidence.json",
+  "itemIsolation": {
+    "failedLeasedItems": [
+      21,
+      22
+    ],
+    "preflightHeldItem24": true,
+    "reasons": "operations/media-eligibility-2026-12-15.json",
+    "privateDraft21NotExposed": true,
+    "selectedAlternative": "Asset-specific Miele editorial grant found for25; not a restriction bypass or generated fallback."
+  },
+  "validation": {
+    "build": "clientSSRpassed154routes",
+    "leaseRegression": "4passed syntheticlocal",
+    "seoRegression": "5passed1baselinefixtureskip",
+    "priorGuideObjectsUnchanged": 27,
+    "bodyWords": 2449,
+    "wordMethod": "ASCII-letter-containing whitespace tokens from intro and section paragraphs; headings/FAQ/credits/source/nav excluded.",
+    "faqPairs": 6,
+    "planner": {
+      "enteredRoutesFt": [
+        34,
+        44,
+        27
+      ],
+      "uniqueNetworkFt": 71,
+      "knownEnteredBTUh": 142700,
+      "scope": "Input record and entered arithmetic only; no pressure-loss, sizing or capacity approval."
+    },
+    "prepublicationCanonical": {
+      "checkedAt": "2026-12-15T17:19:36.049494+00:00",
+      "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+      "httpStatus": 404,
+      "published": false
+    }
+  },
+  "verification": {
+    "contentCommit": null,
+    "deploymentId": null,
+    "production": false
+  }
+}

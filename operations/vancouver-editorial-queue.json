@@ -303,6 +303,18 @@
       "verifiedAt": "2026-12-14T17:13:26.187710+00:00",
       "contentCommit": "2483c79342ad45c39db7d9d3de727d2302d73c1a",
       "deploymentId": "dpl_Hn8J2YjYGar8owLPh5wBVYQRMZAE"
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T17:19:02.658547+00:00",
+      "title": "Changed the Kitchen Plan in Mount Pleasant? Update the Gas-Line Brief Before Cabinets Are Final",
+      "slug": "mount-pleasant-kitchen-changes-update-gas-line-brief",
+      "neighbourhood": "Mount Pleasant",
+      "appliance": "range",
+      "bodyWords": 2449,
+      "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+      "sourceState": "source-completion-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -670,9 +682,13 @@
       "order": 25,
       "neighbourhood": "Mount Pleasant",
       "topic": "Kitchen renovation changes: when to update the gas-project brief",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "gas-stove",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-15",
+      "slug": "mount-pleasant-kitchen-changes-update-gas-line-brief",
+      "bodyWords": 2449,
+      "title": "Changed the Kitchen Plan in Mount Pleasant? Update the Gas-Line Brief Before Cabinets Are Final"
     },
     {
       "order": 26,
@@ -738,15 +754,12 @@
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-14T17:02:41.020392+00:00",
+    "at": "2026-12-15T17:19:02.658547+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-14",
-    "order": 29,
-    "outcome": "production-verified",
-    "proofRef": "operations/publishing-run-2026-12-14.json",
-    "verifiedAt": "2026-12-14T17:13:26.187710+00:00",
-    "contentCommit": "2483c79342ad45c39db7d9d3de727d2302d73c1a",
-    "deploymentId": "dpl_Hn8J2YjYGar8owLPh5wBVYQRMZAE"
+    "date": "2026-12-15",
+    "order": 25,
+    "outcome": "source-completion-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-15.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

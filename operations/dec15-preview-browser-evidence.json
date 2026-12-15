@@ -1,0 +1,113 @@
+{
+  "checkedAt": "2026-12-15T17:19:32.194Z",
+  "base": "http://127.0.0.1:8794",
+  "phase": "preview",
+  "plannerOnly": false,
+  "articleBinding": {
+    "kind": "materialized",
+    "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-15/site/src/vancouver-guides.json",
+    "slug": "mount-pleasant-kitchen-changes-update-gas-line-brief",
+    "payloadSHA256": "47e2969465132a69d96cccd7fa15be358d9540d2e970da31bbeeb06ad9265568"
+  },
+  "status": "mechanical-pass-visual-review-required",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        "desktop-hero.png",
+        "desktop-article.png",
+        "desktop-blog-card.png",
+        "desktop-home-card.png",
+        "desktop-planner.png"
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-15T17:19:02.658547+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-15",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "58a50a72db64aad9d50c5b3af20baa6840e66e0708abf9d7444c3ce53a7af3cd",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 142,700 BTU/h. Longest entered route: 44.0 ft to Fictional retained furnace.",
+        "enteredNetworkFeet": 71,
+        "longestFeet": 44,
+        "knownBTUh": 142700,
+        "applianceRecords": 3,
+        "unknownApplianceInputs": 0,
+        "completeLoadKnown": true,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        "phone-hero.png",
+        "phone-article.png",
+        "phone-blog-card.png",
+        "phone-home-card.png",
+        "phone-planner.png"
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-15T17:19:02.658547+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-15",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "58a50a72db64aad9d50c5b3af20baa6840e66e0708abf9d7444c3ce53a7af3cd",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 142,700 BTU/h. Longest entered route: 44.0 ft to Fictional retained furnace.",
+        "enteredNetworkFeet": 71,
+        "longestFeet": 44,
+        "knownBTUh": 142700,
+        "applianceRecords": 3,
+        "unknownApplianceInputs": 0,
+        "completeLoadKnown": true,
+        "unmeasuredBranches": 0,
+        "completeNetworkLengthKnown": true,
+        "addEditPositionControlsPassed": true
+      },
+      "status": "mechanical-pass-visual-review-required"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": true,
+  "visualReview": {
+    "observer": "existing Codex scheduled writer",
+    "checkedAt": "2026-12-15T17:20:33.981100+00:00",
+    "status": "pass",
+    "scope": "Desktop1440andphone390heroandjournalcardactualscreenshots",
+    "findings": "Real Miele archival kitchen photograph retains full gas module, site label and source credit without clipping. Captions distinguish European2018SmartLine photo from Canadian KM2032G example and a local installation. No generated fallback used."
+  }
+}
