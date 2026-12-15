@@ -1,0 +1,155 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-15",
+  "checkedAt": "2026-12-15T17:14:58.994568+00:00",
+  "item22": {
+    "checkedAt": "2026-12-15T17:12:44.520307+00:00",
+    "order": 22,
+    "neighbourhood": "Downtown",
+    "intent": "commercial-range gas-permit responsibility",
+    "status": "media_hold_bounded_candidates",
+    "canonicalAudit": {
+      "guideCount": 27,
+      "commercialRangeGuideOrProvenanceFound": false,
+      "operationsOnlyMatch": "vancouver-editorial-queue.json"
+    },
+    "candidates": [
+      {
+        "manufacturer": "Garland",
+        "model": "G36-6R",
+        "technicalCandidate": {
+          "manual": "https://www.garland-group.com/getmedia/ba69290d-7c9e-47a7-b59f-a1d446b50bda/g_gmd_om_rangesgseries_4523104.pdf",
+          "page": 5,
+          "fuel": "natural gas",
+          "totalInputBtuPerHour": 236000,
+          "configuration": "six open burners plus standard oven",
+          "verificationLimit": "Indexed primary manual table; no full Canadian model qualification or media qualification completed after express restriction found"
+        },
+        "terms": {
+          "url": "https://www.garland-group.com/Terms-of-Use",
+          "section": "Intellectual Property Rights / No License",
+          "observed": "Express prohibition on reproduction, derivatives, public display and republication; written approval required; personal-use allowance does not establish editorial reuse permission."
+        },
+        "mediaStatus": "hold_explicit_republication_restriction_no_written_permission"
+      },
+      {
+        "manufacturer": "Vulcan",
+        "officialResource": "https://www.vulcanequipment.com/consultants",
+        "advertisedMediaLibrary": "https://www.vulcanequipment.com/consultants/training",
+        "libraryObserved": "Training/demonstration videos, not a verified editorial photograph permission grant",
+        "terms": {
+          "url": "https://www.berkelequipment.com/terms-use",
+          "scope": "Terms explicitly identify Vulcan FEG, its Vulcan/Wolf/Berkel affiliates and other Vulcan FEG websites",
+          "section": "COPYRIGHT RESTRICTIONS/USE OF CONTENT",
+          "observed": "Prior written consent required for copying, derivative works, public display, republication and distribution; no consent recovered."
+        },
+        "mediaStatus": "hold_explicit_republication_restriction_no_written_permission"
+      }
+    ],
+    "decision": "No qualified commercial-range featured photograph recovered from these bounded official paths. This does not establish that no permitted image exists anywhere. Do not author/publish or substitute residential-range imagery. No outreach, image generation, editing or canonical mutation performed."
+  },
+  "otherCandidates": {
+    "checkedAt": "2026-12-15T17:13:29.491410+00:00",
+    "scope": "Independentcandidate-specificmediaeligibilityresearchONLY;noarticle/lease/sourcechanges/generation/provider/purchase/outboundemail.",
+    "candidates": [
+      {
+        "order": 24,
+        "candidate": "ExistingRaypakbrochurepoolphoto",
+        "status": "HOLD-express-republication-restriction",
+        "asset": {
+          "localPath": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-15/site/public/images/kerrisdale-pool-heater-planning-1600x900.jpg",
+          "sha256": "2c52fcf962966ed1b0de2598eb9cb5264ba1ea97a2605341729b7977d8f1738d",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "source": "https://s3.amazonaws.com/AWSProd/sites/raypakcom/documents/6200.13.pdf",
+        "terms": "https://www.raypak.com/about-us/website-policy/",
+        "finding": "ActualcurrentRaypaktermsrestrictcommercialreproductionwithoutwrittenconsent. Owner-directedpublicmanufactureruseisnotinventedmanufacturerpermission."
+      },
+      {
+        "order": 24,
+        "candidate": "ExistingGasfitterownpool-handoverillustration",
+        "status": "HOLD-exact-bytes-not-story-specific",
+        "asset": {
+          "localPath": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-15/site/public/images/west-point-grey-pool-heater-handover.jpg",
+          "sha256": "e020a3be5bd2bfbf231555dd7589196431cd7b293ff2d80eb0ba2628ccb04e6e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "rights": "Companyoriginalillustrationclearedinexistingprovenance.",
+        "visualFinding": "Personallyviewed:mostlytextplacardexplicitWestPointGreyandreplacement;wrongKerrisdale/twoproposaltopic.Notgenericplannerbutnoteligibleexactbyteshere."
+      },
+      {
+        "order": 25,
+        "candidate": "ExistingGE/Cafe2019kitchenpressphoto",
+        "status": "HOLD-explicit-linked-republication-restriction-no-asset-specific-grant-recovered",
+        "asset": {
+          "localPath": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-15/site/public/images/mount-pleasant-gas-stove-renovation-1600x900.jpg",
+          "sha256": "17ad727715e71cf2c07a05757b422194e19262fc471d5cbce0b10cec278fe595",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "source": "https://pressroom.geappliances.com/file?fid=5c76d7482cfac258307a61ae",
+        "terms": "https://www.geappliances.com/privacy/terms.htm",
+        "finding": "ExactpresspageDownloadPhotoandtermssuccessfullyread.LinkedtermslimitedconsentexcludesotherInternetrepublication;nocandidate-specificoverridefound.Visuallystorymatchingbutnotclearednewreuse."
+      },
+      {
+        "order": 25,
+        "candidate": "Miele2018SmartLinePhoto3",
+        "status": "CONCRETE_EDITORIAL_CANDIDATE-native-verified-needs-brand-derivative/root-review",
+        "localOriginal": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-15/evidence/2018-028_03.jpg",
+        "originalDimensions": [
+          2835,
+          1939
+        ],
+        "originalSha256": "caed1319b1bc495531060f32c466bc99981fc4f44135860d897c39320acdcc43",
+        "officialSourcePage": "https://www.miele.de/en/m/modular-elegance-for-creative-chefs-4407.htm",
+        "officialHighResPackage": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028_03.zip",
+        "packageSha256": "91f621ee411496e4a259544cc8eacb652139e2a12c032b158de6daad5afc1f01",
+        "assetSpecificEditorialBasis": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028-smartline-from-miele-individual-cooking-centre-for-the-discerning.pdf",
+        "rightsWording": "Free for editorial use",
+        "copyRequest": "PDFalsoasksPlease submit copies;noemailorcopywassentbythisagent.",
+        "credit": "Miele",
+        "visualFinding": "Personallyviewedrealmanufacturerpresssetting:two-flamegasmodulebesidedowndraftextractor/TeppanYakiwithopenkitchendrawers.",
+        "honestUseBoundary": "Archival2018SmartLinepressphotoforkitchenplanningillustration;notMountPleasantproperty/customerproject/exactCanadianmodel/currentavailability/approvedconfiguration.",
+        "cropPotential": "2835x1594landscapecropcanretainwholecooktopgasmodule;new1600x900brandcompositionmustbevisuallyverified.Noeditperformed.",
+        "brandReady": false,
+        "desktopPhoneProductionQA": false,
+        "assetSpecificGrantRetained": {
+          "file": "evidence/miele-smartline-2018-editorial-use.pdf",
+          "sha256": "ff62e60e8dc776b27326ba1ab50a3946e5724e6ce324865f8f09014262f2b802",
+          "pages": 4,
+          "grantPresent": true,
+          "copyRequestPresent": true,
+          "photo3TwoFlameDescriptionPresent": true,
+          "grantSourceScope": "Thisexact2018pressreleaseandfiveidentifiedphotos;notallMieleassets.",
+          "verificationMethod": "OfficialPDFwebreaderpage1locatesFreefor/editorialuseandPleasesubmit/copiesto inseparatefootercolumns;localPDFretained. Plaintextcolumnorderinginterleavesfragments,soadjacentregexisnotusedasvisualproof."
+        },
+        "requiredFollowup": "AfterpublicationrecorddigitalarticleURLlocallyforpublishercopyrequest;nooutboundemail/notificationauthorizedorperformedbythisresearch."
+      }
+    ],
+    "overall": "Noeligibleexistingbrandedexactbytesfor24confirmed. Order25hasexacteditorial-grantedMielecandidatewithsufficientnativepixels;rootmustreview/prepareownbrand/fullframingandpublishercopyrequest."
+  },
+  "fallback": {
+    "checkedAt": "2026-12-15T17:12:47.713294+00:00",
+    "site": "gasfitter.ca",
+    "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+    "metadataRequestDecrypt": false,
+    "visibleEnvironmentKeys": [],
+    "sourceRuntimeSearch": "No site-scoped Fal submission/polling route or approved endpoint/budget located in canonical repository.",
+    "verifiedConnection": false,
+    "otherStoresInspected": false,
+    "secretValuesRequested": false,
+    "newCredentialOrRuntimeCreated": false,
+    "generationAttempted": false,
+    "conclusion": "Fallback prerequisites unverified; no generation attempted. This is not a website outage or a statement that every possible external store lacks a key."
+  },
+  "candidate25Alternative": "Miele2018asset-specificeditorialgrant; currentCanadianKM2032Gtechnicalexample source separate. No publication until exact framing/caption, source, browser and live gates pass.",
+  "preflightHolds": "Item21and24media holds get one-hour reconsideration backoff in current source state;24preflight attempts0 records no leased failure. No fake completedDates or publication history."
+}

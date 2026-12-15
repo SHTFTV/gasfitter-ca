@@ -1,0 +1,9 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-15",
+  "order": 22,
+  "status": "not-published-media-hold",
+  "sourceReview": "operations/media-eligibility-2026-12-15.json",
+  "reason": "Garland and Vulcan current terms explicitly restrict republication without manufacturer consent; no applicable permission recovered. No verified site-scoped Fal fallback prerequisites.",
+  "outageClaimed": false
+}

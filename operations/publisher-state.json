@@ -4,13 +4,13 @@
   "soleOwner": "codex:publish-daily-vancouver-gas-guide",
   "lease": {
     "owner": "codex:publish-daily-vancouver-gas-guide",
-    "jobId": "publish-daily-vancouver-gas-guide:2026-12-15T17:04:52.289Z:eligible-retry1",
-    "nonce": "d71f55de-f22a-4272-b2b7-5d136b825b37",
-    "order": 22,
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-15T17:04:52.289Z:eligible-retry2",
+    "nonce": "c876a6f6-008c-416f-b294-f5ee8358b0d1",
+    "order": 25,
     "date": "2026-12-15",
-    "expectedHead": "66da8c0403569c3fbe55577ce992c031b7ec8ea3",
-    "claimedAt": "2026-12-15T17:11:01.801Z",
-    "expiresAt": "2026-12-15T17:41:01.801Z"
+    "expectedHead": "5e805b2d15b882eeeca45103bb59ca1aa5b7978b",
+    "claimedAt": "2026-12-15T17:15:21.121Z",
+    "expiresAt": "2026-12-15T17:45:21.121Z"
   },
   "completedDates": [
     "2026-11-09",
@@ -315,6 +315,14 @@
       "result": "failed",
       "proofRef": "operations/strathcona-media-hold-2026-12-15.json",
       "finishedAt": "2026-12-15T17:11:01.794Z"
+    },
+    {
+      "jobId": "publish-daily-vancouver-gas-guide:2026-12-15T17:04:52.289Z:eligible-retry1",
+      "order": 22,
+      "date": "2026-12-15",
+      "result": "failed",
+      "proofRef": "operations/downtown-media-hold-2026-12-15.json",
+      "finishedAt": "2026-12-15T17:15:21.119Z"
     }
   ],
   "failures": [
@@ -345,8 +353,22 @@
     {
       "order": 21,
       "attempts": 1,
-      "nextAttemptAt": "2026-12-15T17:13:01.794Z",
-      "reasonRef": "operations/strathcona-media-hold-2026-12-15.json"
+      "nextAttemptAt": "2026-12-15T18:15:21.120Z",
+      "reasonRef": "operations/media-eligibility-2026-12-15.json",
+      "holdKind": "verified-media-preflight-hold"
+    },
+    {
+      "order": 22,
+      "attempts": 1,
+      "nextAttemptAt": "2026-12-15T17:17:21.119Z",
+      "reasonRef": "operations/downtown-media-hold-2026-12-15.json"
+    },
+    {
+      "order": 24,
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-15T18:15:21.120Z",
+      "reasonRef": "operations/media-eligibility-2026-12-15.json",
+      "holdKind": "verified-media-preflight-hold"
     }
   ],
   "proofBoundary": "State and proposal guard prepared for existing Codex writer; production CAS claim/finish adoption requires actual run evidence. No native cloud writer implied.",
