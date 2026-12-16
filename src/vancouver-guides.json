@@ -1,5 +1,209 @@
 [
   {
+    "slug": "dunbar-southlands-save-restore-outdoor-gas-sketch",
+    "title": "Reopening an Outdoor-Kitchen Gas Plan in Dunbar-Southlands? Save the Records Before You Restore the Sketch",
+    "description": "Save and restore an outdoor-gas sketch with clear file versions, measurement provenance, appliance input records and an honest professional handoff in Dunbar-Southlands.",
+    "neighbourhood": "Dunbar-Southlands",
+    "appliance": "natural-gas-bbq",
+    "intent": "editable-browser-plan-save-restore-file-provenance-and-professional-handoff",
+    "contentOrigin": "Original planning education. All example lengths and furnace/water-heater inputs are fictional. The archival Otto Wilde photograph and Canadian Weber rating example are explicitly different equipment; no local installation or capacity approval is claimed.",
+    "intro": [
+      "Before reopening an outdoor-kitchen gas sketch in Dunbar-Southlands, save both the editable plan and a readable brief, identify which measurements and appliance records they contain, and keep the original files unchanged. Restore a working copy when you return. Check the connections, unknown lengths and supply notes before relying on its summary. A saved drawing can help a qualified gas contractor understand an enquiry; it does not approve a gas installation, select a pipe size or establish available meter capacity.",
+      "The Gasfitter.ca browser planner offers separate downloads for an editable JSON plan and a text brief, plus print or save PDF. These serve different purposes. The editable file can reopen the recorded sketch; the brief or PDF makes its contents easier to discuss. Neither should be treated as an approved design. This guide explains a practical record-keeping workflow, using a clearly fictional outdoor-BBQ example and a separately identified Canadian appliance rating."
+    ],
+    "sections": [
+      {
+        "heading": "Decide which file is the working record",
+        "paragraphs": [
+          "An outdoor-gas enquiry may produce several documents that look equally current: a screenshot sent last week, a text brief saved after a measurement visit, and a JSON plan with an older appliance entry. Decide which editable file is the working record before making another change. Put its filename and your own revision date in the accompanying notes. Describe what that date means, such as records assembled for discussion, rather than implying that a contractor reviewed or approved the sketch on that day.",
+          "Keep the last received version in a separate folder and make a copy for your next session. A useful naming pattern identifies the project, revision and status in ordinary words: Dunbar outdoor gas, revision two, measurements partly unconfirmed. Avoid calling an unreviewed file final or installation ready. If two people have edited separate copies, compare their changes before choosing a new working version. The planner is a drawing and arithmetic aid, not a shared document system that automatically merges competing revisions or records who changed each entry.",
+          "For example, label a newly assembled folder as an owner-prepared record, with a separate subfolder for information received from others. If a contractor later responds, retain their actual response with its date and scope rather than summarizing it as approval inside your own drawing. This keeps an administrative revision date from becoming a misleading professional sign-off when the file is forwarded again."
+        ]
+      },
+      {
+        "heading": "Save the editable plan before closing the tab",
+        "paragraphs": [
+          "Use Save editable plan (.json) while the intended sketch is still open. The current download includes the recorded nodes, their connections and entered values, project context, city and notes. It also carries a file-format version used by the restore process. Download brief (.txt) creates a separate readable account. Confirm that both files actually reached the folder you intend to retain; seeing a button respond is less useful than knowing where the downloaded records are stored.",
+          "Do not assume that an open tab is your backup or that reopening the website will reproduce your work. Save before closing the browser, changing devices or asking someone else to continue. The tool does not automatically send an enquiry when you download these files. If you later contact a contractor, choose the current brief or PDF deliberately and explain that an editable copy is available. Avoid sending several similarly named attachments without identifying the one that should guide the conversation, especially when older copies contain different loads or routes."
+        ]
+      },
+      {
+        "heading": "Understand what the JSON file leaves behind",
+        "paragraphs": [
+          "A restored JSON plan does not include the floor-plan background image. The current planner explicitly tells users to select that image again if needed, and restoring a plan resets the background. Store a permitted copy of the reference image separately if it is necessary to understand the drawing. Identify its source and date, and explain whether it is a measured plan, a rough personal sketch or an older document whose accuracy has not been confirmed.",
+          "The missing background does not mean that the saved connection records have disappeared. It means that the editable network and the visual reference are different records. After restoring, check them together rather than assuming the symbols align with a newly selected image. A changed scale, crop or orientation can make a familiar drawing misleading. Do not include a private floor plan in a public gallery or assume that saving locally grants permission to distribute someone else's drawing. Share only the relevant material with the people assessing the enquiry."
+        ]
+      },
+      {
+        "heading": "Restore a copy and check the summary before editing",
+        "paragraphs": [
+          "Choose Restore saved plan and select the editable JSON file, rather than trying to restore a text brief, PDF or screenshot. The current implementation checks its expected structure and recorded connections. An invalid file produces a message and keeps the current sketch. That validation concerns the file's format; it does not establish that a measurement, appliance input or pressure note is true. A technically accepted file can still contain old assumptions or an incomplete route.",
+          "Once restoration succeeds, read the project notes and supply context before moving any symbols. Compare the displayed appliance list and totals with the brief saved alongside that version. If they disagree, pause and identify which document was exported later and what changed between them. Keep the discrepancy in the decision log rather than overwriting the inconvenient copy. Where a file fails to restore, retain the original for reference and provide the readable brief to the contractor; do not manipulate unfamiliar file contents to make a warning disappear."
+        ]
+      },
+      {
+        "heading": "Attach provenance to measurements instead of polishing uncertainty",
+        "paragraphs": [
+          "For each important route entry, record where its number came from. A useful note distinguishes a measurement taken from an accessible section, a dimension copied from an existing drawing, an owner's estimate and a concealed section that nobody has confirmed. Include the observation date where known and whether a qualified person has reviewed it. These distinctions are more useful than a tidy-looking total with no explanation of how its individual lengths were obtained.",
+          "An unknown section should remain unknown, not become zero to produce a complete-looking summary. Suppose the outdoor branch is visible at its two ends but the route between them is concealed. Record the accessible information and describe the missing portion; do not replace the hidden route with a straight line across the drawing. A staged assessment may be needed before there is enough information to complete the sketch. Nobody needs to open walls, expose gas piping or disturb equipment merely to make a planning file look finished."
+        ]
+      },
+      {
+        "heading": "Keep shared sections separate from appliance routes",
+        "paragraphs": [
+          "In the fictional teaching network, the meter connects to a junction through one common section of 19 feet. From that junction, the BBQ branch has 14 feet plus a separately recorded 2-foot rise, producing a 35-foot meter-to-BBQ route. The furnace branch has 23 feet plus a 3-foot rise, producing a 45-foot route. The water-heater branch has 11 feet without an additional entered rise, producing a 30-foot route. These are invented records, not measurements of a Dunbar property.",
+          "The distinct entered sections total 72 feet: 19 plus 14 plus 2 plus 23 plus 3 plus 11. Adding the three appliance routes instead would give 110 feet and count the shared 19-foot section three times. That difference explains why a contractor needs to understand the connections, not just receive one total. The longest complete route in this example is the furnace route at 45 feet. Neither 72 feet of distinct sections nor the longest route selects a pipe size or establishes that the proposed arrangement is suitable."
+        ]
+      },
+      {
+        "heading": "Preserve the exact basis of the Canadian BBQ input",
+        "paragraphs": [
+          "For a separate Canadian product-record example, Weber's Canadian page identifies the Spirit E-325 natural-gas grill, part 1500844, and labels its main-burner input as 31,000 BTU per hour. Preserve that wording and model identity in the notes. Do not add a marketing percentage for extra searing performance on top of the published input, or invent an additional side or rear burner. An exact appliance record is more useful than a rounded figure copied from a different grill in the same family.",
+          "If that main-input figure is entered beside a fictional 68,000 BTU per hour furnace and a fictional 38,000 BTU per hour water heater, the three recorded values sum to 137,000 BTU per hour. This is arithmetic for the stated example only. It is not confirmation that all appliances at a real property have been identified, that any load may be removed, or that a meter and branch can supply them. Keep unknown appliance records visible and ask the qualified assessor which inputs and operating assumptions their assessment requires."
+        ]
+      },
+      {
+        "heading": "Keep the archival photograph separate from the example appliance",
+        "paragraphs": [
+          "The featured photograph is an archival 2021 Otto Wilde G32 and O.F.B. manufacturer press photograph supplied with Miele’s release. It is credited to Otto Wilde Grillers through the associated Miele press material. It is a different manufacturer's equipment from the Canadian Weber example above. It does not depict a Dunbar-Southlands project, document the gas type or approval of a local installation, or establish current Canadian availability of the pictured products.",
+          "This distinction matters because a photograph can suggest a configuration that an unrelated appliance manual does not permit. The current Weber natural-gas family manual includes outdoor-use requirements and warns against a built-in or slide-in installation. The outdoor-kitchen press photograph is therefore not a cabinet-layout prescription for the Spirit. Save the actual selected appliance documentation with your records and let the qualified parties review its intended use and installation constraints. Attractive imagery cannot substitute for an exact model, fuel and applicable manual in the project file."
+        ]
+      },
+      {
+        "heading": "Compare revisions by changed records and unchanged evidence",
+        "paragraphs": [
+          "When resuming a sketch, make a short comparison list: entries added, entries removed, connection changes, revised measurements and unresolved questions. Explain the reason for each change. If the BBQ symbol was moved to make the drawing readable but the measured route did not change, say so. Moving a symbol across the canvas is not evidence of a new pipe length. Conversely, a route change must be reviewed even when the overall drawing looks almost identical to its previous version.",
+          "Keep the underlying evidence alongside the revision history. A manufacturer's document can support an appliance input; it cannot prove the route to the meter. A dated photograph of an accessible label can support what was visible at that time; it cannot settle the available capacity of the utility service. If someone asks to return to an earlier arrangement, restore a copy and compare the assumptions that version used. Restoring a file does not restore a previous permit, professional opinion or physical condition at the property.",
+          "A simple revision note can be specific without becoming elaborate: common section unchanged; BBQ input corrected from a product document; hidden connection still unconfirmed; background image replaced with a clearer copy. This gives the next reader a useful starting point. It also avoids making them reconstruct the whole discussion from screenshots whose filenames and message dates may not reveal which measurements were current."
+        ]
+      },
+      {
+        "heading": "Separate property permission from the gas assessment",
+        "paragraphs": [
+          "Dunbar-Southlands is a City of Vancouver neighbourhood, but that location alone says nothing about a particular property's outdoor space, gas supply, ownership rules or eligibility for work. Identify who can authorize access and proposed changes at the actual site. Where an owner, manager or another decision-maker must approve access or alterations, record that responsibility before asking a contractor to rely on a route that crosses an area the applicant cannot authorize anyone to enter.",
+          "The City administers gas permits within Vancouver, and its permit information is the appropriate starting point for local jurisdiction questions. Technical Safety BC also publishes guidance distinguishing gas equipment and system alterations and the relevant permitting considerations. A saved sketch is supporting information, not a permit determination. Ask the qualified contractor to identify the authority and work scope that apply, including whether related building or other municipal review is necessary. A property owner's permission and a gas permit answer different questions; neither should be inferred from the existence of an outdoor-kitchen drawing."
+        ]
+      },
+      {
+        "heading": "Keep utility pressure and meter records in their original units",
+        "paragraphs": [
+          "The planner provides fields for recorded supply pressure and meter rating, with units. Copy confirmed records with their source and date, leaving unknown values blank. A note saying two pounds without identifying what was measured, where and under what conditions is not a complete pressure record. Do not convert that uncertainty into a convenient number. The related South Cambie guide explains why ambiguous pressure notes need professional clarification rather than interpretation by the person assembling the enquiry.",
+          "FortisBC's natural-gas service upgrade process provides the utility coordination route when service changes need consideration. A calculated appliance-input total does not itself approve a meter, regulator, pressure arrangement or upgrade. Likewise, a meter flow marking is not a universal conversion into available BTU per hour. Send the original confirmed information and the current equipment list to the qualified parties so they can identify what else is needed. This guide does not ask you to perform pressure tests, change regulators, size piping or make gas connections."
+        ]
+      },
+      {
+        "heading": "Make the handoff readable and retain the recovery copy",
+        "paragraphs": [
+          "Prepare one concise handoff note identifying the current editable filename, the matching readable brief, the selected appliance documentation and the outstanding questions. State whether the route is complete and which entries remain estimates. Ask the contractor to separate assessment, site investigation, utility coordination, permitting and any later installation scope in their response. That helps you understand what the enquiry covers without treating a preliminary conversation as a price or feasibility commitment for work that has not been assessed.",
+          "Before ending the session, save another editable copy and a matching brief after the final changes. Open the destination folder and check the filenames so that the recovery record is usable next time. Keep the previous version rather than silently replacing its history. The Grandview-Woodland BBQ and range guide helps distinguish appliance-input records, while the pressure-record guide addresses a different source of uncertainty. This guide's additional purpose is continuity: making it clear what was restored, what changed, which facts support it and what remains for a qualified professional to establish.",
+          "Before sharing, review the notes for information the recipient does not need, particularly personal details or unrelated spaces shown on a background drawing. Keep an unedited private master where appropriate and send the minimum useful planning record through an agreed channel. A downloaded file is not a durable contractor submission receipt, and an email draft is not evidence that anyone has received or accepted the proposed scope."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which file should I keep to reopen the sketch?",
+        "answer": "Save the editable JSON plan and keep a matching text brief or PDF for discussion. The JSON restores the recorded sketch; the readable export is a separate communication record. Retain the previous version as well."
+      },
+      {
+        "question": "Does the saved JSON include my floor-plan image?",
+        "answer": "No. The current planner says the floor-plan background is not included in a restored JSON plan. Keep a permitted reference image separately and select it again if needed, checking its orientation and relationship to the restored nodes."
+      },
+      {
+        "question": "Does a successful restore mean the gas plan is correct?",
+        "answer": "No. Restore validation checks the expected file structure. Measurements, appliance inputs, supply information, completeness and suitability still require appropriate verification and professional assessment."
+      },
+      {
+        "question": "Should I enter zero for a concealed route I cannot confirm?",
+        "answer": "No. Leave an unknown section unconfirmed and describe the gap. Zero is a numerical entry and can misrepresent a route that has not been established. Do not disturb gas equipment or building finishes to complete a planning sketch."
+      },
+      {
+        "question": "Is the featured grill the Canadian Weber example?",
+        "answer": "No. The photograph is an archival 2021 Otto Wilde G32 and O.F.B. manufacturer press photograph supplied with Miele’s release. The separate Canadian teaching example is Weber Spirit E-325 natural gas, part 1500844, with published main-burner input of 31,000 BTU per hour. No shared installation approval or Canadian Otto Wilde availability is claimed."
+      },
+      {
+        "question": "Does downloading the brief send an enquiry or approve meter capacity?",
+        "answer": "No. Downloads do not automatically send an enquiry. Choose the current documents when contacting a qualified contractor. Their assessment and any necessary utility or permitting review remain separate from the planner arithmetic."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "label": "Gasfitter.ca gas-line sketch planner"
+      },
+      {
+        "url": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+        "label": "Weber Canada Spirit E-325 natural gas, part 1500844"
+      },
+      {
+        "url": "https://digital-assets.weber.com/documents/8653810_062024.pdf?fm=pdf",
+        "label": "Weber natural-gas family manual, current served revision 012026"
+      },
+      {
+        "url": "https://www.miele.de/en/m/foothold-in-the-world-of-outdoor-cooking-miele-acquires-majority-stake-in-otto-wilde-grillers-5500.htm",
+        "label": "Miele archival 2021 Otto Wilde press release and photograph"
+      },
+      {
+        "url": "https://vancouver.ca/news-calendar/dunbar-southlands.aspx",
+        "label": "City of Vancouver Dunbar-Southlands"
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "label": "City of Vancouver gas permits"
+      },
+      {
+        "url": "https://vancouver.ca/home-property-development/building-permit.aspx",
+        "label": "City of Vancouver building permits"
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "label": "Technical Safety BC gas equipment or system alteration permitting"
+      },
+      {
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "label": "FortisBC natural gas service upgrades"
+      },
+      {
+        "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+        "label": "Related: Grandview-Woodland BBQ and range input records"
+      },
+      {
+        "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "label": "Related: South Cambie pressure records"
+      }
+    ],
+    "image": "/images/dunbar-southlands-outdoor-sketch-restore-otto-wilde.jpg",
+    "imageAlt": "Archival Otto Wilde G32 and O.F.B. outdoor-kitchen press photograph with a Gasfitter.ca label; not the Weber teaching-example grill or a Dunbar installation.",
+    "imageCredit": "Photo: Otto Wilde Grillers, from Miele’s 2021 press release. Cropped and labelled Gasfitter.ca. This archival G32/O.F.B. scene does not show the Weber Spirit E-325 or a local customer installation; it does not establish a Canadian configuration.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "rightsEvidence": "Miele’s 2021-019 press release marks the associated text and photograph free for editorial use, with credit to Otto Wilde Grillers. The asset-specific permission and high-resolution source are retained. No endorsement, local project or exact Canadian-variant photograph is asserted.",
+    "imageProvenance": {
+      "sourceUrl": "https://www.miele.de/media/ex/ce/presseartikel/2021/2021-019_01.zip",
+      "sourcePage": "https://www.miele.de/en/m/foothold-in-the-world-of-outdoor-cooking-miele-acquires-majority-stake-in-otto-wilde-grillers-5500.htm",
+      "originalDimensions": [
+        6000,
+        4000
+      ],
+      "derivativeDimensions": [
+        1600,
+        900
+      ],
+      "credit": "Otto Wilde Grillers",
+      "rights": "Asset-specific Free for editorial use press grant; copy request retained.",
+      "rightsSource": "https://www.miele.de/media/ex/ce/presseartikel/2021/2021-019-miele-acquires-majority-stake-in-otto-wilde-grillers.pdf",
+      "originalSHA256": "aa38ae38112d44f48cb11bd7d1d85a97975d1aa2a851537e362d291e8fb065da",
+      "finalSHA256": "537ff8311802e2cd08f07d557a01f88f71a6bc4c5b1ee4c110f861aa31a092f8",
+      "picturedSubject": "Archival2021OttoWildeG32/O.F.B.manufacturerpressscene. Physical garden location not established. Different brand/model than CanadianWeberexample.",
+      "operation": "Mechanical crop/downsample and site/source labels only; no appliance/scene retouching, no upscaling or AI generation.",
+      "receipt": "operations/image-provenance-2026-12-16.json"
+    },
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T17:12:05.034709+00:00",
+    "bodyWordCount": 2289
+  },
+  {
     "slug": "mount-pleasant-kitchen-changes-update-gas-line-brief",
     "title": "Changed the Kitchen Plan in Mount Pleasant? Update the Gas-Line Brief Before Cabinets Are Final",
     "description": "Keep a changed Mount Pleasant kitchen gas-line brief consistent: exact Canadian cooktop records, revised routes, retained loads, a decision log and professional scope review.",

@@ -1,0 +1,206 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-16T17:06:42.742191+00:00",
+  "scope": "Dec16read-onlysearch/FourRoles/standardsrefresh;noCC/sitechanges.",
+  "sourceHeadPrefixFromCoordinator": "446d1a55",
+  "canonicalStandard": {
+    "url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "gitBlobSha": "b02fbbf173864ce07b10790e8864b2ed56083203",
+    "sha256": "5da17426f00b2c16f15a28416e9efbe75ff96377b3df14e7988af198be5ee78c",
+    "freshAuthenticatedRead": true,
+    "changedSinceDec15": true,
+    "changeEvidence": "operating-standard-changes.diff",
+    "changes": "Clarifies5800permanent/legacypagesvs2000posts;newsitelaunch16live+4private/weeklydefault;EXPLICITpreserveexistingliveschedules.",
+    "existingGasfitterDailyCadenceChanged": false,
+    "fourRoles": "Nativeworkingbot/SOT/lease,actualdesktopphonevisualchecker,source/API/deploypublicationsupervisor,independentworkerANDsupervisor-silencewatchdog+actualdelivery/recovery;Codexschedule/push/configurednotnativeproof."
+  },
+  "sharedGuidelines": {
+    "url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/portfolio-branding.md#iam-site-guidelines",
+    "gitBlobSha": "d82a583e1ae856fa1e3f3eb067fb5ef4f39b8b9a",
+    "sha256": "87707067c02bdd5f1a37afab0465b90cefbc5dbcaa52364ea665203e1217dc35",
+    "runtimeAdoptionClaim": false
+  },
+  "search": {
+    "gsc": {
+      "color": "green",
+      "status": "current-authenticated-read-success",
+      "property": "sc-domain:gasfitter.ca",
+      "matchingProperties": [
+        {
+          "siteUrl": "http://gasfitter.ca/",
+          "tags": [],
+          "dataSource": "GSC",
+          "ga4PropertyId": null,
+          "permissionLevel": "siteOwner",
+          "readable": true,
+          "activated": false,
+          "inactiveReason": "not_shown",
+          "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+          "gscScope": "full",
+          "property": "http://gasfitter.ca/",
+          "status": "Not activated",
+          "tagList": ""
+        },
+        {
+          "siteUrl": "https://gasfitter.ca/",
+          "tags": [],
+          "dataSource": "GSC",
+          "ga4PropertyId": null,
+          "permissionLevel": "siteOwner",
+          "readable": true,
+          "activated": false,
+          "inactiveReason": "not_shown",
+          "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+          "gscScope": "full",
+          "property": "https://gasfitter.ca/",
+          "status": "Not activated",
+          "tagList": ""
+        },
+        {
+          "siteUrl": "sc-domain:gasfitter.ca",
+          "tags": [],
+          "dataSource": "GSC",
+          "ga4PropertyId": null,
+          "permissionLevel": "siteOwner",
+          "readable": true,
+          "activated": true,
+          "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+          "gscScope": "full",
+          "property": "sc-domain:gasfitter.ca",
+          "status": "",
+          "tagList": ""
+        }
+      ],
+      "current": {
+        "clicks": 72,
+        "impressions": 14058,
+        "ctr": 0.5121638924455826,
+        "avgPosition": 26.700526390667235
+      },
+      "previous": {
+        "clicks": 53,
+        "impressions": 11562,
+        "ctr": 0.45839820100328665,
+        "avgPosition": 26.428645563051376
+      },
+      "deltas": {
+        "clicks": 19,
+        "impressions": 2496,
+        "ctrPoints": 0.053765691442295926,
+        "positionDelta": 0.27188082761585974
+      },
+      "metricsWindow": {
+        "startDate": "2026-11-16",
+        "endDate": "2026-12-13",
+        "days": 28
+      },
+      "comparisonWindow": {
+        "startDate": "2026-10-19",
+        "endDate": "2026-11-15"
+      },
+      "settledThrough": "2026-12-14",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-12-15",
+        "settledThrough": "2026-12-14",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-16",
+          "dataState": "all"
+        }
+      },
+      "canonicalSitemap": {
+        "path": "https://www.gasfitter.ca/sitemap.xml",
+        "lastSubmitted": "2026-12-13T00:30:34.523Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-13T00:30:35.420Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "156",
+            "indexed": null
+          }
+        ]
+      },
+      "sitewideIndexedPages": null,
+      "indexCountReason": "Ownership/processedmapnotindexedtotal;deprecatedGooglefieldnullnotzero.",
+      "sourceURL": "https://search.google.com/search-console"
+    },
+    "bing": {
+      "color": "yellow",
+      "status": "access-unverified-api-not-configured",
+      "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "ownershipVerified": null,
+      "sitemapAcceptance": null,
+      "indexedPages": null,
+      "retainedAccountInventory": {
+        "listed": true,
+        "checkedAt": "2026-12-09T05:27:33.566Z",
+        "scope": "Inspected signed-in Bing account selector only; absence is not global absence",
+        "status": "authenticated-ui-listed"
+      },
+      "meaning": "PriorUIlistingdoesnotprovefreshownership/indexing;APIkeyabsencenotpropertyabsence.",
+      "nextAction": "Existingsearchownercheckregisteredproperty/sitemapusingalready-authorizedaccount.",
+      "launchBlocking": false
+    }
+  },
+  "fourRoles": {
+    "worker": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-15T21:15:17.001Z",
+      "proofAt": null,
+      "gap": "Actual worker receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    },
+    "visual-checker": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-15T21:15:17.001Z",
+      "proofAt": null,
+      "gap": "Actual visual-checker receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    },
+    "supervisor": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-15T21:15:17.001Z",
+      "proofAt": null,
+      "gap": "Actual supervisor receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    },
+    "independent-watchdog": {
+      "status": "current-native-proof-unverified",
+      "sourceCheckAt": "2026-12-15T21:15:17.001Z",
+      "proofAt": null,
+      "gap": "Actual independent-watchdog receipt missing from site adapter.",
+      "nativeUnattendedVerified": false
+    }
+  },
+  "latestObservedPublication": {
+    "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+    "publishedAt": "2026-12-15T17:19:02.658Z",
+    "title": "Changed the Kitchen Plan in Mount Pleasant? Update the Gas-Line Brief Before Cabinets Are Final",
+    "dateSource": "article-jsonld-datePublished",
+    "verifiedAt": "2026-12-16T13:59:12.762Z",
+    "httpStatus": 200,
+    "verification": "Actual same-site article HTTP200 plus publication date from article/feed; no dateModified/lastmod/heartbeat used."
+  },
+  "releaseProofBoundary": "ActualCodexscheduledpublication/lease/browserproofdoesnotestablishnativecloudworker/checker/supervisor/watchdog. Configuredfuturejobsnotunattendedexecution.",
+  "centralEvidence": {
+    "url": "https://markett-ca.vercel.app/api/command-center-status",
+    "assembledAt": "2026-12-16T17:03:58.403Z",
+    "freshAssemblyNotFreshUnderlyingProof": true
+  },
+  "operationally_complete": false,
+  "mutations": false,
+  "preserved": [
+    "centralcolumns/row",
+    "sourcedvaluation",
+    "canonicalsource/SOT/queue/publisherstate",
+    "credentials/timers/workflowpermissions"
+  ]
+}

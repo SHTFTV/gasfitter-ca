@@ -1,0 +1,40 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-16T17:09:08.004922+00:00",
+  "sourcePage": "https://www.miele.de/en/m/foothold-in-the-world-of-outdoor-cooking-miele-acquires-majority-stake-in-otto-wilde-grillers-5500.htm",
+  "sourceUrl": "https://www.miele.de/media/ex/ce/presseartikel/2021/2021-019_01.zip",
+  "asset": "2021-019_01.JPG",
+  "originalDimensions": [
+    6000,
+    4000
+  ],
+  "originalSHA256": "aa38ae38112d44f48cb11bd7d1d85a97975d1aa2a851537e362d291e8fb065da",
+  "derivative": {
+    "path": "/images/dunbar-southlands-outdoor-sketch-restore-otto-wilde.jpg",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "537ff8311802e2cd08f07d557a01f88f71a6bc4c5b1ee4c110f861aa31a092f8",
+    "bytes": 392424,
+    "crop": [
+      0,
+      0,
+      6000,
+      3375
+    ],
+    "operation": "Mechanical crop/downsample and site/source labels only; no appliance/scene retouching, no upscaling or AI generation."
+  },
+  "credit": "Otto Wilde Grillers",
+  "rightsSource": "https://www.miele.de/media/ex/ce/presseartikel/2021/2021-019-miele-acquires-majority-stake-in-otto-wilde-grillers.pdf",
+  "rightsWording": "Free for editorial use",
+  "rightsScope": "Asset-specific archival press photograph with correct source credit; no manufacturer endorsement or local-job claim.",
+  "picturedSubject": "Archival2021OttoWildeG32/O.F.B.manufacturerpressscene; physical garden location not established. NotWeberSpiritE325 or Canadianvariantproof.",
+  "copyRequest": {
+    "text": "Please submit copies",
+    "outboundDelivery": false,
+    "publicationUrlRecordedAfterRelease": true
+  },
+  "generatedFallbackUsed": false,
+  "sourceVisualReview": "Existing Codex writer viewed diagnostic1600x1067resampling of entire native source before crop; original bytes/hash retained."
+}

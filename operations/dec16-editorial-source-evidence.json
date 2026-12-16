@@ -1,0 +1,469 @@
+{
+  "technicalResearch": {
+    "checkedAt": "2026-12-16T17:06:17.608100+00:00",
+    "candidateOrder": 27,
+    "model": "Weber Spirit E-325 natural gas",
+    "partNumber": "1500844",
+    "canadianPrimary": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+    "manufacturerRatingLabel": "Main burners: BTU-per-hour input",
+    "inputBtuPerHour": 31000,
+    "inputScope": "Three main burners; no separate side/rear burner identified on exact model. Do not add40%Boost claim again or multiply31000 by burner count.",
+    "manual": "https://digital-assets.weber.com/documents/8653810_062024.pdf?fm=pdf",
+    "currentManualRevision": "8653810_012026 enUS / NG Owner’s Manual",
+    "verifiedRestrictions": [
+      "Outdoor well-ventilated use only",
+      "Not built-in/slide-in construction",
+      "Not a heater",
+      "No gas-fuel conversion assumption"
+    ],
+    "modelCorrection": "1500043 is Summit SB38 S built-in NG, not Summit E-470; avoid wrong-name model association.",
+    "photoEditorialJudgment": {
+      "status": "acceptable_contextual_use_with_explicit_cross_brand_caption",
+      "basis": "General outdoor-kitchen sketch save/restore record-management story can use a cleared actual outdoor-kitchen archive as contextual imagery; it must not purport to show the separately documented Weber model.",
+      "requiredCaption": "Archival2021Miele/OttoWilde European outdoor-kitchen press photograph. Not Weber Spirit E-325, not a Canadian model verification, and not a local customer installation.",
+      "limits": [
+        "Do not call the OttoWilde photograph an exactWeber model photograph or infer Canadian approval",
+        "Do not suggest freestandingSpirit may be built into pictured cabinetry",
+        "Asset-specific editorial grant/highres dimensions/root derivative proof handled separately by root/construction"
+      ],
+      "brandDistinction": "OttoWilde and Weber are separate manufacturers, not one product family"
+    },
+    "mutation": false
+  },
+  "frozenDraftReview": {
+    "checkedAt": "2026-12-16T17:11:16.760224+00:00",
+    "draftSha256": "d4bce828b531315def94f001234fecd3dce4f601cde6f0020c68e900d8c2438c",
+    "expectedSha256": "d4bce828b531315def94f001234fecd3dce4f601cde6f0020c68e900d8c2438c",
+    "verdict": "PASS_bounded_editorial_source_safety_review",
+    "bodyWords": 2289,
+    "paragraphCount": 29,
+    "countMethod": "Intro and section paragraphs only, whitespace tokens containing an ASCII letter; excludes headings, FAQs, metadata, sources and credit",
+    "faqCount": 6,
+    "checks": {
+      "canadianModelInput": "Spirit E-325 NG1500844 exact31,000 main-burner BTU/hour input; no extraBoost/side/rear invented",
+      "manual": "Current served012026 NGfamilymanual; outdoor/notbuilt-in limits described without instruction",
+      "photograph": "2021OttoWildeG32/OFB from Mielepressmaterial explicitly distinct manufacturer, notWeber/notlocal/notCanadianavailability; no physicalEuropeanlocation claim",
+      "routeMath": "19+16=35;19+26=45;19+11=30; distinct19+14+2+23+3+11=72; totalroutes110; correct",
+      "loadMath": "31000+fictional68000+38000=137000, explicitly scoped arithmetic",
+      "plannerSource": "site/public/planner/planner.js lines25–31 and gas-line-planner/index.html inspected: JSONversion1/context/nodes/city/notes; briefseparate; successfulrestore resetsbackground; structuralchecks before nodesassignment; catch retainscurrent sketch on ordinaryinvalidfile; noautoenquiry",
+      "intent": "Distinct save/restore/version-provenance handoff, not repeated appliance lineup",
+      "faq": "Six consistent with body and actual planner controls",
+      "regulatory": "Conditional authority/scope review; no propertypermission, feasibility, capacity or engineeringapproval claimed"
+    },
+    "requiredCorrections": [],
+    "limitations": [
+      "No browser QA or rendered schema equality test by this checker; root handles these.",
+      "Rights grant/image bytes reviewed separately by root/construction; this review evaluates truthful photo identity wording."
+    ]
+  },
+  "photoSource": {
+    "checkedAt": "2026-12-16T17:06:06.337033+00:00",
+    "scope": "Candidate-specificindependentofficialmediaresearchONLY;nosource/lease/imageediting/generation/provider/purchases/outboundemails.",
+    "candidates": [
+      {
+        "order": 27,
+        "subject": "ArchivalOttoWildeG32/OFBoutdoorkitchen",
+        "status": "POSITIVE-native-and-asset-specific-editorial-grant;rootvisual-frame-reviewrequired",
+        "sourcePage": "https://www.miele.de/en/m/foothold-in-the-world-of-outdoor-cooking-miele-acquires-majority-stake-in-otto-wilde-grillers-5500.htm",
+        "officialHighResolutionZIP": "https://www.miele.de/media/ex/ce/presseartikel/2021/2021-019_01.zip",
+        "localOriginal": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-16/evidence/2021-019_01.JPG",
+        "nativeDimensions": [
+          6000,
+          4000
+        ],
+        "originalSha256": "aa38ae38112d44f48cb11bd7d1d85a97975d1aa2a851537e362d291e8fb065da",
+        "sourceCredit": "Otto Wilde Grillers",
+        "grantPDF": "https://www.miele.de/media/ex/ce/presseartikel/2021/2021-019-miele-acquires-majority-stake-in-otto-wilde-grillers.pdf",
+        "retainedGrantPDF": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-16/evidence/miele-2021-019-editorial-use.pdf",
+        "grantPdfSha256": "76a01f6feba0bcc97c2d6c9a09ca36cae6ca5bf2f97e653c61136f1825744f43",
+        "grantPdfPages": 3,
+        "grant": "Free for editorial use",
+        "assetBinding": "ThisreleaseidentifiesONEphotograph:modularoutdoorkitchenwithG32gasgrillandOFBtopheatgrill;officialpageprovidesexact01highrespackage.",
+        "copyRequest": "Pleasesubmitcopies;noemail/contactsent. PublishedarticleURLcanberetainedlocallyforlaterownerfollowup.",
+        "captionBoundary": "ArchivalMarch2021OttoWildeEuropeanpresssetting,notDunbarproperty/customerinstallation/notCanadianWeberSpiritmodel/natural-gasvariantorcurrentavailability.",
+        "storyFit": "Potentiallyappropriatefamily-photoforoutdoorgas-sketchsave/restorerecordseducationifactualphotoandfinalframeareverified;notaproductrevieworclaimofthisinstallation.",
+        "visualQA": "Localimagevieweroutputlimitdiscardedrender;thisagentdoesNOTclaimindependentvisual/framepass.Rootmustvieworiginal.",
+        "brandDerivativeReady": false,
+        "canadianTeachingExample": {
+          "name": "WeberSpiritE-325NaturalGas1500844",
+          "source": "https://amer.weber.com/en-ca/products/spirit-e-325-gas-grill-natural-gas-black-1500844",
+          "rating": "31000BTU/hmain-burnerINPUTaslabelled;donotrelabellargerwhole-systeminputorOttorating",
+          "manual": "https://digital-assets.weber.com/documents/8653810_062024.pdf?fm=pdf",
+          "basis": "CurrentCanadianproductpageread+matchingfamilymanualretainedbyexistingcanonicalguides;rootmustconfirmprecisefamily/revision.",
+          "photoIsThisModel": false
+        }
+      },
+      {
+        "order": 24,
+        "status": "NO_NEW_CLEARED_CANDIDATE_CONFIRMED_IN_BOUNDED_RESEARCH",
+        "Raypak": "Priorcurrentexpresscommercialreuseprohibitionretained;notrelaxed.",
+        "Pentair": "Officialpressreleasesfeaturepoolautomation/hybridheaterbutnoasset-specificeditorialphoto-usegrant/nativeeligibleheaterassetconfirmed;notclaimedcleared."
+      }
+    ],
+    "unmodified": [
+      "canonicalarticles/dates",
+      "publisherlease/state",
+      "sourcecode",
+      "images",
+      "providerconfiguration"
+    ]
+  },
+  "featuredProvenance": {
+    "site": "gasfitter.ca",
+    "checkedAt": "2026-12-16T17:09:08.004922+00:00",
+    "sourcePage": "https://www.miele.de/en/m/foothold-in-the-world-of-outdoor-cooking-miele-acquires-majority-stake-in-otto-wilde-grillers-5500.htm",
+    "sourceUrl": "https://www.miele.de/media/ex/ce/presseartikel/2021/2021-019_01.zip",
+    "asset": "2021-019_01.JPG",
+    "originalDimensions": [
+      6000,
+      4000
+    ],
+    "originalSHA256": "aa38ae38112d44f48cb11bd7d1d85a97975d1aa2a851537e362d291e8fb065da",
+    "derivative": {
+      "path": "/images/dunbar-southlands-outdoor-sketch-restore-otto-wilde.jpg",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "sha256": "537ff8311802e2cd08f07d557a01f88f71a6bc4c5b1ee4c110f861aa31a092f8",
+      "bytes": 392424,
+      "crop": [
+        0,
+        0,
+        6000,
+        3375
+      ],
+      "operation": "Mechanical crop/downsample and site/source labels only; no appliance/scene retouching, no upscaling or AI generation."
+    },
+    "credit": "Otto Wilde Grillers",
+    "rightsSource": "https://www.miele.de/media/ex/ce/presseartikel/2021/2021-019-miele-acquires-majority-stake-in-otto-wilde-grillers.pdf",
+    "rightsWording": "Free for editorial use",
+    "rightsScope": "Asset-specific archival press photograph with correct source credit; no manufacturer endorsement or local-job claim.",
+    "picturedSubject": "Archival2021OttoWildeG32/O.F.B.manufacturerpressscene; physical garden location not established. NotWeberSpiritE325 or Canadianvariantproof.",
+    "copyRequest": {
+      "text": "Please submit copies",
+      "outboundDelivery": false,
+      "publicationUrlRecordedAfterRelease": true
+    },
+    "generatedFallbackUsed": false,
+    "sourceVisualReview": "Existing Codex writer viewed diagnostic1600x1067resampling of entire native source before crop; original bytes/hash retained."
+  },
+  "policyLoad": {
+    "site": "gasfitter.ca",
+    "executionProvider": "Codex scheduled heartbeat",
+    "automationId": "publish-daily-vancouver-gas-guide",
+    "triggeredAt": "2026-12-16T17:02:15.854Z",
+    "loadedAt": "2026-12-16T17:10:03.827746+00:00",
+    "canonicalSOT": "https://github.com/SHTFTV/gasfitter-ca/blob/main/operations/site-sot.json",
+    "loadedSourceCommit": "446d1a55c95a5cd569287f0706f528d598e270a4",
+    "approved": true,
+    "revision": 5,
+    "contentSHA256": "6e6c35569e01b5cc01935d61ead5c35c568f38f050a55fd430501f0c20c42997",
+    "qualityPolicyVersion": 1,
+    "operatingStandardVersion": 2,
+    "currentSharedStandard": {
+      "blob": "b02fbbf173864ce07b10790e8864b2ed56083203",
+      "sha256": "5da17426f00b2c16f15a28416e9efbe75ff96377b3df14e7988af198be5ee78c",
+      "observedChange": "Permanent editorial pages5800+; posts2000+; new-site16live/4reserve defaults. Existing site publishing schedules preserved.",
+      "appliesHere": "Existing daily journal post, minimum2000; no new site build or permanent-page rewrite."
+    },
+    "sharedBranding": {
+      "blob": "d82a583e1ae856fa1e3f3eb067fb5ef4f39b8b9a",
+      "sha256": "87707067c02bdd5f1a37afab0465b90cefbc5dbcaa52364ea665203e1217dc35"
+    },
+    "sameSOTRequiredInsidePublish": true,
+    "scope": "Actual current source/SOT/shared-policy load by existing Codex sole writer; no native cloud-role adoption inferred."
+  },
+  "fallbackConnection": {
+    "site": "gasfitter.ca",
+    "date": "2026-12-16",
+    "recordedAt": "2026-12-16T17:09:47.179420+00:00",
+    "status": "existing-fal-prerequisites-unverified-owned-exact-reuse-none-for-scoped-items",
+    "sourceBaseReportedBySoleWriter": "446d1a55",
+    "scope": "Canonical Gasfitter source/config/provenance plus existing supported Vercel account metadata. Private local review receipts and copied QA helper only. No secrets, new credentials, access fallback/workaround, provider/model call, install, budget change, source/lease/automation edit or publication.",
+    "runtimeResearch": {
+      "canonicalTextFilesScanned": 177,
+      "matches": [
+        {
+          "path": "operations/downtown-media-hold-2026-12-15.json",
+          "line": 7,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "path": "operations/media-eligibility-2026-12-15.json",
+          "line": 145,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "path": "operations/media-eligibility-2026-12-15.json",
+          "line": 319,
+          "terms": [
+            "FAL"
+          ]
+        },
+        {
+          "path": "operations/media-preflight-2026-12-16.json",
+          "line": 26,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "path": "operations/strathcona-media-hold-2026-12-15.json",
+          "line": 22,
+          "terms": [
+            "Fal"
+          ]
+        }
+      ],
+      "interpretation": "All Fal/Flux matches are retained media-hold/report prose. No existing Gasfitter submission/polling route, SDK integration, model endpoint or approved site budget located. package.json is static Vite/React/prerender; vercel.json declares static filesystem/404 routing and headers.",
+      "sourcePathsChecked": [
+        "package.json",
+        "vercel.json",
+        "prerender.mjs",
+        "scripts/",
+        "operations/",
+        "src/",
+        ".github/",
+        "docs/",
+        "markett/"
+      ],
+      "environmentMetadata": {
+        "site": "gasfitter.ca",
+        "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+        "teamId": "team_kTW4N3LZceZMmT95CWJpgwhM",
+        "observedAt": "2026-12-16T17:09:46.787Z",
+        "environmentQuery": {
+          "decrypt": false,
+          "isError": false,
+          "parsed": true,
+          "environmentMetadata": [],
+          "environmentCount": 0
+        },
+        "additionalQueries": [
+          {
+            "kind": "projectConnectorConnections",
+            "isError": true,
+            "status": 404,
+            "outcome": "Connector-project metadata unavailable; not an empty confirmed inventory."
+          },
+          {
+            "kind": "teamIntegrationConfigurations",
+            "isError": true,
+            "status": 403,
+            "outcome": "Integration configuration enumeration forbidden/unavailable; registration/bindings unknown."
+          }
+        ],
+        "noFallbackExecuted": true,
+        "secretValuesRequested": false,
+        "credentialChanges": false,
+        "providerCalls": false
+      },
+      "connection": "Unverified. Fresh non-decrypted project env read succeeds with0keys, but connector/integration metadata calls return404/403 and cannot establish an exhaustive negative.",
+      "approvedEndpoint": null,
+      "approvedGasfitterBudgetUSD": null,
+      "siteScopedFalCredentialVerified": false,
+      "generationAttempted": false,
+      "IAMScope": "Existing IAM Fal credential and US12cap remain IAM-only. Neither was read, copied, tested or borrowed.",
+      "rootReportedPluginDirectory": {
+        "available": true,
+        "installed": false,
+        "attribution": "Parent read-only directory check; reviewer did not repeat plugin search or install/suggest anything.",
+        "meaning": "Availability or installation alone is not a site-scoped runtime, endpoint or spending approval."
+      },
+      "unknowns": [
+        "Other approved external secret stores or runtimes not inspected",
+        "Fal account/dashboard site binding and budget not inspected",
+        "Integration configuration enumeration unavailable403",
+        "Connector-project metadata unavailable404",
+        "No runnable authentication/model/spend proof tested"
+      ],
+      "notAnOutageClaim": true
+    },
+    "ownedMediaResearch": {
+      "scopedItems": [
+        {
+          "order": 21,
+          "neighbourhood": "Strathcona",
+          "family": "dryer"
+        },
+        {
+          "order": 24,
+          "neighbourhood": "Kerrisdale",
+          "family": "pool-heater"
+        },
+        {
+          "order": 27,
+          "neighbourhood": "Dunbar-Southlands",
+          "family": "bbq"
+        },
+        {
+          "order": 30,
+          "neighbourhood": "Riley Park",
+          "family": "dryer"
+        }
+      ],
+      "matchingOwnedOriginalIllustrationCount": 0,
+      "existingOriginalIllustrationRecords": [
+        {
+          "path": "/images/hastings-sunrise-gas-water-heater-vent-replacement.jpg",
+          "neighbourhood": "Hastings-Sunrise",
+          "appliance": "water-heater",
+          "sha256": "3014ede3e8132b73f685324e37300edf46bfd54b8b80ba2c087a48e2f3be9cb8",
+          "matchesProvenance": true,
+          "recordedNativeDimensions": [
+            1600,
+            900
+          ],
+          "caption": "Original Gasfitter.ca editorial illustration. It shows planning questions without depicting a product, property or installation.",
+          "eligibleExactReuseFor21_24_27_30": false,
+          "reason": "Existing visible neighbourhood and story/appliance framing differ; do not erase/relabel or reuse the same bytes as a different neighbourhood story."
+        },
+        {
+          "path": "/images/grandview-woodland-bbq-and-range-inputs.jpg",
+          "neighbourhood": "Grandview-Woodland",
+          "appliance": "natural-gas-bbq",
+          "sha256": "d963c4b84342064adfbbcb198e2779c1581eaa3d9c093212512e3fa5a7721dc3",
+          "matchesProvenance": true,
+          "recordedNativeDimensions": [
+            1600,
+            900
+          ],
+          "caption": "Original Gasfitter.ca editorial illustration. No customer equipment or installation is depicted.",
+          "eligibleExactReuseFor21_24_27_30": false,
+          "reason": "Existing visible neighbourhood and story/appliance framing differ; do not erase/relabel or reuse the same bytes as a different neighbourhood story."
+        },
+        {
+          "path": "/images/arbutus-ridge-furnace-quote-scope.jpg",
+          "neighbourhood": "Arbutus Ridge",
+          "appliance": "furnace",
+          "sha256": "33009654eefc2b97726d89f79530432e717ff74979fe047d243e46c96c3a9639",
+          "matchesProvenance": true,
+          "recordedNativeDimensions": [
+            1600,
+            900
+          ],
+          "caption": "Original Gasfitter.ca editorial illustration of quotation and handover responsibilities.",
+          "eligibleExactReuseFor21_24_27_30": false,
+          "reason": "Existing visible neighbourhood and story/appliance framing differ; do not erase/relabel or reuse the same bytes as a different neighbourhood story."
+        },
+        {
+          "path": "/images/west-point-grey-pool-heater-handover.jpg",
+          "neighbourhood": "West Point Grey",
+          "appliance": "pool-heater",
+          "sha256": "e020a3be5bd2bfbf231555dd7589196431cd7b293ff2d80eb0ba2628ccb04e6e",
+          "matchesProvenance": true,
+          "recordedNativeDimensions": [
+            1600,
+            900
+          ],
+          "caption": "Original Gasfitter.ca editorial illustration. It depicts planning responsibilities without depicting a property, product, or installation design.",
+          "eligibleExactReuseFor21_24_27_30": false,
+          "reason": "Existing visible neighbourhood and story/appliance framing differ; do not erase/relabel or reuse the same bytes as a different neighbourhood story."
+        }
+      ],
+      "rasterMetadataReceipt": "evidence/raster-inventory.json",
+      "excludedAlternatives": [
+        {
+          "paths": [
+            "/images/gas-services-bbq-v1.webp",
+            "/images/gas-services-range-v1.webp",
+            "/images/gas-services-hot-water-v1.webp"
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "reason": "Existing category art is not a matching native1600x900 featured raster. No upscaling/reconstruction/conversion performed."
+        },
+        {
+          "path": "/images/vancouver-lmr-planner.png",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "reason": "Generic planner screenshot is undersized and explicitly disallowed as featured image."
+        },
+        {
+          "paths": [
+            "/images/fireplace-enquiry-records-share.jpg",
+            "/images/gasfitter-home-share-v4.jpg",
+            "/images/gasfitter-share-v3.jpg",
+            "/images/burnaby-boiler-service-share.jpg"
+          ],
+          "dimensions": [
+            1200,
+            630
+          ],
+          "reason": "Share/other-appliance assets are undersized and do not match these stories."
+        },
+        {
+          "paths": "Existing generic planning-note SVGs and fireplace SVG scene/strips",
+          "reason": "Not exact existing1600x900 matching featured raster bytes; unrelated labels/topics. No new raster export/edit attempted."
+        }
+      ],
+      "rightsBoundary": "Photograph dimensions/provenance do not resolve manufacturer permission holds. This bounded owned-illustration inventory does not reevaluate the separate candidate27 Miele/Otto Wilde asset-specific grant being checked by construction. No prior public media deleted or changed.",
+      "otherStoresInspected": false,
+      "newBrowserQA": false
+    },
+    "selectionGuard": {
+      "lastPublished": {
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T17:19:02.658547+00:00",
+        "title": "Changed the Kitchen Plan in Mount Pleasant? Update the Gas-Line Brief Before Cabinets Are Final",
+        "slug": "mount-pleasant-kitchen-changes-update-gas-line-brief",
+        "neighbourhood": "Mount Pleasant",
+        "appliance": "range",
+        "bodyWords": 2449,
+        "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+        "sourceState": "production-verified",
+        "productionVerification": "passed",
+        "verifiedAt": "2026-12-15T17:24:25.024616+00:00",
+        "commit": "14041b6a31d58fc5e09e0b3a204efbe88ffe04c6",
+        "deployment": "dpl_Bmo9ttrTgUacHknidxSdwnL1WMNv"
+      },
+      "normalizedLastApplianceFamily": "range",
+      "nativeBareRangeAliasObserved": true,
+      "queue25Appliance": "gas-stove",
+      "mustExcludeSameFamilyItems": [
+        22,
+        28
+      ],
+      "reason": "Range/stove/cooktop aliases are one family for the next daily selection; a raw-alias comparison must not make22commercial-range or28gas-range eligible. Outdoor-kitchen27 remainsBBQ family. No guard/source code changed by reviewer."
+    },
+    "sharedPolicyReview": {
+      "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-16/evidence/operating-standard-current.md",
+      "canonicalBlobReportedByParent": "b02fbbf173864ce07b10790e8864b2ed56083203",
+      "computedGitBlobSHA1": "b02fbbf173864ce07b10790e8864b2ed56083203",
+      "reportedBlobMatchesLocalBytes": true,
+      "localContentSHA256": "5da17426f00b2c16f15a28416e9efbe75ff96377b3df14e7988af198be5ee78c",
+      "reviewedAt": "2026-12-16T17:09:47.179608+00:00",
+      "reviewType": "This manual bounded reviewer loaded the current saved policy and checked applicable December16 defaults; not native worker adoption evidence.",
+      "applicableToExistingDailyPost": {
+        "minimumSubstantiveBodyWords": 2000,
+        "existingDailyCadencePreserved": true,
+        "permanentEditorialPageThreshold": 5800,
+        "newSiteLaunchDefaults": "16live posts plus4private reserves and weekly cadence apply to new builds; do not reset existing Gasfitter daily schedule."
+      },
+      "runtimeAdoptionVerified": false,
+      "sotMutationPerformed": false
+    },
+    "tentativeHelper": {
+      "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-16/gas-browser-qa-item27.mjs",
+      "sha256": "a413e6ed6927fed3c7a7e81d2c55af0a0b07a005cb9bf8fca5ab9adb299b5bdb",
+      "review": "evidence/item27-helper-review.json",
+      "syntaxPass": true,
+      "browserRun": false,
+      "closedUntilMaterialized": true,
+      "grantAndTechnicalSourceApprovalNotEstablishedByHelper": true
+    },
+    "nextStep": "Retain unverified generation prerequisites and per-item asset holds; sole owner may continue independently with a genuinely qualified asset and confirmed technical sources. Do not create or borrow an image runtime/credential/budget as an inferred repair.",
+    "publicationClaim": false
+  },
+  "rawDraftSHA256": "d4bce828b531315def94f001234fecd3dce4f601cde6f0020c68e900d8c2438c",
+  "materializationDelta": "Only actual date/time, image/caption/provenance and normalized natural-gas-bbq appliance family added; body and sixFAQs unchanged."
+}

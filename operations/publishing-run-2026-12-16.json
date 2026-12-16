@@ -1,0 +1,105 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-16",
+  "status": "source-completion-production-verification-pending",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "triggeredAt": "2026-12-16T17:02:15.854Z",
+  "execution": "Actual scheduled Codex sole writer; no second publisher or separate native Four Roles runtime inferred.",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-16T17:02:15.854Z",
+    "nonce": "866e34c3-6d1a-4f83-99b1-090fdf47b978",
+    "order": 27,
+    "date": "2026-12-16",
+    "expectedHead": "446d1a55c95a5cd569287f0706f528d598e270a4",
+    "claimedAt": "2026-12-16T17:07:34.256Z",
+    "expiresAt": "2026-12-16T17:37:34.256Z"
+  },
+  "selectedOrder": 27,
+  "article": {
+    "slug": "dunbar-southlands-save-restore-outdoor-gas-sketch",
+    "title": "Reopening an Outdoor-Kitchen Gas Plan in Dunbar-Southlands? Save the Records Before You Restore the Sketch",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T17:12:05.034709+00:00",
+    "neighbourhood": "Dunbar-Southlands",
+    "appliance": "natural-gas-bbq",
+    "bodyWordCount": 2289
+  },
+  "url": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+  "sourceEvidence": "operations/dec16-editorial-source-evidence.json",
+  "imageEvidence": "operations/image-provenance-2026-12-16.json",
+  "previewEvidence": "operations/dec16-preview-browser-evidence.json",
+  "searchAndRoles": "operations/dec16-search-role-evidence.json",
+  "itemIsolation": {
+    "preflightHeld": [
+      21,
+      24
+    ],
+    "historyNotFabricated": true,
+    "holdRef": "operations/media-preflight-2026-12-16.json",
+    "positiveAlternative": "Asset-specific OttoWilde photograph editorial grant and separate currentCanadianWebermodel; not a fallback permission bypass."
+  },
+  "validation": {
+    "build": "clientSSRpassed155routes",
+    "leaseRegression": "4passed syntheticlocal",
+    "seoRegression": "5passed1baselinefixtureskip",
+    "priorArticleObjectsUnchanged": 28,
+    "protectedSOTUnchanged": true,
+    "bodyWords": 2289,
+    "wordMethod": "ASCII-letter-containing whitespace tokens in intro/section paragraphs; headings/FAQ/credits/sources/nav excluded.",
+    "faqPairs": 6,
+    "planner": {
+      "enteredRoutesFt": [
+        35,
+        45,
+        30
+      ],
+      "uniqueNetworkFt": 72,
+      "knownEnteredBTUh": 137000,
+      "saveRestore": "Actual JSONdownload,clear,reload,fileinputrestore,reexport comparisons and excludedbackground proof passed at both viewports.",
+      "scope": "Entered information only; no pressure-loss, sizing or capacity approval."
+    },
+    "prepublicationCanonical": {
+      "checkedAt": "2026-12-16T17:07:33.997343+00:00",
+      "resources": [
+        {
+          "path": "/",
+          "http": 200,
+          "selectedPresent": false,
+          "date16Present": false
+        },
+        {
+          "path": "/blog/",
+          "http": 200,
+          "selectedPresent": false,
+          "date16Present": false
+        },
+        {
+          "path": "/feed.xml",
+          "http": 200,
+          "selectedPresent": false,
+          "date16Present": false
+        },
+        {
+          "path": "/sitemap.xml",
+          "http": 200,
+          "selectedPresent": false,
+          "date16Present": false
+        },
+        {
+          "path": "/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+          "http": 404,
+          "selectedPresent": false,
+          "date16Present": false
+        }
+      ],
+      "selectedCanonicalAbsent": true,
+      "siteResponds": true
+    }
+  },
+  "verification": {
+    "contentCommit": null,
+    "deploymentId": null,
+    "production": false
+  }
+}
