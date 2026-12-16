@@ -1,0 +1,29 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-16",
+  "checkedAt": "2026-12-16T17:07:34.094428+00:00",
+  "scope": "Current candidate-specific preflight before sole writer claim; no draft publication or counted failed lease attempt.",
+  "held": [
+    {
+      "order": 21,
+      "status": "photo-reuse-permission-unverified",
+      "reason": "LG restriction retained; new Whirlpool/Maytag/GE paths contain explicit access or republication restrictions without a candidate-specific grant.",
+      "sourceReview": "evidence/gas-dryer-research.json"
+    },
+    {
+      "order": 24,
+      "status": "no-cleared-story-matching-photo",
+      "reason": "Raypak express commercial reuse restriction refreshed today; other bounded candidate paths did not establish an eligible asset. Existing company illustration labels a different neighbourhood.",
+      "sourceReview": "evidence/alternative-media-research.json"
+    }
+  ],
+  "selectedAlternative": {
+    "order": 27,
+    "reason": "Asset-specific Miele2021press grant for an archival OttoWilde outdoor-kitchen photo, exact6000x4000nativeoriginal retained; separate CanadianWebermodel/currentmanual verified.",
+    "sourceReview": "evidence/alternative-media-research.json",
+    "technicalReview": "evidence/bbq-technical-research.json"
+  },
+  "fallback": "No verified existing site-scoped Fal runtime or approved endpoint/budget identified. No generation, credentials, purchases or account changes.",
+  "rule": "One-hour preflight reconsideration backoff extends existing holds without incrementing attempts or fabricating leased failures. Other prior failures and owner holds are retained.",
+  "noOutageClaim": true
+}

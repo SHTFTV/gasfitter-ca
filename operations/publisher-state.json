@@ -2,7 +2,16 @@
   "site": "gasfitter.ca",
   "version": 1,
   "soleOwner": "codex:publish-daily-vancouver-gas-guide",
-  "lease": null,
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-16T17:02:15.854Z",
+    "nonce": "866e34c3-6d1a-4f83-99b1-090fdf47b978",
+    "order": 27,
+    "date": "2026-12-16",
+    "expectedHead": "446d1a55c95a5cd569287f0706f528d598e270a4",
+    "claimedAt": "2026-12-16T17:07:34.256Z",
+    "expiresAt": "2026-12-16T17:37:34.256Z"
+  },
   "completedDates": [
     "2026-11-09",
     "2026-11-10",
@@ -353,8 +362,8 @@
     {
       "order": 21,
       "attempts": 1,
-      "nextAttemptAt": "2026-12-15T18:15:21.120Z",
-      "reasonRef": "operations/media-eligibility-2026-12-15.json",
+      "nextAttemptAt": "2026-12-16T18:07:34.252Z",
+      "reasonRef": "operations/media-preflight-2026-12-16.json",
       "holdKind": "verified-media-preflight-hold"
     },
     {
@@ -366,8 +375,8 @@
     {
       "order": 24,
       "attempts": 0,
-      "nextAttemptAt": "2026-12-15T18:15:21.120Z",
-      "reasonRef": "operations/media-eligibility-2026-12-15.json",
+      "nextAttemptAt": "2026-12-16T18:07:34.252Z",
+      "reasonRef": "operations/media-preflight-2026-12-16.json",
       "holdKind": "verified-media-preflight-hold"
     }
   ],
