@@ -1,0 +1,336 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-16T17:20:30.078939+00:00",
+  "sourceCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
+  "deploymentId": "dpl_DUK2BUmoRvLUoNpBuhhUr5SCPXYP",
+  "target": "production",
+  "status": "pass",
+  "mechanicalBrowserReceipt": {
+    "checkedAt": "2026-12-16T17:18:48.636Z",
+    "base": "https://www.gasfitter.ca",
+    "phase": "production",
+    "plannerOnly": false,
+    "articleBinding": {
+      "kind": "materialized",
+      "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-16/site/src/vancouver-guides.json",
+      "slug": "dunbar-southlands-save-restore-outdoor-gas-sketch",
+      "payloadSHA256": "21ecebb1069d995567551efb5f5ab56092247bf71a7db7acb2d60003f09e9093"
+    },
+    "status": "mechanical-pass-visual-review-required",
+    "browser": "Installed Google Chrome through Playwright",
+    "devices": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "pageErrors": [],
+        "screenshots": [
+          "desktop-hero.png",
+          "desktop-article.png",
+          "desktop-blog-card.png",
+          "desktop-home-card.png",
+          "desktop-planner.png"
+        ],
+        "articleIdentity": {
+          "author": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "datePublished": "2026-12-16T17:12:05.034709+00:00",
+          "visibleByline": "Gasfitter.ca Editorial · 2026-12-16",
+          "authorLink": "https://www.gasfitter.ca/"
+        },
+        "featuredSHA256": "537ff8311802e2cd08f07d557a01f88f71a6bc4c5b1ee4c110f861aa31a092f8",
+        "articleMetadataAndDiscovery": true,
+        "planner": {
+          "summary": "Known input: 137,000 BTU/h. Longest entered route: 45.0 ft to Fictional retained furnace.",
+          "enteredNetworkFeet": 72,
+          "longestFeet": 45,
+          "knownBTUh": 137000,
+          "applianceRecords": 3,
+          "unknownApplianceInputs": 0,
+          "completeLoadKnown": true,
+          "unmeasuredBranches": 0,
+          "completeNetworkLengthKnown": true,
+          "addEditPositionControlsPassed": true,
+          "restore": {
+            "actualClearReloadFileInputAndReexportPassed": true,
+            "nodeCount": 5,
+            "nodesParentsRisesInputsCoordinatesMatch": true,
+            "projectContextNotesMatch": true,
+            "summary": "Known input: 137,000 BTU/h. Longest entered route: 45.0 ft to Fictional retained furnace.",
+            "backgroundFixture": "Owned Gasfitter icon; not a real property image",
+            "backgroundPresentBeforeSave": true,
+            "backgroundSerialized": false,
+            "backgroundPresentAfterRestore": false,
+            "scope": "Current entered example only, no sizing/pressure/capacity approval."
+          }
+        },
+        "status": "mechanical-pass-visual-review-required"
+      },
+      {
+        "name": "phone",
+        "width": 390,
+        "height": 844,
+        "pageErrors": [],
+        "screenshots": [
+          "phone-hero.png",
+          "phone-article.png",
+          "phone-blog-card.png",
+          "phone-home-card.png",
+          "phone-planner.png"
+        ],
+        "articleIdentity": {
+          "author": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "datePublished": "2026-12-16T17:12:05.034709+00:00",
+          "visibleByline": "Gasfitter.ca Editorial · 2026-12-16",
+          "authorLink": "https://www.gasfitter.ca/"
+        },
+        "featuredSHA256": "537ff8311802e2cd08f07d557a01f88f71a6bc4c5b1ee4c110f861aa31a092f8",
+        "articleMetadataAndDiscovery": true,
+        "planner": {
+          "summary": "Known input: 137,000 BTU/h. Longest entered route: 45.0 ft to Fictional retained furnace.",
+          "enteredNetworkFeet": 72,
+          "longestFeet": 45,
+          "knownBTUh": 137000,
+          "applianceRecords": 3,
+          "unknownApplianceInputs": 0,
+          "completeLoadKnown": true,
+          "unmeasuredBranches": 0,
+          "completeNetworkLengthKnown": true,
+          "addEditPositionControlsPassed": true,
+          "restore": {
+            "actualClearReloadFileInputAndReexportPassed": true,
+            "nodeCount": 5,
+            "nodesParentsRisesInputsCoordinatesMatch": true,
+            "projectContextNotesMatch": true,
+            "summary": "Known input: 137,000 BTU/h. Longest entered route: 45.0 ft to Fictional retained furnace.",
+            "backgroundFixture": "Owned Gasfitter icon; not a real property image",
+            "backgroundPresentBeforeSave": true,
+            "backgroundSerialized": false,
+            "backgroundPresentAfterRestore": false,
+            "scope": "Current entered example only, no sizing/pressure/capacity approval."
+          }
+        },
+        "status": "mechanical-pass-visual-review-required"
+      }
+    ],
+    "externalSubmission": false,
+    "realPropertyDataUsed": false,
+    "publicationClaim": false,
+    "visualJudgementRequired": true
+  },
+  "directHTTP": {
+    "checkedAt": "2026-12-16T17:18:48.963882+00:00",
+    "status": "pass",
+    "sourceCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
+    "deploymentId": "dpl_DUK2BUmoRvLUoNpBuhhUr5SCPXYP",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+        "sha256": "1c9c695db4e2a9b0e1839529d58f677cc3925de734efe03dc92864ffad04657a"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/dunbar-southlands-outdoor-sketch-restore-otto-wilde.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/dunbar-southlands-outdoor-sketch-restore-otto-wilde.jpg",
+        "sha256": "537ff8311802e2cd08f07d557a01f88f71a6bc4c5b1ee4c110f861aa31a092f8"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "55840cd61998e18d3f3f27b1c7a3c00b5ea07c3f5aaca6e330001a88df1eab7c"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "025f5d6a5f2ace0b19dce858a9643badca243c8102a0b7a233e19b8afbcf629f"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "ebb67799e7e80b6106fded424f65aebef66fe8e46d06e1c2f9e28a2fa999bde3"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "e177c57eac21ac49b65ad399aaf6e5b8baf2aede92d3a30877b2313415b94b07"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "1a2e9371e4654362ac2dac696aafc221028bc91228ea7f601c015d970df68c21"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "4623e2ebbaabdd99dc6610f80add5f8a6b5ab745ab6b375be6fa8d1525f45d8d"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "633a3776c3105c667d72b8b6cfd8b3d2b56dad7e67ee5d45fd986ffd540a0d76"
+      },
+      "internalSource0": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "internalSource9": {
+        "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+        "sha256": "a406dec11b8f65de2ba66564772123e3076de72812fe21eace4f218b37409c4c"
+      },
+      "internalSource10": {
+        "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "sha256": "91bed22078e70810e8633cfb0d433e4676ac34cfff51f4a38cd8f111806450ed"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+    "articlePublishedAt": "2026-12-16T17:12:05.034709+00:00",
+    "bodyWords": 2289,
+    "allBodyParagraphsPresent": 29,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 11,
+    "heroCardSocialIdentity": "same exact reviewed 1600x900 photograph bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
+      "builtAt": "2026-12-16T17:18:21.250Z"
+    },
+    "publisherSchema": {
+      "@type": "Organization",
+      "name": "Gasfitter.ca",
+      "url": "https://www.gasfitter.ca/"
+    },
+    "bylineScope": "Actual organization byline and schema author/publisher URL verified; no invented person or credentials."
+  },
+  "favicon": {
+    "checkedAt": "2026-12-16T17:19:08.184048+00:00",
+    "declaredUrl": "https://www.gasfitter.ca/icons/gasfitter-icon-48-v1.png",
+    "http": 200,
+    "decodedDimensions": [
+      48,
+      48
+    ],
+    "sha256": "ed5ca4138653b827f036cb61b445350b75990f347f62101586587d709de5faaf",
+    "visualReview": "Actual48x48 orangeflame on darkbackground viewed by solewriter; declaredproductionasset returned200."
+  },
+  "visualReview": {
+    "reviewer": "Existing Codex solewriter",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "observed": "Personally viewed selected photograph hero and homepage/journal cards, article opening and worked-example section, plus full planner at both viewport sizes. Subject remains visible; site label is legible. No horizontal page overflow; normal stackedphonecontrols. Existing stickyheader and floatingplannerCTA remain.",
+    "screenshots": [
+      {
+        "path": "evidence/browser-production/desktop-hero.png",
+        "sha256": "a8d7f5a62cd3cc8b3b8acd437eed21bb27725a2c0dc04ac9a552ac8bc5690c4e"
+      },
+      {
+        "path": "evidence/browser-production/phone-hero.png",
+        "sha256": "c0720e00b99037971817bdbaff3caa27d315ba80e0ec78b967f46cfe965f9295"
+      },
+      {
+        "path": "evidence/browser-production/desktop-blog-card.png",
+        "sha256": "b130359cce8e6f3aacb7f5474d5ca4d322453c2d4e5abe2875475f6f6dd8d321"
+      },
+      {
+        "path": "evidence/browser-production/phone-blog-card.png",
+        "sha256": "5a46455219b3e4cf5fa11b1d834dceecea8958eeea36b90f0c5a7b2571b64dc2"
+      },
+      {
+        "path": "evidence/browser-production/desktop-home-card.png",
+        "sha256": "cec394b093dfa12b88019e6a6bc26597b3a652a0631ca9756c0cc8fc8aea381d"
+      },
+      {
+        "path": "evidence/browser-production/phone-home-card.png",
+        "sha256": "f5f1c860e6c2ed0ea45638280de769d8a81dde214aeb733452fd8aa8c026975b"
+      },
+      {
+        "path": "evidence/browser-production/desktop-article-opening.png",
+        "sha256": "75d2c530398bed3845fabbe1cecbd96f5d8ad5d1d4bc42d4f457f8514c97d7e6"
+      },
+      {
+        "path": "evidence/browser-production/phone-article-opening.png",
+        "sha256": "562b4946e6147d5124dc9b38da12e7dc1cd79ed40be096fb61de820942fa63e6"
+      },
+      {
+        "path": "evidence/browser-production/desktop-worked-example.png",
+        "sha256": "5c5aa93b36f0d18c2c883903468260cc9f70591cd35e7277b87fa382342ba370"
+      },
+      {
+        "path": "evidence/browser-production/phone-worked-example.png",
+        "sha256": "277af9fc98f2cbb6265a32c556d0444e11dacd769c040ac69eb1f726c141be56"
+      },
+      {
+        "path": "evidence/browser-production/desktop-planner.png",
+        "sha256": "ba9b70584211e53d338fc421441885b349e92547fe45935270435cf8930557ca"
+      },
+      {
+        "path": "evidence/browser-production/phone-planner.png",
+        "sha256": "2db1c36de05d0c592dad48eab526df74f684a5e5dbe18790529c19dd9ad210f0"
+      }
+    ],
+    "limits": [
+      "Phone viewport emulation in installed Google Chrome; no physical touch-device claim.",
+      "No fullportfolio/oldarticle visual audit or independent unattended FourRoles proof inferred.",
+      "No live native socialnetwork crawler refresh tested; OG/Twitter metadata identity and decoded raster bytes verified."
+    ]
+  },
+  "plannerInteractions": "Both actual add/edit/position and saveJSON-clear-reload-restore-fileinput-reexport passed; entered137000BTUh,72ftuniquesections,45ftlongest only.",
+  "sourceCommitDeployment": {
+    "state": "READY",
+    "source": "git",
+    "project": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+    "team": "team_kTW4N3LZceZMmT95CWJpgwhM",
+    "aliasesVerified": [
+      "www.gasfitter.ca",
+      "gasfitter.ca"
+    ]
+  },
+  "publicationBoundary": "One scheduledCodex owner publication on actualPacificdate; no manualrecovery or independentnativepublisher claimed."
+}

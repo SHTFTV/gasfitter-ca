@@ -328,8 +328,11 @@
       "appliance": "natural-gas-bbq",
       "bodyWords": 2289,
       "url": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
-      "sourceState": "source-completion-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "published-production-verified",
+      "productionVerification": "passed",
+      "sourceCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
+      "deploymentId": "dpl_DUK2BUmoRvLUoNpBuhhUr5SCPXYP",
+      "verifiedAt": "2026-12-16T17:20:30.078939+00:00"
     }
   ],
   "queue": [
@@ -777,8 +780,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-16",
     "order": 27,
-    "outcome": "source-completion-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-16.json"
+    "outcome": "published-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-16.json",
+    "sourceCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
+    "deploymentId": "dpl_DUK2BUmoRvLUoNpBuhhUr5SCPXYP",
+    "verifiedAt": "2026-12-16T17:20:30.078939+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

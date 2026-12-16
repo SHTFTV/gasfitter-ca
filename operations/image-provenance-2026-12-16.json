@@ -33,8 +33,19 @@
   "copyRequest": {
     "text": "Please submit copies",
     "outboundDelivery": false,
-    "publicationUrlRecordedAfterRelease": true
+    "publicationUrlRecordedAfterRelease": true,
+    "publicationUrl": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+    "manufacturerReceiptVerified": false
   },
   "generatedFallbackUsed": false,
-  "sourceVisualReview": "Existing Codex writer viewed diagnostic1600x1067resampling of entire native source before crop; original bytes/hash retained."
+  "sourceVisualReview": "Existing Codex writer viewed diagnostic1600x1067resampling of entire native source before crop; original bytes/hash retained.",
+  "productionVerification": {
+    "checkedAt": "2026-12-16T17:20:30.078939+00:00",
+    "heroCardSocialSameSHA256": true,
+    "decodedDimensions": [
+      1600,
+      900
+    ],
+    "desktopPhoneSubjectAndLabelReviewed": true
+  }
 }

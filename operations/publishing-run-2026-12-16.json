@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-16",
-  "status": "source-completion-production-verification-pending",
+  "status": "published-production-verified",
   "automationId": "publish-daily-vancouver-gas-guide",
   "triggeredAt": "2026-12-16T17:02:15.854Z",
   "execution": "Actual scheduled Codex sole writer; no second publisher or separate native Four Roles runtime inferred.",
@@ -98,8 +98,21 @@
     }
   },
   "verification": {
-    "contentCommit": null,
-    "deploymentId": null,
-    "production": false
-  }
+    "contentCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
+    "deploymentId": "dpl_DUK2BUmoRvLUoNpBuhhUr5SCPXYP",
+    "production": true,
+    "proofRef": "operations/dec16-production-browser-evidence.json",
+    "desktopPhoneVisualReview": "pass within recordedscope",
+    "http200": true,
+    "bodyWords": 2289,
+    "faqSchemaPairs": 6,
+    "featuredImage1600x900": true,
+    "heroCardSocialIdentity": "Exact reviewed photograph SHA537ff8311802e2cd08f07d557a01f88f71a6bc4c5b1ee4c110f861aa31a092f8",
+    "plannerSaveRestoreAndTotals": "passed bothviewports",
+    "sitemapFeedInternalDiscovery": "passed",
+    "nativeRoles": "Four separate native worker/checker/supervisor/externalwatchdog receipts remain unverified; this scheduledCodexrun is distinct.",
+    "bing": "yellow; current APIkey unavailable, registration/sitemap/indexing unknown.",
+    "nextScheduledRun": "Not yet observed; existing daily schedule unchanged."
+  },
+  "verifiedAt": "2026-12-16T17:20:30.078939+00:00"
 }
