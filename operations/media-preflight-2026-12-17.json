@@ -1,0 +1,43 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-17",
+  "checkedAt": "2026-12-17T17:00:06.502Z",
+  "sourceHead": "5002903a863037dfa3875463559d747cd15e8027",
+  "sotBlob": "6f9969e8c3eaa9586872b1047a312d750e4dc3c6",
+  "latestPublished": {
+    "date": "2026-12-16",
+    "neighbourhood": "Dunbar-Southlands",
+    "applianceFamily": "natural-gas-bbq"
+  },
+  "preparedIndex": "Five indexed guides already published",
+  "skipped": [
+    {
+      "order": 7,
+      "reason": "Existing attempt limit reached; preserved canonical hold"
+    },
+    {
+      "order": 21,
+      "reason": "Current official Samsung, Electrolux and Speed Queen review did not establish a rights-cleared matching photograph and exact verified Canadian gas model. Previous LG/GE/Whirlpool/Maytag holds were rechecked in the prior run.",
+      "evidence": "evidence/gas-dryer-research.json",
+      "nextAttemptAt": "2026-12-17T18:00:06.502Z",
+      "leaseAttempted": false
+    },
+    {
+      "order": 24,
+      "reason": "Separate research found current Hayward brochure photos too small and Fluidra Canada press release lacks an eligible photo. Existing Raypak restriction retained. No fallback started."
+    },
+    {
+      "order": 30,
+      "reason": "Independent gas-dryer media research reached the same unresolved source and rights gate; no claim attempted."
+    }
+  ],
+  "selection": {
+    "order": 22,
+    "neighbourhood": "Downtown",
+    "applianceFamily": "gas-stove",
+    "slug": "downtown-commercial-gas-range-permit-authority",
+    "reason": "Different neighbourhood and appliance family, exact Canadian G36-6R natural-gas input and current jurisdiction evidence. Exact Garland imagery is restricted by manufacturer terms. Official NPS archival photo has asset-specific public domain rights and shows the commercial cookline/hood context; caption identifies the separate subject and geography."
+  },
+  "generationUsed": false,
+  "sourceHoldingPolicy": "Backoff records a preflight hold without adding an unsuccessful lease attempt."
+}
