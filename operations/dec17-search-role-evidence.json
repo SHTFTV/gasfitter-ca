@@ -810,5 +810,115 @@
     "generationAttempted": false,
     "charged": false,
     "mutations": false
+  },
+  "providerLogSupplement": {
+    "scope": "Read-only supplement for native scheduled runs from the 5002903 predecessor and Dec16 Dunbar release. This evidence has no Dec17 article coverage.",
+    "checkedAt": "2026-12-17T17:08:57.585338+00:00",
+    "predecessorSourceHead": "5002903a863037dfa3875463559d747cd15e8027",
+    "dec16ArticleCanonical": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+    "roles": [
+      {
+        "role": "visual-checker",
+        "runURL": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50088326253",
+        "status": "mechanical-pass-review-pending",
+        "loggedChecks": [
+          {
+            "logTimestamp": "2026-12-17T15:27:58.4690852Z",
+            "summary": {
+              "status": "mechanical-pass-review-pending",
+              "loadedHash": "b58d2506a656cf8220e2dd5ea6097ab9eaed46b8cc3bcef0694fefef7fca9a3c",
+              "checks": [
+                {
+                  "device": "desktop",
+                  "page": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+                  "status": "passed"
+                },
+                {
+                  "device": "desktop",
+                  "page": "https://www.gasfitter.ca/",
+                  "status": "passed"
+                },
+                {
+                  "device": "desktop",
+                  "page": "https://www.gasfitter.ca/blog/",
+                  "status": "passed"
+                },
+                {
+                  "device": "desktop",
+                  "page": "https://www.gasfitter.ca/gas-line-planner/",
+                  "status": "passed"
+                },
+                {
+                  "device": "phone",
+                  "page": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+                  "status": "passed"
+                },
+                {
+                  "device": "phone",
+                  "page": "https://www.gasfitter.ca/",
+                  "status": "passed"
+                },
+                {
+                  "device": "phone",
+                  "page": "https://www.gasfitter.ca/blog/",
+                  "status": "passed"
+                },
+                {
+                  "device": "phone",
+                  "page": "https://www.gasfitter.ca/gas-line-planner/",
+                  "status": "passed"
+                }
+              ],
+              "errors": []
+            }
+          }
+        ],
+        "archiveBodyRead": false,
+        "fullRoleAcceptanceVerified": false,
+        "remainingGap": "Mechanical checks passed across desktop and phone. Attributable review of this native run’s screenshots remains pending."
+      },
+      {
+        "role": "supervisor",
+        "runURL": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50087410497",
+        "status": "partial",
+        "loggedChecks": [
+          {
+            "logTimestamp": "2026-12-17T15:22:36.9089786Z",
+            "summary": {
+              "status": "partial",
+              "trigger": "schedule",
+              "runRef": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50087410497",
+              "checks": [
+                {
+                  "check": "publication",
+                  "status": "passed"
+                },
+                {
+                  "check": "sitemap",
+                  "status": "passed"
+                },
+                {
+                  "check": "feed",
+                  "status": "passed"
+                },
+                {
+                  "check": "source-runs",
+                  "status": "passed"
+                },
+                {
+                  "check": "status",
+                  "status": "passed"
+                }
+              ]
+            }
+          }
+        ],
+        "archiveBodyRead": false,
+        "fullRoleAcceptanceVerified": false,
+        "remainingGap": "Five observations passed. Stdout does not expose the loaded SOT hash or scoped Vercel deployment proof. The supervisor reports partial."
+      }
+    ],
+    "nativeWorker": "No new evidence in this supplement. Dec16 Codex publication remains the separately verified sole-writer execution.",
+    "externalWatchdog": "No new evidence in this supplement."
   }
 }

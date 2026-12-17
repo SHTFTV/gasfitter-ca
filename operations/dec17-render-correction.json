@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "checkedAt": "2026-12-17T17:11:15.475354+00:00",
-  "status": "correction-prepared",
+  "status": "production-verified",
   "url": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
   "initialSourceCommit": "2291efc99a8ee6cd28689174c5273881062011d0",
   "initialDeployment": "dpl_A6ufjjvZQi9ZdGQ4Q68PjRWJqn8n",
@@ -12,5 +12,18 @@
   "originalDesktopAndPhoneScreenshots": [
     "evidence/browser-initial-production/desktop-article-opening.png",
     "evidence/browser-initial-production/phone-article-opening.png"
-  ]
+  ],
+  "renderCommit": "962e478478bfcc8b4dc52be5fa3b72056bdb040e",
+  "deploymentId": "dpl_BWNcYoHRs5FtbhSF47DiSnn6WV7d",
+  "verifiedAt": "2026-12-17T17:13:56.133532+00:00",
+  "desktopAndPhoneLabelVerified": true,
+  "proofRef": "operations/dec17-production-browser-evidence.json",
+  "localRegression": {
+    "oldGuideCount": 29,
+    "priorAudienceLabelsPreserved": true,
+    "updatedGuideCount": 1,
+    "buildRoutes": 156,
+    "seoTestsPassed": 5,
+    "fixtureBasedTestSkipped": 1
+  }
 }

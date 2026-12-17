@@ -1,0 +1,296 @@
+{
+  "site": "gasfitter.ca",
+  "status": "pass",
+  "didRenderSourceCommit": "962e478478bfcc8b4dc52be5fa3b72056bdb040e",
+  "deploymentId": "dpl_BWNcYoHRs5FtbhSF47DiSnn6WV7d",
+  "checkedAt": "2026-12-17T17:13:56.133532+00:00",
+  "browserReceipt": {
+    "checkedAt": "2026-12-17T17:12:38.343Z",
+    "base": "https://www.gasfitter.ca",
+    "phase": "production",
+    "plannerOnly": false,
+    "articleBinding": {
+      "kind": "materialized",
+      "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-17/site/src/vancouver-guides.json",
+      "slug": "downtown-commercial-gas-range-permit-authority",
+      "payloadSHA256": "51503a35f0c2bc93d79293c606f51f23360df3da87cf5b3fb7ae4ec41652d368"
+    },
+    "status": "mechanical-pass-visual-review-required",
+    "browser": "Installed Google Chrome through Playwright",
+    "devices": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "pageErrors": [],
+        "screenshots": [
+          "desktop-article-opening.png",
+          "desktop-hero.png",
+          "desktop-worked-example.png",
+          "desktop-blog-card.png",
+          "desktop-home-card.png",
+          "desktop-planner.png"
+        ],
+        "articleIdentity": {
+          "author": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "datePublished": "2026-12-17T17:04:27.492505+00:00",
+          "visibleByline": "Gasfitter.ca Editorial · 2026-12-17",
+          "authorLink": "https://www.gasfitter.ca/"
+        },
+        "featuredSHA256": "43bb7b6874c92a34ec7be374e865a03cd65efab36a8ba02ad2eda9f37c64023e",
+        "articleMetadataAndDiscovery": true,
+        "planner": {
+          "summary": "Known input: 421,000 BTU/h. Longest entered route: 52.0 ft to Fictional retained water heater.",
+          "enteredNetworkFeet": 84,
+          "routesFt": [
+            42,
+            52,
+            34
+          ],
+          "longestFeet": 52,
+          "knownBTUh": 421000,
+          "addEditPositionControlsPassed": true,
+          "actualJSONExportPassed": true,
+          "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+        },
+        "status": "mechanical-pass-visual-review-required"
+      },
+      {
+        "name": "phone",
+        "width": 390,
+        "height": 844,
+        "pageErrors": [],
+        "screenshots": [
+          "phone-article-opening.png",
+          "phone-hero.png",
+          "phone-worked-example.png",
+          "phone-blog-card.png",
+          "phone-home-card.png",
+          "phone-planner.png"
+        ],
+        "articleIdentity": {
+          "author": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Gasfitter.ca",
+            "url": "https://www.gasfitter.ca/"
+          },
+          "datePublished": "2026-12-17T17:04:27.492505+00:00",
+          "visibleByline": "Gasfitter.ca Editorial · 2026-12-17",
+          "authorLink": "https://www.gasfitter.ca/"
+        },
+        "featuredSHA256": "43bb7b6874c92a34ec7be374e865a03cd65efab36a8ba02ad2eda9f37c64023e",
+        "articleMetadataAndDiscovery": true,
+        "planner": {
+          "summary": "Known input: 421,000 BTU/h. Longest entered route: 52.0 ft to Fictional retained water heater.",
+          "enteredNetworkFeet": 84,
+          "routesFt": [
+            42,
+            52,
+            34
+          ],
+          "longestFeet": 52,
+          "knownBTUh": 421000,
+          "addEditPositionControlsPassed": true,
+          "actualJSONExportPassed": true,
+          "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+        },
+        "status": "mechanical-pass-visual-review-required"
+      }
+    ],
+    "externalSubmission": false,
+    "realPropertyDataUsed": false,
+    "publicationClaim": false,
+    "visualJudgementRequired": true
+  },
+  "httpReceipt": {
+    "checkedAt": "2026-12-17T17:12:39.885118+00:00",
+    "status": "pass",
+    "sourceCommit": "962e478478bfcc8b4dc52be5fa3b72056bdb040e",
+    "deploymentId": "dpl_BWNcYoHRs5FtbhSF47DiSnn6WV7d",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+        "sha256": "5af673db5e646bd9b1dbb9e9cabf34172f5561324b7a5c5fd419cf17df73158e"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/downtown-commercial-gas-range-nps-kitchen.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/downtown-commercial-gas-range-nps-kitchen.jpg",
+        "sha256": "43bb7b6874c92a34ec7be374e865a03cd65efab36a8ba02ad2eda9f37c64023e"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "adcf45038fc84b629fb983f7e394aca2b54d74d0c397e0779e1c8cc72712f538"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "01d43f52087ade0d872b77a820bd9ed46cc5f5c5dd8577c9534cfc914496e9f8"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "f51525388a871431f6b98fae110d702c7c0efb6064c57502e2d9357307720e70"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "098438375d251bf8ac21170cf5929ff2e94a480b9f7fc659185134e74e1ae88e"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "7add47a1884848274620219ae07c4bdd67ed7f44a5230e1dab87802996963212"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "738a93edbc43f0810eebbf78a90d91eee5c2cae3b6b9260bca512dd7823a2e53"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "eb078b08c5a5e2a7019794cb9afdd90a8a2d1729a570c78afa94d3d9a062b824"
+      },
+      "internalSource12": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "internalSource13": {
+        "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "sha256": "1936bbbbd6b2943b2132006552b717c8c83b916a9d9a5e41160067261524f92c"
+      },
+      "internalSource14": {
+        "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+        "sha256": "e309b61f1ab65e83d1cb00180561ed28dad6da20b68f68e1430a925d3a3ee9f1"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+    "articlePublishedAt": "2026-12-17T17:04:27.492505+00:00",
+    "bodyWords": 2073,
+    "allBodyParagraphsPresent": 25,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 15,
+    "heroCardSocialIdentity": "same exact reviewed 1600x900 photograph bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "962e478478bfcc8b4dc52be5fa3b72056bdb040e",
+      "builtAt": "2026-12-17T17:12:12.155Z"
+    },
+    "publisherSchema": {
+      "@type": "Organization",
+      "name": "Gasfitter.ca",
+      "url": "https://www.gasfitter.ca/"
+    },
+    "bylineScope": "Actual organization byline and schema author/publisher URL verified; no invented person or credentials."
+  },
+  "visualReview": {
+    "scope": "Actual installed Chrome at 1440×1000 and 390×844. Reviewed corrected article openings, worked example, hero, home and journal cards, interactive planner. Hero and phone/card crops with identical snapshot bytes tie back to the prior observed live view. No width overflow or page errors.",
+    "commercialLabel": "COMMERCIAL PLANNING GUIDE",
+    "photograph": "Recognizable range and canopy with visible site label in reviewed crops. The archival foreground table is part of the original scene. Readable source caption and distinct Garland example.",
+    "screenshots": [
+      {
+        "path": "evidence/browser-production/desktop-article-opening.png",
+        "sha256": "8d6a4052172b23c59ed75816d37ea0786ec78714b821c5397322cdf90dcaad64",
+        "identicalToEarlierObservedSnapshot": false
+      },
+      {
+        "path": "evidence/browser-production/desktop-hero.png",
+        "sha256": "8e22b7811b08ae1adf07610ba4568fe33d50bfbfe5de8b764ed9ee6bcc47b395",
+        "identicalToEarlierObservedSnapshot": true
+      },
+      {
+        "path": "evidence/browser-production/desktop-worked-example.png",
+        "sha256": "a7634fc71d8b3bd56124529a8b118e4c47076ed95e105ec8b1d3650b6746ec28",
+        "identicalToEarlierObservedSnapshot": true
+      },
+      {
+        "path": "evidence/browser-production/desktop-blog-card.png",
+        "sha256": "d8c553a7aeeb3e860c6234b39ab10b17350987d1c4aaf19e0aa8371a1dc6b74d",
+        "identicalToEarlierObservedSnapshot": true
+      },
+      {
+        "path": "evidence/browser-production/desktop-home-card.png",
+        "sha256": "b8dff0e60ea352869869764b0ae4d6b394df8401dc563d584fc2d7044c6287fa",
+        "identicalToEarlierObservedSnapshot": false
+      },
+      {
+        "path": "evidence/browser-production/desktop-planner.png",
+        "sha256": "6b4a17c401de4cbddb3d0fd52ff528600994b641c4cf15802cc919c65523003b",
+        "identicalToEarlierObservedSnapshot": true
+      },
+      {
+        "path": "evidence/browser-production/phone-article-opening.png",
+        "sha256": "f2b7c4cc62342344e6369f73d85cd61f7edbf41628c144ff18fd159e0c15718f",
+        "identicalToEarlierObservedSnapshot": false
+      },
+      {
+        "path": "evidence/browser-production/phone-hero.png",
+        "sha256": "5fc8c1b038dc85abd281aa4097bd95c6d1059d5c9eaf99f60a1183c762345693",
+        "identicalToEarlierObservedSnapshot": true
+      },
+      {
+        "path": "evidence/browser-production/phone-worked-example.png",
+        "sha256": "00be92402bf0cb4dc3189fb32ad1a8e382fb0e82216b98ca9bfe7a525d66868e",
+        "identicalToEarlierObservedSnapshot": true
+      },
+      {
+        "path": "evidence/browser-production/phone-blog-card.png",
+        "sha256": "d5d0453f5605913ec6b6c869bd5695a7cb31a829eb71933badb24a9e7b585bd1",
+        "identicalToEarlierObservedSnapshot": true
+      },
+      {
+        "path": "evidence/browser-production/phone-home-card.png",
+        "sha256": "5f92bfcfd399d22963bb7636172e7a347b8e20a778f82861013f5b4e3a7e48b7",
+        "identicalToEarlierObservedSnapshot": true
+      },
+      {
+        "path": "evidence/browser-production/phone-planner.png",
+        "sha256": "5c5140e8be5acd9336c448e2affad83303c4f750b51df8f6a1264078005e2170",
+        "identicalToEarlierObservedSnapshot": true
+      }
+    ],
+    "limits": "Viewport emulation. No physical phone, native social crawler, live gas work or independent scheduled role acceptance measured."
+  },
+  "interaction": "Actual homepage and journal photo-link clicks landed on the exact article. Added, edited, repositioned and exported the illustrative branch record on each device.",
+  "initialSourceCommit": "2291efc99a8ee6cd28689174c5273881062011d0",
+  "initialDeploymentId": "dpl_A6ufjjvZQi9ZdGQ4Q68PjRWJqn8n"
+}

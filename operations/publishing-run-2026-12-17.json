@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-17",
-  "status": "source-completion-production-verification-pending",
+  "status": "published-production-verified",
   "automationId": "publish-daily-vancouver-gas-guide",
   "triggeredAt": "2026-12-17T16:55:58.072Z",
   "execution": "Existing Codex heartbeat sole writer. Scheduled publication proof and native role proof are scoped separately.",
@@ -123,8 +123,27 @@
     "previewRepair": "Share image metadata fixed and reverified before source publication."
   },
   "verification": {
-    "contentCommit": null,
-    "deploymentId": null,
-    "production": false
-  }
+    "contentCommit": "2291efc99a8ee6cd28689174c5273881062011d0",
+    "initialDeployment": "dpl_A6ufjjvZQi9ZdGQ4Q68PjRWJqn8n",
+    "reviewedSourceCommit": "962e478478bfcc8b4dc52be5fa3b72056bdb040e",
+    "deploymentId": "dpl_BWNcYoHRs5FtbhSF47DiSnn6WV7d",
+    "production": true,
+    "proofRef": "operations/dec17-production-browser-evidence.json",
+    "bodyWords": 2073,
+    "desktopPhoneVisualReview": "pass within recorded scope",
+    "image1600x900AndExactHeroCardSocialIdentity": true,
+    "faqSchemaPairs": 6,
+    "indexFeedSitemapAndInternalLinks": "passed",
+    "planner": {
+      "longestEnteredFt": 52,
+      "uniqueEnteredSectionsFt": 84,
+      "enteredBTUh": 421000,
+      "actualAddsEditsPositionAndExport": "passed both viewports"
+    },
+    "bing": "Yellow, Bing Webmaster API key absent from GSC Wizard.",
+    "roles": "Scheduled Codex sole writer completed. Predecessor native checker and supervisor commands executed with partial acceptance. Native worker and independent watchdog current evidence still pending.",
+    "connectedHosting": "Existing Git production deployment aliases verified",
+    "nextScheduledRunObserved": false
+  },
+  "verifiedAt": "2026-12-17T17:13:56.133532+00:00"
 }

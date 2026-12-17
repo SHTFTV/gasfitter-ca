@@ -343,8 +343,12 @@
       "appliance": "commercial-range",
       "bodyWords": 2073,
       "url": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
-      "sourceState": "source-completion-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "published-production-verified",
+      "productionVerification": "passed",
+      "sourceCommit": "2291efc99a8ee6cd28689174c5273881062011d0",
+      "reviewedSourceCommit": "962e478478bfcc8b4dc52be5fa3b72056bdb040e",
+      "deploymentId": "dpl_BWNcYoHRs5FtbhSF47DiSnn6WV7d",
+      "verifiedAt": "2026-12-17T17:13:56.133532+00:00"
     }
   ],
   "queue": [
@@ -796,8 +800,12 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-17",
     "order": 22,
-    "outcome": "source-completion-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-17.json"
+    "outcome": "published-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-17.json",
+    "sourceCommit": "2291efc99a8ee6cd28689174c5273881062011d0",
+    "reviewedSourceCommit": "962e478478bfcc8b4dc52be5fa3b72056bdb040e",
+    "deploymentId": "dpl_BWNcYoHRs5FtbhSF47DiSnn6WV7d",
+    "verifiedAt": "2026-12-17T17:13:56.133532+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

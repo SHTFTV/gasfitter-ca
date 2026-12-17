@@ -57,5 +57,16 @@
   },
   "publishedCaption": "NPS Photo, U.S. National Park Service. Archival dining-hall kitchen at Prince William Forest Park, Virginia. The article’s Garland G36-6R is documented separately. Cropped and labelled by Gasfitter.ca. No claim to original U.S. Government works.",
   "fallbackGenerationUsed": false,
-  "ownerPolicy": "Official manufacturer photo preferred. The exact Garland image is restricted; this rights-cleared public-agency archive is the actual editorial context photo."
+  "ownerPolicy": "Official manufacturer photo preferred. The exact Garland image is restricted; this rights-cleared public-agency archive is the actual editorial context photo.",
+  "publishedURL": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+  "productionVerification": {
+    "checkedAt": "2026-12-17T17:13:56.133532+00:00",
+    "sameExactDecodedPhotoUsedByHeroCardsAndSocial": true,
+    "decodedDimensions": [
+      1600,
+      900
+    ],
+    "approvedDerivativeSHA256": "43bb7b6874c92a34ec7be374e865a03cd65efab36a8ba02ad2eda9f37c64023e",
+    "role": "Actual desktop and phone check by existing Codex sole writer"
+  }
 }
