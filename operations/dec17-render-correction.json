@@ -1,0 +1,16 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-17T17:11:15.475354+00:00",
+  "status": "correction-prepared",
+  "url": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+  "initialSourceCommit": "2291efc99a8ee6cd28689174c5273881062011d0",
+  "initialDeployment": "dpl_A6ufjjvZQi9ZdGQ4Q68PjRWJqn8n",
+  "finding": "Production opening showed the shared homeowner eyebrow above the commercial range headline.",
+  "change": "Use COMMERCIAL PLANNING GUIDE when existing appliance is commercial-range. That field occurs only on the new guide.",
+  "articlePayloadChanged": false,
+  "newPublications": 0,
+  "originalDesktopAndPhoneScreenshots": [
+    "evidence/browser-initial-production/desktop-article-opening.png",
+    "evidence/browser-initial-production/phone-article-opening.png"
+  ]
+}
