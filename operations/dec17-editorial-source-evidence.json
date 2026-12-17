@@ -1,0 +1,186 @@
+{
+  "scope": "Same-day municipal, provincial, utility, exact Canadian manufacturer and photo verification",
+  "technicalReview": {
+    "checkedAt": "2026-12-17T16:59:49.856707+00:00",
+    "order": 22,
+    "model": "Garland G36-6R natural gas, six open burners and standard oven",
+    "sources": {
+      "product": "https://www.garland-group.com/products/ranges/restaurant-range/g36-6-g-series-36-open-burner-range",
+      "cutSheet": "https://assets.welbilt.com/asset/790dc3ee-5275-4b99-8f1c-3258ee99cf35/8069_GAR_Spec_G36_RestaurantRange.pdf",
+      "manual": "https://assets.welbilt.com/asset/7a577d09-e4d0-4eb8-94e3-b921a842b3cd/G_GMD_OM_RANGESGSERIES_4523104.pdf",
+      "BCRegulation": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004",
+      "cityGas": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+      "technicalSafetyBC": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction",
+      "cityVentilationFire": "https://vancouver.ca/doing-business/building-permit-for-restaurant-kitchen-ventilation.aspx"
+    },
+    "technical": {
+      "ratingBtuPerHour": 236000,
+      "ratingBasis": "Cut sheet 8069C June 2026 p2 explicit total natural-gas input, Canadian sales and Mississauga manufacturer. Manual PDF p10 agrees. Six 33000 top burners plus 38000 oven cross-check.",
+      "caveats": "Cut-sheet ratings are shown up to 2000 ft (610 m); specify higher altitude. Equipment is not approved for residential use. Avoid propane rating; older total and new generic component values should not be combined or substituted for supplied unit rating."
+    },
+    "regulatory": "Section 23(b) requires both service meter pressure ≤14.0 kPa gauge and total load for that meter ≤120 kW for City installation permitting at non-detached premises. City directs out-of-scope gas installations to TSBC. A qualified same-meter 421000 BTU/h would exceed the City load threshold. Verify exact meter grouping and connected equipment; separate City building, ventilation and fire protection scope remains relevant, particularly for cooking that produces smoke or grease-laden vapours.",
+    "example": {
+      "sharedFt": 22,
+      "rangeRouteFt": 42,
+      "waterHeaterRouteFt": 52,
+      "unitHeaterRouteFt": 34,
+      "distinctFt": 84,
+      "exampleKnownInputBtuPerHour": 421000
+    },
+    "draftReview": {
+      "sha256": "122750a9ac0b99afb7b7993cab7b924d281a35f1dcf1db376876d45f34866860",
+      "bodyWords": 2072,
+      "faqCount": 6,
+      "status": "bounded_pass_with_source_precision_corrections",
+      "corrections": [
+        "Add current manufacturer cut sheet 8069C as primary commercial-model input source; include documented altitude rating basis and omit old propane number in natural-gas example.",
+        "Add BC Laws section 23 and use 14.0 kPa gauge wording in article and FAQ.",
+        "Garland Canada product URL was not accessible in official reader; use reachable current Garland official product page and the Canadian-address linked cut sheet if direct verification fails. The legacy Canadian-hosted manual is readable and has table on p5; current product-linked manual has it on PDF p10."
+      ],
+      "remainingChecks": "Root handles materialization, image rights/branding, and production rendering."
+    }
+  },
+  "directReads": {
+    "checkedAt": "2026-12-17T17:01:15.503696+00:00",
+    "responses": [
+      {
+        "name": "NPS asset record",
+        "url": "https://npgallery.nps.gov/AssetDetail/2b959eb9-1dd8-b71c-07cf-14f3aa559ec7",
+        "status": 504,
+        "final": "https://npgallery.nps.gov/AssetDetail/2b959eb9-1dd8-b71c-07cf-14f3aa559ec7"
+      },
+      {
+        "name": "NPS policy",
+        "url": "https://www.nps.gov/aboutus/disclaimer.htm",
+        "status": 200,
+        "final": "https://www.nps.gov/aboutus/disclaimer.htm",
+        "type": "text/html;charset=UTF-8",
+        "bytes": 38448,
+        "sha256": "22a45f3db2dad4253d4eba7c6535206865df4f8ec47e01e17823baf77765eb7b",
+        "rangeModelText": false
+      },
+      {
+        "name": "Garland Canada",
+        "url": "https://www.garlandcanada.ca/product/fam_qzdpxd",
+        "status": 404,
+        "final": "https://www.garlandcanada.ca/product/fam_qzdpxd"
+      },
+      {
+        "name": "Garland product",
+        "url": "https://www.garland-group.com/products/ranges/restaurant-range/g36-6-g-series-36-open-burner-range",
+        "status": 200,
+        "final": "https://www.garland-group.com/products/ranges/restaurant-range/g36-6-g-series-36-open-burner-range",
+        "type": "text/html; charset=utf-8",
+        "bytes": 245977,
+        "sha256": "5073712d0f43769872ae118002ca1d8887c7c8c4002b362aec528039ba7013b9",
+        "rangeModelText": true
+      },
+      {
+        "name": "Garland current manual",
+        "url": "https://assets.welbilt.com/asset/7a577d09-e4d0-4eb8-94e3-b921a842b3cd/G_GMD_OM_RANGESGSERIES_4523104.pdf",
+        "status": 200,
+        "final": "https://assets.welbilt.com/asset/7a577d09-e4d0-4eb8-94e3-b921a842b3cd/G_GMD_OM_RANGESGSERIES_4523104.pdf",
+        "type": "application/pdf",
+        "bytes": 3843313,
+        "sha256": "5cee89c167844efe8021e1b2f926dc1661c6f46e766bc0d2dc1fec7a6471c588",
+        "rangeModelText": false
+      }
+    ]
+  },
+  "sourceAndAssetRefresh": {
+    "checkedAt": "2026-12-17T17:03:39.442210+00:00",
+    "results": [
+      {
+        "key": "detail",
+        "url": "https://npgallery.nps.gov/AssetDetail/2b959eb9-1dd8-b71c-07cf-14f3aa559ec7",
+        "status": 200,
+        "final": "https://npgallery.nps.gov/AssetDetail/2b959eb9-1dd8-b71c-07cf-14f3aa559ec7",
+        "bytes": 30149,
+        "sha256": "e8d7c80d1894b1e6d019141eb92eba248d012dce92e9ea3f77a1d6bd0173dbcc",
+        "rightsVerified": true
+      },
+      {
+        "key": "archiveOriginal",
+        "url": "https://npgallery.nps.gov/GetAsset/2B959EB9-1DD8-B71C-07CF14F3AA559EC7/original.jpg",
+        "status": 200,
+        "final": "https://npgallery.nps.gov/GetAsset/2B959EB9-1DD8-B71C-07CF14F3AA559EC7/original.jpg",
+        "bytes": 876615,
+        "sha256": "264615ed5b0a40bf771e88089f66b3493e5e2f06552d4553dd79d27b00107418"
+      },
+      {
+        "key": "spec",
+        "url": "https://assets.welbilt.com/asset/790dc3ee-5275-4b99-8f1c-3258ee99cf35/8069_GAR_Spec_G36_RestaurantRange.pdf",
+        "status": 200,
+        "final": "https://assets.welbilt.com/asset/790dc3ee-5275-4b99-8f1c-3258ee99cf35/8069_GAR_Spec_G36_RestaurantRange.pdf",
+        "bytes": 915351,
+        "sha256": "134822bcb80d2aadba22434fc9469ca9b4de3862dbe3097a4d55222f54ac645e"
+      },
+      {
+        "key": "southCambie",
+        "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "status": 200,
+        "final": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/",
+        "bytes": 30537,
+        "sha256": "91bed22078e70810e8633cfb0d433e4676ac34cfff51f4a38cd8f111806450ed"
+      },
+      {
+        "key": "grandview",
+        "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+        "status": 200,
+        "final": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/",
+        "bytes": 27007,
+        "sha256": "a406dec11b8f65de2ba66564772123e3076de72812fe21eace4f218b37409c4c"
+      }
+    ]
+  },
+  "policyLoad": {
+    "site": "gasfitter.ca",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-17T16:55:58.072Z",
+    "sourceHead": "5002903a863037dfa3875463559d747cd15e8027",
+    "siteSot": {
+      "blob": "6f9969e8c3eaa9586872b1047a312d750e4dc3c6",
+      "revision": 5,
+      "approved": true
+    },
+    "operatingStandard": {
+      "blob": "b02fbbf173864ce07b10790e8864b2ed56083203",
+      "source": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+      "version": 2,
+      "qualityVersion": 1
+    },
+    "branding": {
+      "blob": "d82a583e1ae856fa1e3f3eb067fb5ef4f39b8b9a",
+      "source": "https://github.com/SHTFTV/markett-ca/blob/main/docs/portfolio-branding.md"
+    },
+    "scope": "Actual read by scheduled Codex sole writer, 2,000-word post requirement and existing cadence. This is a manual review within the scheduled run, with native role runtime receipts tracked independently."
+  },
+  "finalMaterialization": {
+    "draftSHA256": "122750a9ac0b99afb7b7993cab7b924d281a35f1dcf1db376876d45f34866860",
+    "selectedOrder": 22,
+    "articleSlug": "downtown-commercial-gas-range-permit-authority",
+    "qualifyingBodyWords": 2073,
+    "countScope": "ASCII-letter-containing whitespace tokens in intro and main body paragraphs only",
+    "paragraphs": 25,
+    "sections": 10,
+    "FAQPairs": 6,
+    "matchedPhotoSHA256": "43bb7b6874c92a34ec7be374e865a03cd65efab36a8ba02ad2eda9f37c64023e",
+    "initialPriorArticleCount": 29,
+    "priorArticlesUnchanged": true,
+    "materializationCorrections": [
+      "Answer permit issuer and thresholds immediately, with statutory gauge units",
+      "Replace Canadian product link returning 404 with current manufacturer Canadian-region listing and current manual",
+      "Cite verified June 2026 cut sheet and altitude condition",
+      "Add supported Downtown context, exact source and U.S. government attribution notice",
+      "Make planner link purpose and qualified assessment clear"
+    ]
+  },
+  "planner": {
+    "sharedFt": 22,
+    "rangeFt": 42,
+    "retainedWaterHeaterFt": 52,
+    "retainedUnitHeaterFt": 34,
+    "distinctEnteredFt": 84,
+    "knownInputBtuh": 421000
+  },
+  "limits": "Fictional scenario, no measured site or installation, capacity and pipe sizing not approved."
+}

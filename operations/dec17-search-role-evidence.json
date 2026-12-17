@@ -1,0 +1,814 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-17",
+  "checkedAt": "2026-12-17T17:04:02.262629+00:00",
+  "sourceHead": "5002903a863037dfa3875463559d747cd15e8027",
+  "scope": "Current read-only search provider, public Command Center retrieval attempt and native role evidence. No changes to public files, accounts, leases, timers or search settings.",
+  "operationally_complete": false,
+  "latestRetainedVerifiedPublication": {
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T17:12:05.034709+00:00",
+    "title": "Reopening an Outdoor-Kitchen Gas Plan in Dunbar-Southlands? Save the Records Before You Restore the Sketch",
+    "slug": "dunbar-southlands-save-restore-outdoor-gas-sketch",
+    "neighbourhood": "Dunbar-Southlands",
+    "appliance": "natural-gas-bbq",
+    "bodyWords": 2289,
+    "url": "https://www.gasfitter.ca/dunbar-southlands-save-restore-outdoor-gas-sketch/",
+    "sourceState": "published-production-verified",
+    "productionVerification": "passed",
+    "sourceCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
+    "deploymentId": "dpl_DUK2BUmoRvLUoNpBuhhUr5SCPXYP",
+    "verifiedAt": "2026-12-16T17:20:30.078939+00:00"
+  },
+  "sharedStandard": {
+    "canonicalURL": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "currentBlobFromSoleWriter": "b02fbbf173864ce07b10790e8864b2ed56083203",
+    "retainedPolicyBytesSHA256": "5da17426f00b2c16f15a28416e9efbe75ff96377b3df14e7988af198be5ee78c",
+    "retainedGitBlobMatchesCurrent": true,
+    "scope": "Manual policy reference on this review; not a fresh native role adoption receipt. Existing daily post minimum2000; new-build cadence defaults do not reset this site."
+  },
+  "search": {
+    "gsc": {
+      "color": "green",
+      "status": "current-authenticated-read-success",
+      "property": "sc-domain:gasfitter.ca",
+      "ownershipInventory": {
+        "kind": "sites",
+        "isError": false,
+        "observedAt": "2026-12-17T16:59:12.864Z",
+        "parsed": true,
+        "keys": [
+          "kind",
+          "title",
+          "columns",
+          "rows",
+          "emptyText",
+          "dashboardLimit",
+          "sortedBy",
+          "sortOrder"
+        ],
+        "rows": [
+          {
+            "siteUrl": "http://gasfitter.ca/",
+            "property": "http://gasfitter.ca/",
+            "permissionLevel": "siteOwner",
+            "readable": true,
+            "activated": false,
+            "inactiveReason": "not_shown",
+            "gscScope": "full",
+            "dataSource": "GSC",
+            "connectedAt": "2026-09-29T22:59:35.404054+00:00"
+          },
+          {
+            "siteUrl": "https://gasfitter.ca/",
+            "property": "https://gasfitter.ca/",
+            "permissionLevel": "siteOwner",
+            "readable": true,
+            "activated": false,
+            "inactiveReason": "not_shown",
+            "gscScope": "full",
+            "dataSource": "GSC",
+            "connectedAt": "2026-09-29T22:59:35.404054+00:00"
+          },
+          {
+            "siteUrl": "sc-domain:gasfitter.ca",
+            "property": "sc-domain:gasfitter.ca",
+            "permissionLevel": "siteOwner",
+            "readable": true,
+            "activated": true,
+            "gscScope": "full",
+            "dataSource": "GSC",
+            "connectedAt": "2026-09-29T22:59:35.404054+00:00"
+          }
+        ]
+      },
+      "tool": "GSC Wizard get_site_summary and list_sitemaps, with list_sites for ownership",
+      "metrics": {
+        "current": {
+          "clicks": 67,
+          "impressions": 13918,
+          "ctr": 0.48139100445466304,
+          "avgPosition": 26.820592039086076
+        },
+        "previous": {
+          "clicks": 54,
+          "impressions": 11676,
+          "ctr": 0.4624871531346352,
+          "avgPosition": 26.60954093867763
+        },
+        "deltas": {
+          "clicks": 13,
+          "impressions": 2242,
+          "ctrPoints": 0.018903851320027865,
+          "positionDelta": 0.2110511004084472
+        },
+        "range": {
+          "startDate": "2026-11-17",
+          "endDate": "2026-12-14",
+          "days": 28
+        },
+        "comparison": {
+          "startDate": "2026-10-20",
+          "endDate": "2026-11-16"
+        },
+        "dataMaturity": {
+          "firstIncompleteDate": "2026-12-16",
+          "settledThrough": "2026-12-15",
+          "dateBasis": "America/Los_Angeles",
+          "source": "gsc-api-metadata",
+          "probe": {
+            "searchType": "web",
+            "startDate": "2026-12-08",
+            "endDate": "2026-12-17",
+            "dataState": "all"
+          }
+        },
+        "dataSource": "api",
+        "settledThrough": "2026-12-15"
+      },
+      "canonicalSitemap": {
+        "path": "https://www.gasfitter.ca/sitemap.xml",
+        "lastSubmitted": "2026-12-13T00:30:34.523Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-13T00:30:35.420Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "156",
+            "indexed": null
+          }
+        ]
+      },
+      "historicalOtherSitemapEntries": [
+        {
+          "path": "http://gasfitter.ca/sitemap-pt-page-2018-03.xml",
+          "lastSubmitted": "2018-03-15T18:02:19.753Z",
+          "isPending": false,
+          "isSitemapsIndex": false,
+          "lastDownloaded": "2026-12-09T14:00:44.099Z",
+          "warnings": "8",
+          "errors": "1"
+        },
+        {
+          "path": "http://gasfitter.ca/sitemap.xml",
+          "lastSubmitted": "2011-10-05T16:13:44.448Z",
+          "isPending": false,
+          "isSitemapsIndex": false,
+          "type": "sitemap",
+          "lastDownloaded": "2026-12-16T16:01:06.219Z",
+          "warnings": "6",
+          "errors": "0",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "159",
+              "indexed": null
+            }
+          ]
+        },
+        {
+          "path": "http://www.gasfitter.ca/sitemap.xml",
+          "lastSubmitted": "2011-10-21T19:31:32.458Z",
+          "isPending": false,
+          "isSitemapsIndex": true,
+          "lastDownloaded": "2023-07-08T03:56:14.010Z",
+          "warnings": "12",
+          "errors": "1",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "0",
+              "indexed": null
+            }
+          ]
+        },
+        {
+          "path": "https://gasfitter.ca/sitemap_index.xml",
+          "lastSubmitted": "2026-09-24T22:41:26.248Z",
+          "isPending": false,
+          "isSitemapsIndex": true,
+          "lastDownloaded": "2026-12-12T22:31:16.011Z",
+          "warnings": "0",
+          "errors": "0",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "156",
+              "indexed": null
+            }
+          ]
+        },
+        {
+          "path": "https://www.gasfitter.ca/sitemap_index.xml",
+          "lastSubmitted": "2026-09-26T17:39:57.570Z",
+          "isPending": false,
+          "isSitemapsIndex": true,
+          "lastDownloaded": "2026-12-14T18:29:01.775Z",
+          "warnings": "0",
+          "errors": "0",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "156",
+              "indexed": null
+            }
+          ]
+        }
+      ],
+      "sitewideIndexedPages": null,
+      "indexingBoundary": "Processed sitemap/submitted URLs and ownership do not establish indexed page count. Current metrics window ends Dec14; provider maturity separately settles through Dec15."
+    },
+    "bing": {
+      "color": "yellow",
+      "status": "setup-pending-api-key-not-configured",
+      "toolResult": {
+        "kind": "bing",
+        "isError": false,
+        "observedAt": "2026-12-17T16:59:12.866Z",
+        "parsed": true,
+        "keys": [
+          "notConfigured",
+          "hint",
+          "dataSource"
+        ],
+        "notConfigured": true,
+        "hint": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+        "dataSource": "bing",
+        "matchingSites": []
+      },
+      "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "ownershipVerified": null,
+      "sitemapAcceptance": null,
+      "indexedPages": null,
+      "retainedAccountInventory": {
+        "listed": true,
+        "checkedAt": "2026-12-09T05:27:33.566Z",
+        "scope": "Inspected signed-in Bing account selector only; absence is not global absence",
+        "status": "authenticated-ui-listed"
+      },
+      "blockingPublication": false,
+      "scope": "No API key for this property in GSC Wizard. Prior signed-in account listing does not prove present ownership or indexing."
+    }
+  },
+  "commandCenter": {
+    "url": "https://markett-ca.vercel.app/api/command-center-status",
+    "currentRowVerified": true,
+    "color": "observed",
+    "automaticReviewRejection": {
+      "action": "Vercel connector fetch of the Command Center status endpoint",
+      "reason": "This fetch can create or reuse a temporary share link that could expose Command Center data externally; that disclosure was not specifically authorized.",
+      "shareLinkCreated": false
+    },
+    "saferPublicRead": {
+      "request": "Existing public unauthenticated HTTPS GET; no share-link creation or credentials",
+      "firstAttempt": "Execution environment DNS resolution denied/unavailable (URLError Errno8).",
+      "approvedRetry": "Response body reached the bounded12MB read. JSON ended inside a string at byte11994764; no current row parsed.",
+      "siteOutageClaim": false,
+      "whyNoFurtherAttempt": "Tool-host delegate pool saturated; coordinator instructed no further requests after essential bounded evidence."
+    },
+    "retainedPriorEvidence": {
+      "url": "https://markett-ca.vercel.app/api/command-center-status",
+      "assembledAt": "2026-12-16T17:03:58.403Z",
+      "freshAssemblyNotFreshUnderlyingProof": true
+    },
+    "rowColumnsOrValuationChanged": false,
+    "recovery": {
+      "checkedAt": "2026-12-17T17:07:12.828308+00:00",
+      "url": "https://markett-ca.vercel.app/api/command-center-status",
+      "httpStatus": 200,
+      "rowPath": "rows.26",
+      "assemblyTimestamps": {
+        "assembledAt": "2026-12-17T17:07:14.437Z"
+      },
+      "articleScope": "Dec16 Dunbar guide",
+      "boundedBytesSHA256": "44236e72794874eedb02d4c9a8783d4884e878c62fa397cb4b7f53ffce7fd868",
+      "latestPublicationVerifiedAt": "2026-12-17T17:07:13.054Z",
+      "fourRolesProbeCheckedAt": "2026-12-15T21:15:16.885Z",
+      "scope": "The exact Gasfitter row observed predecessor article and dated role probe; central fields and valuation untouched."
+    }
+  },
+  "fourRoles": {
+    "visual-checker": {
+      "nativeScheduledExecutionVerified": true,
+      "fullRoleAcceptanceVerified": false,
+      "provider": "GitHub Actions",
+      "event": "schedule",
+      "matchingExecutionHead": "5002903a863037dfa3875463559d747cd15e8027",
+      "runId": 50088326253,
+      "runURL": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50088326253",
+      "actualCompletedJob": {
+        "role": "visual-checker",
+        "runId": 50088326253,
+        "kind": "jobs",
+        "observedAt": "2026-12-17T17:00:43.596Z",
+        "isError": false,
+        "keys": [
+          "jobs"
+        ],
+        "jobs": [
+          {
+            "id": 154427405236,
+            "name": "inspect",
+            "status": "completed",
+            "conclusion": "success",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2
+              },
+              {
+                "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3
+              },
+              {
+                "name": "Run npm install --global pnpm@11.25.0",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4
+              },
+              {
+                "name": "Run pnpm --dir operations/visual install --ignore-workspace --frozen-lockfile --ignore-scripts",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5
+              },
+              {
+                "name": "Run cd operations/visual && npx playwright install --with-deps chromium",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6
+              },
+              {
+                "name": "Run cd operations/visual && node check.mjs",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7
+              },
+              {
+                "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8
+              },
+              {
+                "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 15
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 16
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17
+              }
+            ]
+          }
+        ]
+      },
+      "artifactMetadata": {
+        "role": "visual-checker",
+        "runId": 50088326253,
+        "kind": "artifacts",
+        "observedAt": "2026-12-17T17:00:43.597Z",
+        "isError": false,
+        "keys": [
+          "artifacts"
+        ],
+        "artifacts": [
+          {
+            "id": 17133112154,
+            "name": "gasfitter-visual-50088326253",
+            "size_in_bytes": 2097346,
+            "expired": false,
+            "created_at": "2026-12-17T15:28:00Z",
+            "updated_at": "2026-12-17T15:28:00Z",
+            "expires_at": "2027-01-16T15:27:58Z",
+            "digest": "sha256:1ebea34f64c2f7c0da1165896e21c8268c3221008c7903639d15493562fbc7ab",
+            "workflow_run": {
+              "id": 50088326253,
+              "repository_id": 1386235609,
+              "head_repository_id": 1386235609,
+              "head_branch": "main",
+              "head_sha": "5002903a863037dfa3875463559d747cd15e8027"
+            }
+          }
+        ]
+      },
+      "artifactCreatedAt": "2026-12-17T15:28:00Z",
+      "observerHeadMatchesArtifact": true,
+      "scope": "Scheduled Playwright checker command and artifact upload actually succeeded. Existing checker status is mechanical-pass-review-pending on successful execution; no attributable visual judgement for this artifact verified.",
+      "receiptBodyAndSotHashObserved": false,
+      "detailGap": "Artifact metadata verified; artifact JSON/screenshots not retrieved/inspected. Job-log read was blocked by code-mode host delegate saturation; no proof inferred from the missing log."
+    },
+    "supervisor": {
+      "nativeScheduledExecutionVerified": true,
+      "fullRoleAcceptanceVerified": false,
+      "provider": "GitHub Actions",
+      "event": "schedule",
+      "matchingExecutionHead": "5002903a863037dfa3875463559d747cd15e8027",
+      "runId": 50087410497,
+      "runURL": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50087410497",
+      "actualCompletedJob": {
+        "role": "supervisor",
+        "runId": 50087410497,
+        "kind": "jobs",
+        "observedAt": "2026-12-17T17:00:43.598Z",
+        "isError": false,
+        "keys": [
+          "jobs"
+        ],
+        "jobs": [
+          {
+            "id": 154424159483,
+            "name": "inspect",
+            "status": "completed",
+            "conclusion": "success",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2
+              },
+              {
+                "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3
+              },
+              {
+                "name": "Run node scripts/publisher-lease.test.mjs",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4
+              },
+              {
+                "name": "Run node scripts/supervise.mjs",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5
+              },
+              {
+                "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6
+              },
+              {
+                "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13
+              }
+            ]
+          }
+        ]
+      },
+      "artifactMetadata": {
+        "role": "supervisor",
+        "runId": 50087410497,
+        "kind": "artifacts",
+        "observedAt": "2026-12-17T17:00:43.598Z",
+        "isError": false,
+        "keys": [
+          "artifacts"
+        ],
+        "artifacts": [
+          {
+            "id": 17130589879,
+            "name": "gasfitter-supervisor-50087410497",
+            "size_in_bytes": 2470,
+            "expired": false,
+            "created_at": "2026-12-17T15:22:37Z",
+            "updated_at": "2026-12-17T15:22:37Z",
+            "expires_at": "2027-01-16T15:22:37Z",
+            "digest": "sha256:dc828ccf05612e2161dc79a981324d457b9ef8cb232033a52fbd3e592f40b8ab",
+            "workflow_run": {
+              "id": 50087410497,
+              "repository_id": 1386235609,
+              "head_repository_id": 1386235609,
+              "head_branch": "main",
+              "head_sha": "5002903a863037dfa3875463559d747cd15e8027"
+            }
+          }
+        ]
+      },
+      "artifactCreatedAt": "2026-12-17T15:22:37Z",
+      "observerHeadMatchesArtifact": true,
+      "scope": "Scheduled read-only supervisor command and artifact upload actually succeeded. Existing supervisor checks public publication/feed/sitemap/status and GitHub run observations; its successful receipt remains partial and does not verify deployment through a scoped provider integration.",
+      "receiptBodyAndSotHashObserved": false,
+      "detailGap": "Artifact metadata verified; artifact JSON/screenshots not retrieved/inspected. Job-log read was blocked by code-mode host delegate saturation; no proof inferred from the missing log."
+    },
+    "worker": {
+      "nativeScheduledExecutionVerified": false,
+      "fullRoleAcceptanceVerified": false,
+      "actualCodexScheduledPublication": {
+        "status": "published-production-verified",
+        "article": {
+          "slug": "dunbar-southlands-save-restore-outdoor-gas-sketch",
+          "title": "Reopening an Outdoor-Kitchen Gas Plan in Dunbar-Southlands? Save the Records Before You Restore the Sketch",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T17:12:05.034709+00:00",
+          "neighbourhood": "Dunbar-Southlands",
+          "appliance": "natural-gas-bbq",
+          "bodyWordCount": 2289
+        },
+        "verification": {
+          "contentCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
+          "deploymentId": "dpl_DUK2BUmoRvLUoNpBuhhUr5SCPXYP",
+          "production": true,
+          "proofRef": "operations/dec16-production-browser-evidence.json",
+          "desktopPhoneVisualReview": "pass within recordedscope",
+          "http200": true,
+          "bodyWords": 2289,
+          "faqSchemaPairs": 6,
+          "featuredImage1600x900": true,
+          "heroCardSocialIdentity": "Exact reviewed photograph SHA537ff8311802e2cd08f07d557a01f88f71a6bc4c5b1ee4c110f861aa31a092f8",
+          "plannerSaveRestoreAndTotals": "passed bothviewports",
+          "sitemapFeedInternalDiscovery": "passed",
+          "nativeRoles": "Four separate native worker/checker/supervisor/externalwatchdog receipts remain unverified; this scheduledCodexrun is distinct.",
+          "bing": "yellow; current APIkey unavailable, registration/sitemap/indexing unknown.",
+          "nextScheduledRun": "Not yet observed; existing daily schedule unchanged."
+        },
+        "sourceReceipt": "operations/publishing-run-2026-12-16.json"
+      },
+      "gap": "Existing Codex schedule, lease/source publication and browser proof are separate from a native unattended cloud publishing worker/provider execution."
+    },
+    "independent-watchdog": {
+      "nativeScheduledExecutionVerified": false,
+      "fullRoleAcceptanceVerified": false,
+      "proofAt": null,
+      "gap": "No current external independent proof of both worker and supervisor silence detection, actual canary/incident delivery and verified recovery in inspected records."
+    }
+  },
+  "nativeProviderRunLookup": {
+    "kind": "scheduledRuns",
+    "isError": false,
+    "observedAt": "2026-12-17T16:59:12.867Z",
+    "parsed": true,
+    "keys": [
+      "workflow_runs"
+    ],
+    "head": "5002903a863037dfa3875463559d747cd15e8027",
+    "event": "schedule",
+    "count": 4,
+    "runs": [
+      {
+        "id": 50088326253,
+        "name": "Gasfitter independent visual checker",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 50087410497,
+        "name": "Gasfitter read-only supervisor",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 50011917532,
+        "name": "Gasfitter independent visual checker",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 50009627714,
+        "name": "Gasfitter read-only supervisor",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "currentNativeRoleSummary": "Two actual native scheduled monitoring roles observed executing, checker and supervisor, each only partially accepted. Native worker and independent watchdog still unverified. This does not change existing sole-writer ownership or operational completion.",
+  "falEvidence": "evidence/fal-runtime-refresh.json",
+  "mutations": false,
+  "falReadOnly": {
+    "site": "gasfitter.ca",
+    "checkedAt": "2026-12-17T17:04:02.262629+00:00",
+    "sourceHead": "5002903a863037dfa3875463559d747cd15e8027",
+    "status": "site-scoped-fal-runtime-endpoint-budget-unverified",
+    "scope": "Canonical checkout and supported authenticated Vercel project metadata only; no private env files or credential values read. No workarounds, configuration, model call or spend.",
+    "projectMetadata": {
+      "kind": "project",
+      "isError": false,
+      "observedAt": "2026-12-17T16:59:12.866Z",
+      "parsed": true,
+      "keys": [
+        "result"
+      ],
+      "project": {
+        "id": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+        "name": "gasfitter-ca",
+        "framework": "vite",
+        "updatedAt": 1797478511594,
+        "createdAt": 1790278972248
+      },
+      "repository": null
+    },
+    "nonDecryptedEnvironmentMetadata": {
+      "kind": "env",
+      "isError": false,
+      "observedAt": "2026-12-17T16:59:12.866Z",
+      "parsed": true,
+      "keys": [
+        "result"
+      ],
+      "envCount": 0,
+      "environmentKeys": [],
+      "decrypt": false
+    },
+    "connectorMetadata": {
+      "kind": "connections",
+      "isError": true,
+      "observedAt": "2026-12-17T16:59:12.866Z",
+      "parsed": true,
+      "keys": [
+        "error",
+        "cliFallback",
+        "error_code"
+      ],
+      "error": {
+        "status": 404,
+        "code": "not_found",
+        "message": "Vercel API request failed (404: not_found). Connector Project not found."
+      },
+      "connectionCount": null,
+      "connections": null
+    },
+    "integrationMetadata": {
+      "kind": "integrations",
+      "isError": true,
+      "observedAt": "2026-12-17T16:59:12.866Z",
+      "parsed": true,
+      "keys": [
+        "error",
+        "cliFallback",
+        "error_code"
+      ],
+      "error": {
+        "status": 403,
+        "code": "forbidden",
+        "message": "Vercel API request failed (403: forbidden). You don't have permission to list the integration configuration."
+      },
+      "configurationCount": null,
+      "falMatchingConfigurations": null
+    },
+    "sourceScan": {
+      "textFiles": 186,
+      "hits": [
+        {
+          "file": "operations/dec16-editorial-source-evidence.json",
+          "line": 181,
+          "terms": [
+            "fal"
+          ]
+        },
+        {
+          "file": "operations/dec16-editorial-source-evidence.json",
+          "line": 191,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "file": "operations/dec16-editorial-source-evidence.json",
+          "line": 198,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "file": "operations/dec16-editorial-source-evidence.json",
+          "line": 205,
+          "terms": [
+            "FAL"
+          ]
+        },
+        {
+          "file": "operations/dec16-editorial-source-evidence.json",
+          "line": 212,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "file": "operations/dec16-editorial-source-evidence.json",
+          "line": 219,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "file": "operations/dec16-editorial-source-evidence.json",
+          "line": 223,
+          "terms": [
+            "Fal",
+            "Flux"
+          ]
+        },
+        {
+          "file": "operations/dec16-editorial-source-evidence.json",
+          "line": 271,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "file": "operations/dec16-editorial-source-evidence.json",
+          "line": 280,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "file": "operations/downtown-media-hold-2026-12-15.json",
+          "line": 7,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "file": "operations/media-eligibility-2026-12-15.json",
+          "line": 145,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "file": "operations/media-eligibility-2026-12-15.json",
+          "line": 319,
+          "terms": [
+            "FAL"
+          ]
+        },
+        {
+          "file": "operations/media-preflight-2026-12-16.json",
+          "line": 26,
+          "terms": [
+            "Fal"
+          ]
+        },
+        {
+          "file": "operations/strathcona-media-hold-2026-12-15.json",
+          "line": 22,
+          "terms": [
+            "Fal"
+          ]
+        }
+      ],
+      "finding": "Hits are retained hold/proof prose, not a runnable Fal submission/polling path, approved model or budget."
+    },
+    "verifiedConnection": false,
+    "approvedEndpoint": null,
+    "approvedGasfitterBudgetUSD": null,
+    "exactLimits": [
+      "Visible project keys0 does not prove absence in other approved stores.",
+      "Connector metadata404: Connector Project not found. Integration inventory403: current connection cannot list integration configurations.",
+      "No authorized Gasfitter Fal account/dashboard or budget proof established. IAM-only key/US12 cap excluded."
+    ],
+    "secretValuesRead": false,
+    "decryptRequested": false,
+    "generationAttempted": false,
+    "charged": false,
+    "mutations": false
+  }
+}

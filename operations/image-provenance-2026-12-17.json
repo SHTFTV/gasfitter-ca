@@ -1,0 +1,61 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-17T17:04:27.492505+00:00",
+  "source": {
+    "originalURL": "https://npgallery.nps.gov/GetAsset/2B959EB9-1DD8-B71C-07CF14F3AA559EC7/original.jpg",
+    "assetRecord": "https://npgallery.nps.gov/AssetDetail/2b959eb9-1dd8-b71c-07cf-14f3aa559ec7",
+    "policy": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "sourceCredit": "NPS Photo, U.S. National Park Service",
+    "assetConstraints": "Public domain:Full Granting Rights",
+    "assetCopyrightNotice": "Permission must be secured from the individual copyright owners to reproduce any copyrighted materials contained within this website. Digital assets without any copyright restrictions are public domain.",
+    "commercialAcknowledgement": "No claim to original U.S. Government works. No NPS mark or endorsement.",
+    "localOriginal": "nps-commercial-kitchen-original.jpg",
+    "dimensions": [
+      1600,
+      1080
+    ],
+    "sha256": "264615ed5b0a40bf771e88089f66b3493e5e2f06552d4553dd79d27b00107418",
+    "subject": "Archival dining-hall kitchen, Prince William Forest Park, Virginia. Gas range and canopy visibly central; prep counter obscures lower range. Editorial context only, not the Garland G36-6R, not a local installation, and not an example of current approval."
+  },
+  "sourceRecordRefresh": {
+    "key": "detail",
+    "url": "https://npgallery.nps.gov/AssetDetail/2b959eb9-1dd8-b71c-07cf-14f3aa559ec7",
+    "status": 200,
+    "final": "https://npgallery.nps.gov/AssetDetail/2b959eb9-1dd8-b71c-07cf-14f3aa559ec7",
+    "bytes": 30149,
+    "sha256": "e8d7c80d1894b1e6d019141eb92eba248d012dce92e9ea3f77a1d6bd0173dbcc",
+    "rightsVerified": true
+  },
+  "originalRefresh": {
+    "key": "archiveOriginal",
+    "url": "https://npgallery.nps.gov/GetAsset/2B959EB9-1DD8-B71C-07CF14F3AA559EC7/original.jpg",
+    "status": 200,
+    "final": "https://npgallery.nps.gov/GetAsset/2B959EB9-1DD8-B71C-07CF14F3AA559EC7/original.jpg",
+    "bytes": 876615,
+    "sha256": "264615ed5b0a40bf771e88089f66b3493e5e2f06552d4553dd79d27b00107418"
+  },
+  "derivative": {
+    "sourceDimensions": [
+      1600,
+      1080
+    ],
+    "finalDimensions": [
+      1600,
+      900
+    ],
+    "crop": {
+      "left": 0,
+      "top": 96,
+      "width": 1600,
+      "height": 900
+    },
+    "sourceSHA256": "264615ed5b0a40bf771e88089f66b3493e5e2f06552d4553dd79d27b00107418",
+    "finalSHA256": "43bb7b6874c92a34ec7be374e865a03cd65efab36a8ba02ad2eda9f37c64023e",
+    "bytes": 210977,
+    "image": "/images/downtown-commercial-gas-range-nps-kitchen.jpg",
+    "operations": "Native crop and typography overlay only. No upscaling, generation, retouching or object replacement."
+  },
+  "publishedCaption": "NPS Photo, U.S. National Park Service. Archival dining-hall kitchen at Prince William Forest Park, Virginia. The article’s Garland G36-6R is documented separately. Cropped and labelled by Gasfitter.ca. No claim to original U.S. Government works.",
+  "fallbackGenerationUsed": false,
+  "ownerPolicy": "Official manufacturer photo preferred. The exact Garland image is restricted; this rights-cleared public-agency archive is the actual editorial context photo."
+}

@@ -1,0 +1,139 @@
+{
+  "checkedAt": "2026-12-17T17:06:23.278Z",
+  "base": "http://127.0.0.1:8795",
+  "phase": "preview",
+  "plannerOnly": false,
+  "articleBinding": {
+    "kind": "materialized",
+    "path": "/Users/shtftv/Documents/Codex/2026-11-09/build-hvacr-news/work/gas-daily-2026-12-17/site/src/vancouver-guides.json",
+    "slug": "downtown-commercial-gas-range-permit-authority",
+    "payloadSHA256": "51503a35f0c2bc93d79293c606f51f23360df3da87cf5b3fb7ae4ec41652d368"
+  },
+  "status": "mechanical-pass-visual-review-required",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        "desktop-article-opening.png",
+        "desktop-hero.png",
+        "desktop-worked-example.png",
+        "desktop-blog-card.png",
+        "desktop-home-card.png",
+        "desktop-planner.png"
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-17T17:04:27.492505+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-17",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "43bb7b6874c92a34ec7be374e865a03cd65efab36a8ba02ad2eda9f37c64023e",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 421,000 BTU/h. Longest entered route: 52.0 ft to Fictional retained water heater.",
+        "enteredNetworkFeet": 84,
+        "routesFt": [
+          42,
+          52,
+          34
+        ],
+        "longestFeet": 52,
+        "knownBTUh": 421000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-pass-visual-review-required"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        "phone-article-opening.png",
+        "phone-hero.png",
+        "phone-worked-example.png",
+        "phone-blog-card.png",
+        "phone-home-card.png",
+        "phone-planner.png"
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-17T17:04:27.492505+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-17",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "43bb7b6874c92a34ec7be374e865a03cd65efab36a8ba02ad2eda9f37c64023e",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 421,000 BTU/h. Longest entered route: 52.0 ft to Fictional retained water heater.",
+        "enteredNetworkFeet": 84,
+        "routesFt": [
+          42,
+          52,
+          34
+        ],
+        "longestFeet": 52,
+        "knownBTUh": 421000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-pass-visual-review-required"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": true,
+  "actualVisualReview": {
+    "reviewer": "Existing Codex sole writer",
+    "checkedAt": "2026-12-17T17:07:49.769619+00:00",
+    "scope": "Viewed hero and journal card at desktop 1440×1000 and phone 390×844. Range, canopy and Gasfitter.ca label visible. Archived yellow cast and foreground table kept as source context.",
+    "screenshots": [
+      {
+        "file": "desktop-hero.png",
+        "sha256": "c7ff787c6d5023aaf5aed08395632a6745c44c3a9061a3296868402e186d0b82"
+      },
+      {
+        "file": "phone-hero.png",
+        "sha256": "5fc8c1b038dc85abd281aa4097bd95c6d1059d5c9eaf99f60a1183c762345693"
+      },
+      {
+        "file": "desktop-blog-card.png",
+        "sha256": "7e8ab8a642dc214c23ccbc2e0e5d50b70d35d1c915fe504688afec0f490b5417"
+      },
+      {
+        "file": "phone-blog-card.png",
+        "sha256": "17fc6ad02bf50efdfcfd0fdd30bbc0eaf9d51e4cd7413cdbb30722841f9facdb"
+      }
+    ]
+  },
+  "preflightRepair": {
+    "finding": "First preview used the default generated share image",
+    "repair": "Set existing useOriginalImage field and native provenance dimensions. Rebuilt and verified exact hero/card/social identity before publishing."
+  }
+}

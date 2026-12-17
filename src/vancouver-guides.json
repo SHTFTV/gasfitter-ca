@@ -1,5 +1,216 @@
 [
   {
+    "slug": "downtown-commercial-gas-range-permit-authority",
+    "title": "Who Issues the Gas Permit for a Commercial Range in Downtown Vancouver?",
+    "description": "Prepare a Downtown Vancouver commercial gas-range enquiry with the individual meter, connected load, recorded pressure and separate kitchen permit questions.",
+    "neighbourhood": "Downtown",
+    "appliance": "commercial-range",
+    "intent": "commercial-gas-range-permit-authority-handoff-meter-pressure-connected-load",
+    "contentOrigin": "Original educational guide. Route and retained appliance figures are fictional. The Garland Canada product rating and National Park Service commercial-kitchen photo illustrate separate facts.",
+    "intro": [
+      "The City of Vancouver can issue a gas installation permit for a commercial natural-gas range in Downtown Vancouver when the individual meter delivers 14.0 kPa gauge or less and its total connected load is 120 kW or less. The City directs commercial cases above either threshold to Technical Safety BC. Ask a licensed gas contractor to confirm the meter, delivery pressure and all connected equipment before filing. The utility and the City’s kitchen, fire protection and building teams review separate questions.",
+      "A useful first enquiry identifies the operator, the scope of the proposed change, the equipment records and the person who can provide reliable building information. The fictional example below demonstrates why a range that looks straightforward on paper can lead to a different permit question once retained equipment on the same meter is counted. It does not describe a real Downtown restaurant or establish that an installation can proceed."
+    ],
+    "sections": [
+      {
+        "heading": "Identify the change before choosing an application",
+        "paragraphs": [
+          "Describe whether the operator proposes to retain, add, replace, relocate or remove equipment. Put the range model in one line and the proposed work in another. A change described loosely as replacing a stove could involve a different appliance rating, an additional piece of equipment left connected, or a route that crosses an area the operator cannot access. A clear description gives the contractor enough context to separate an assessment visit from possible installation work.",
+          "For instance, an operator taking over an existing restaurant could identify a candidate range and request records for the equipment that came with the premises. That does not establish that the old gas work was permitted, that the planned cooking activity is covered, or that the former tenant's service arrangements still apply. List those questions rather than resolving them by inference. The useful outcome of the first exchange is an agreed scope and named evidence owners, even if the permit authority is still pending. The City identifies Downtown as its primary business district, with residential communities nearby. When the restaurant is in a shared building, start with the manager’s records for the specific premises and serving meter."
+        ]
+      },
+      {
+        "heading": "Read the City and provincial jurisdiction rules together",
+        "paragraphs": [
+          "For premises other than fully detached dwellings, the City of Vancouver and Technical Safety BC describe the municipal natural-gas permit boundary using both meter pressure and total connected load. The City describes its side as meter pressure of 14.0 kPa gauge, approximately 2 psig, or less and total connected load of 120 kW, shown as 409,600 BTU per hour, or less. It directs commercial cases above either threshold to Technical Safety BC. For the commercial situation discussed here, a load below the cutoff does not settle the issue if the delivery pressure is above the stated limit.",
+          "These are authority thresholds, not design targets. They do not state how much gas is available at a particular meter or how a branch should be sized. Record which published boundary the contractor used and the facts it depended on. If a meter serves more equipment than the operator initially listed, or the pressure record does not identify its point of reference, have the contractor confirm the applicable authority before filing. Do not borrow the rules for detached houses or assume they apply to restaurant tenancies.",
+          "Use the 120 kW boundary and the 409,600 BTU per hour equivalent displayed on the current City and Technical Safety BC jurisdiction pages. Older or other explanatory documents may round the figures differently. If a verified record is close to the boundary, keep its original units and ask the contractor or authority to confirm how to apply the published rule. A permit issuer decision also does not establish whether the proposed contractor is qualified for the work; Technical Safety BC explains that it still oversees contractor licensing in delegated municipalities."
+        ]
+      },
+      {
+        "heading": "Identify the relevant meter without guessing the building layout",
+        "paragraphs": [
+          "Ask the property representative for records that connect the premises and equipment schedule to the relevant meter. A tenancy address identifies where the enquiry starts; it does not prove that the supplying meter serves only one suite. In a fictional building with several tenants, the operator may know which range is proposed but not whether another connected appliance belongs to their suite, a common area or a different service. Mark that gap and explain who could resolve it.",
+          "Treat a meter photograph, utility record and old drawing as separate pieces of evidence. A label may identify a device without saying what the piping supplies today. An old drawing may show the intended arrangement without recording subsequent changes. Protect meter and account identifiers from unnecessary public sharing. Ask the manager to identify the appropriate access contact and arrange authorized access for a qualified person. Do not enter locked rooms or disturb gas equipment to settle a record question."
+        ]
+      },
+      {
+        "heading": "Assemble a load schedule with a status for each entry",
+        "paragraphs": [
+          "Create a short equipment list that distinguishes existing confirmed, existing unconfirmed, proposed and planned removal. Record the source of each claimed input: an exact manufacturer manual, a verified rating plate or an older schedule that still needs reconciliation. Keep separate fuel variants separate. A row for a planned removal can identify a decision still to be made; it is not a reason to deduct an appliance that may remain connected. Ask the contractor how the existing and proposed lists should be treated for the authority review.",
+          "Record missing values plainly. A blank alongside an entry can mean the rating is unknown, whereas a missing row hides the existence of the equipment entirely. A better handoff might say a water heater appears on the building schedule, its meter assignment is unresolved, and the manager is finding a more recent record. This prevents people from mistaking a subtotal for an inventory of everything the relevant service supplies.",
+          "For a simple comparison, prepare an as-found list and a proposed-after-work list. Suppose an old range will be taken out when a new one goes in, but the operator has not decided whether another appliance stays. Show the two range entries in their proper phases and leave the other appliance flagged. This lets the assessor identify which assumptions affect the review, and it prevents someone reading the file from treating alternative arrangements as equipment intended to run together."
+        ]
+      },
+      {
+        "heading": "Copy the official range rating with the model and fuel",
+        "paragraphs": [
+          "Garland lists the G36-6R as a 36-inch G-series range with six open burners and a standard oven. The June 2026 Canadian cut sheet and the linked installation and operation manual both give 236,000 BTU per hour as the model’s total natural-gas input. The cut sheet states that its ratings apply up to 2,000 feet (610 metres) in elevation. For an actual enquiry, ask the contractor to confirm the supplied nameplate, fuel and current documentation. The rating applies to commercial equipment.",
+          "For an actual enquiry, retain the full model designation, fuel and applicable document alongside the rating. If the model has been selected but the physical unit has not been received, describe the manufacturer figure as a proposed equipment record. If an existing plate or supplied unit differs, preserve both sources and flag the conflict for the contractor to resolve. A buyer's description such as a six-burner range is useful for identifying the equipment class but cannot establish which row of the manual applies."
+        ]
+      },
+      {
+        "heading": "Walk through a fictional threshold comparison",
+        "paragraphs": [
+          "Suppose a proposed natural-gas G36-6R is being considered for a fictitious commercial meter that also serves a retained water heater and a retained unit heater. The Garland manual supplies 236,000 BTU per hour for the proposed range. The other two figures are invented for teaching: 90,000 and 95,000 BTU per hour respectively. The stated list therefore totals 421,000 BTU per hour. If the described same-meter assignment and full connected load were confirmed in a real case, that would exceed the City's stated 409,600 BTU per hour commercial boundary and point to the Technical Safety BC permit route.",
+          "The same calculation cannot tell you that those three items are the only connected loads, or that any proposed removal is already complete. In this example the delivery pressure is unknown and deliberately left blank. A different verified set of equipment could move the total below the load boundary, at which point the pressure condition would still matter. The takeaway is to keep the facts supporting the jurisdiction choice attached to the load list instead of copying the example outcome onto a different property."
+        ]
+      },
+      {
+        "heading": "Record the shared section and the longest complete route",
+        "paragraphs": [
+          "In the same fictional example, enter a 22-foot common section from the meter to a junction. The range branch is 18 feet plus a 2-foot rise, for a complete entered route of 42 feet. The water-heater branch is 27 feet plus a 3-foot rise, for a route of 52 feet. The unit-heater branch adds 12 feet, giving 34 feet. Counting each distinct entered section once gives 84 feet. The longest entered route is to the water heater even though the range has the largest entered appliance input.",
+          "Use the linked Gasfitter.ca sketch planner to enter each measured section, connect each branch and mark unverified lengths or inputs as unknown. A drawing provides a place to record where each value came from, such as an old plan or a contractor’s measurement. The planner adds the lengths and known inputs you enter. A licensed contractor deals with pressure loss, pipe sizing, permit jurisdiction and installation feasibility using verified equipment and site records."
+        ]
+      },
+      {
+        "heading": "Keep utility coordination separate from regulatory authority",
+        "paragraphs": [
+          "The permit threshold is easy to mistake for a service limit because both conversations use load and pressure. FortisBC's service upgrade process asks for the gas fitter's details, the required delivery pressure and the total load when the fitter needs a meter exchange for a significant increase in use. That is a utility coordination process. It is separate from establishing which organization issues a gas installation permit and from the contractor's assessment of the installation itself.",
+          "When the property records are incomplete, make a question list instead of proposing an upgrade. Ask who can obtain the current supply record, what meter the request refers to, and who will contact the utility if the contractor identifies a need. Do not infer available capacity from a label, combine different pressure locations, or use a flow marking as an unqualified conversion to appliance input. In a leased space, establish who is authorized to coordinate the service conversation before directing correspondence to a utility account holder."
+        ]
+      },
+      {
+        "heading": "Check the kitchen review independently of the gas permit",
+        "paragraphs": [
+          "A new range can also raise questions about how the premises and cooking operation were approved. The City's commercial kitchen guidance addresses ventilation and fire protection, including changes to equipment, menus and cooking that produces smoke or grease-laden vapours. It explains the building permit process for the relevant systems and flags development approval where a new building or a space without a previous commercial kitchen is involved. For the actual site, ask the appropriate City contacts which review applies; don't design around a conclusion reached from the gas permit boundary.",
+          "A current equipment schedule, a short description of the proposed menu or operations, and existing approval records can make those separate inquiries more useful. For example, a landlord's permission for a range delivery does not establish that the existing hood and protection systems are approved for the proposed cooking. The gas contractor can describe their work and boundaries; the operator and authorized property representative can coordinate the other professionals or authorities. Ask each party what evidence they need and whether the answer depends on the final operating scope."
+        ]
+      },
+      {
+        "heading": "Hand off the questions and close the loop on the records",
+        "paragraphs": [
+          "Send one brief with the proposed model and fuel, the existing and proposed equipment lists, applicable source documents, the meter assignment evidence, known pressure details and a list of unresolved questions. Identify who can authorize access and who will keep the permit records. Ask the licensed contractor to confirm which authority applies and distinguish the assessment, permit application, utility contact and any later work. If the equipment selection or scope changes after that confirmation, ask whether the authority or permit records need to be revisited.",
+          "The featured image is a National Park Service photograph of the dining-hall kitchen at Prince William Forest Park in Virginia. The agency describes its ten-burner gas stove and industrial kitchen equipment. It illustrates the commercial-kitchen context, not the Garland model, a Vancouver restaurant or work that has been assessed for this article. The actual enquiry should rely on its own records and professional decisions. Keep the final handoff and any official correspondence together so a future operator can see what was established and which questions remained open.",
+          "A useful reply could distinguish four things: the information received, the facts still to be checked, the organization expected to issue the gas permit and the scope of any separate approval inquiry. If a verbal answer is conditional on the load schedule, label it that way in the handoff. An application number, submitted scope and completed review are different records; retain what actually exists rather than replacing them all with a note that says permits sorted."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who issues the gas permit for a Downtown Vancouver commercial range?",
+        "answer": "Confirm the meter delivery pressure and total connected load with the licensed contractor. The City describes municipal jurisdiction for natural-gas premises in this category at 14.0 kPa gauge or less and 120 kW or less; commercial cases above either threshold are directed to Technical Safety BC."
+      },
+      {
+        "question": "Does the proposed range rating decide who issues the permit?",
+        "answer": "No. The relevant total is the connected load on the individual commercial meter. Retained equipment and unresolved meter assignments may affect the assessment, and the pressure criterion is separate."
+      },
+      {
+        "question": "Where does the Garland example input come from?",
+        "answer": "Garland’s June 2026 Canadian cut sheet and current G-series manual list a total natural-gas input of 236,000 BTU per hour for the G36-6R. The two retained appliance inputs in the worked example are fictional."
+      },
+      {
+        "question": "Does the example exceed the City’s published commercial load threshold?",
+        "answer": "The arithmetic is 421,000 BTU per hour, above the published 409,600 figure. In a real case, confirm the meter assignment and complete connected load before applying the boundary. The calculation does not establish capacity or feasibility."
+      },
+      {
+        "question": "Is a gas permit enough to start a restaurant kitchen change?",
+        "answer": "Do not assume so. The City separately regulates matters such as kitchen ventilation and fire protection, and the property’s approved use and the scope of the change can affect other approvals. Confirm each applicable process before proceeding."
+      },
+      {
+        "question": "Is the photograph the Garland range or a Downtown Vancouver project?",
+        "answer": "Neither. The featured image comes from the U.S. National Park Service and shows its dining-hall kitchen at Prince William Forest Park, Virginia. It illustrates a commercial kitchen; the Canadian Garland input is documented separately."
+      }
+    ],
+    "sources": [
+      {
+        "label": "City of Vancouver: Downtown neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/downtown.aspx"
+      },
+      {
+        "label": "City of Vancouver: gas permits and authority",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "BC Gas Safety Regulation, section 23",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23"
+      },
+      {
+        "label": "Technical Safety BC: jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction"
+      },
+      {
+        "label": "Technical Safety BC: gas installation permits",
+        "url": "https://www.technicalsafetybc.ca/technologies/gas/installation-permits"
+      },
+      {
+        "label": "City of Vancouver: restaurant kitchen ventilation and fire protection",
+        "url": "https://vancouver.ca/doing-business/building-permit-for-restaurant-kitchen-ventilation.aspx"
+      },
+      {
+        "label": "FortisBC: upgrade your natural gas service",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "Garland: G36-6 restaurant range, Canadian product listing",
+        "url": "https://www.garland-group.com/products/ranges/restaurant-range/g36-6-g-series-36-open-burner-range"
+      },
+      {
+        "label": "Welbilt: June 2026 Garland G36 Canadian cut sheet",
+        "url": "https://assets.welbilt.com/asset/790dc3ee-5275-4b99-8f1c-3258ee99cf35/8069_GAR_Spec_G36_RestaurantRange.pdf"
+      },
+      {
+        "label": "Garland: current G-series installation and operation manual, PDF page 10",
+        "url": "https://assets.welbilt.com/asset/7a577d09-e4d0-4eb8-94e3-b921a842b3cd/G_GMD_OM_RANGESGSERIES_4523104.pdf"
+      },
+      {
+        "label": "National Park Service: Kitchen Area of the Dining Hall photograph",
+        "url": "https://npgallery.nps.gov/AssetDetail/2b959eb9-1dd8-b71c-07cf-14f3aa559ec7"
+      },
+      {
+        "label": "U.S. National Park Service: original archival kitchen photograph",
+        "url": "https://npgallery.nps.gov/GetAsset/2B959EB9-1DD8-B71C-07CF14F3AA559EC7/original.jpg"
+      },
+      {
+        "label": "Gasfitter.ca: gas-line sketch planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "Related: South Cambie gas pressure records",
+        "url": "https://www.gasfitter.ca/south-cambie-stove-gas-line-pressure-records/"
+      },
+      {
+        "label": "Related: Grandview-Woodland BBQ and range input records",
+        "url": "https://www.gasfitter.ca/grandview-woodland-bbq-range-equipment-input-records/"
+      }
+    ],
+    "image": "/images/downtown-commercial-gas-range-nps-kitchen.jpg",
+    "imageAlt": "Archival U.S. National Park Service photograph of a commercial gas cookline and canopy in the Prince William Forest Park dining-hall kitchen in Virginia.",
+    "imageCredit": "NPS Photo, U.S. National Park Service. Archival dining-hall kitchen at Prince William Forest Park, Virginia. The article’s Garland G36-6R is documented separately. Cropped and labelled by Gasfitter.ca. No claim to original U.S. Government works.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageProvenance": {
+      "sourceUrl": "https://npgallery.nps.gov/GetAsset/2B959EB9-1DD8-B71C-07CF14F3AA559EC7/original.jpg",
+      "sourcePage": "https://npgallery.nps.gov/AssetDetail/2b959eb9-1dd8-b71c-07cf-14f3aa559ec7",
+      "originalDimensions": [
+        1600,
+        1080
+      ],
+      "derivativeDimensions": [
+        1600,
+        900
+      ],
+      "credit": "NPS Photo, U.S. National Park Service",
+      "rights": "Public domain:Full Granting Rights",
+      "rightsSource": "https://www.nps.gov/aboutus/disclaimer.htm",
+      "originalSHA256": "264615ed5b0a40bf771e88089f66b3493e5e2f06552d4553dd79d27b00107418",
+      "finalSHA256": "43bb7b6874c92a34ec7be374e865a03cd65efab36a8ba02ad2eda9f37c64023e",
+      "picturedSubject": "Archival dining-hall kitchen, Prince William Forest Park, Virginia. Gas range and canopy visibly central; prep counter obscures lower range. Editorial context only, not the Garland G36-6R, not a local installation, and not an example of current approval.",
+      "operation": "Native 1600×900 crop and attribution labels",
+      "crop": {
+        "left": 0,
+        "top": 96,
+        "width": 1600,
+        "height": 900
+      },
+      "receipt": "operations/image-provenance-2026-12-17.json"
+    },
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T17:04:27.492505+00:00",
+    "bodyWordCount": 2073,
+    "useOriginalImage": true
+  },
+  {
     "slug": "dunbar-southlands-save-restore-outdoor-gas-sketch",
     "title": "Reopening an Outdoor-Kitchen Gas Plan in Dunbar-Southlands? Save the Records Before You Restore the Sketch",
     "description": "Save and restore an outdoor-gas sketch with clear file versions, measurement provenance, appliance input records and an honest professional handoff in Dunbar-Southlands.",

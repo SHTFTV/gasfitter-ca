@@ -333,6 +333,18 @@
       "sourceCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
       "deploymentId": "dpl_DUK2BUmoRvLUoNpBuhhUr5SCPXYP",
       "verifiedAt": "2026-12-16T17:20:30.078939+00:00"
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:04:27.492505+00:00",
+      "title": "Who Issues the Gas Permit for a Commercial Range in Downtown Vancouver?",
+      "slug": "downtown-commercial-gas-range-permit-authority",
+      "neighbourhood": "Downtown",
+      "appliance": "commercial-range",
+      "bodyWords": 2073,
+      "url": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+      "sourceState": "source-completion-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -671,9 +683,13 @@
       "order": 22,
       "neighbourhood": "Downtown",
       "topic": "Commercial gas-equipment enquiries: identifying the responsible permit authority",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "commercial-range",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-17",
+      "slug": "downtown-commercial-gas-range-permit-authority",
+      "title": "Who Issues the Gas Permit for a Commercial Range in Downtown Vancouver?",
+      "bodyWords": 2073
     },
     {
       "order": 23,
@@ -776,15 +792,12 @@
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-16T17:12:05.034709+00:00",
+    "at": "2026-12-17T17:04:27.492505+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-16",
-    "order": 27,
-    "outcome": "published-production-verified",
-    "proofRef": "operations/publishing-run-2026-12-16.json",
-    "sourceCommit": "1a766bdaebc897819fba4d93439a78d2902544a1",
-    "deploymentId": "dpl_DUK2BUmoRvLUoNpBuhhUr5SCPXYP",
-    "verifiedAt": "2026-12-16T17:20:30.078939+00:00"
+    "date": "2026-12-17",
+    "order": 22,
+    "outcome": "source-completion-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-17.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
