@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-12-18T17:13:02.466Z",
+  "base": "https://www.gasfitter.ca",
+  "phase": "production",
+  "plannerOnly": false,
+  "articleBinding": {
+    "kind": "materialized",
+    "slug": "strathcona-gas-dryer-shared-building-permission-access",
+    "payloadSHA256": "037b754f798a38dd6d0c80cb3031f89a069e30e25cd2e7c778a7936676247d7b"
+  },
+  "status": "mechanical-and-visual-pass",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "desktop-article-opening.png",
+          "sha256": "2581bf17c4a4530cce4d34b4dcf6e1cd388a23f99918c973d75421774040efc1",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-hero.png",
+          "sha256": "f88507252d599c3d0120298e64409ea6f826d8cece957a2e10cbfcb2dfb06193",
+          "pixels": [
+            852,
+            481
+          ]
+        },
+        {
+          "file": "desktop-worked-example.png",
+          "sha256": "ae8f98836762823583e0d60be626c952b935be0167f003f72d02477903401262",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-blog-card.png",
+          "sha256": "12c7abdb261ece2aad1fee3120e3c907024058bad2601f76ea046a568300e0ba",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-home-card.png",
+          "sha256": "f8a57499379fab97acf60ac0524beeddba05450d953dde9ef21cbf865a90513a",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-planner.png",
+          "sha256": "06876196ade9a27774e8be4fc7db465ef84b614ece958d42fb666b73e3157ffe",
+          "pixels": [
+            1440,
+            3938
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-18T17:09:02.553636+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-18",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "e30bcc7b03b9db9da0607378575cd28f4e6c7b975c0b54137c4392d48a4708ab",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 128,000 BTU/h. Longest entered route: 40.0 ft to Fictional retained furnace.",
+        "enteredNetworkFeet": 76,
+        "routesFt": [
+          39,
+          29,
+          40
+        ],
+        "longestFeet": 40,
+        "knownBTUh": 128000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "phone-article-opening.png",
+          "sha256": "a452477069777dc93bd2623d4498bd691d17df04192ac69c12c2fe0eb5595485",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-hero.png",
+          "sha256": "045420c33a8697c3a03e3441a8f85afaf4bade178ecb06b83cd1404c530cc3cd",
+          "pixels": [
+            342,
+            193
+          ]
+        },
+        {
+          "file": "phone-worked-example.png",
+          "sha256": "7ec6f6948b3a5301168fa3e97e0350aaf8cc00b1f57cf367e4f4b22eb5eeb446",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-blog-card.png",
+          "sha256": "81f8391b4a1aa5ed2d2ba95a3fa3da121b01673d590aa26bc64374c657a6f510",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-home-card.png",
+          "sha256": "81f8391b4a1aa5ed2d2ba95a3fa3da121b01673d590aa26bc64374c657a6f510",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-planner.png",
+          "sha256": "d71b7a14f76fc7bff6faa95d3a15013f8493ee801ee406b78febdb4a5d12d6d0",
+          "pixels": [
+            390,
+            6390
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-18T17:09:02.553636+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-18",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "e30bcc7b03b9db9da0607378575cd28f4e6c7b975c0b54137c4392d48a4708ab",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 128,000 BTU/h. Longest entered route: 40.0 ft to Fictional retained furnace.",
+        "enteredNetworkFeet": 76,
+        "routesFt": [
+          39,
+          29,
+          40
+        ],
+        "longestFeet": 40,
+        "knownBTUh": 128000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": false,
+  "visualReviewedAt": "2026-12-18T17:13:40.909658+00:00",
+  "observed": "The dryer cabinet, controls and Gasfitter.ca label remain in frame in the article, journal cards and home cards at both widths. The existing planner overlay does not cover the card image. The planner route fixture used invented locations and three inputs.",
+  "viewportScope": "Installed Chrome at 1440×1000 and 390×844 emulated phone width. Social metadata checked in the served HTML. Native social crawler caches were not checked.",
+  "visualNote": "At some phone scroll positions the existing floating planner button partly overlaps the lower card text. The featured image and card link were readable and usable."
+}

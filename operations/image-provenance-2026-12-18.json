@@ -31,8 +31,19 @@
   ],
   "sourceDate": "2026-09-13",
   "licensedScope": "Adapted photograph only",
-  "cropReview": "desktop-1440-and-phone-390-pass-preview",
+  "cropReview": "desktop-1440-and-phone-390-pass-production",
   "alt": "Residential Whirlpool WGD4950HW2 gas dryer photographed in New Jersey by Famartin. The Canadian commercial YCGM2765FQ in the worked example is documented separately.",
   "caption": "Photograph by Famartin via Wikimedia Commons. Residential Whirlpool WGD4950HW2 in Ewing Township, New Jersey. Oriented, cropped and framed by Gasfitter.ca. Adapted photo licensed CC BY-SA 4.0. The worked Canadian commercial YCGM2765FQ is documented separately.",
-  "previewBrowserEvidence": "operations/dec18-preview-browser-evidence.json"
+  "previewBrowserEvidence": "operations/dec18-preview-browser-evidence.json",
+  "productionBrowserEvidence": "operations/dec18-production-browser-evidence.json",
+  "production": {
+    "sourceCommit": "29a78254c5b207f2260b160222f71ef57f2d5ec3",
+    "deploymentId": "dpl_EBcuWWhPX9bLaK3s1eHHNJoWis5L",
+    "verifiedAt": "2026-12-18T17:13:04.818269+00:00",
+    "verifiedRaster": [
+      1600,
+      900
+    ],
+    "checkedSHA256": "e30bcc7b03b9db9da0607378575cd28f4e6c7b975c0b54137c4392d48a4708ab"
+  }
 }

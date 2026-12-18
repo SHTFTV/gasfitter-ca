@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-18",
-  "status": "source-committed-production-verification-pending",
+  "status": "published-production-verified",
   "automationId": "publish-daily-vancouver-gas-guide",
   "triggeredAt": "2026-12-18T16:59:42.248Z",
   "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
@@ -109,5 +109,116 @@
     "separateMediaHold": 24,
     "nextDryerIntentLeftPending": 30,
     "priorGuideObjectsPreserved": 30
+  },
+  "productionVerification": "passed",
+  "sourceCommit": "29a78254c5b207f2260b160222f71ef57f2d5ec3",
+  "deploymentId": "dpl_EBcuWWhPX9bLaK3s1eHHNJoWis5L",
+  "verifiedAt": "2026-12-18T17:13:04.818269+00:00",
+  "productionEvidence": "operations/dec18-production-browser-evidence.json",
+  "productionHTTP": {
+    "checkedAt": "2026-12-18T17:13:04.818269+00:00",
+    "status": "pass",
+    "sourceCommit": "29a78254c5b207f2260b160222f71ef57f2d5ec3",
+    "deploymentId": "dpl_EBcuWWhPX9bLaK3s1eHHNJoWis5L",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+        "sha256": "e45f81e8daf1f0f610c719e6388969d5f2daf733790418a15fad74dd7eaaeece"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/strathcona-gas-dryer-shared-building-whirlpool.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/strathcona-gas-dryer-shared-building-whirlpool.jpg",
+        "sha256": "e30bcc7b03b9db9da0607378575cd28f4e6c7b975c0b54137c4392d48a4708ab"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "9bebabe23e5dfa11627da7950d70fe7ec68885eb04427aa92c68cafd08772030"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "9a95cdc273f39adff08709062698b004e12607926b9c7f123e6a0b64d9ef79b1"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "ab8140c9a3dee92a8bbb3e5d5fa9f749204f0324189a68537821dc0c7b09653c"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "523ec9b00697041cd3aa0ae42d9b08d5140b60c05d8951033eb3a60d4b62abd2"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "ad7212a41c95b6b49cd1a33f158356b0878a8f2a1da11473e956ed843577013a"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "b025c2d393cf62c6e9e97205d6367c93e7db7344979960fb5f01fe6b9c86e907"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "1f10f7e1aed68cb4d8a8341ff8fcc72f60b00e3a767906a484c6a4080443b5f2"
+      },
+      "internalSource11": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "internalSource12": {
+        "url": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+        "sha256": "f941661c0950cb3b8f2b65e1609302989245dc06f2c31ff20658a1f053a86be6"
+      },
+      "internalSource13": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "1f10f7e1aed68cb4d8a8341ff8fcc72f60b00e3a767906a484c6a4080443b5f2"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+    "articlePublishedAt": "2026-12-18T17:09:02.553636+00:00",
+    "bodyWords": 2223,
+    "allBodyParagraphsPresent": 29,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 16,
+    "heroCardSocialIdentity": "same exact reviewed 1600x900 photograph bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "29a78254c5b207f2260b160222f71ef57f2d5ec3",
+      "builtAt": "2026-12-18T17:12:37.734Z"
+    },
+    "publisherSchema": {
+      "@type": "Organization",
+      "name": "Gasfitter.ca",
+      "url": "https://www.gasfitter.ca/"
+    },
+    "bylineScope": "Actual organization byline and schema author/publisher URL verified; no invented person or credentials."
   }
 }
