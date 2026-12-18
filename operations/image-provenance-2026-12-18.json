@@ -1,0 +1,38 @@
+{
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2026-09-13_21_45_42_Front_side_view_of_a_Whirlpool_model_WGD4950HW2_residential_gas_clothes_dryer_in_a_house_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:2026-09-13_21_45_42_Front_side_view_of_a_Whirlpool_model_WGD4950HW2_residential_gas_clothes_dryer_in_a_house_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+  "credit": "Famartin, via Wikimedia Commons",
+  "rights": "CC BY-SA 4.0",
+  "rightsSource": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "originalDimensions": [
+    4284,
+    5712
+  ],
+  "derivativeDimensions": [
+    1600,
+    900
+  ],
+  "originalSHA256": "ac298f4b8e4040a580ce0f544433b0889388e7a00a0313556c8c12d2f9eacac4",
+  "finalSHA256": "e30bcc7b03b9db9da0607378575cd28f4e6c7b975c0b54137c4392d48a4708ab",
+  "picturedSubject": "Residential Whirlpool WGD4950HW2 photographed in Ewing Township, New Jersey. Canadian commercial YCGM2765FQ is the separately documented worked example.",
+  "operation": "Applied source EXIF orientation, cropped margins, downsampled, framed and labelled. No upscaling or retouching.",
+  "crop": {
+    "left": 70,
+    "top": 450,
+    "width": 4144,
+    "height": 5000
+  },
+  "receipt": "operations/image-provenance-2026-12-18.json",
+  "asset": "/images/strathcona-gas-dryer-shared-building-whirlpool.jpg",
+  "bytes": 168246,
+  "rawRaster": [
+    5712,
+    4284
+  ],
+  "sourceDate": "2026-09-13",
+  "licensedScope": "Adapted photograph only",
+  "cropReview": "desktop-1440-and-phone-390-pass-preview",
+  "alt": "Residential Whirlpool WGD4950HW2 gas dryer photographed in New Jersey by Famartin. The Canadian commercial YCGM2765FQ in the worked example is documented separately.",
+  "caption": "Photograph by Famartin via Wikimedia Commons. Residential Whirlpool WGD4950HW2 in Ewing Township, New Jersey. Oriented, cropped and framed by Gasfitter.ca. Adapted photo licensed CC BY-SA 4.0. The worked Canadian commercial YCGM2765FQ is documented separately.",
+  "previewBrowserEvidence": "operations/dec18-preview-browser-evidence.json"
+}

@@ -1,0 +1,113 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-18",
+  "status": "source-committed-production-verification-pending",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "triggeredAt": "2026-12-18T16:59:42.248Z",
+  "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-18T16:59:42.248Z",
+    "nonce": "5fa14faa-93e4-474a-95ba-5052d84731b4",
+    "order": 21,
+    "date": "2026-12-18",
+    "expectedHead": "5f8ff37201efa0eca04d966902b9ce292f91019d",
+    "claimedAt": "2026-12-18T17:02:36.236Z",
+    "expiresAt": "2026-12-18T17:32:36.236Z"
+  },
+  "selectedOrder": 21,
+  "url": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+  "article": {
+    "title": "Planning a Gas Dryer in a Shared Strathcona Building? Confirm Permission and Access Before Ordering",
+    "slug": "strathcona-gas-dryer-shared-building-permission-access",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T17:09:02.553636+00:00",
+    "neighbourhood": "Strathcona",
+    "appliance": "gas-dryer",
+    "bodyWordCount": 2223
+  },
+  "prepublicationCanonical": {
+    "checkedAt": "2026-12-18T17:02:12.947961+00:00",
+    "selectedAbsent": true,
+    "resources": [
+      {
+        "path": "/",
+        "status": 200,
+        "canonical": "https://www.gasfitter.ca/",
+        "selectedSlugPresent": false,
+        "todayPublicationPresent": false,
+        "identity": null
+      },
+      {
+        "path": "/blog/",
+        "status": 200,
+        "canonical": "https://www.gasfitter.ca/blog/",
+        "selectedSlugPresent": false,
+        "todayPublicationPresent": false,
+        "identity": null
+      },
+      {
+        "path": "/feed.xml",
+        "status": 200,
+        "canonical": null,
+        "selectedSlugPresent": false,
+        "todayPublicationPresent": false,
+        "identity": null
+      },
+      {
+        "path": "/sitemap.xml",
+        "status": 200,
+        "canonical": null,
+        "selectedSlugPresent": false,
+        "todayPublicationPresent": false,
+        "identity": null
+      },
+      {
+        "path": "/strathcona-gas-dryer-shared-building-permission-access/",
+        "status": 404,
+        "canonical": null,
+        "selectedSlugPresent": false,
+        "todayPublicationPresent": false,
+        "identity": null
+      },
+      {
+        "path": "/downtown-commercial-gas-range-permit-authority/",
+        "status": 200,
+        "canonical": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+        "selectedSlugPresent": false,
+        "todayPublicationPresent": false,
+        "identity": null
+      },
+      {
+        "path": "/release-identity.json",
+        "status": 200,
+        "canonical": null,
+        "selectedSlugPresent": false,
+        "todayPublicationPresent": false,
+        "identity": {
+          "site": "gasfitter.ca",
+          "sourceCommit": "5f8ff37201efa0eca04d966902b9ce292f91019d",
+          "builtAt": "2026-12-17T17:14:26.805Z"
+        }
+      }
+    ]
+  },
+  "previewEvidence": "operations/dec18-preview-browser-evidence.json",
+  "sourceEvidence": "operations/dec18-editorial-source-evidence.json",
+  "imageEvidence": "operations/image-provenance-2026-12-18.json",
+  "searchAndRoles": "operations/dec18-search-role-evidence.json",
+  "validation": {
+    "prerenderedRoutes": 157,
+    "testsPassed": 11,
+    "testsFailed": 0,
+    "testsSkipped": 1,
+    "skipReason": "Baseline content fixture unavailable for the existing test. The 30 previous article objects were independently preserved."
+  },
+  "itemIsolation": {
+    "preparedGuidesRemaining": 0,
+    "priorHoldRetained": 7,
+    "separateMediaHold": 24,
+    "nextDryerIntentLeftPending": 30,
+    "priorGuideObjectsPreserved": 30
+  }
+}

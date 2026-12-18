@@ -1,5 +1,225 @@
 [
   {
+    "slug": "strathcona-gas-dryer-shared-building-permission-access",
+    "title": "Planning a Gas Dryer in a Shared Strathcona Building? Confirm Permission and Access Before Ordering",
+    "description": "Before ordering a gas dryer for a shared Strathcona building, confirm property approvals, contractor access, exhaust review and gas permit authority.",
+    "neighbourhood": "Strathcona",
+    "appliance": "gas-dryer",
+    "intent": "shared-building-permission-access-and-gas-dryer-handoff-before-ordering",
+    "contentOrigin": "Original educational guide. Shared building and route records are fictional. The residential Whirlpool documentary photograph and commercial Whirlpool model specification are separate examples.",
+    "intro": [
+      "Before ordering a gas dryer for a shared building in Strathcona, identify who can approve the work and who can give the contractor access to the rooms, equipment and exterior areas the assessment might involve. Ask the licensed gas contractor to confirm the relevant meter and permit authority. Have the dryer exhaust reviewed as a separate part of the project. A proposed appliance may fit the laundry room while access, exhaust or approvals remain unresolved elsewhere in the building.",
+      "This guide uses a fictional building with a residential unit and a separate business space. The City identifies Strathcona as a Vancouver neighbourhood. The building, its layout and the appliance routes described here are teaching examples. Begin with the records for your own premises, including whether the laundry is intended for a household, a shared amenity or a business and whether that use is already established."
+    ],
+    "sections": [
+      {
+        "heading": "Name the person who can ask, approve and provide access",
+        "paragraphs": [
+          "The person who wants the dryer may be the occupant, the person buying it may be a landlord, and the person holding the service-room key may be a manager. Write their responsibilities separately. An occupant can report what they need and arrange an appointment for their own space. A property representative can identify the process for an alteration. The contractor can identify what they need to see to assess the gas scope. Give each person a question they can answer.",
+          "For example, an occupant may be allowed to meet a contractor at the laundry room while the manager still needs advance notice to arrange access to a locked meter area. Ask for both appointments where necessary, and tell the contractor what will be accessible. When access has only been granted for assessment, record that limit so the date is not mistaken for authorization to start physical work or bring in an appliance.",
+          "Give the site contact a description short enough to pass to another person. For example, the resident is asking for an assessment of a candidate gas dryer in their laundry room, and the building manager is being asked to confirm access and locate existing records. Ask whether there is a specific route for requests affecting both the dwelling and other areas of the property. Use that route to avoid assuming that a business tenant can authorize access to a residential space or the reverse."
+        ]
+      },
+      {
+        "heading": "Find the current property documents before assuming a route",
+        "paragraphs": [
+          "Ask for the lease or tenancy terms that apply to alterations, a current building contact, and any relevant written approval or earlier scope. If the building is strata titled, ask the owner or manager for the current bylaws and the process for requesting a change. The Strata Property Act provides that the Standard Bylaws apply except to the extent different bylaws are filed. Standard Bylaw 6 requires written strata corporation approval for an owner's alteration to common property, including limited common property, or common assets.",
+          "The practical question is which portions of your proposed work involve property controlled by someone else. A service corridor, exterior wall or shared shaft may call for separate review. Do not classify a physical space from its appearance or assume an area assigned for exclusive use is owned outright. If authority is unclear, ask the property representative to identify the relevant documents and approval process. Keep written permissions with the version of the work they actually describe."
+        ]
+      },
+      {
+        "heading": "Keep a proposed scope small enough to approve clearly",
+        "paragraphs": [
+          "Prepare a brief that says what is being requested at this stage. A permission request for a contractor to inspect records and accessible spaces is different from a request to alter piping or an exterior termination. A proposal that asks for everything at once can leave the operator unsure which permission they received. Record the model under consideration, intended laundry use, anticipated affected spaces and questions to be resolved at the visit.",
+          "If a manager agrees to inspect a potential route on Tuesday, confirm which person will be there, which door will be unlocked and what document or drawing may be available. If the assessment later identifies a different route or an exhaust location outside the initially discussed area, ask the authorized representatives to review that specific change. This prevents one early email from becoming the only record attached to a materially different project.",
+          "A property representative can also specify how access should be arranged around other occupants. If the assessor needs to see a space whose occupant has not been contacted, treat it as unavailable that day and confirm the next step through the authorized contact. One completed visit can still leave a second inspection necessary. Tell the contractor which evidence is available now so that arranging the first visit does not imply that every part of the route can be verified."
+        ]
+      },
+      {
+        "heading": "Give exhaust review its own decision and owner",
+        "paragraphs": [
+          "Treat the dryer exhaust and the gas branch as two parts of the brief. The gas contractor needs the appliance identity and information about the proposed supply. The dryer exhaust review needs the installation documentation and facts about the actual exhaust path, termination, access and existing arrangements. A drawing with a line leading outside does not answer either question. Ask the property representative and qualified installer who reviews any changes through shared space or the exterior and which approval is needed.",
+          "For an existing vent, record what is documented and which sections are unconfirmed. The presence of an old opening does not establish that it is appropriate for this appliance or can be reassigned. For a revised vent, note who can review the affected building surface and who can authorize related work. Ask the City whether the specific alteration or change in use involves further review. Keep this guide at the briefing level rather than selecting a vent path or sharing arrangement.",
+          "Label the two lines of enquiry separately on the project record. For example, write that the gas contractor has been asked to identify the supplying meter while the property manager is confirming who may assess an existing exhaust termination. This makes clear who owes each response and reduces the risk of a property representative forwarding an answer about one system as permission to proceed with the other."
+        ]
+      },
+      {
+        "heading": "Assign the gas permit question to the licensed contractor",
+        "paragraphs": [
+          "Vancouver publishes a natural-gas permit boundary for premises other than fully detached homes. Its municipal scope uses the meter delivery pressure of 14.0 kPa gauge or less and total connected load on the individual meter of 120 kW or less. The City displays the load equivalent as 409,600 BTU per hour. The City and Technical Safety BC direct cases outside the municipal scope to the provincial authority. Mixed residential and business occupancy alone does not determine who issues the permit.",
+          "Ask the contractor to confirm the current meter assignment, delivery pressure, connected equipment and proposed scope before relying on the boundary. If there is an unknown appliance served by the same meter, the labelled input for the new dryer does not complete the site inventory. Keep the authority decision separate from the contractor's qualification, property approval and technical assessment. Technical Safety BC oversees contractor licensing even in municipalities with delegated permit responsibilities.",
+          "When an old permit is available, index its date, issuing authority, location and described scope. The record may show a previous project for the same building while saying nothing about the new dryer or the current connected load. Give the contractor enough information to decide whether it is relevant without paraphrasing the permit as a general approval. If the scope or service has changed, keep the earlier conclusion tied to its original records."
+        ]
+      },
+      {
+        "heading": "Record the candidate appliance in words the assessor can verify",
+        "paragraphs": [
+          "For the worked example, the Canadian-market Whirlpool YCGM2765FQ manufacturer specification lists 22,000 BTU per hour for the gas model. Retain the file page and full model identifier alongside the proposed appliance entry. Ask the seller to identify the equipment and its documentation clearly enough for the assessor to match them, and check the supplied rating information when available. If a seller substitutes a different unit, keep the old and new records clearly labelled while the revised proposal is reviewed. The CGM2765FQ commercial family installation guide includes Canadian provisions and identifies factory natural gas in its gas-model section. Confirm the supplied unit's nameplate and accompanying documents before applying that family information.",
+          "The featured documentary image shows a different dryer, a residential Whirlpool WGD4950HW2 photographed by Famartin in New Jersey. It illustrates the type of household appliance readers may recognize. The YCGM2765FQ figure comes from the manufacturer specification for that worked model. The photograph documents neither a Strathcona project nor the appliance described by that specification. A similar cabinet, dial or brand name cannot identify the correct input or establish where a dryer may be installed."
+        ]
+      },
+      {
+        "heading": "Read the Fictional 39-Foot Dryer Route in Context",
+        "paragraphs": [
+          "In the teaching sketch, enter one common section of 16 feet from the meter to a junction. The dryer branch has 19 feet and an additional 4 feet of rise, producing a 39-foot entered route. A retained heater branch has 11 feet and a 2-foot rise, making 29 feet. A retained furnace branch has 21 feet and a 3-foot rise, making 40 feet. Count the common section once when summing physical sections. Their distinct entered length is 76 feet.",
+          "The example combines the published dryer figure of 22,000 BTU per hour with hypothetical furnace and heater inputs of 68,000 and 38,000, giving 128,000 BTU per hour entered. That is a sum for three entries. The delivery pressure and any other uses on the same meter are intentionally unresolved. Keep those unknowns in the notes, even though the route arithmetic is complete. Neither the distance nor the total determines pipe size, meter capacity, service availability or the feasibility of installing the dryer."
+        ]
+      },
+      {
+        "heading": "Make the meter conversation useful without guessing",
+        "paragraphs": [
+          "An old invoice may help identify a utility account, and a service drawing may help identify where an authorized assessor should look. Neither establishes by itself that the proposed equipment is assigned to the meter being discussed. Ask who holds the relevant utility account and who is authorized to contact the utility. Refer to the particular building and gas-service record as agreed with the property representative and share identifying details only where needed.",
+          "FortisBC explains that when substantially increased use requires a meter exchange identified by the gas fitter, it asks for the fitter's contact information, required delivery pressure and total load. This describes when coordination may be needed. It does not turn the teaching subtotal into evidence for or against an upgrade. Ask the contractor what information is missing and who should request it. Record the utility response when there is one, along with the scope and assumptions it covers.",
+          "If two parties give different accounts of what a meter serves, record both descriptions with their source. A manager may be recalling a prior tenancy while an occupant is reading a current room label. Let the authorized assessor reconcile those records rather than choosing whichever description makes the proposal easier. Assign one named contact to obtain the resulting confirmation and circulate it to the parties who are deciding what happens next."
+        ]
+      },
+      {
+        "heading": "Set an ordering decision around facts that can change",
+        "paragraphs": [
+          "Before placing the order, establish whether the proposed dryer is confirmed or still being considered. Identify the approval and assessment steps that matter to the buying decision. For example, a property manager may confirm access for an assessment on a fixed date while a common-property request still awaits review. Record the equipment as a candidate and clarify with the seller what happens if you later need to change the model. Separate the purchase decision from approval of the regulated work.",
+          "Ask the contractor or installer to tell you which responsibilities are included in their scope and which are handled by another party. Delivery, access, exhaust assessment, gas assessment and building restoration can involve different people. A seller's delivery confirmation gives an arrival date and may help the manager coordinate access. It does not establish that approvals have been received or that the building can accommodate the proposed work. Name who will close each question before the next commitment.",
+          "A practical decision schedule might list three dates: when the seller needs a model confirmation, when the manager can provide access and when the owner expects a decision about the proposed alteration. If those dates do not line up, identify which commitment can wait and which questions can be answered from records before a site visit. Use the actual purchasing terms and property process instead of filling uncertainty with a projected approval date."
+        ]
+      },
+      {
+        "heading": "Keep the next appointment focused on unresolved decisions",
+        "paragraphs": [
+          "Send one version of the brief with the proposed use, model record, affected areas, access contacts and open approvals. Use the Gasfitter.ca sketch planner if it helps organize confirmed route lengths and observations. Identify which entries were measured, which came from an existing document and which remain unknown. In a shared building, another suite or common area may be relevant even when the appliance sits entirely inside one room.",
+          "After the visit, capture what the contractor observed, what requires further access and who will respond to each request. For example, mark a review of the laundry room complete while retaining a separate item for the manager to confirm access to the relevant service records. Give the revised brief a date and retain earlier written approvals with the description they covered. If the proposed appliance or route changes, the appropriate party can identify which earlier decisions need to be revisited.",
+          "Make the first page readable to someone who has never been in the building. Name the space and its proposed use, state what the person requesting work controls and identify any areas that require a separate contact. Attach permission records only where they are relevant to the assessment. The contractor can then specify whether a document review, an accessible-area visit or a wider property meeting is needed before the scope can be confirmed."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can the resident order the dryer before getting property approval?",
+        "answer": "Confirm the lease or property approval process and outstanding technical questions before a purchase commitment. A property representative can clarify who can authorize access and whether the proposed work requires written approval."
+      },
+      {
+        "question": "Does a strata owner automatically control the exterior wall or service area?",
+        "answer": "Confirm the actual property designation and filed bylaws. Standard Bylaw 6 requires written strata corporation approval for an owner's alteration to common property, limited common property or common assets, subject to applicable filed bylaws and law."
+      },
+      {
+        "question": "Does the City or Technical Safety BC issue the gas permit?",
+        "answer": "Ask the licensed contractor to confirm the applicable authority. The City uses both meter delivery pressure of 14.0 kPa gauge or less and total connected meter load of 120 kW or less for the municipal natural-gas scope discussed here."
+      },
+      {
+        "question": "Can the old dryer exhaust be assumed suitable?",
+        "answer": "Have its existing use, route, termination and affected spaces reviewed for the exact appliance. Gas permit responsibility and property approval do not resolve the exhaust assessment."
+      },
+      {
+        "question": "How should I record unknown shared-meter loads?",
+        "answer": "Flag them as unconfirmed and name the person who can obtain the record. The example's 128,000 BTU per hour covers three listed inputs and leaves the full meter inventory and pressure unresolved."
+      },
+      {
+        "question": "Is the photographed dryer the worked Whirlpool model?",
+        "answer": "The documentary image is the residential Whirlpool WGD4950HW2 photographed in New Jersey. The 22,000 BTU per hour worked record is from the separate YCGM2765FQ manufacturer specification."
+      }
+    ],
+    "sources": [
+      {
+        "label": "City of Vancouver Strathcona",
+        "url": "https://vancouver.ca/news-calendar/strathcona.aspx"
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "Vancouver Gas Fitting By-law 3507",
+        "url": "https://bylaws.vancouver.ca/3507c.pdf"
+      },
+      {
+        "label": "Technical Safety BC jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction"
+      },
+      {
+        "label": "BC Gas Safety Regulation section 23",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23"
+      },
+      {
+        "label": "BC Strata Property Act section 120",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_07#section120"
+      },
+      {
+        "label": "BC Strata Property Act Schedule, Standard Bylaws",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_18"
+      },
+      {
+        "label": "FortisBC natural gas service upgrades",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "Whirlpool gas dryer YCGM2765FQ specification page 2",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201904/wpl_cgm2765fq_specsheet_electric-supercapacitydryer-coinready.pdf#page=2"
+      },
+      {
+        "label": "Whirlpool CGM2765FQ commercial family installation guide W10888888A",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201904/wpl_cgm2765fq_installationguide_electric-supercapacitydryer-coinready.pdf"
+      },
+      {
+        "label": "Whirlpool Canada dryer venting guidance",
+        "url": "https://www.whirlpool.ca/content/dam/global/documents/202401/venting-w11688180-revA.pdf"
+      },
+      {
+        "label": "Gasfitter.ca gas-line sketch planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "Related guide on identifying the gas permit authority",
+        "url": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/"
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/"
+      },
+      {
+        "label": "Original photograph by Famartin, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:2026-09-13_21_45_42_Front_side_view_of_a_Whirlpool_model_WGD4950HW2_residential_gas_clothes_dryer_in_a_house_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg"
+      },
+      {
+        "label": "Creative Commons Attribution-ShareAlike 4.0 licence for the adapted photograph",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "image": "/images/strathcona-gas-dryer-shared-building-whirlpool.jpg",
+    "imageAlt": "Residential Whirlpool WGD4950HW2 gas dryer photographed in New Jersey by Famartin. The Canadian commercial YCGM2765FQ in the worked example is documented separately.",
+    "imageCredit": "Photograph by Famartin via Wikimedia Commons. Residential Whirlpool WGD4950HW2 in Ewing Township, New Jersey. Oriented, cropped and framed by Gasfitter.ca. Adapted photo licensed CC BY-SA 4.0. The worked Canadian commercial YCGM2765FQ is documented separately.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "guideLabel": "SHARED BUILDING GUIDE",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T17:09:02.553636+00:00",
+    "useOriginalImage": true,
+    "imageProvenance": {
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2026-09-13_21_45_42_Front_side_view_of_a_Whirlpool_model_WGD4950HW2_residential_gas_clothes_dryer_in_a_house_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2026-09-13_21_45_42_Front_side_view_of_a_Whirlpool_model_WGD4950HW2_residential_gas_clothes_dryer_in_a_house_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "credit": "Famartin, via Wikimedia Commons",
+      "rights": "CC BY-SA 4.0",
+      "rightsSource": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": [
+        4284,
+        5712
+      ],
+      "derivativeDimensions": [
+        1600,
+        900
+      ],
+      "originalSHA256": "ac298f4b8e4040a580ce0f544433b0889388e7a00a0313556c8c12d2f9eacac4",
+      "finalSHA256": "e30bcc7b03b9db9da0607378575cd28f4e6c7b975c0b54137c4392d48a4708ab",
+      "picturedSubject": "Residential Whirlpool WGD4950HW2 photographed in Ewing Township, New Jersey. Canadian commercial YCGM2765FQ is the separately documented worked example.",
+      "operation": "Applied source EXIF orientation, cropped margins, downsampled, framed and labelled. No upscaling or retouching.",
+      "crop": {
+        "left": 70,
+        "top": 450,
+        "width": 4144,
+        "height": 5000
+      },
+      "receipt": "operations/image-provenance-2026-12-18.json"
+    },
+    "bodyWordCount": 2223
+  },
+  {
     "slug": "downtown-commercial-gas-range-permit-authority",
     "title": "Who Issues the Gas Permit for a Commercial Range in Downtown Vancouver?",
     "description": "Prepare a Downtown Vancouver commercial gas-range enquiry with the individual meter, connected load, recorded pressure and separate kitchen permit questions.",

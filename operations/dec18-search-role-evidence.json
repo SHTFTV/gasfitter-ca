@@ -1,0 +1,187 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-18",
+  "checkedAt": "2026-12-18T17:03:51.951778+00:00",
+  "predecessorSourceHead": "5f8ff37201efa0eca04d966902b9ce292f91019d",
+  "predecessorArticleCanonical": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+  "scope": "Current search and read-only Command Center observation. Native role evidence is scoped to the Dec 17 predecessor.",
+  "search": {
+    "gsc": {
+      "status": "current-authenticated-read-success",
+      "color": "green",
+      "property": "sc-domain:gasfitter.ca",
+      "metrics": {
+        "current": {
+          "clicks": 64,
+          "impressions": 13885,
+          "ctr": 0.4609290601368383,
+          "avgPosition": 27.094274396831114
+        },
+        "previous": {
+          "clicks": 56,
+          "impressions": 11693,
+          "ctr": 0.4789190113743265,
+          "avgPosition": 26.595398956640725
+        },
+        "deltas": {
+          "clicks": 8,
+          "impressions": 2192,
+          "ctrPoints": -0.0179899512374882,
+          "positionDelta": 0.498875440190389
+        },
+        "range": {
+          "startDate": "2026-11-18",
+          "endDate": "2026-12-15",
+          "days": 28
+        },
+        "comparison": {
+          "startDate": "2026-10-21",
+          "endDate": "2026-11-17"
+        },
+        "settledThrough": "2026-12-16",
+        "dataMaturity": {
+          "firstIncompleteDate": "2026-12-17",
+          "settledThrough": "2026-12-16",
+          "dateBasis": "America/Los_Angeles",
+          "source": "gsc-api-metadata",
+          "probe": {
+            "searchType": "web",
+            "startDate": "2026-12-09",
+            "endDate": "2026-12-18",
+            "dataState": "all"
+          }
+        },
+        "dataSource": "api"
+      },
+      "canonicalSitemap": {
+        "path": "https://www.gasfitter.ca/sitemap.xml",
+        "lastSubmitted": "2026-12-13T00:30:34.523Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-17T22:14:21.406Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "161",
+            "indexed": null
+          }
+        ]
+      }
+    },
+    "bing": {
+      "status": "setup-pending-api-key-not-configured",
+      "color": "yellow",
+      "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data."
+    }
+  },
+  "commandCenter": {
+    "url": "https://markett-ca.vercel.app/api/command-center-status",
+    "status": "exact-gasfitter-row-observed",
+    "httpStatus": 200,
+    "bytesRead": 13068395,
+    "byteLimit": 32000000,
+    "rowPath": "rows.26",
+    "checkedAt": "2026-12-18T17:01:59.653659+00:00",
+    "assembledAt": "2026-12-18T17:02:01.261Z",
+    "latestObservedPublication": {
+      "id": "gasfitter.ca:https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+      "site": "gasfitter.ca",
+      "brand": "Gasfitter.ca",
+      "title": "Who Issues the Gas Permit for a Commercial Range in Downtown Vancouver?",
+      "publishedAt": "2026-12-17T17:04:27.000Z",
+      "verifiedAt": "2026-12-18T17:01:59.875Z",
+      "checkedAt": "2026-12-18T17:01:59.875Z",
+      "url": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+      "status": "done",
+      "resolvedAt": null,
+      "runUrl": null,
+      "cause": null,
+      "blockedSince": null,
+      "owner": null,
+      "impact": null,
+      "nextAction": null,
+      "recoveryVerified": false,
+      "featuredImageUrl": null,
+      "featuredImageCredit": null,
+      "featuredImageType": "unknown",
+      "featuredImageStatus": "unknown",
+      "sotVersion": null,
+      "policyVersion": null,
+      "runTrigger": "unknown",
+      "receiptState": "independently-live-canonical-feed-verified"
+    },
+    "nativeProbeCheckedAt": "2026-12-17T19:52:52.724Z",
+    "gscOwnershipCheckedAt": "2026-12-09T05:10:59.308764+00:00",
+    "bingCheckedAt": "2026-12-09T05:01:45.575679+00:00",
+    "exactRowReceipt": "evidence/command-center-row-refresh.json",
+    "blocker": null,
+    "preciseReadback": {
+      "checkedAt": "2026-12-18T17:01:59.653659+00:00",
+      "url": "https://markett-ca.vercel.app/api/command-center-status",
+      "httpStatus": 200,
+      "assembledAt": "2026-12-18T17:02:01.261Z",
+      "rowPath": "rows.26"
+    }
+  },
+  "fourRoles": {
+    "visual-checker": {
+      "nativeScheduledExecutionVerified": true,
+      "fullRoleAcceptanceVerified": false,
+      "runId": 50331271825,
+      "runURL": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50331271825",
+      "matchingScheduleQueryHead": "5f8ff37201efa0eca04d966902b9ce292f91019d",
+      "artifactObserverHead": "5f8ff37201efa0eca04d966902b9ce292f91019d",
+      "reportedAt": "2026-12-18T15:52:19.2886956Z",
+      "reportedStatus": "mechanical-pass-review-pending",
+      "scopeArticle": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+      "actualLoadedSotMatchesSource": true,
+      "passedObservationCount": 8,
+      "remainingGap": "Native screenshots still await attributable visual review. The logged checker status is mechanical-pass-review-pending."
+    },
+    "supervisor": {
+      "nativeScheduledExecutionVerified": true,
+      "fullRoleAcceptanceVerified": false,
+      "runId": 50329848434,
+      "runURL": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50329848434",
+      "matchingScheduleQueryHead": "5f8ff37201efa0eca04d966902b9ce292f91019d",
+      "artifactObserverHead": "5f8ff37201efa0eca04d966902b9ce292f91019d",
+      "reportedAt": "2026-12-18T15:44:21.6851680Z",
+      "reportedStatus": "partial",
+      "scopeArticle": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+      "actualLoadedSotMatchesSource": null,
+      "passedObservationCount": 5,
+      "remainingGap": "The supervisor reports partial. Its stdout does not expose the loaded SOT hash or establish scoped Vercel deployment-provider verification."
+    },
+    "worker": {
+      "nativeScheduledExecutionVerified": false,
+      "fullRoleAcceptanceVerified": false
+    },
+    "independent-watchdog": {
+      "nativeScheduledExecutionVerified": false,
+      "fullRoleAcceptanceVerified": false
+    }
+  },
+  "sourcePolicy": {
+    "siteSotRevision": 5,
+    "canonicalStandardReview": {
+      "reviewedRevision": "7db7fb95b4e5adb940debf1e195eff4f56e6bb37",
+      "contentSHA256": "b34b85bf368c4349f6cb883225c5466b821df6a30132652bf71bdb939f16ffb1",
+      "reviewedAt": "2026-12-14T17:13:26.187710+00:00",
+      "version": 2,
+      "runtimeAdoptionClaim": false
+    },
+    "runtimeAdoptionClaim": false,
+    "currentCanonicalStandardBlob": "b02fbbf173864ce07b10790e8864b2ed56083203",
+    "currentCanonicalStandardSHA256": "5da17426f00b2c16f15a28416e9efbe75ff96377b3df14e7988af198be5ee78c",
+    "currentBrandingBlob": "d82a583e1ae856fa1e3f3eb067fb5ef4f39b8b9a"
+  },
+  "operationally_complete": false,
+  "publicMutations": false,
+  "falFallback": {
+    "used": false,
+    "reason": "Rights-cleared documentary photograph passed. No verified site-scoped fallback endpoint or budget was found."
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "checkedAt": "2026-12-18T17:11:31.418078+00:00",
+  "sourceChecks": {
+    "checkedAt": "2026-12-18T17:09:43.074610+00:00",
+    "resources": [
+      {
+        "label": "City of Vancouver Strathcona",
+        "url": "https://vancouver.ca/news-calendar/strathcona.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official neighbourhood page read today."
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official gas permit page read today. Both 14 kPa and 120 kW apply to the municipal example."
+      },
+      {
+        "label": "Vancouver Gas Fitting By-law 3507",
+        "url": "https://bylaws.vancouver.ca/3507c.pdf",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official consolidated PDF read with page-2 reference. Section 3(b) confirms 14.0 kPa gauge and 120 kW. Consolidation includes amendment effective January 1, 2026."
+      },
+      {
+        "label": "Technical Safety BC jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC",
+        "contentRange": null
+      },
+      {
+        "label": "BC Gas Safety Regulation section 23",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "http": 200,
+        "finalUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "type": "text/html;charset=utf-8",
+        "signature": "<?xml",
+        "contentRange": null
+      },
+      {
+        "label": "BC Strata Property Act section 120",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_07#section120",
+        "http": 200,
+        "finalUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_07#section120",
+        "type": "text/html;charset=utf-8",
+        "signature": "<?xml",
+        "contentRange": null
+      },
+      {
+        "label": "BC Strata Property Act Schedule, Standard Bylaws",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_18",
+        "http": 200,
+        "finalUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_18",
+        "type": "text/html;charset=utf-8",
+        "signature": "<?xml",
+        "contentRange": null
+      },
+      {
+        "label": "FortisBC natural gas service upgrades",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "http": 200,
+        "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "type": "text/html; charset=utf-8",
+        "signature": " <!DO",
+        "contentRange": null
+      },
+      {
+        "label": "Whirlpool gas dryer YCGM2765FQ specification page 2",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201904/wpl_cgm2765fq_specsheet_electric-supercapacitydryer-coinready.pdf#page=2",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official specification read. Page 2 explicitly names YCGM2765FQ (Canada) and states 22,000 BTU/h."
+      },
+      {
+        "label": "Whirlpool CGM2765FQ commercial family installation guide W10888888A",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201904/wpl_cgm2765fq_installationguide_electric-supercapacitydryer-coinready.pdf",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official 52-page commercial family manual read. Model-family instructions include Canadian provisions and factory natural gas."
+      },
+      {
+        "label": "Whirlpool Canada dryer venting guidance",
+        "url": "https://www.whirlpool.ca/content/dam/global/documents/202401/venting-w11688180-revA.pdf",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official manufacturer PDF W11688180A read. Separate vent-route assessment was retained."
+      },
+      {
+        "label": "Gasfitter.ca gas-line sketch planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc",
+        "contentRange": null
+      },
+      {
+        "label": "Related guide on identifying the gas permit authority",
+        "url": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/downtown-commercial-gas-range-permit-authority/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc",
+        "contentRange": null
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc",
+        "contentRange": null
+      },
+      {
+        "label": "Original photograph by Famartin, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:2026-09-13_21_45_42_Front_side_view_of_a_Whirlpool_model_WGD4950HW2_residential_gas_clothes_dryer_in_a_house_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+        "http": 200,
+        "finalUrl": "https://commons.wikimedia.org/wiki/File:2026-09-13_21_45_42_Front_side_view_of_a_Whirlpool_model_WGD4950HW2_residential_gas_clothes_dryer_in_a_house_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+        "type": "text/html; charset=UTF-8",
+        "signature": "<!DOC",
+        "contentRange": null
+      },
+      {
+        "label": "Creative Commons Attribution-ShareAlike 4.0 licence for the adapted photograph",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "http": 200,
+        "finalUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "type": "text/html",
+        "signature": "<!DOC",
+        "contentRange": null
+      }
+    ]
+  },
+  "independentDraftReview": {
+    "checkedAt": "2026-12-18T17:05:04.236583+00:00",
+    "sha256": "6415c17b0b8467a11fe990c3c838e9e343b8860b1801ca1241c51f57310571ca",
+    "bodyWords": 2223,
+    "method": "Intro plus section paragraphs, whitespace tokens containing ASCII letters, excludes headlines FAQ sources and metadata",
+    "faqCount": 6,
+    "result": "pass_bounded_editorial_review",
+    "facts": {
+      "routeFeet": [
+        39,
+        29,
+        40
+      ],
+      "distinctFeet": 76,
+      "inputBtuPerHour": 128000,
+      "manufacturer": "Whirlpool specification 22000 for Canada-designated commercial YCGM2765FQ; matching CGM family manual Canada and NG qualified; actual licensed residential WGD4950HW2 image independently distinguished.",
+      "permitApproval": "City 14 kPa gauge or less and 120 kW or less for non-detached premises; actual meter and scope verification remains conditional; property and exhaust reviews separate. BC Strata section 120 and Standard Bylaw 6 exact source wording verified. No DIY gas work or approval claim."
+    },
+    "requiredCorrections": [],
+    "optionalPrecision": [
+      "Add gauge and explicitly name Technical Safety BC for applicable cases outside City scope in authority FAQ.",
+      "Relabel separate BC Act section 120 link without “and Schedule” since the schedule has its own source row."
+    ],
+    "remainingVerification": "Root handles adapted photo attribution, rendering and launch verification."
+  },
+  "canadianModel": "Whirlpool YCGM2765FQ",
+  "inputBTUh": 22000,
+  "workedRoutesFt": [
+    39,
+    29,
+    40
+  ],
+  "longestFeet": 40,
+  "distinctFeet": 76,
+  "knownBTUh": 128000,
+  "scope": "Fictional measurements and retained loads. Licensed assessment, relevant approval and actual meter records determine the project. The cropped photograph depicts separately credited residential equipment.",
+  "wordCountMethod": "Intro and section paragraphs containing words with ASCII letters. Headings, FAQ, credits and navigation excluded.",
+  "priorGuideObjectsPreserved": 30
+}
