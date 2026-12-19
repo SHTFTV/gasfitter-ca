@@ -374,8 +374,11 @@
       "appliance": "gas-range",
       "bodyWords": 2266,
       "url": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
-      "sourceState": "source-committed-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "published-production-verified",
+      "productionVerification": "passed",
+      "sourceCommit": "2ab1a7d21fd92c56b96c0710ad62c3403e5c8a21",
+      "deploymentId": "dpl_4v9tmVRK7SjYpMe8qgBKyoHnAf2n",
+      "verifiedAt": "2026-12-19T17:08:06.614315+00:00"
     }
   ],
   "queue": [
@@ -835,8 +838,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-19",
     "order": 28,
-    "outcome": "source-committed-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-19.json"
+    "outcome": "published-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-19.json",
+    "sourceCommit": "2ab1a7d21fd92c56b96c0710ad62c3403e5c8a21",
+    "deploymentId": "dpl_4v9tmVRK7SjYpMe8qgBKyoHnAf2n",
+    "verifiedAt": "2026-12-19T17:08:06.614315+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

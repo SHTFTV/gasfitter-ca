@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-19",
-  "status": "source-committed-production-verification-pending",
+  "status": "published-production-verified",
   "automationId": "publish-daily-vancouver-gas-guide",
   "triggeredAt": "2026-12-19T16:58:57.077Z",
   "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
@@ -116,5 +116,116 @@
     "mediaHold": 24,
     "mediaHoldRef": "operations/media-preflight-2026-12-19.json",
     "sameApplianceAsPrior": 30
+  },
+  "productionVerification": "passed",
+  "sourceCommit": "2ab1a7d21fd92c56b96c0710ad62c3403e5c8a21",
+  "deploymentId": "dpl_4v9tmVRK7SjYpMe8qgBKyoHnAf2n",
+  "verifiedAt": "2026-12-19T17:08:06.614315+00:00",
+  "productionEvidence": "operations/dec19-production-browser-evidence.json",
+  "productionHTTP": {
+    "checkedAt": "2026-12-19T17:08:06.614315+00:00",
+    "status": "pass",
+    "sourceCommit": "2ab1a7d21fd92c56b96c0710ad62c3403e5c8a21",
+    "deploymentId": "dpl_4v9tmVRK7SjYpMe8qgBKyoHnAf2n",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+        "sha256": "2e4695b24313b213374f15ff1f6b07fdbbad685aa38c33713931af81a72fdcd9"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/fairview-stove-gas-line-record-privacy.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/fairview-stove-gas-line-record-privacy.jpg",
+        "sha256": "70160233ca396e2e66013ab037f4b64ae69b41f07496ad41b40257c2075f3136"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "891b23e36608070193ae78600eaa40abd9140bd0801076038372a7c0cbab8262"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "6946ab1437f71c1c4c859e2f02f23a90efd8ba642cc55942c258ca99845bd483"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "9ab278347e86f85a4afe3c7ca7aedf55d9467edda2d7e884f3aedf01b4cf9809"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "bd09492065681c959e2a06307d2dad401c4aad9c6c43507c48a862d08bbd62ac"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "ceeb5d11950170f17bff1aef2b92257dab792396ef3812a2c910726be388eb2d"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "1d09e7af476a49e06dbc63fa38c09e4572d97d84f1c16821f304b6a2c1cdbc85"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "656c301e512997803153cc14e333054f59b3c7314eb5f48a5b99bd4c1a56dc20"
+      },
+      "internalSource9": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "internalSource10": {
+        "url": "https://www.gasfitter.ca/fairview-strata-gas-range-permissions-shared-load/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/fairview-strata-gas-range-permissions-shared-load/",
+        "sha256": "1caae328e1ba4f159256cece010e1a3b89fc260d600dd5ff98f24689bd30c83f"
+      },
+      "internalSource11": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "656c301e512997803153cc14e333054f59b3c7314eb5f48a5b99bd4c1a56dc20"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+    "articlePublishedAt": "2026-12-19T17:03:46.733324+00:00",
+    "bodyWords": 2266,
+    "allBodyParagraphsPresent": 26,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 14,
+    "heroCardSocialIdentity": "same exact reviewed 1600x900 photograph bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "2ab1a7d21fd92c56b96c0710ad62c3403e5c8a21",
+      "builtAt": "2026-12-19T17:07:40.739Z"
+    },
+    "publisherSchema": {
+      "@type": "Organization",
+      "name": "Gasfitter.ca",
+      "url": "https://www.gasfitter.ca/"
+    },
+    "bylineScope": "Actual organization byline and schema author/publisher URL verified; no invented person or credentials."
   }
 }
