@@ -1,0 +1,35 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-19",
+  "checkedAt": "2026-12-19T17:00:47.315Z",
+  "scope": "Candidate-specific preflight before selecting the next eligible guide.",
+  "held": [
+    {
+      "order": 24,
+      "reason": "A cleared native photograph for the gas pool heater comparison was not verified. Raypak reuse restriction remains. Jandy showed mixed product and 3D media without an asset-specific grant. Relevant DOE-hosted, Dalton and San Mateo images lacked known rights and native original. Two CC BY photographs remained 1024 pixels wide.",
+      "sources": [
+        "https://www.flickr.com/photos/billjacobus1/784777096",
+        "https://www.raypak.com/products/pool-and-spa/residential-pool-and-spa-heaters/avia-pool-and-spa-heater/"
+      ],
+      "prior": {
+        "order": 24,
+        "attempts": 0,
+        "nextAttemptAt": "2026-12-16T18:07:34.252Z",
+        "reasonRef": "operations/media-preflight-2026-12-16.json",
+        "holdKind": "verified-media-preflight-hold"
+      },
+      "retainedAttempts": 0,
+      "nextAttemptAt": "2026-12-19T18:00:47.315Z"
+    }
+  ],
+  "fallback": {
+    "status": "unavailable",
+    "reason": "No verified site-scoped Fal runtime connection, approved endpoint or budget was established.",
+    "generated": false
+  },
+  "selection": {
+    "order": 28,
+    "reason": "Separate record privacy and verified information handoff intent. Open-licensed photo and exact Canadian natural-gas cooktop input references identified."
+  },
+  "finishedAttemptCountChanged": false
+}
