@@ -1,0 +1,120 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-19",
+  "status": "source-committed-production-verification-pending",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "triggeredAt": "2026-12-19T16:58:57.077Z",
+  "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-19T16:58:57.077Z",
+    "nonce": "d8172de1-9a96-46f8-bff3-05901ceb7bac",
+    "order": 28,
+    "date": "2026-12-19",
+    "expectedHead": "648ce8903e477d17697a0743403e90d19cb22882",
+    "claimedAt": "2026-12-19T17:00:47.315Z",
+    "expiresAt": "2026-12-19T17:30:47.315Z"
+  },
+  "selectedOrder": 28,
+  "url": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+  "article": {
+    "title": "Planning a Gas Stove in Fairview? Share the Records the Contractor Needs",
+    "slug": "fairview-gas-range-shared-property-records-privacy",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T17:03:46.733324+00:00",
+    "neighbourhood": "Fairview",
+    "appliance": "gas-range",
+    "bodyWordCount": 2266
+  },
+  "prepublicationCanonical": {
+    "checkedAt": "2026-12-19T17:00:15.071761+00:00",
+    "paths": [
+      {
+        "path": "/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": {
+          "site": "gasfitter.ca",
+          "sourceCommit": "648ce8903e477d17697a0743403e90d19cb22882",
+          "builtAt": "2026-12-18T17:14:16.185Z"
+        }
+      },
+      {
+        "path": "/strathcona-gas-dryer-shared-building-permission-access/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/kerrisdale-compare-natural-gas-pool-heater-proposals/",
+        "http": 404,
+        "finalUrl": "https://www.gasfitter.ca/kerrisdale-compare-natural-gas-pool-heater-proposals/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/fairview-gas-range-shared-property-records-privacy/",
+        "http": 404,
+        "finalUrl": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      }
+    ]
+  },
+  "previewEvidence": "operations/dec19-preview-browser-evidence.json",
+  "sourceEvidence": "operations/dec19-editorial-source-evidence.json",
+  "imageEvidence": "operations/image-provenance-2026-12-19.json",
+  "searchAndRoles": "operations/dec19-search-role-evidence.json",
+  "validation": {
+    "prerenderedRoutes": 158,
+    "testsPassed": 11,
+    "testsFailed": 0,
+    "testsSkipped": 1,
+    "skipReason": "Existing baseline fixture not present. Verified 31 previous article objects unchanged with a separate exact data comparison."
+  },
+  "itemIsolation": {
+    "preparedGuidesRemaining": 0,
+    "priorFurnaceHoldRetained": 7,
+    "mediaHold": 24,
+    "mediaHoldRef": "operations/media-preflight-2026-12-19.json",
+    "sameApplianceAsPrior": 30
+  }
+}

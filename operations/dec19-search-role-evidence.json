@@ -1,0 +1,286 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-19T17:02:22.247683+00:00",
+  "date": "2026-12-19",
+  "predecessorSourceHead": "648ce8903e477d17697a0743403e90d19cb22882",
+  "predecessorArticle": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+  "search": {
+    "gsc": {
+      "color": "green",
+      "status": "authenticated-read-success",
+      "ownership": {
+        "siteUrl": "sc-domain:gasfitter.ca",
+        "property": "sc-domain:gasfitter.ca",
+        "permissionLevel": "siteOwner",
+        "readable": true,
+        "activated": true,
+        "gscScope": "full",
+        "dataSource": "GSC"
+      },
+      "ownershipObservedAt": "2026-12-19T17:00:11.152Z",
+      "metrics": {
+        "current": {
+          "clicks": 65,
+          "impressions": 13780,
+          "ctr": 0.4716981132075472,
+          "avgPosition": 27.07547169811321
+        },
+        "previous": {
+          "clicks": 56,
+          "impressions": 11703,
+          "ctr": 0.47850978381611553,
+          "avgPosition": 26.46048021874733
+        },
+        "deltas": {
+          "clicks": 9,
+          "impressions": 2077,
+          "ctrPoints": -0.006811670608568354,
+          "positionDelta": 0.6149914793658802
+        },
+        "range": {
+          "startDate": "2026-11-19",
+          "endDate": "2026-12-16",
+          "days": 28
+        },
+        "comparison": {
+          "startDate": "2026-10-22",
+          "endDate": "2026-11-18"
+        },
+        "settledThrough": "2026-12-17",
+        "dataMaturity": {
+          "firstIncompleteDate": "2026-12-18",
+          "settledThrough": "2026-12-17",
+          "dateBasis": "America/Los_Angeles",
+          "source": "gsc-api-metadata",
+          "probe": {
+            "searchType": "web",
+            "startDate": "2026-12-10",
+            "endDate": "2026-12-19",
+            "dataState": "all"
+          }
+        },
+        "dataSource": "api"
+      },
+      "metricsObservedAt": "2026-12-19T17:00:11.157Z",
+      "canonicalSitemap": {
+        "path": "https://www.gasfitter.ca/sitemap.xml",
+        "lastSubmitted": "2026-12-13T00:30:34.523Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-17T22:14:21.406Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "161",
+            "indexed": null
+          }
+        ]
+      },
+      "sitemapObservedAt": "2026-12-19T17:00:11.157Z",
+      "sitewideIndexedPages": null
+    },
+    "bing": {
+      "color": "yellow",
+      "status": "api-key-not-configured",
+      "observedAt": "2026-12-19T17:00:11.157Z",
+      "exactSetup": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "ownershipVerified": null,
+      "sitemapAcceptance": null,
+      "indexedPages": null,
+      "retainedDatedAccountInventory": {
+        "listed": true,
+        "checkedAt": "2026-12-09T05:27:33.566Z",
+        "scope": "Inspected signed-in Bing account selector only; absence is not global absence",
+        "status": "authenticated-ui-listed"
+      },
+      "publicationBlocking": false
+    }
+  },
+  "commandCenter": {
+    "url": "https://markett-ca.vercel.app/api/command-center-status",
+    "checkedAt": "2026-12-19T17:02:18.913286+00:00",
+    "requestMode": "public unauthenticated HTTPS GET",
+    "byteLimit": 32000000,
+    "status": "exact-gasfitter-row-observed",
+    "httpStatus": 200,
+    "finalUrl": "https://markett-ca.vercel.app/api/command-center-status",
+    "responseDate": "Sat, 19 Dec 2026 17:02:21 GMT",
+    "bytesRead": 13036839,
+    "boundedResponseSHA256": "392668e1e9642b3a6e055a5e059b192ba9486c460a6e9e72bca678b6249cdc86",
+    "byteLimitReached": false,
+    "rowPath": "rows.26",
+    "domain": "gasfitter.ca",
+    "assembledAt": "2026-12-19T17:02:20.755Z",
+    "latestObservedPublication": {
+      "title": "Planning a Gas Dryer in a Shared Strathcona Building? Confirm Permission and Access Before Ordering",
+      "url": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+      "publishedAt": "2026-12-18T17:09:02.000Z",
+      "verifiedAt": "2026-12-19T17:02:19.158Z",
+      "checkedAt": "2026-12-19T17:02:19.158Z",
+      "status": "done",
+      "receiptState": "independently-live-canonical-feed-verified"
+    },
+    "nativeRoleProbeAt": "2026-12-19T14:25:59.199Z",
+    "gscOwnershipCheckedAt": "2026-12-09T05:10:59.308764+00:00",
+    "gscSitemapCheckedAt": "2026-12-19T10:42:25.451Z",
+    "bingCheckedAt": "2026-12-09T05:01:45.575679+00:00"
+  },
+  "canonicalFourRoles": {
+    "sha": "b02fbbf173864ce07b10790e8864b2ed56083203",
+    "display_url": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "observedAt": "2026-12-19T17:00:45.411Z",
+    "isError": false,
+    "policy": "Each role requires its own approved SOT and dated evidence. Observer run head and publication deployment source are separately bound. Full acceptance requires the worker, rendered checker, provider-aware supervisor and an independent watchdog with alert delivery and recovery.",
+    "runtimeAdoptionEstablished": false
+  },
+  "nativeRoles": {
+    "visual-checker": {
+      "nativeScheduledExecutionVerified": true,
+      "fullRoleAcceptanceVerified": false,
+      "runId": 50500591110,
+      "runUrl": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50500591110",
+      "jobId": 155822846018,
+      "observerHead": "648ce8903e477d17697a0743403e90d19cb22882",
+      "artifact": {
+        "id": 17313999812,
+        "name": "gasfitter-visual-50500591110",
+        "created_at": "2026-12-19T14:45:51Z",
+        "digest": "sha256:1eaaebc2ddfd95027cb84af2f2be3418173dab74e3db05214e658780fead35d8"
+      },
+      "reportedAt": "2026-12-19T14:45:50.6464576Z",
+      "reportedStatus": "mechanical-pass-review-pending",
+      "predecessorArticleScope": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+      "articleDirectlyNamedInLog": true,
+      "passedChecks": 8,
+      "checks": [
+        {
+          "device": "desktop",
+          "page": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+          "status": "passed"
+        },
+        {
+          "device": "desktop",
+          "page": "https://www.gasfitter.ca/",
+          "status": "passed"
+        },
+        {
+          "device": "desktop",
+          "page": "https://www.gasfitter.ca/blog/",
+          "status": "passed"
+        },
+        {
+          "device": "desktop",
+          "page": "https://www.gasfitter.ca/gas-line-planner/",
+          "status": "passed"
+        },
+        {
+          "device": "phone",
+          "page": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+          "status": "passed"
+        },
+        {
+          "device": "phone",
+          "page": "https://www.gasfitter.ca/",
+          "status": "passed"
+        },
+        {
+          "device": "phone",
+          "page": "https://www.gasfitter.ca/blog/",
+          "status": "passed"
+        },
+        {
+          "device": "phone",
+          "page": "https://www.gasfitter.ca/gas-line-planner/",
+          "status": "passed"
+        }
+      ],
+      "sourceSotRevision": 1,
+      "verifiedLoadedSotHash": "b58d2506a656cf8220e2dd5ea6097ab9eaed46b8cc3bcef0694fefef7fca9a3c",
+      "loadedSotHashMatchesLocalSource": true,
+      "gap": "Native screenshots await attributable visual review."
+    },
+    "supervisor": {
+      "nativeScheduledExecutionVerified": true,
+      "fullRoleAcceptanceVerified": false,
+      "runId": 50500052520,
+      "runUrl": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50500052520",
+      "jobId": 155821180662,
+      "observerHead": "648ce8903e477d17697a0743403e90d19cb22882",
+      "artifact": {
+        "id": 17313949999,
+        "name": "gasfitter-supervisor-50500052520",
+        "created_at": "2026-12-19T14:39:35Z",
+        "digest": "sha256:29709eee11e0965e764150e3b74053c6904f21bed5cc3722c1642ec153983872"
+      },
+      "reportedAt": "2026-12-19T14:39:33.9044814Z",
+      "reportedStatus": "partial",
+      "predecessorArticleScope": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+      "articleDirectlyNamedInLog": false,
+      "passedChecks": 5,
+      "checks": [
+        {
+          "check": "publication",
+          "status": "passed"
+        },
+        {
+          "check": "sitemap",
+          "status": "passed"
+        },
+        {
+          "check": "feed",
+          "status": "passed"
+        },
+        {
+          "check": "source-runs",
+          "status": "passed"
+        },
+        {
+          "check": "status",
+          "status": "passed"
+        }
+      ],
+      "sourceSotRevision": 1,
+      "verifiedLoadedSotHash": null,
+      "loadedSotHashMatchesLocalSource": null,
+      "gap": "Supervisor reports partial. Stdout omits its loaded SOT hash and scoped Vercel deployment-provider proof."
+    },
+    "worker": {
+      "nativeScheduledExecutionVerified": false,
+      "fullRoleAcceptanceVerified": false,
+      "lastCodexSoleWriter": {
+        "receipt": "operations/publishing-run-2026-12-18.json",
+        "status": "published-production-verified",
+        "article": {
+          "slug": "strathcona-gas-dryer-shared-building-permission-access",
+          "title": "Planning a Gas Dryer in a Shared Strathcona Building? Confirm Permission and Access Before Ordering",
+          "date": "2026-12-18",
+          "publishedAt": "2026-12-18T17:09:02.553636+00:00",
+          "bodyWordCount": 2223
+        },
+        "verification": {}
+      },
+      "gap": "Native cloud publication proof remains unverified. The separate December 18 Codex publication receipt is retained."
+    },
+    "independent-watchdog": {
+      "nativeScheduledExecutionVerified": false,
+      "fullRoleAcceptanceVerified": false,
+      "gap": "Current site-scoped independent detection of worker and supervisor silence, delivered alert and matching recovery remain unverified."
+    }
+  },
+  "fal": {
+    "status": "site-scoped-runtime-endpoint-budget-unverified",
+    "metadataObservedAt": "2026-12-19T17:00:11.158Z",
+    "visibleProjectEnvKeyCount": 0,
+    "metadataDecryptionRequested": false,
+    "workingCopyFilenameScanComplete": true,
+    "activeRuntimeMatchPaths": [],
+    "totalMatchPaths": 7,
+    "approvedSiteEndpoint": null,
+    "approvedSiteBudgetUSD": null
+  },
+  "operationally_complete": false,
+  "publicMutations": false
+}

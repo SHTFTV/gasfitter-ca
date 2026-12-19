@@ -1,0 +1,32 @@
+{
+  "image": "/images/fairview-stove-gas-line-record-privacy.jpg",
+  "originalDimensions": [
+    3640,
+    4581
+  ],
+  "derivativeDimensions": [
+    1600,
+    900
+  ],
+  "originalSHA256": "12a772104ef7751baf539a641a88b23f8b3ceb189c007247e4e60ef3aba3ee3f",
+  "finalSHA256": "70160233ca396e2e66013ab037f4b64ae69b41f07496ad41b40257c2075f3136",
+  "bytes": 139352,
+  "photoPixels": [
+    658,
+    828
+  ],
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Whirpool_gas_range.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Whirpool_gas_range.jpg",
+  "credit": "Dwight Burdette, Wikimedia Commons",
+  "rights": "CC BY 3.0",
+  "rightsSource": "https://creativecommons.org/licenses/by/3.0/",
+  "picturedSubject": "Archival photograph of a white Whirlpool freestanding gas range. Exact pictured model and location are unspecified. The Canadian Fisher & Paykel OR36SCG6X1 used in the example is a separate appliance.",
+  "operation": "Source photo oriented, downsampled, framed and labelled. Entire photo retained with no upscaling, no retouching and no generated content.",
+  "receipt": "operations/image-provenance-2026-12-19.json",
+  "status": "desktop-1440-and-phone-390-pass-preview",
+  "caption": "Photograph by Dwight Burdette via Wikimedia Commons, CC BY 3.0. Archival Whirlpool gas range. Oriented, downsampled and framed by Gasfitter.ca. The worked Canadian Fisher & Paykel OR36SCG6X1 is documented separately.",
+  "alt": "Archival photograph by Dwight Burdette of a white Whirlpool gas range in a kitchen. The Fisher & Paykel model in the worked example is documented separately.",
+  "sourceDate": "2011-09-10",
+  "licensedScope": "Source photograph. Rights and original author attribution apply to the pictured archival subject.",
+  "previewBrowserEvidence": "operations/dec19-preview-browser-evidence.json"
+}

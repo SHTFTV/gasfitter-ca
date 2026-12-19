@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-12-19T17:04:12.787Z",
+  "base": "http://127.0.0.1:8797",
+  "phase": "preview",
+  "plannerOnly": false,
+  "articleBinding": {
+    "kind": "materialized",
+    "slug": "fairview-gas-range-shared-property-records-privacy",
+    "payloadSHA256": "7f3dad1a0b0b9a7dd723cf15d2b0fd0abbc70619ea5e9cccc567617aa2262bef"
+  },
+  "status": "mechanical-and-visual-pass",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "desktop-article-opening.png",
+          "sha256": "bda398495c8a8fe2d144d0ec984b1692c75c5cb98714e354a8d2d28c7970f98a",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-hero.png",
+          "sha256": "a0a9ad6076d5b17cbafa24a4b34e6411a7ba89b3582a79611b244f4ea68da917",
+          "pixels": [
+            852,
+            481
+          ]
+        },
+        {
+          "file": "desktop-worked-example.png",
+          "sha256": "6cacda50eddba4be5711168a2c5ff2d5785dae92d4a08af7d07c2fb83209b771",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-blog-card.png",
+          "sha256": "d3f53c31d8dfacd3fb44e2da94b4bad29162db338eabba33581a0a72824b6f4a",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-home-card.png",
+          "sha256": "e75f192faa9aa01c45274cbb0a9021d4685046bb90ccd50a0f98462f6387f8ea",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-planner.png",
+          "sha256": "f6b21f001d202b7e419a34bc440670c1c8857f2010bdc2fb9042c25a90a48e1d",
+          "pixels": [
+            1440,
+            3938
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-19T17:03:46.733324+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-19",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "70160233ca396e2e66013ab037f4b64ae69b41f07496ad41b40257c2075f3136",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 165,000 BTU/h. Longest entered route: 42.0 ft to Fictional retained furnace.",
+        "enteredNetworkFeet": 82,
+        "routesFt": [
+          39,
+          29,
+          42
+        ],
+        "longestFeet": 42,
+        "knownBTUh": 165000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "phone-article-opening.png",
+          "sha256": "ea6e087e320fb6042ab9aae0f92380bae63a103bd919d8ef9439073d3ba7b60a",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-hero.png",
+          "sha256": "b95cd191801f0789ca754e779facc7c3ae7a1c7cdd89d3716789e82009e0fe2a",
+          "pixels": [
+            342,
+            193
+          ]
+        },
+        {
+          "file": "phone-worked-example.png",
+          "sha256": "5cd06124d7784d1e3e8ae162bd401d4d159980ca1e264937a94be5e4eac6c79f",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-blog-card.png",
+          "sha256": "bb704f65a82ea0c44e4fb098f020f42c14ca3313125d3b64d4c62813e209f2e5",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-home-card.png",
+          "sha256": "d447f660f8a22ed26d72b44abcba7148087510daff05ea1866e8e4abd4111bee",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-planner.png",
+          "sha256": "89651a32befd91c79323eb633874e5651787ac0d5933d53312074cf3dbc1e340",
+          "pixels": [
+            390,
+            6390
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-19T17:03:46.733324+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-19",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "70160233ca396e2e66013ab037f4b64ae69b41f07496ad41b40257c2075f3136",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 165,000 BTU/h. Longest entered route: 42.0 ft to Fictional retained furnace.",
+        "enteredNetworkFeet": 82,
+        "routesFt": [
+          39,
+          29,
+          42
+        ],
+        "longestFeet": 42,
+        "knownBTUh": 165000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": false,
+  "visualReviewedAt": "2026-12-19T17:06:19.058211+00:00",
+  "observed": "At both widths the actual range and Gasfitter.ca label remain inside the article and card crops. The test followed the picture cards to the article and verified click, position, add/edit and JSON export. Example measurements and appliance locations are fictional.",
+  "viewportScope": "Installed Chrome at 1440×1000 and 390×844 emulated phone width. Social preview image and canonical checked in served metadata. External social caches and physical phone hardware were untested.",
+  "visualNote": "At some phone scroll positions the existing floating planner button partly overlaps lower text or the bottom of the initial viewport. The featured image remains intact and the linked card was usable."
+}

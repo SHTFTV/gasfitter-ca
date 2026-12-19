@@ -1,0 +1,173 @@
+{
+  "checkedAt": "2026-12-19T17:06:19.070022+00:00",
+  "sourceChecks": {
+    "checkedAt": "2026-12-19T17:04:03.484338+00:00",
+    "resources": [
+      {
+        "label": "City of Vancouver Fairview neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/fairview.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official page read through the web reader. It identifies Fairview; no layout or service arrangement inferred."
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official page read through the web reader. The City gives both 14 kPa and 120 kW for municipal scope discussed in the guide. Independently confirmed in the current BC Gas Safety Regulation, s.23."
+      },
+      {
+        "label": "BC Gas Safety Regulation, section 23",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "http": 200,
+        "finalUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "type": "text/html;charset=utf-8",
+        "signature": "<?xml"
+      },
+      {
+        "label": "Technical Safety BC gas permit jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "FortisBC natural-gas service upgrade process",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "http": 200,
+        "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "type": "text/html; charset=utf-8",
+        "signature": " <!DO"
+      },
+      {
+        "label": "BC OIPC privacy guidelines for strata corporations and strata agents",
+        "url": "https://www.oipc.bc.ca/documents/guidance-documents/2474",
+        "http": 200,
+        "finalUrl": "https://www.oipc.bc.ca/documents/guidance-documents/2474",
+        "type": "application/pdf",
+        "signature": "%PDF-"
+      },
+      {
+        "label": "BC Personal Information Protection Act",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_03063_01",
+        "http": 200,
+        "finalUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_03063_01",
+        "type": "text/html;charset=utf-8",
+        "signature": "<?xml"
+      },
+      {
+        "label": "Fisher & Paykel Canada OR36SCG6X1 and total cooktop power",
+        "url": "https://www.fisherpaykel.com/ca/cooking/ranges/classic-ranges/36in-series-9-classic-5-burner-dual-fuel-self-cleaning-range-or36scg6x1-81706.html",
+        "http": 200,
+        "finalUrl": "https://www.fisherpaykel.com/ca/cooking/ranges/classic-ranges/36in-series-9-classic-5-burner-dual-fuel-self-cleaning-range-or36scg6x1-81706.html",
+        "type": "text/html;charset=UTF-8",
+        "signature": "   \n\n"
+      },
+      {
+        "label": "Fisher & Paykel Canada and US installation guide 591508F",
+        "url": "https://www.fisherpaykel.com/on/demandware.static/-/Sites-fpa-master-catalog/default/dw397ad620/InstallationManuals-FisherPaykelCA/FP-InstallGuide-en-OR36SCG4-OR36SDG4-OR36SCG6-OR36SDG6-FreeStandingRange-0-591508F-US-CA.pdf",
+        "http": 200,
+        "finalUrl": "https://www.fisherpaykel.com/on/demandware.static/-/Sites-fpa-master-catalog/default/dw397ad620/InstallationManuals-FisherPaykelCA/FP-InstallGuide-en-OR36SCG4-OR36SDG4-OR36SCG6-OR36SDG6-FreeStandingRange-0-591508F-US-CA.pdf",
+        "type": "application/pdf",
+        "signature": "%PDF-"
+      },
+      {
+        "label": "Gasfitter.ca gas-line sketch planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Related Fairview stove gas-line guide",
+        "url": "https://www.gasfitter.ca/fairview-strata-gas-range-permissions-shared-load/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/fairview-strata-gas-range-permissions-shared-load/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Original photograph by Dwight Burdette, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Whirpool_gas_range.jpg",
+        "http": 200,
+        "finalUrl": "https://commons.wikimedia.org/wiki/File:Whirpool_gas_range.jpg",
+        "type": "text/html; charset=UTF-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Creative Commons Attribution 3.0 licence for the source photograph",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "http": 200,
+        "finalUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "type": "text/html",
+        "signature": "<!DOC"
+      }
+    ]
+  },
+  "editorialReview": {
+    "status": "pass",
+    "draftSha256": "de7539c31bb78137b474bd489aef23b7ece1cb1334343b4464b3b9e2f0e83458",
+    "strictBodyWords": 2284,
+    "faqCount": 6,
+    "distinctIntent": "Three-copy records workflow with private original, assessment extract and separate access note. Older Fairview emphasizes electrical panel and shared-load planning. Strathcona emphasizes permission before ordering and dryer exhaust.",
+    "routeFeet": {
+      "range": 39,
+      "waterHeater": 29,
+      "furnace": 42,
+      "uniqueSections": 82
+    },
+    "scopedSubtotalBtuPerHour": 165000,
+    "technical": "Official Fisher & Paykel Canada listing confirms OR36SCG6X1 dual fuel and 62,000 total cooktop power. Direct web reader could not retrieve the separately cited manual. Use independently retained verification if available.",
+    "privacy": "BC OIPC strata guidance and PIPA support the organizational scope. Draft appropriately frames household minimization as practical advice without asserting a universal legal duty or granting disclosure permission.",
+    "optionalEditorialCorrection": "Use full name BC Office of the Information and Privacy Commissioner in FAQ 3, as in the body."
+  },
+  "retrievedPDFs": {
+    "fp591508fCAUS": {
+      "http": 200,
+      "sha256": "713c09902418e10b7c0c62770356e2eca009ffbd9691a69ea148fc6ebad43b60",
+      "bytes": 14811692,
+      "readable": true,
+      "manual": "591508F",
+      "family": "OR36SCG6",
+      "market": "US CA"
+    },
+    "oipcStrataGuidelines": {
+      "http": 200,
+      "sha256": "e304d3e07ac832f6607e44f464b1edd2e52ed9a1c77f53941a8ff240256e77f2",
+      "bytes": 370695,
+      "readable": true
+    }
+  },
+  "materialization": {
+    "checkedAt": "2026-12-19T17:03:46.733324+00:00",
+    "draftSHA256": "de7539c31bb78137b474bd489aef23b7ece1cb1334343b4464b3b9e2f0e83458",
+    "materializedSHA256": "417ad32072541c72379940e169c9a302880f7f51cb1187b4e16413897069e5c8",
+    "previousObjectsPreserved": 31,
+    "bodyWordCount": 2266,
+    "paragraphs": 26,
+    "sourceLinks": 14,
+    "faqPairs": 6
+  },
+  "canadianModel": "Fisher & Paykel OR36SCG6X1",
+  "publishedTotalCooktopPowerBTUh": 62000,
+  "workedRoutesFt": [
+    39,
+    29,
+    42
+  ],
+  "longestFeet": 42,
+  "distinctFeet": 82,
+  "knownBTUh": 165000,
+  "scope": "Fictional route and retained loads. Service meter and pressure remain unverified. The electric oven is separate from entered gas cooktop power. Verify exact unit and fuel before using its rating. A qualified assessment resolves sizing and capacity. PIPA discussion identifies the organization’s process without deciding permission."
+}

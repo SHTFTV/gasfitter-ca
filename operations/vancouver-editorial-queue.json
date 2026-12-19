@@ -364,6 +364,18 @@
       "sourceCommit": "29a78254c5b207f2260b160222f71ef57f2d5ec3",
       "deploymentId": "dpl_EBcuWWhPX9bLaK3s1eHHNJoWis5L",
       "verifiedAt": "2026-12-18T17:13:04.818269+00:00"
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:03:46.733324+00:00",
+      "title": "Planning a Gas Stove in Fairview? Share the Records the Contractor Needs",
+      "slug": "fairview-gas-range-shared-property-records-privacy",
+      "neighbourhood": "Fairview",
+      "appliance": "gas-range",
+      "bodyWords": 2266,
+      "url": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+      "sourceState": "source-committed-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -775,9 +787,13 @@
       "order": 28,
       "neighbourhood": "Fairview",
       "topic": "Shared property records: what to send and what to keep private",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "gas-range",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-19",
+      "slug": "fairview-gas-range-shared-property-records-privacy",
+      "title": "Planning a Gas Stove in Fairview? Share the Records the Contractor Needs",
+      "bodyWords": 2266
     },
     {
       "order": 29,
@@ -815,15 +831,12 @@
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-18T17:09:02.553636+00:00",
+    "at": "2026-12-19T17:03:46.733324+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-18",
-    "order": 21,
-    "outcome": "published-production-verified",
-    "proofRef": "operations/publishing-run-2026-12-18.json",
-    "sourceCommit": "29a78254c5b207f2260b160222f71ef57f2d5ec3",
-    "deploymentId": "dpl_EBcuWWhPX9bLaK3s1eHHNJoWis5L",
-    "verifiedAt": "2026-12-18T17:13:04.818269+00:00"
+    "date": "2026-12-19",
+    "order": 28,
+    "outcome": "source-committed-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-19.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
