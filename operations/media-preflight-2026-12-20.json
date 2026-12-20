@@ -1,0 +1,36 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-20",
+  "checkedAt": "2026-12-20T17:02:29.382Z",
+  "scope": "Candidate-specific evidence before the next eligible sole writer claim.",
+  "held": [
+    {
+      "order": 24,
+      "reason": "Exact gas pool heater imagery in the DOE report credits Raypak, with no separate reuse grant. Kirkland’s assessment photo did not verify rights and native original dimensions. Confirmed CC BY Jacobus photos remain undersized.",
+      "sources": [
+        "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/commercial_appliances_report_12-09.pdf#page=241",
+        "https://www.kirklandwa.gov/files/sharedassets/public/v/1/parks-amp-comm-services/park-planning/pdfs/peter-kirk-pool-assessment-and-feasibility-study-report-final.pdf#page=26",
+        "https://www.flickr.com/photos/billjacobus1/784777096"
+      ],
+      "prior": {
+        "order": 24,
+        "attempts": 0,
+        "nextAttemptAt": "2026-12-19T18:00:47.315Z",
+        "reasonRef": "operations/media-preflight-2026-12-19.json",
+        "holdKind": "verified-media-preflight-hold"
+      },
+      "retainedAttempts": 0,
+      "nextAttemptAt": "2026-12-20T18:02:29.382Z"
+    }
+  ],
+  "fallback": {
+    "status": "unavailable",
+    "reason": "A verified site-scoped Fal runtime, approved endpoint and budget were not established.",
+    "generated": false
+  },
+  "selection": {
+    "order": 30,
+    "reason": "Independent longest entered route versus largest single input example for Riley Park. Exact Canadian dryer documentation and an openly licensed actual gas dryer photograph identified."
+  },
+  "finishedAttemptCountChanged": false
+}
