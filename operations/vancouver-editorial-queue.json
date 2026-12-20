@@ -389,8 +389,11 @@
       "appliance": "gas-dryer",
       "bodyWords": 2271,
       "url": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
-      "sourceState": "source-committed-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "published-production-verified",
+      "productionVerification": "passed",
+      "sourceCommit": "37721e0a9c7d624ec35ce43969ff9d139d82609a",
+      "deploymentId": "dpl_3RB3Dxd5e3sHHPyivk5qKCmKBjZa",
+      "verifiedAt": "2026-12-20T17:10:06.963729+00:00"
     }
   ],
   "queue": [
@@ -854,8 +857,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-20",
     "order": 30,
-    "outcome": "source-committed-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-20.json"
+    "outcome": "published-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-20.json",
+    "sourceCommit": "37721e0a9c7d624ec35ce43969ff9d139d82609a",
+    "deploymentId": "dpl_3RB3Dxd5e3sHHPyivk5qKCmKBjZa",
+    "verifiedAt": "2026-12-20T17:10:06.963729+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

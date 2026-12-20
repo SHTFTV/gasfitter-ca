@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-20",
-  "status": "source-committed-production-verification-pending",
+  "status": "published-production-verified",
   "automationId": "publish-daily-vancouver-gas-guide",
   "triggeredAt": "2026-12-20T17:00:40.347Z",
   "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
@@ -116,5 +116,122 @@
     "mediaHold": 24,
     "mediaHoldRef": "operations/media-preflight-2026-12-20.json",
     "selectedAlternative": 30
+  },
+  "productionVerification": "passed",
+  "sourceCommit": "37721e0a9c7d624ec35ce43969ff9d139d82609a",
+  "deploymentId": "dpl_3RB3Dxd5e3sHHPyivk5qKCmKBjZa",
+  "verifiedAt": "2026-12-20T17:10:06.963729+00:00",
+  "productionEvidence": "operations/dec20-production-browser-evidence.json",
+  "productionHTTP": {
+    "checkedAt": "2026-12-20T17:10:06.963729+00:00",
+    "status": "pass",
+    "sourceCommit": "37721e0a9c7d624ec35ce43969ff9d139d82609a",
+    "deploymentId": "dpl_3RB3Dxd5e3sHHPyivk5qKCmKBjZa",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+        "sha256": "f0f068d54e4b9734cc37af39447a357ad6e0d3641274ed462c6eefc2e1fc0675"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/riley-park-gas-dryer-route-and-load.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/riley-park-gas-dryer-route-and-load.jpg",
+        "sha256": "2d3736247b56ce158b854a0e1316b17ef6f1ba8d7bbaa78f82b94db29ffecf80"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "d3d1c42bfa113e0347598b9123072a48c820e8f56eef749ab517308022de82c1"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "b750719e7962fcc35740e82db6441d9ff5413938a9bd5d5322cc499058d74aca"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "3ea70547b2bd9b29b598db25949ee0c1ef7a1af63398a21c7d487f88fd6a9823"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "ec77534706ea734efd76471d6ce041dadef4a8f21e2726f69407b4747f3a84d9"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "89d1cb4d1a408dc7aac0238e965201627eef4ca75d4ece76501f092daa54df04"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "5034e8a7a3bae5d7398ed16ff2ebce1fe3d11a00f446bb51fa524fa04b20344a"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "69e3aad56ea2d33945f2622de8b6df50b6385df6e4743ca43c5e356175ace643"
+      },
+      "internalSource8": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "internalSource9": {
+        "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "sha256": "3ebc44599dd4996451f3bf4aa8d7c2721aedb4cec07e6c3c6bc270e1c9b17e60"
+      },
+      "internalSource10": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "69e3aad56ea2d33945f2622de8b6df50b6385df6e4743ca43c5e356175ace643"
+      },
+      "internalSource11": {
+        "url": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+        "sha256": "4492bf908f959efc6e7c74d059cbcbc7574ba9a2927b88bbee78b41161e04bb1"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+    "articlePublishedAt": "2026-12-20T17:07:24.653708+00:00",
+    "bodyWords": 2271,
+    "allBodyParagraphsPresent": 27,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 14,
+    "heroCardSocialIdentity": "same exact reviewed 1600x900 photograph bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "37721e0a9c7d624ec35ce43969ff9d139d82609a",
+      "builtAt": "2026-12-20T17:09:40.989Z"
+    },
+    "publisherSchema": {
+      "@type": "Organization",
+      "name": "Gasfitter.ca",
+      "url": "https://www.gasfitter.ca/"
+    },
+    "bylineScope": "Actual organization byline and schema author/publisher URL verified; no invented person or credentials."
   }
 }

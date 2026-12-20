@@ -23,10 +23,21 @@
   "picturedSubject": "Whirlpool WGD4800XQ0 gas dryer with its door open, photographed in Ewing Township, New Jersey. The worked Canadian Huebsch DR5103WG example is a separate appliance.",
   "operation": "Native photograph downsampled and framed with a Gasfitter.ca title and photographer credit. No source cropping, upscaling, retouching or generated content.",
   "receipt": "operations/image-provenance-2026-12-20.json",
-  "status": "desktop-1440-and-phone-390-pass-preview",
+  "status": "desktop-1440-and-phone-390-pass-production",
   "caption": "Photograph by Famartin via Wikimedia Commons. Whirlpool WGD4800XQ0 gas dryer in Ewing Township, New Jersey. Downsampled and framed by Gasfitter.ca. Adapted photograph licensed CC BY-SA 4.0. The worked Canadian Huebsch DR5103WG is documented separately.",
   "alt": "Reference photograph by Famartin of a white Whirlpool WGD4800XQ0 gas dryer with its door open in New Jersey. The Canadian Huebsch model in the worked example is documented separately.",
   "sourceDate": "2026-09-09",
   "licensedScope": "Adapted photograph only. Rights and original author attribution apply to the pictured subject.",
-  "previewBrowserEvidence": "operations/dec20-preview-browser-evidence.json"
+  "previewBrowserEvidence": "operations/dec20-preview-browser-evidence.json",
+  "productionBrowserEvidence": "operations/dec20-production-browser-evidence.json",
+  "production": {
+    "sourceCommit": "37721e0a9c7d624ec35ce43969ff9d139d82609a",
+    "deploymentId": "dpl_3RB3Dxd5e3sHHPyivk5qKCmKBjZa",
+    "verifiedAt": "2026-12-20T17:10:06.963729+00:00",
+    "verifiedRaster": [
+      1600,
+      900
+    ],
+    "checkedSHA256": "2d3736247b56ce158b854a0e1316b17ef6f1ba8d7bbaa78f82b94db29ffecf80"
+  }
 }

@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-12-20T17:10:05.753Z",
+  "base": "https://www.gasfitter.ca",
+  "phase": "production",
+  "plannerOnly": false,
+  "articleBinding": {
+    "kind": "materialized",
+    "slug": "riley-park-gas-dryer-longest-route-shared-load",
+    "payloadSHA256": "f0e91cbf7e766be5564d2cb94ba551303ace90805331bc876fd02b462e58e585"
+  },
+  "status": "mechanical-and-visual-pass",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "desktop-article-opening.png",
+          "sha256": "8a6b70c17e9df27e7f7857787b989cecfe7cf4d2d887054223f1f20bd12ca9a0",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-hero.png",
+          "sha256": "8afda7d7a54d00eac02eea867f5c1fe10ec00cc0bfa6eb54a477a6f13222829a",
+          "pixels": [
+            852,
+            481
+          ]
+        },
+        {
+          "file": "desktop-worked-example.png",
+          "sha256": "17951050d12834d6b248de4c25b20f8d49f1d302f8086dbf3cbf7894588f806c",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-blog-card.png",
+          "sha256": "66e185247fc16f5f9c0cde5c1026683cb2bf59a13e0ef6431a86de976bed4acb",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-home-card.png",
+          "sha256": "1011061355f6740e74ee5140b14e1583da465a70dfaa1ba83ffb14f8d220ca8f",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-planner.png",
+          "sha256": "e54ec26c15c1ddce94bf6fa48ec68df2d830bed6fb2d7b3a727dd52c17747be5",
+          "pixels": [
+            1440,
+            3938
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-20T17:07:24.653708+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-20",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "2d3736247b56ce158b854a0e1316b17ef6f1ba8d7bbaa78f82b94db29ffecf80",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 135,500 BTU/h. Longest entered route: 55.0 ft to Huebsch DR5103WG, natural gas.",
+        "enteredNetworkFeet": 86,
+        "routesFt": [
+          55,
+          29,
+          38
+        ],
+        "longestFeet": 55,
+        "knownBTUh": 135500,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "phone-article-opening.png",
+          "sha256": "dd2a1d1c1b6c6d9fdc204fd2b4e16ac05d1961f4d9d8ee9c3c3cd842f5e95700",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-hero.png",
+          "sha256": "2828c91fe9118d8fa25ce4c560c2a5b84f1448cfe19d5ba8bfded50adccd408a",
+          "pixels": [
+            342,
+            193
+          ]
+        },
+        {
+          "file": "phone-worked-example.png",
+          "sha256": "07b71228b223ebe27a1e1d77c1c2716067e513aa78a925c9b42e7c0818e7bec2",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-blog-card.png",
+          "sha256": "f5a8b38153aed32275b85d4f0df11625d2e4a6f268ea7a88b649116751974da8",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-home-card.png",
+          "sha256": "4562dc02ea9599c97c3e886214d1f7c3842a239ba8a71c33a038cdfffd8c610b",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-planner.png",
+          "sha256": "d65d4a9097599ecf5a8dbca4ac0d11bb46284a02afb5c05ce9b43866e9a6eaa3",
+          "pixels": [
+            390,
+            6390
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-20T17:07:24.653708+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-20",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "2d3736247b56ce158b854a0e1316b17ef6f1ba8d7bbaa78f82b94db29ffecf80",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 135,500 BTU/h. Longest entered route: 55.0 ft to Huebsch DR5103WG, natural gas.",
+        "enteredNetworkFeet": 86,
+        "routesFt": [
+          55,
+          29,
+          38
+        ],
+        "longestFeet": 55,
+        "knownBTUh": 135500,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": false,
+  "visualReviewedAt": "2026-12-20T17:10:31.496076+00:00",
+  "observed": "At both widths the actual dryer and Gasfitter.ca label remain inside the article and card crops. The test followed the picture cards to the article and verified click, position, add/edit, incomplete route display and JSON export. Example measurements and appliance locations are fictional.",
+  "viewportScope": "Installed Chrome at 1440×1000 and 390×844 emulated phone width. Social preview image and canonical checked in served metadata. External social caches and physical phone hardware were untested.",
+  "visualNote": "At some phone scroll positions the existing floating planner button partly overlaps lower text or the bottom of the initial viewport. The featured image remains intact and the linked card was usable."
+}
