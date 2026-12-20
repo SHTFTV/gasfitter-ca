@@ -1,0 +1,203 @@
+{
+  "checkedAt": "2026-12-20T17:08:57.984556+00:00",
+  "sourceChecks": {
+    "checkedAt": "2026-12-20T17:07:42.488075+00:00",
+    "resources": [
+      {
+        "label": "City of Vancouver Riley Park neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/riley-park.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official page read through the web reader. It identifies Riley Park; no layout or service arrangement inferred."
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official page read through the web reader. The City gives both 14 kPa and 120 kW for municipal scope discussed in the guide. It is corroborated by Technical Safety BC’s current jurisdiction bulletin discussing section 23."
+      },
+      {
+        "label": "Technical Safety BC bulletin on Gas Safety Regulation section 23 and permit jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Technical Safety BC gas permit jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Technical Safety BC gas equipment or system alteration permitting",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "FortisBC natural-gas service upgrade process",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "http": 200,
+        "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "type": "text/html; charset=utf-8",
+        "signature": " <!DO"
+      },
+      {
+        "label": "Huebsch Canada DR5103WG gas dryer and model specifications",
+        "url": "https://ca.huebsch.com/products/home-products/dryers/dr5-1/",
+        "http": 200,
+        "finalUrl": "https://ca.huebsch.com/products/home-products/dryers/dr5-1/",
+        "type": "text/html; charset=UTF-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Alliance Laundry Systems installation guide D518518ENR5",
+        "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D518518en.pdf",
+        "http": 200,
+        "finalUrl": "https://docs.alliancelaundry.com/tech_pdf/Production/D518518en.pdf",
+        "type": "application/pdf",
+        "signature": "%PDF-"
+      },
+      {
+        "label": "Gasfitter.ca gas-line sketch planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Related Riley Park guide to two outdoor appliances",
+        "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Related gas dryer permissions and access guide",
+        "url": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Original photograph by Famartin, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:2026-09-09_21_05_58_Front-side_open_door_view_of_a_Whirlpool_model_WGD4800XQ0_gas_clothing_dryer_in_a_house_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+        "http": 200,
+        "finalUrl": "https://commons.wikimedia.org/wiki/File:2026-09-09_21_05_58_Front-side_open_door_view_of_a_Whirlpool_model_WGD4800XQ0_gas_clothing_dryer_in_a_house_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+        "type": "text/html; charset=UTF-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Creative Commons Attribution-ShareAlike 4.0 licence for the adapted photograph",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "http": 200,
+        "finalUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "type": "text/html",
+        "signature": "<!DOC"
+      }
+    ]
+  },
+  "editorialReview": {
+    "status": "pass",
+    "sha256": "40e07b115b1ef084b32a4784641cbdb392380ef1f40b0922a0c6560480f566f3",
+    "strictBodyWords": 2290,
+    "faqCount": 6,
+    "distinctIntent": "Longest appliance route versus largest appliance input, with independent revision of each record. Earlier Riley Park article compared two proposed outdoor appliances and shared sections. Strathcona dryer article centered property authorization, access and exhaust before ordering.",
+    "technical": "Huebsch Canada DR5103WG lists the heat source as Gas 22500 BTU. Draft preserves the source wording and uses BTU/h as the worked entry with nameplate confirmation required. Linked D518518ENR5 confirms factory natural gas for gas dryer section and actual nameplate fuel.",
+    "arithmetic": {
+      "dryerFeet": 55,
+      "furnaceFeet": 29,
+      "waterHeaterFeet": 38,
+      "uniqueFeet": 86,
+      "routeSumFeet": 122,
+      "scopedEnteredBtuPerHour": 135500
+    },
+    "requiredCorrections": []
+  },
+  "permitCitationTransport": {
+    "checkedAt": "2026-12-20T17:06:59.550611+00:00",
+    "checks": [
+      {
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004",
+        "status": 502,
+        "error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004?verify=20261220",
+        "status": 502,
+        "error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/103_2004",
+        "status": 502,
+        "error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "url": "https://bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004",
+        "status": 502,
+        "error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia",
+        "status": 200,
+        "final": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia",
+        "section23": false,
+        "thresholds": true,
+        "contextCurrent": null
+      }
+    ]
+  },
+  "permitCitationResolution": "The BC Laws consolidated URL returned transient 502 in the execution environment. The current Technical Safety BC jurisdiction bulletin, which explains section 23, was read in the web reader and returned direct HTTPS 200. It replaced the affected public link.",
+  "retrievedPDF": {
+    "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D518518en.pdf",
+    "http": 200,
+    "sha256": "adfd20d83e08b4f3e748a6f09ad001f2eed28665429a501b77f2dc94b19b3d4d",
+    "bytes": 814981,
+    "revision": "D518518ENR5",
+    "date": "April 2025",
+    "pages": 24,
+    "scope": "Manufacturer-linked family installation guide. The natural-gas factory configuration and nameplate fuel check were confirmed in the official reader."
+  },
+  "materialization": {
+    "checkedAt": "2026-12-20T17:07:24.653708+00:00",
+    "draftSHA256": "40e07b115b1ef084b32a4784641cbdb392380ef1f40b0922a0c6560480f566f3",
+    "materializedSHA256": "aa698e661478c52a00aade4e83357de36a43a393b7b2ab16bc4040f7bc4fa935",
+    "previousObjectsPreserved": 32,
+    "bodyWordCount": 2271,
+    "paragraphs": 27,
+    "sourceLinks": 14,
+    "faqPairs": 6
+  },
+  "canadianModel": "Huebsch DR5103WG",
+  "engineeringModel": "ZDG6HRYS118CW01",
+  "manufacturerGasRatingLabel": "Gas 22500 BTU",
+  "teachingInputBTUh": 22500,
+  "workedRoutesFt": [
+    55,
+    29,
+    38
+  ],
+  "longestFeet": 55,
+  "distinctFeet": 86,
+  "knownBTUh": 135500,
+  "scope": "Fictional routes and retained loads. The exact supplied unit, fuel, nameplate, service meter and pressure need qualified verification. The independent real photograph depicts the labelled Whirlpool WGD4800XQ0. The worked example uses the separately identified Huebsch.",
+  "reviewCorrection": "The planner withholds an overall longest route when any path is incomplete. The body and FAQ were corrected and the missing-length behavior was checked in both browser widths."
+}

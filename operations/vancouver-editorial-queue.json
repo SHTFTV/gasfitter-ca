@@ -379,6 +379,18 @@
       "sourceCommit": "2ab1a7d21fd92c56b96c0710ad62c3403e5c8a21",
       "deploymentId": "dpl_4v9tmVRK7SjYpMe8qgBKyoHnAf2n",
       "verifiedAt": "2026-12-19T17:08:06.614315+00:00"
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T17:07:24.653708+00:00",
+      "title": "Riley Park Gas Dryer Planning: Compare the Longest Route and the Largest Load",
+      "slug": "riley-park-gas-dryer-longest-route-shared-load",
+      "neighbourhood": "Riley Park",
+      "appliance": "gas-dryer",
+      "bodyWords": 2271,
+      "url": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+      "sourceState": "source-committed-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -814,9 +826,13 @@
       "order": 30,
       "neighbourhood": "Riley Park",
       "topic": "Longest run versus biggest load: a worked software example",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "gas-dryer",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-20",
+      "slug": "riley-park-gas-dryer-longest-route-shared-load",
+      "title": "Riley Park Gas Dryer Planning: Compare the Longest Route and the Largest Load",
+      "bodyWords": 2271
     },
     {
       "order": 31,
@@ -834,15 +850,12 @@
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-19T17:03:46.733324+00:00",
+    "at": "2026-12-20T17:07:24.653708+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-19",
-    "order": 28,
-    "outcome": "published-production-verified",
-    "proofRef": "operations/publishing-run-2026-12-19.json",
-    "sourceCommit": "2ab1a7d21fd92c56b96c0710ad62c3403e5c8a21",
-    "deploymentId": "dpl_4v9tmVRK7SjYpMe8qgBKyoHnAf2n",
-    "verifiedAt": "2026-12-19T17:08:06.614315+00:00"
+    "date": "2026-12-20",
+    "order": 30,
+    "outcome": "source-committed-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-20.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

@@ -1,0 +1,120 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-20",
+  "status": "source-committed-production-verification-pending",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "triggeredAt": "2026-12-20T17:00:40.347Z",
+  "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-20T17:00:40.347Z",
+    "nonce": "c833f9a0-c36b-42e0-a55f-c55248aacee0",
+    "order": 30,
+    "date": "2026-12-20",
+    "expectedHead": "f6044f35ffb994462793f87b0c481590b4b794f3",
+    "claimedAt": "2026-12-20T17:02:29.382Z",
+    "expiresAt": "2026-12-20T17:32:29.382Z"
+  },
+  "selectedOrder": 30,
+  "url": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+  "article": {
+    "title": "Riley Park Gas Dryer Planning: Compare the Longest Route and the Largest Load",
+    "slug": "riley-park-gas-dryer-longest-route-shared-load",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:07:24.653708+00:00",
+    "neighbourhood": "Riley Park",
+    "appliance": "gas-dryer",
+    "bodyWordCount": 2271
+  },
+  "prepublicationCanonical": {
+    "checkedAt": "2026-12-20T17:02:05.431577+00:00",
+    "paths": [
+      {
+        "path": "/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": {
+          "site": "gasfitter.ca",
+          "sourceCommit": "f6044f35ffb994462793f87b0c481590b4b794f3",
+          "builtAt": "2026-12-19T18:25:09.845Z"
+        }
+      },
+      {
+        "path": "/fairview-gas-range-shared-property-records-privacy/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/riley-park-gas-dryer-longest-route-shared-load/",
+        "http": 404,
+        "finalUrl": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/kerrisdale-compare-natural-gas-pool-heater-proposals/",
+        "http": 404,
+        "finalUrl": "https://www.gasfitter.ca/kerrisdale-compare-natural-gas-pool-heater-proposals/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      }
+    ]
+  },
+  "previewEvidence": "operations/dec20-preview-browser-evidence.json",
+  "sourceEvidence": "operations/dec20-editorial-source-evidence.json",
+  "imageEvidence": "operations/image-provenance-2026-12-20.json",
+  "searchAndRoles": "operations/dec20-search-role-evidence.json",
+  "validation": {
+    "prerenderedRoutes": 159,
+    "testsPassed": 11,
+    "testsFailed": 0,
+    "testsSkipped": 1,
+    "skipReason": "Existing baseline fixture not present. Verified 32 previous article objects unchanged with a separate exact data comparison."
+  },
+  "itemIsolation": {
+    "preparedGuidesRemaining": 0,
+    "priorFurnaceHoldRetained": 7,
+    "mediaHold": 24,
+    "mediaHoldRef": "operations/media-preflight-2026-12-20.json",
+    "selectedAlternative": 30
+  }
+}

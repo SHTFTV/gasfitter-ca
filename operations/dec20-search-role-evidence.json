@@ -1,0 +1,517 @@
+{
+  "datePacific": "2026-12-20",
+  "site": "gasfitter.ca",
+  "scope": "Read-only operational comparison during the scheduled run, before the Dec 20 article release. Provider/canonical checks do not establish desktop or phone visual review of the contractor link or any new Dec 20 article.",
+  "source": {
+    "headAtRead": "f81b13048eb1b593c93724144372fc78d02c4dc3",
+    "headChangedFiles": [
+      "operations/media-preflight-2026-12-20.json",
+      "operations/publisher-state.json"
+    ],
+    "headTitle": "Claim the December 20 Riley Park guide and retain the Kerrisdale image hold",
+    "headURL": "https://github.com/SHTFTV/gasfitter-ca/commit/f81b13048eb1b593c93724144372fc78d02c4dc3",
+    "reviewedSiteChange": {
+      "sha": "f6044f35ffb994462793f87b0c481590b4b794f3",
+      "reportedPredecessorShortSha": "ab15a4e0",
+      "title": "Link contractor resources to the IAM contractor marketing directory with referral attribution",
+      "url": "https://github.com/SHTFTV/gasfitter-ca/commit/f6044f35ffb994462793f87b0c481590b4b794f3",
+      "changedFiles": [
+        "src/main.tsx"
+      ],
+      "marker": "https://www.industryarmymarketing.com/contractor-marketing/?ref_site=gasfitter.ca"
+    },
+    "lineageBasis": "Dec 20 claim-only commit names f6044f35 as its expected base in its state diff. The source marker is separately observed in live public HTML."
+  },
+  "vercel": {
+    "domain": "www.gasfitter.ca",
+    "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+    "aliasDeploymentId": "dpl_9vgmAmqDhE5zRQkXap6q7ooNHfpM",
+    "readyState": "READY",
+    "target": "production",
+    "url": "gasfitter-ero7g4zab-colins-projects-208e3ca1.vercel.app",
+    "ready": 1797786197493,
+    "createdAt": 1797786187307,
+    "deploymentSourceCommit": "f81b13048eb1b593c93724144372fc78d02c4dc3",
+    "deploymentSourceRef": "main",
+    "repository": "SHTFTV/gasfitter-ca",
+    "sourceChangeCorroborated": true,
+    "publicHomepage": {
+      "url": "https://www.gasfitter.ca/",
+      "http": 200,
+      "bytes": 31607,
+      "byteCap": 4000000,
+      "contentType": "text/html; charset=utf-8",
+      "expectedContractorLink": "https://www.industryarmymarketing.com/contractor-marketing/?ref_site=gasfitter.ca",
+      "exactLinkCount": 1,
+      "text": [
+        "SEO for gas fitting contractors from Industry Army Marketing"
+      ],
+      "nofollow": true,
+      "hasIAMLinkClass": true
+    },
+    "previousArticle": {
+      "url": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+      "http": 200,
+      "bytes": 29481,
+      "byteCap": 4000000,
+      "contentType": "text/html; charset=utf-8",
+      "title": "Planning a Gas Stove in Fairview? Share the Records the Contractor Needs | Gas Fitter Canada",
+      "canonical": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+      "publicationDateMarker": true
+    },
+    "publicObservedAt": "2026-12-20T17:05:01.923212+00:00"
+  },
+  "canonicalStandard": {
+    "source": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "blob": "b02fbbf173864ce07b10790e8864b2ed56083203",
+    "roleRequirements": [
+      "Sole worker proves actual approved SOT load and durable fenced execution.",
+      "Independent visual checker proves exact page desktop and phone artifacts and attributable review.",
+      "Supervisor verifies actual source, API, deployment and publication receipts.",
+      "Independent watchdog detects silence of both worker and supervisor with delivered incident and verified recovery."
+    ],
+    "sha256": "5da17426f00b2c16f15a28416e9efbe75ff96377b3df14e7988af198be5ee78c"
+  },
+  "siteSot": {
+    "source": "https://github.com/SHTFTV/gasfitter-ca/blob/f6044f35ffb994462793f87b0c481590b4b794f3/operations/site-sot.json",
+    "blob": "6f9969e8c3eaa9586872b1047a312d750e4dc3c6",
+    "site": "gasfitter.ca",
+    "revision": 5,
+    "approved": true,
+    "operatingStandardVersion": 2,
+    "qualityPolicyVersion": 1,
+    "soleWriter": "Existing Codex heartbeat publish-daily-vancouver-gas-guide; no second publisher authorized or configured by this change",
+    "operationally_complete": false,
+    "remainingGates": [
+      "Native cloud publisher and LLM provider scoped access not configured",
+      "Atomic writer lease and per-item bounded retry/failure isolation not proven",
+      "Independent scheduled visual checker and supervisor not proven",
+      "External watchdog worker+supervisor silence, incident/canary reader delivery and verified recovery not proven"
+    ],
+    "canonicalStandardReview": {
+      "reviewedRevision": "7db7fb95b4e5adb940debf1e195eff4f56e6bb37",
+      "contentSHA256": "b34b85bf368c4349f6cb883225c5466b821df6a30132652bf71bdb939f16ffb1",
+      "reviewedAt": "2026-12-14T17:13:26.187710+00:00",
+      "version": 2,
+      "runtimeAdoptionClaim": false
+    },
+    "reviewScope": "Read at f6044f35. Observed f81b1304 changed only operations/preflight and state. Loaded runtime adoption requires separate evidence.",
+    "sha256": "6e6c35569e01b5cc01935d61ead5c35c568f38f050a55fd430501f0c20c42997"
+  },
+  "search": {
+    "google": {
+      "property": {
+        "siteUrl": "sc-domain:gasfitter.ca",
+        "tags": [],
+        "dataSource": "GSC",
+        "ga4PropertyId": null,
+        "permissionLevel": "siteOwner",
+        "readable": true,
+        "activated": true,
+        "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+        "gscScope": "full",
+        "property": "sc-domain:gasfitter.ca",
+        "status": "",
+        "tagList": ""
+      },
+      "range": {
+        "startDate": "2026-11-20",
+        "endDate": "2026-12-17",
+        "days": 28
+      },
+      "comparison": {
+        "startDate": "2026-10-23",
+        "endDate": "2026-11-19"
+      },
+      "current": {
+        "clicks": 66,
+        "impressions": 13662,
+        "ctr": 0.4830917874396135,
+        "avgPosition": 26.931781583955498
+      },
+      "previous": {
+        "clicks": 53,
+        "impressions": 11744,
+        "ctr": 0.4512942779291553,
+        "avgPosition": 26.56667234332425
+      },
+      "deltas": {
+        "clicks": 13,
+        "impressions": 1918,
+        "ctrPoints": 0.03179750951045823,
+        "positionDelta": 0.3651092406312486
+      },
+      "settledThrough": "2026-12-18",
+      "dataSource": "api",
+      "dataMaturity": {
+        "firstIncompleteDate": "2026-12-19",
+        "settledThrough": "2026-12-18",
+        "dateBasis": "America/Los_Angeles",
+        "source": "gsc-api-metadata",
+        "probe": {
+          "searchType": "web",
+          "startDate": "2026-12-11",
+          "endDate": "2026-12-20",
+          "dataState": "all"
+        }
+      },
+      "canonicalSitemap": {
+        "path": "https://www.gasfitter.ca/sitemap.xml",
+        "lastSubmitted": "2026-12-13T00:30:34.523Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-17T22:14:21.406Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "161",
+            "indexed": null
+          }
+        ]
+      },
+      "sitewideIndexedPages": null
+    },
+    "bing": {
+      "status": "pending-setup",
+      "color": "yellow",
+      "publicationBlocking": false,
+      "notConfigured": true,
+      "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+      "ownershipVerified": null,
+      "sitewideIndexedPages": null,
+      "datedBingUI": {
+        "listed": true,
+        "checkedAt": "2026-12-09T05:27:33.566Z",
+        "scope": "Inspected signed-in Bing account selector only; absence is not global absence",
+        "status": "authenticated-ui-listed"
+      }
+    }
+  },
+  "commandCenter": {
+    "url": "https://markett-ca.vercel.app/api/command-center-status",
+    "http": 200,
+    "bytes": 13015849,
+    "byteCap": 32000000,
+    "assembledAt": "2026-12-20T17:05:00.407Z",
+    "rowPath": "rows.26",
+    "exactDomain": "gasfitter.ca",
+    "reportedStatus": "red",
+    "lastObservedPublication": {
+      "url": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+      "publishedAt": "2026-12-19T17:03:46.733Z",
+      "title": "Planning a Gas Stove in Fairview? Share the Records the Contractor Needs",
+      "dateSource": "article-jsonld-datePublished",
+      "verifiedAt": "2026-12-19T21:42:29.302Z",
+      "httpStatus": 200,
+      "verification": "Actual same-site article HTTP200 plus publication date from article/feed; no dateModified/lastmod/heartbeat used."
+    },
+    "lastPublication": {
+      "url": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+      "publishedAt": "2026-12-19T17:03:46.000Z",
+      "verifiedAt": "2026-12-20T17:04:58.804Z",
+      "checkedAt": "2026-12-20T17:04:58.804Z",
+      "status": "done",
+      "receiptState": "independently-live-canonical-feed-verified",
+      "runTrigger": "unknown"
+    },
+    "fourRolesQueue": {
+      "lastCheckAt": "2026-12-19T14:25:59.199Z",
+      "source": {
+        "repository": "SHTFTV/gasfitter-ca",
+        "sourceCommit": "89f52ee41dc55a145823b960ca902f56619c86d2",
+        "sotPath": "operations/site-sot.json",
+        "requiredRuleVersion": 2
+      },
+      "probe": {
+        "checkedAt": "2026-12-19T14:25:59.006Z",
+        "sourceUrl": "https://www.gasfitter.ca/publishing-status.json",
+        "status": "partial",
+        "trigger": null,
+        "runUrl": null,
+        "scope": "Actual publisher status only; does not certify any role."
+      },
+      "roles": [
+        {
+          "role": "worker",
+          "status": "blocked",
+          "blocker": "Actual worker receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        },
+        {
+          "role": "visual-checker",
+          "status": "blocked",
+          "blocker": "Actual visual-checker receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        },
+        {
+          "role": "supervisor",
+          "status": "blocked",
+          "blocker": "Actual supervisor receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        },
+        {
+          "role": "independent-watchdog",
+          "status": "blocked",
+          "blocker": "Actual independent-watchdog receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        }
+      ]
+    },
+    "googleReported": {
+      "ownershipCheckedAt": "2026-12-09T05:10:59.308764+00:00",
+      "canonicalSitemapSnapshotAt": "2026-12-19T19:55:02.194Z",
+      "sitewideIndexedPages": null
+    },
+    "bingReported": {
+      "status": "unknown-access-blocked",
+      "checkedAt": "2026-12-09T05:01:45.575679+00:00",
+      "searchStatus": {
+        "color": "yellow",
+        "label": "Access unknown",
+        "reason": "No Bing Webmaster API key configured in GSC Wizard. Does not imply domains absent from Bing.",
+        "nextAction": "Existing search owner must inspect the authenticated Bing account; retain existing registration and historical sitemap receipts.",
+        "lastCheckAt": "2026-12-09T05:01:45.575679+00:00",
+        "retry": "No credential grant or setup activation inferred.",
+        "launchBlocking": false
+      }
+    },
+    "interpretation": "Current dashboard assembly retains older source and role queue evidence. The independent recent public article check and provider-verified roles have separate scopes."
+  },
+  "nativeFourRoles": {
+    "worker": {
+      "status": "scheduled-Codex-worker-production-receipt-Dec19",
+      "nativeCloudPublisherProof": "unverified",
+      "receiptUrl": "https://github.com/SHTFTV/gasfitter-ca/blob/f6044f35ffb994462793f87b0c481590b4b794f3/operations/publishing-run-2026-12-19.json",
+      "receiptBlob": "357505f9930dfb946c1c28eca59bdbbad9d48eca",
+      "triggeredAt": "2026-12-19T16:58:57.077Z",
+      "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
+      "url": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+      "sourceCommit": "2ab1a7d21fd92c56b96c0710ad62c3403e5c8a21",
+      "deploymentId": "dpl_4v9tmVRK7SjYpMe8qgBKyoHnAf2n",
+      "verifiedAt": "2026-12-19T17:08:06.614315+00:00",
+      "productionVerification": "passed",
+      "dec20AtTimeOfRead": "operations-only claim commit corroborated in production; publication and production proof pending",
+      "nativeScheduledWorkflowRunsOnClaimHead": 0
+    },
+    "checker": {
+      "latestScheduled": {
+        "id": 50627881990,
+        "name": "Gasfitter independent visual checker",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 109,
+        "jobs_url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/actions/runs/50627881990/jobs",
+        "logs_url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/actions/runs/50627881990/logs",
+        "workflow_id": 416443030,
+        "requestedEvent": "schedule",
+        "requestedObserverHead": "f6044f35ffb994462793f87b0c481590b4b794f3",
+        "url": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50627881990",
+        "jobId": 156219813997,
+        "reportedSteps": null,
+        "artifactCount": 0,
+        "proofGap": "Authenticated provider returned failed run and failed inspect job without step records; job-log connector returned an error and no body. Failure cause unverified."
+      },
+      "lastReturnedSuccessfulExecution": {
+        "id": 50563759443,
+        "name": "Gasfitter independent visual checker",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 107,
+        "jobs_url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/actions/runs/50563759443/jobs",
+        "logs_url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/actions/runs/50563759443/logs",
+        "workflow_id": 416443030,
+        "requestedEvent": "schedule",
+        "observerHead": "f6044f35ffb994462793f87b0c481590b4b794f3",
+        "url": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50563759443",
+        "executedSteps": [
+          {
+            "name": "Run cd operations/visual && node check.mjs",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          }
+        ],
+        "artifact": {
+          "id": 17340417069,
+          "name": "gasfitter-visual-50563759443",
+          "createdAt": "2026-12-20T01:15:37Z",
+          "digest": "sha256:13581528677b8b320bb43216732950d793ad38fa7771f3280d8012c57efb4cbf",
+          "headSha": "f6044f35ffb994462793f87b0c481590b4b794f3",
+          "expired": false
+        },
+        "nativeStdout": {
+          "at": "2026-12-20T01:15:36.1161399Z",
+          "body": {
+            "status": "mechanical-pass-review-pending",
+            "checks": [
+              {
+                "device": "desktop",
+                "page": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+                "status": "passed"
+              },
+              {
+                "device": "desktop",
+                "page": "https://www.gasfitter.ca/",
+                "status": "passed"
+              },
+              {
+                "device": "desktop",
+                "page": "https://www.gasfitter.ca/blog/",
+                "status": "passed"
+              },
+              {
+                "device": "desktop",
+                "page": "https://www.gasfitter.ca/gas-line-planner/",
+                "status": "passed"
+              },
+              {
+                "device": "phone",
+                "page": "https://www.gasfitter.ca/fairview-gas-range-shared-property-records-privacy/",
+                "status": "passed"
+              },
+              {
+                "device": "phone",
+                "page": "https://www.gasfitter.ca/",
+                "status": "passed"
+              },
+              {
+                "device": "phone",
+                "page": "https://www.gasfitter.ca/blog/",
+                "status": "passed"
+              },
+              {
+                "device": "phone",
+                "page": "https://www.gasfitter.ca/gas-line-planner/",
+                "status": "passed"
+              }
+            ],
+            "errors": [],
+            "loadedHash": "b58d2506a656cf8220e2dd5ea6097ab9eaed46b8cc3bcef0694fefef7fca9a3c"
+          }
+        },
+        "scope": "Eight real route/device mechanical passes cover Dec 19 Fairview and existing home, blog and planner. Attributable visual review pending for this native receipt. No Dec 20 article verification.",
+        "loadedSotSHA256MatchesExactObserverSource": true
+      },
+      "roleSot": {
+        "blob": "b2f1d7f88d0ff983cdb1eee250397d707eaba784",
+        "url": "https://github.com/SHTFTV/gasfitter-ca/blob/f6044f35ffb994462793f87b0c481590b4b794f3/operations/visual-sot.json",
+        "sha256": "b58d2506a656cf8220e2dd5ea6097ab9eaed46b8cc3bcef0694fefef7fca9a3c"
+      }
+    },
+    "supervisor": {
+      "latestScheduled": {
+        "id": 50624459069,
+        "name": "Gasfitter read-only supervisor",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 110,
+        "jobs_url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/actions/runs/50624459069/jobs",
+        "logs_url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/actions/runs/50624459069/logs",
+        "workflow_id": 416419137,
+        "requestedEvent": "schedule",
+        "requestedObserverHead": "f6044f35ffb994462793f87b0c481590b4b794f3",
+        "url": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50624459069",
+        "jobId": 156209182933,
+        "reportedSteps": null,
+        "artifactCount": 0,
+        "proofGap": "Authenticated provider returned failed run and failed inspect job without step records; job-log connector returned an error and no body. Failure cause unverified."
+      },
+      "lastReturnedSuccessfulExecution": {
+        "id": 50545572555,
+        "name": "Gasfitter read-only supervisor",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 107,
+        "jobs_url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/actions/runs/50545572555/jobs",
+        "logs_url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/actions/runs/50545572555/logs",
+        "workflow_id": 416419137,
+        "requestedEvent": "schedule",
+        "observerHead": "f6044f35ffb994462793f87b0c481590b4b794f3",
+        "url": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50545572555",
+        "executedSteps": [
+          {
+            "name": "Run node scripts/supervise.mjs",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          }
+        ],
+        "artifact": {
+          "id": 17332154429,
+          "name": "gasfitter-supervisor-50545572555",
+          "createdAt": "2026-12-19T22:05:16Z",
+          "digest": "sha256:e11842fcf5b10f07eb94d9fd86102d047245871df5ef9a825a173bfe327b3c1b",
+          "headSha": "f6044f35ffb994462793f87b0c481590b4b794f3",
+          "expired": false
+        },
+        "nativeStdout": {
+          "at": "2026-12-19T22:05:15.9344356Z",
+          "body": {
+            "status": "partial",
+            "trigger": "schedule",
+            "runRef": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50545572555",
+            "checks": [
+              {
+                "check": "publication",
+                "status": "passed"
+              },
+              {
+                "check": "sitemap",
+                "status": "passed"
+              },
+              {
+                "check": "feed",
+                "status": "passed"
+              },
+              {
+                "check": "source-runs",
+                "status": "passed"
+              },
+              {
+                "check": "status",
+                "status": "passed"
+              }
+            ]
+          }
+        },
+        "scope": "Five observed checks passed and native status was partial; stdout lacks scoped Vercel deployment proof, loaded hash and exact article URL."
+      },
+      "roleSot": {
+        "blob": "0f031aa8a87dd218448f8f56e973bfd35f131e31",
+        "url": "https://github.com/SHTFTV/gasfitter-ca/blob/f6044f35ffb994462793f87b0c481590b4b794f3/operations/supervisor-sot.json",
+        "sha256": "aa18f3e514da2a90b4cfad5f1daa9b8d3452dc50d732efd8506c77139b507ac9"
+      }
+    },
+    "watchdog": {
+      "status": "unverified",
+      "gap": "No independent worker and supervisor silence detection, actual owner alert delivery or matching recovery evidence. Command Center still reports the watchdog receipt missing."
+    }
+  },
+  "fal": {
+    "status": "site-scoped-runtime-endpoint-budget-unverified",
+    "decrypted": false,
+    "keys": [
+      "envs",
+      "hiddenProductionEnvCount"
+    ],
+    "count": 0,
+    "matchingNames": [],
+    "scope": "Authenticated Vercel project environment metadata. No secret values read. Zero returned entries cannot establish credentials in every provider or scope. No approved site-scoped endpoint or budget found in the current Gasfitter preflight; IAM allocation is separate."
+  },
+  "savedAt": "2026-12-20T17:06:12.288862+00:00"
+}

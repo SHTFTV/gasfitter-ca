@@ -1,5 +1,209 @@
 [
   {
+    "slug": "riley-park-gas-dryer-longest-route-shared-load",
+    "title": "Riley Park Gas Dryer Planning: Compare the Longest Route and the Largest Load",
+    "description": "Use a Riley Park gas dryer sketch to distinguish the longest entered route, the largest appliance input and the known shared-load subtotal.",
+    "neighbourhood": "Riley Park",
+    "appliance": "gas-dryer",
+    "intent": "software-worked-example-longest-entered-route-largest-appliance-input-known-shared-load",
+    "contentOrigin": "Original planning guide. Route lengths and retained inputs are fictional. Specific dryer record independently sourced.",
+    "intro": [
+      "The gas dryer can have the longest entered route in a Riley Park gas sketch even when the furnace has the largest gas input. Keep those facts in separate columns. The route describes the lengths along one connected path from the meter. The appliance input describes one piece of equipment. The known entered total adds the recorded inputs in the example. Give the licensed gas contractor all three, together with the connections and any unknowns, so they can see what the sketch actually supports.",
+      "This guide uses a fictional layout in Vancouver's Riley Park neighbourhood. The dryer model comes from Huebsch Canada. The distances and retained equipment figures are teaching values. The example shows how to enter and read a sketch and how to explain differences between two versions of it. Questions about property access or ownership can be handled separately. Here the useful decision is whether the drawing and source notes are clear enough for the contractor to review the next step."
+    ],
+    "sections": [
+      {
+        "heading": "Start with the questions the sketch can answer",
+        "paragraphs": [
+          "Before entering any figures, decide what you want the reader to understand. For this example the questions are straightforward. Which appliance has the longest complete entered route? Which appliance has the largest known individual input? Which recorded appliances sit downstream of the shared section? A single summary figure cannot answer all of these. Keep the drawing, appliance list and source notes together so that someone checking the record can reproduce the arithmetic without reconstructing the layout from a screenshot.",
+          "Use labels that stay meaningful when the sketch is printed or opened on another device. A name such as proposed dryer is clearer than item three. Use a separate label for the retained furnace, the retained water heater and the junction. Keep their status in the notes. If one appliance is intended to be removed later, show that as a proposal until the actual scope is confirmed. The assessor should be able to distinguish a retained load from an alternative somebody considered during the planning discussion."
+        ]
+      },
+      {
+        "heading": "Record the connections before comparing lengths",
+        "paragraphs": [
+          "In the fictional sketch, the meter feeds a common section ending at a junction. Three branches leave that junction. Each connects to one appliance. Enter those relationships before comparing the routes. The software follows the recorded parent connections. A node placed close to the meter on the screen can still have a longer entered path than a node placed farther away if their recorded connections and measured sections differ. Use the drawing positions for readability and retain the measured information in the appropriate fields.",
+          "A useful check is to read the sketch aloud from the meter to each endpoint. For the dryer, the route goes through the common section and then along its branch. The same common section is also part of the furnace and water heater paths. If the sketch instead shows the dryer connected directly to the meter, the displayed length could be different even though the figure typed into the dryer branch has not changed. Check the parent connection against the source notes before using either result in a brief.",
+          "A source diagram may show a branch leaving a shared run without identifying the exact point where it splits. Ask whether the junction in your sketch represents a confirmed location or a convenient way to group unresolved notes. A useful brief can include both a readable sketch and a sentence explaining the uncertainty. This prevents a clean drawing from appearing more precise than the records behind it. Once an authorized assessment establishes the actual relationship, update the connection and mark the older sketch as superseded."
+        ]
+      },
+      {
+        "heading": "Read the 55-Foot Dryer Route in the Fictional Sketch",
+        "paragraphs": [
+          "Enter a shared section of 18 feet from the meter to the junction. The dryer branch adds 31 feet and a separately recorded rise of six feet. Its complete entered path is 18 plus 31 plus six, giving 55 feet. The retained furnace branch adds nine feet and a two-foot rise, giving 29 feet from the meter. The retained water heater branch adds 19 feet and a one-foot rise, giving 38 feet from the meter. All sections in this teaching example have recorded values.",
+          "The distinct sections add to 86 feet. Count the shared 18 feet once, then add the separate branch lengths of 37, 11 and 20 feet. Adding the appliance routes gives 122 feet because each route includes the common section. That result answers a different arithmetic question. If the contractor asks for the full entered path to the dryer, give 55 feet. If they ask how much distinct length has been entered in this sketch, give 86 feet and explain which shared section was counted once.",
+          "A measured route may already include vertical movement. If you are copying an existing measured figure, find out what it covers before entering rise separately. For example, an earlier note could list 37 feet for the entire dryer branch, including its vertical section. Entering that figure and then adding another six feet would duplicate part of the measurement. Keep the source description with the figure so another reader can tell which approach was used. Leave the entry unresolved if you cannot tell what the original measurement includes."
+        ]
+      },
+      {
+        "heading": "Carry the exact dryer record into the input list",
+        "paragraphs": [
+          "Huebsch Canada's product page identifies the DR5103WG gas dryer and engineering model ZDG6HRYS118CW01. Its specification lists a gas rating of 22,500 BTU. The example enters 22,500 BTU per hour as the dryer figure for the teaching comparison. For an actual appliance record, use the supplied unit's nameplate to confirm its input, fuel and model rather than relying on a similar product name or the example entry. Keep the model code and the source of each number alongside the sketch.",
+          "The installation guide linked from the Huebsch Canada page is the Alliance Laundry Systems D518518ENR5, dated April 2025. It identifies factory natural gas in the gas dryer section and directs the reader to the actual fuel marking on the nameplate. The guide also covers the dryer exhaust, which needs its own assessment. Ask the qualified installer to identify the applicable documents for the supplied machine. A gas route length in the planner does not describe the exhaust route or establish that an existing exhaust arrangement will work.",
+          "A seller's message may confirm the product name without the engineering model. Ask for the exact designation and applicable literature while the unit is still being considered. If the delivered unit differs from the equipment in the brief, preserve the old record with its date and revise the assessment copy. If a rating cannot be confirmed safely from the accessible records, note the uncertainty. The sketch can communicate a proposed appliance before its final rating has been verified, provided that the status is clear."
+        ]
+      },
+      {
+        "heading": "Compare the largest input with the longest route",
+        "paragraphs": [
+          "In the example, the retained furnace has a fictional input of 73,000 BTU per hour. The retained water heater has a fictional input of 40,000 BTU per hour. The furnace therefore has the largest entered input even though its route is 29 feet, the shortest of the three. The dryer has the smallest entered input and the longest complete entered route at 55 feet. Highlighting the dryer path helps explain the route comparison. It leaves the separate appliance-input comparison visible in the list.",
+          "Read the two results back together. In a brief, write that the longest complete entered route is the 55-foot dryer path and that the largest known entered individual input is the listed furnace figure. Include the values and the name of each appliance. Someone seeing only the highlighted line might otherwise assume that it identifies the largest load or the branch that controls a technical decision. The highlight represents the entered path length. A contractor’s sizing method, the verified supply conditions and all applicable requirements are separate matters."
+        ]
+      },
+      {
+        "heading": "Label the subtotal for the recorded shared section",
+        "paragraphs": [
+          "Adding the three example inputs gives 135,500 BTU per hour. All three of those recorded appliances are shown downstream of the shared section in this fictional layout. That makes the figure a known entered subtotal for those pictured connections. It tells a reader which inputs have been added and why the common section belongs in the assessment discussion. Retain the equipment list and junction relationship with the number so a later reader can check whether it still describes the proposal.",
+          "For a real property, there may be other connected equipment or a different meter assignment. Leave those questions open until the qualified parties verify them. A missing input does not become zero because the software can add the values it has. If an appliance is known to exist but its input is missing, keep it listed and state what source is needed. If the connection is unconfirmed, say that directly. Do not call the resulting subtotal the verified connected meter load or use it to select a regulator, service pressure or pipe size.",
+          "Consider a second hypothetical sketch in which the water heater is found to be on another meter. Its input still belongs in the building’s equipment inventory, but it is no longer part of this sketch’s shared-section subtotal. Recheck the source of the meter assignment before changing the record. If a contractor has only raised it as a possibility, keep the water heater’s connection marked unresolved and describe the two scenarios in the notes. The point of the exercise is to show why a subtotal depends on the recorded relationships as well as the appliance figures."
+        ]
+      },
+      {
+        "heading": "Show which measurements still need work",
+        "paragraphs": [
+          "Attach a short source note to each part of the recorded sketch. One length may come from an accessible measurement, another from a building drawing, and another from a dated contractor record. Keep the source date if you have it. If a portion is concealed, state which section is unknown and what information someone needs to confirm. The source note is particularly useful when comparing an old measured drawing with a new proposal in which the appliance has moved.",
+          "A useful example is an older drawing that identifies the junction but leaves the current path from the junction to the dryer unconfirmed. Keep the confirmed sections and their source references. Record the unresolved branch without inventing its length. The planner marks the overall longest route as incomplete. Its text report still lists each branch as a measured route or as incomplete, so the known paths remain available to review. A later assessment can revise the result. The earlier file remains useful because it shows exactly which information the original comparison included."
+        ]
+      },
+      {
+        "heading": "Change one record at a time when checking a revision",
+        "paragraphs": [
+          "Save a copy before adjusting a teaching sketch or working through a revised proposal. If you change the dryer branch length, confirm that the path has changed by the expected amount and that the other branches still have the correct source and parent connections. When the equipment selection changes, review the input separately. A change in the appliance figure should affect a subtotal that includes it. It should leave recorded physical lengths alone unless you also have reason to change the route.",
+          "Use this as a review method when transferring revised information from a drawing or equipment schedule. Suppose the dryer stays in the proposed location but the seller supplies a different gas-dryer model. Update the exact model and its verified rating in the new copy, and keep the route notes that still apply. If the connection path also changes after professional review, make that a separate recorded change. A dated note describing each change helps the next reviewer see how the figures moved between files."
+        ]
+      },
+      {
+        "heading": "Keep the permit and utility decisions with the right parties",
+        "paragraphs": [
+          "The City of Vancouver says new natural-gas installations and alterations require a gas permit. Section 23 of British Columbia's Gas Safety Regulation sets out when a local government may issue installation permits. It distinguishes a fully detached dwelling served by an individual meter from other premises. For other premises, both the qualifying delivery pressure and total load on the individual meter matter. Technical Safety BC describes the municipal and provincial jurisdiction boundaries. Ask the licensed contractor to confirm the premises, actual meter, verified conditions and applicable authority.",
+          "The FortisBC gas service upgrade process applies when increased use leads the gas fitter to identify a need for a meter exchange. FortisBC asks for information from the fitter, including the required delivery pressure and total load. Record any existing information with its source and units, then ask who will coordinate the utility question if the assessment identifies a need. The fictional 135,500 subtotal and 55-foot route supply no verified meter information or service decision for a Riley Park property."
+        ]
+      },
+      {
+        "heading": "Send the sketch with a brief someone can check",
+        "paragraphs": [
+          "For the assessment packet, include the current equipment model documents, a copy of the sketch and a short statement of what is complete or missing. State the longest complete entered route, the largest known individual input and the named equipment included in the shared subtotal. Use the planner to keep the connections and entry units readable. If a later reader needs to know where a number came from, the accompanying source notes should be enough to find the relevant drawing, label or correspondence.",
+          "End with the questions still open. For example, ask who will confirm the supplying meter, which appliance inputs can be verified from available documents and whether the proposed dryer exhaust needs a separate visit. Give the date and version of the file so a reply can be attached to the record it addresses. The result should let the contractor review a clear enquiry and explain what evidence is required for assessment. The useful handoff is a sketch that preserves its sources, existing uncertainties and the distinction between the three measured or recorded quantities.",
+          "A short companion table can record the source status without adding visual clutter to the drawing. List each item, its current input or unknown flag, the source date and any decision still open. Next to the common section, note which branches the drawing currently shows downstream. If a route measurement is awaiting confirmation, carry that status into the text brief even if the rest of the network is complete. This gives a reader enough information to spot the exact missing record when they compare two exported versions."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which route is longest in the worked sketch?",
+        "answer": "The dryer route is 55 feet, including the 18-foot common section. The furnace and water heater routes are 29 and 38 feet respectively."
+      },
+      {
+        "question": "Which appliance has the largest input in the example?",
+        "answer": "The retained furnace has the largest entered input at a fictional 73,000 BTU per hour. The dryer has the longest complete entered route."
+      },
+      {
+        "question": "Why do the distinct sections total 86 feet?",
+        "answer": "The distinct total adds the shared 18-foot section once and then adds three separate branches of 37, 11 and 20 feet. Each full appliance route includes that same shared section."
+      },
+      {
+        "question": "Does 135,500 BTU per hour establish the meter capacity?",
+        "answer": "It is the known entered subtotal for three stated inputs. The complete equipment inventory, actual meter and delivery pressure remain unverified. The qualified parties must assess the service and proposed work."
+      },
+      {
+        "question": "Where does the dryer figure come from?",
+        "answer": "Huebsch Canada lists a gas rating of 22,500 BTU for DR5103WG, engineering model ZDG6HRYS118CW01. Confirm the supplied unit’s nameplate, rated input, fuel and applicable documentation before using an actual figure."
+      },
+      {
+        "question": "Can I enter zero for a route I cannot measure?",
+        "answer": "Leave the section measurement blank and explain what remains unknown. The planner reports that the longest route is incomplete until all connected paths have measurements."
+      }
+    ],
+    "sources": [
+      {
+        "label": "City of Vancouver Riley Park neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/riley-park.aspx"
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "Technical Safety BC bulletin on Gas Safety Regulation section 23 and permit jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia"
+      },
+      {
+        "label": "Technical Safety BC gas permit jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/learn-about/technical-safety-bc/jurisdiction"
+      },
+      {
+        "label": "Technical Safety BC gas equipment or system alteration permitting",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting"
+      },
+      {
+        "label": "FortisBC natural-gas service upgrade process",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "Huebsch Canada DR5103WG gas dryer and model specifications",
+        "url": "https://ca.huebsch.com/products/home-products/dryers/dr5-1/"
+      },
+      {
+        "label": "Alliance Laundry Systems installation guide D518518ENR5",
+        "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D518518en.pdf"
+      },
+      {
+        "label": "Gasfitter.ca gas-line sketch planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "Related Riley Park guide to two outdoor appliances",
+        "url": "https://www.gasfitter.ca/riley-park-two-outdoor-gas-branches-shared-route-appliance-inputs/"
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/"
+      },
+      {
+        "label": "Related gas dryer permissions and access guide",
+        "url": "https://www.gasfitter.ca/strathcona-gas-dryer-shared-building-permission-access/"
+      },
+      {
+        "label": "Original photograph by Famartin, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:2026-09-09_21_05_58_Front-side_open_door_view_of_a_Whirlpool_model_WGD4800XQ0_gas_clothing_dryer_in_a_house_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg"
+      },
+      {
+        "label": "Creative Commons Attribution-ShareAlike 4.0 licence for the adapted photograph",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "guideLabel": "PLANNER WALKTHROUGH",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:07:24.653708+00:00",
+    "image": "/images/riley-park-gas-dryer-route-and-load.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "imageAlt": "Reference photograph by Famartin of a white Whirlpool WGD4800XQ0 gas dryer with its door open in New Jersey. The Canadian Huebsch model in the worked example is documented separately.",
+    "imageCredit": "Photograph by Famartin via Wikimedia Commons. Whirlpool WGD4800XQ0 gas dryer in Ewing Township, New Jersey. Downsampled and framed by Gasfitter.ca. Adapted photograph licensed CC BY-SA 4.0. The worked Canadian Huebsch DR5103WG is documented separately.",
+    "imageProvenance": {
+      "originalDimensions": [
+        4032,
+        3024
+      ],
+      "derivativeDimensions": [
+        1600,
+        900
+      ],
+      "originalSHA256": "69ae165036dcef1b5f86d2a2975b5235977797a1a9067d0ef3811fcc2f3275b9",
+      "finalSHA256": "2d3736247b56ce158b854a0e1316b17ef6f1ba8d7bbaa78f82b94db29ffecf80",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/2026-09-09_21_05_58_Front-side_open_door_view_of_a_Whirlpool_model_WGD4800XQ0_gas_clothing_dryer_in_a_house_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2026-09-09_21_05_58_Front-side_open_door_view_of_a_Whirlpool_model_WGD4800XQ0_gas_clothing_dryer_in_a_house_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+      "credit": "Famartin, Wikimedia Commons",
+      "rights": "CC BY-SA 4.0",
+      "rightsSource": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "picturedSubject": "Whirlpool WGD4800XQ0 gas dryer with its door open, photographed in Ewing Township, New Jersey. The worked Canadian Huebsch DR5103WG example is a separate appliance.",
+      "operation": "Native photograph downsampled and framed with a Gasfitter.ca title and photographer credit. No source cropping, upscaling, retouching or generated content.",
+      "receipt": "operations/image-provenance-2026-12-20.json"
+    },
+    "bodyWordCount": 2271
+  },
+  {
     "slug": "fairview-gas-range-shared-property-records-privacy",
     "title": "Planning a Gas Stove in Fairview? Share the Records the Contractor Needs",
     "description": "Prepare a Fairview gas stove assessment with the exact range records, a limited sharing copy, separate access details and a sourced gas-line sketch.",
