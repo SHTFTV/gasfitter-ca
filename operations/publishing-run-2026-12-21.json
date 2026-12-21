@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-21",
-  "status": "source-committed-production-verification-pending",
+  "status": "published-production-verified",
   "automationId": "publish-daily-vancouver-gas-guide",
   "triggeredAt": "2026-12-21T17:04:54.368Z",
   "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
@@ -117,5 +117,122 @@
     "mediaHold": 24,
     "mediaHoldRef": "operations/media-preflight-2026-12-21.json",
     "selectedAlternative": 33
+  },
+  "productionVerification": "passed",
+  "sourceCommit": "36ab75fa8ed07ab751ffd6e3f7a84b64dcec9f51",
+  "deploymentId": "dpl_GKVZK65CFDt5oWcaFVXdPdV48C1P",
+  "verifiedAt": "2026-12-21T17:15:13.283451+00:00",
+  "productionEvidence": "operations/dec21-production-browser-evidence.json",
+  "productionHTTP": {
+    "checkedAt": "2026-12-21T17:15:13.283451+00:00",
+    "status": "pass",
+    "sourceCommit": "36ab75fa8ed07ab751ffd6e3f7a84b64dcec9f51",
+    "deploymentId": "dpl_GKVZK65CFDt5oWcaFVXdPdV48C1P",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+        "sha256": "04ae59f188ab51a5f307dc8cd9f49c5b7468935f529e743278897a5dfb9209cc"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/renfrew-collingwood-valor-g3-insert-records.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/renfrew-collingwood-valor-g3-insert-records.jpg",
+        "sha256": "917173bb690f73c3d5e1d3ccbd0dc3115bc4bccf2947d187c8d1216532b0ea9a"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "e7f76dab5a8a14070cb0aa456a07a947333a8382fafdf8d27440241670e0a4c3"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "816d2c092d098c0a22545c916d268c730946135aae92b9a14ce077c83988a295"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "6bb0e5240a0258d26394b45bd5fd3230352e354f53fdd8253fd1895810f0e1ff"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "951eb45a15bcabec6bcea7d0d15d22ac8d4574ddca6ecbba85cf72822afdb50a"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "477d57accffdd5957ec60e95fd9381fd554f83cd772ffa97f93486df1274ba71"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "eece687e6d32bd2094b067bc8738ae37902296f29e7c4494daa4e3a705d820a4"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "546296ea490d3fcdb5d6b361606ce8d8d4708e7341fa06d641d2d80fb1091867"
+      },
+      "internalSource8": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "internalSource9": {
+        "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "sha256": "7fb8ecaaa1d84c9ac5e8b061c74d88f252e663db2376ee55760362b1fbd99230"
+      },
+      "internalSource10": {
+        "url": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
+        "sha256": "dbb4be07b37d17e7f88e02635f8cc269d489da4bb762c52db96838941d9b7823"
+      },
+      "internalSource12": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "546296ea490d3fcdb5d6b361606ce8d8d4708e7341fa06d641d2d80fb1091867"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+    "articlePublishedAt": "2026-12-21T17:12:41.734915+00:00",
+    "bodyWords": 2257,
+    "allBodyParagraphsPresent": 28,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 14,
+    "heroCardSocialIdentity": "same exact reviewed 1600x900 photograph bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "36ab75fa8ed07ab751ffd6e3f7a84b64dcec9f51",
+      "builtAt": "2026-12-21T17:14:47.931Z"
+    },
+    "publisherSchema": {
+      "@type": "Organization",
+      "name": "Gasfitter.ca",
+      "url": "https://www.gasfitter.ca/"
+    },
+    "bylineScope": "Actual organization byline and schema author/publisher URL verified; no invented person or credentials."
   }
 }

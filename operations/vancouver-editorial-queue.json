@@ -404,8 +404,11 @@
       "appliance": "fireplace",
       "bodyWords": 2257,
       "url": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
-      "sourceState": "source-committed-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "published-production-verified",
+      "productionVerification": "passed",
+      "sourceCommit": "36ab75fa8ed07ab751ffd6e3f7a84b64dcec9f51",
+      "deploymentId": "dpl_GKVZK65CFDt5oWcaFVXdPdV48C1P",
+      "verifiedAt": "2026-12-21T17:15:13.283451+00:00"
     }
   ],
   "queue": [
@@ -881,8 +884,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-21",
     "order": 33,
-    "outcome": "source-committed-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-21.json"
+    "outcome": "published-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-21.json",
+    "sourceCommit": "36ab75fa8ed07ab751ffd6e3f7a84b64dcec9f51",
+    "deploymentId": "dpl_GKVZK65CFDt5oWcaFVXdPdV48C1P",
+    "verifiedAt": "2026-12-21T17:15:13.283451+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
