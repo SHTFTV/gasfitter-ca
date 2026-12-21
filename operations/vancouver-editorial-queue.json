@@ -394,6 +394,18 @@
       "sourceCommit": "37721e0a9c7d624ec35ce43969ff9d139d82609a",
       "deploymentId": "dpl_3RB3Dxd5e3sHHPyivk5qKCmKBjZa",
       "verifiedAt": "2026-12-20T17:10:06.963729+00:00"
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T17:12:41.734915+00:00",
+      "title": "Adding a Gas Insert to a Wood Fireplace in Renfrew-Collingwood? Check the Host Records First",
+      "slug": "renfrew-collingwood-wood-fireplace-gas-insert-host-records",
+      "neighbourhood": "Renfrew-Collingwood",
+      "appliance": "fireplace",
+      "bodyWords": 2257,
+      "url": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+      "sourceState": "source-committed-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -855,21 +867,22 @@
       "order": 33,
       "neighbourhood": "Renfrew-Collingwood",
       "topic": "Assess the existing wood fireplace and chimney records before selecting a gas insert",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "fireplace",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-21",
+      "slug": "renfrew-collingwood-wood-fireplace-gas-insert-host-records",
+      "title": "Adding a Gas Insert to a Wood Fireplace in Renfrew-Collingwood? Check the Host Records First",
+      "bodyWords": 2257
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-20T17:07:24.653708+00:00",
+    "at": "2026-12-21T17:12:41.734915+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-20",
-    "order": 30,
-    "outcome": "published-production-verified",
-    "proofRef": "operations/publishing-run-2026-12-20.json",
-    "sourceCommit": "37721e0a9c7d624ec35ce43969ff9d139d82609a",
-    "deploymentId": "dpl_3RB3Dxd5e3sHHPyivk5qKCmKBjZa",
-    "verifiedAt": "2026-12-20T17:10:06.963729+00:00"
+    "date": "2026-12-21",
+    "order": 33,
+    "outcome": "source-committed-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-21.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

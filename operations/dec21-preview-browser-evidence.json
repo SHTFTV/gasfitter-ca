@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-12-21T17:13:09.444Z",
+  "base": "http://127.0.0.1:8799",
+  "phase": "preview",
+  "plannerOnly": false,
+  "articleBinding": {
+    "kind": "materialized",
+    "slug": "renfrew-collingwood-wood-fireplace-gas-insert-host-records",
+    "payloadSHA256": "a75df373d17e18230e11a8dac08c29779c86858456f035a97426255aeade0f61"
+  },
+  "status": "mechanical-and-visual-pass",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "desktop-article-opening.png",
+          "sha256": "198257478f2d68b517e0ced3da1b5b75552e122adf28627e7025fc06bb64fe8c",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-hero.png",
+          "sha256": "9b1fc6005f7d28e74384d038c651ad3990301d6e3aa3f2daf0dedbefe50cce8f",
+          "pixels": [
+            852,
+            481
+          ]
+        },
+        {
+          "file": "desktop-worked-example.png",
+          "sha256": "c0732fe015f7d9adb7e5a22ee9404c8ce8a1058e99e0cc8e5d6f07fbfc35a7b5",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-blog-card.png",
+          "sha256": "ec3872d50108ae669bc5ed23624313dd48741f46f47d1e45609075dd93d03c36",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-home-card.png",
+          "sha256": "10978ae36c605f7ab15f84b7fa2f926da75c7c5bb2e17dd3e9a8370e0de318f8",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-planner.png",
+          "sha256": "e98265f591f572198daa0396a045fefdbfc99a7353ea29d639a71981c1775e3a",
+          "pixels": [
+            1440,
+            3938
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-21T17:12:41.734915+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-21",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "917173bb690f73c3d5e1d3ccbd0dc3115bc4bccf2947d187c8d1216532b0ea9a",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 134,000 BTU/h. Longest entered route: 46.0 ft to Valor 739MN, natural gas.",
+        "enteredNetworkFeet": 78,
+        "routesFt": [
+          46,
+          30,
+          36
+        ],
+        "longestFeet": 46,
+        "knownBTUh": 134000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "phone-article-opening.png",
+          "sha256": "60b8369c83a739e922d4a753ab234b46c8196e0882535653f7f248340245c599",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-hero.png",
+          "sha256": "fbbfc962f25d58688470adbef901aa8bee550b531d7e46e7853a4fe3c2a01fbd",
+          "pixels": [
+            342,
+            193
+          ]
+        },
+        {
+          "file": "phone-worked-example.png",
+          "sha256": "a6b45b64085cac2f94dd5bac83aa6eb7fdff7dad1418335d3ad239d35eecf5b7",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-blog-card.png",
+          "sha256": "db2992738e4e67ef31e72b840f73c68e8a7280c6fe85b8a2322cac9383434d02",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-home-card.png",
+          "sha256": "22600290558fd05469028d2fef632b47217062e5b508627c325af63c24f38509",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-planner.png",
+          "sha256": "d6aa3e6b14699b47a7bb05ce6e5a12ab6540bf39eefdfc435f156e2c6e0af5b2",
+          "pixels": [
+            390,
+            6390
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-21T17:12:41.734915+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-21",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "917173bb690f73c3d5e1d3ccbd0dc3115bc4bccf2947d187c8d1216532b0ea9a",
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 134,000 BTU/h. Longest entered route: 46.0 ft to Valor 739MN, natural gas.",
+        "enteredNetworkFeet": 78,
+        "routesFt": [
+          46,
+          30,
+          36
+        ],
+        "longestFeet": 46,
+        "knownBTUh": 134000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": false,
+  "visualReviewedAt": "2026-12-21T17:14:05.139588+00:00",
+  "observed": "At both widths the fireplace and Gasfitter.ca label remain inside the article and card crops. The test followed the picture cards to the article and verified click, position, add/edit, incomplete route display and JSON export. Example measurements and appliance locations are fictional.",
+  "viewportScope": "Installed Chrome at 1440×1000 and 390×844 emulated phone width. Social preview image and canonical checked in served metadata. External social caches and physical phone hardware were untested.",
+  "visualNote": "At some phone scroll positions the existing floating planner button partly overlaps lower text or the bottom of the initial viewport. The featured image remains intact and the linked card was usable."
+}

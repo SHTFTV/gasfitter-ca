@@ -1,0 +1,168 @@
+{
+  "checkedAt": "2026-12-21T17:14:05.165663+00:00",
+  "sourceChecks": {
+    "checkedAt": "2026-12-21T17:13:07.737448+00:00",
+    "resources": [
+      {
+        "label": "City of Vancouver Renfrew-Collingwood neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/renfrew.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official page read through the web reader. It identifies Renfrew-Collingwood; no layout or service arrangement inferred."
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "Official page read through the web reader. The City gives both 14 kPa and 120 kW for municipal scope discussed in the guide. It is corroborated by Technical Safety BC’s current jurisdiction bulletin discussing section 23."
+      },
+      {
+        "label": "BC Gas Safety Regulation section 23",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "http": 200,
+        "finalUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "type": "text/html;charset=utf-8",
+        "signature": "<?xml"
+      },
+      {
+        "label": "Technical Safety BC gas permit and safety jurisdiction bulletin",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Technical Safety BC gas equipment or system alteration bulletin",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "FortisBC natural-gas service upgrade process",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "http": 200,
+        "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "type": "text/html; charset=utf-8",
+        "signature": " <!DO"
+      },
+      {
+        "label": "Valor G3 gas insert and engine choices",
+        "url": "https://www.valorfireplaces.com/gas-fireplace-inserts/g3.php",
+        "http": 200,
+        "finalUrl": "https://www.valorfireplaces.com/gas-fireplace-inserts/g3.php",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Valor 739MN and 739MP natural-gas and propane insert manual, page 19",
+        "url": "https://www.valorfireplaces.com/media/LegendG3/English/739MN-MP.pdf#page=19",
+        "http": 200,
+        "finalUrl": "https://www.valorfireplaces.com/media/LegendG3/English/739MN-MP.pdf#page=19",
+        "type": "application/pdf",
+        "signature": "%PDF-"
+      },
+      {
+        "label": "Gasfitter.ca gas-line sketch planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Related: Renfrew-Collingwood guide to unknown gas routes",
+        "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Related: Shaughnessy built-in fireplace and exterior review",
+        "url": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/shaughnessy-gas-fireplace-vent-shared-line-planning/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Valor 739MN host fireplace requirements, manual page 20",
+        "url": "https://www.valorfireplaces.com/media/LegendG3/English/739MN-MP.pdf#page=20",
+        "http": 200,
+        "finalUrl": "https://www.valorfireplaces.com/media/LegendG3/English/739MN-MP.pdf#page=20",
+        "type": "application/pdf",
+        "signature": "%PDF-"
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Valor’s original G3 manufacturer room photograph",
+        "url": "https://www.valorfireplaces.com/media/responsive/product-banners/bg-g3-vclass.jpg",
+        "http": 200,
+        "finalUrl": "https://www.valorfireplaces.com/media/responsive/product-banners/bg-g3-vclass.jpg",
+        "type": "image/jpeg",
+        "signature": "����\u0000"
+      }
+    ]
+  },
+  "editorialReview": {
+    "status": "pass",
+    "draftSha256": "d31b0786e29667950cc6c9235ba4f1a35b36c29f1fa723b98d4401ac3a73d842",
+    "strictBodyWords": 2254,
+    "faqCount": 6,
+    "distinctIntent": "Document the existing solid-fuel host and chimney separately from the proposed gas insert. Kitsilano concerns repair, Shaughnessy concerns built-in appliance vent and exterior review, and Marpole concerns installation or relocation scope.",
+    "model": "Official G3 listing confirms 739MN maximum input 24,000. Official 739MN/MP manual page 19 confirms natural gas for 739MN, 24,000 BTU/h maximum, direct-vent insert application and existing solid-fuel-burning fireplace host limitation. Draft preserves host assessment and avoids promising suitability.",
+    "arithmetic": {
+      "insertFeet": 46,
+      "furnaceFeet": 30,
+      "waterHeaterFeet": 36,
+      "uniqueFeet": 78,
+      "routeSumFeet": 112,
+      "scopedBtuPerHour": 134000
+    },
+    "requiredCorrections": []
+  },
+  "materialization": {
+    "checkedAt": "2026-12-21T17:12:41.734915+00:00",
+    "draftSHA256": "d31b0786e29667950cc6c9235ba4f1a35b36c29f1fa723b98d4401ac3a73d842",
+    "materializedSHA256": "9755cbd355df026d5af02f7a75880dafd895a8b37eae85466ea5cf7ca1bf4288",
+    "previousObjectsPreserved": 33,
+    "bodyWordCount": 2257,
+    "paragraphs": 28,
+    "sourceLinks": 14,
+    "faqPairs": 6
+  },
+  "retrievedPDF": {
+    "url": "https://www.valorfireplaces.com/media/LegendG3/English/739MN-MP.pdf",
+    "http": 200,
+    "sha256": "032231ea0c396ead3f92122bc8d6541f2ad02e7cad8a3814799b7df623d15a40",
+    "bytes": 3829872,
+    "revision": "4006175-13",
+    "pages": 48,
+    "inputPage": 19,
+    "hostCompatibilityPage": 20,
+    "scope": "The official manual identifies 739MN as natural gas, certifies the model for Canada and lists 24,000 BTU/h maximum input. The overview requires a functioning, unaltered solid-fuel host of non-combustible construction and a working flue."
+  },
+  "canadianModel": "Valor 739MN",
+  "fuel": "Natural gas",
+  "maximumInputBTUh": 24000,
+  "workedRoutesFt": [
+    46,
+    30,
+    36
+  ],
+  "longestFeet": 46,
+  "distinctFeet": 78,
+  "knownBTUh": 134000,
+  "scope": "Fictional measured routes and retained loads. Actual host, chimney, meter, pressure and permitted scope require qualified review. The manufacturer image shows a G3 product family presentation and does not establish the illustrated engine or fuel."
+}

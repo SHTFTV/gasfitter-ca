@@ -1,0 +1,33 @@
+{
+  "image": "/images/renfrew-collingwood-valor-g3-insert-records.jpg",
+  "originalDimensions": [
+    1835,
+    935
+  ],
+  "derivativeDimensions": [
+    1600,
+    900
+  ],
+  "originalSHA256": "8b4c23d95c1e927b675f81fef6ae5baccfd6561e61a36ba75d34ce09180bef5e",
+  "finalSHA256": "917173bb690f73c3d5e1d3ccbd0dc3115bc4bccf2947d187c8d1216532b0ea9a",
+  "bytes": 168961,
+  "crop": {
+    "left": 145,
+    "top": 17,
+    "width": 1600,
+    "height": 900
+  },
+  "sourceUrl": "https://www.valorfireplaces.com/media/responsive/product-banners/bg-g3-vclass.jpg",
+  "sourcePage": "https://www.valorfireplaces.com/gas-fireplace-inserts/g3.php",
+  "credit": "Valor Fireplaces (Miles Industries)",
+  "rights": "Owner-directed editorial use of the official Valor G3 product banner under the approved site policy. Manufacturer licence and endorsement have not been established.",
+  "rightsSource": "https://www.valorfireplaces.com/legal/website-disclaimer.php",
+  "picturedSubject": "Valor G3 product-family insert in the official manufacturer room-setting image. The exact pictured engine and fuel are unspecified. The Canadian 739MN is documented separately.",
+  "operation": "Native 1600×900 crop and Gasfitter.ca label without enlargement or alteration to the pictured equipment.",
+  "receipt": "operations/image-provenance-2026-12-21.json",
+  "status": "desktop-1440-and-phone-390-pass-preview",
+  "caption": "Valor Fireplaces manufacturer room photograph of a G3 family insert. Cropped and labelled by Gasfitter.ca. The pictured engine and fuel are unspecified. The worked natural-gas 739MN is documented separately.",
+  "alt": "Valor manufacturer room photograph showing a G3 gas fireplace insert in a brick surround, with a Gasfitter.ca label.",
+  "reuseBasis": "Owner-directed editorial use of the official G3 manufacturer image. The source disclaimer and asset are retained.",
+  "previewBrowserEvidence": "operations/dec21-preview-browser-evidence.json"
+}

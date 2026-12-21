@@ -1,0 +1,121 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-21",
+  "status": "source-committed-production-verification-pending",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "triggeredAt": "2026-12-21T17:04:54.368Z",
+  "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-21T17:04:54.368Z",
+    "nonce": "78352b74-69ff-4f79-a4e5-a0c4bc9e992f",
+    "order": 33,
+    "date": "2026-12-21",
+    "expectedHead": "60673f9383332726ff3ac36cdc3310fdac003e65",
+    "claimedAt": "2026-12-21T17:08:10.630Z",
+    "expiresAt": "2026-12-21T17:38:10.630Z"
+  },
+  "selectedOrder": 33,
+  "url": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+  "article": {
+    "title": "Adding a Gas Insert to a Wood Fireplace in Renfrew-Collingwood? Check the Host Records First",
+    "slug": "renfrew-collingwood-wood-fireplace-gas-insert-host-records",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T17:12:41.734915+00:00",
+    "neighbourhood": "Renfrew-Collingwood",
+    "appliance": "fireplace",
+    "bodyWordCount": 2257
+  },
+  "prepublicationCanonical": {
+    "checkedAt": "2026-12-21T17:07:09.435680+00:00",
+    "paths": [
+      {
+        "path": "/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": {
+          "site": "gasfitter.ca",
+          "sourceCommit": "60673f9383332726ff3ac36cdc3310fdac003e65",
+          "builtAt": "2026-12-20T17:11:06.868Z"
+        }
+      },
+      {
+        "path": "/riley-park-gas-dryer-longest-route-shared-load/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+        "http": 404,
+        "finalUrl": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      },
+      {
+        "path": "/kerrisdale-compare-natural-gas-pool-heater-proposals/",
+        "http": 404,
+        "finalUrl": "https://www.gasfitter.ca/kerrisdale-compare-natural-gas-pool-heater-proposals/",
+        "containsToday": false,
+        "containsNewTitle": false,
+        "identity": null
+      }
+    ]
+  },
+  "previewEvidence": "operations/dec21-preview-browser-evidence.json",
+  "sourceEvidence": "operations/dec21-editorial-source-evidence.json",
+  "imageEvidence": "operations/image-provenance-2026-12-21.json",
+  "searchAndRoles": "operations/dec21-search-role-evidence.json",
+  "validation": {
+    "prerenderedRoutes": 160,
+    "testsPassed": 11,
+    "testsFailed": 0,
+    "testsSkipped": 1,
+    "skipReason": "Existing baseline fixture not present. Verified 33 previous article objects unchanged with a separate exact data comparison."
+  },
+  "itemIsolation": {
+    "preparedGuidesRemaining": 0,
+    "appendedDistinctQueueOrder": 33,
+    "priorFurnaceHoldRetained": 7,
+    "mediaHold": 24,
+    "mediaHoldRef": "operations/media-preflight-2026-12-21.json",
+    "selectedAlternative": 33
+  }
+}
