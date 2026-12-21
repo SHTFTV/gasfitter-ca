@@ -850,6 +850,14 @@
       "url": "https://www.gasfitter.ca/grandview-woodland-natural-gas-bbq-longest-run/",
       "commit": "a9344c801dcd0f71525100edc1b9c60dcb202feb",
       "verifiedAt": "2026-11-12T18:53:49.588533+00:00"
+    },
+    {
+      "order": 33,
+      "neighbourhood": "Renfrew-Collingwood",
+      "topic": "Assess the existing wood fireplace and chimney records before selecting a gas insert",
+      "status": "requires-research-writing-and-visual-review",
+      "appliance": "fireplace",
+      "requiresLongestRunAndPlannerExample": true
     }
   ],
   "lastScheduledRun": {

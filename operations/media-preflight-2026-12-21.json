@@ -1,0 +1,49 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-21",
+  "checkedAt": "2026-12-21T17:08:10.630Z",
+  "held": [
+    {
+      "order": 7,
+      "reason": "Existing bounded furnace hold reached three failed attempts.",
+      "prior": {
+        "order": 7,
+        "attempts": 3,
+        "nextAttemptAt": "2026-11-29T17:19:04.932Z",
+        "reasonRef": "operations/furnace-media-hold-2026-11-29.json"
+      }
+    },
+    {
+      "order": 24,
+      "reason": "Fluidra’s JXiQ release provides a press contact without a qualifying hero original or reuse grant. CPSC, public archive and open-license checks did not produce a cleared native equipment photo. Prior open-licensed images remain too small.",
+      "sources": [
+        "https://www.fluidrausa.com/news-media/press/2024/a-smarter-way-to-heat-a-pool",
+        "https://www.flickr.com/photos/billjacobus1/784777096"
+      ],
+      "prior": {
+        "order": 24,
+        "attempts": 0,
+        "nextAttemptAt": "2026-12-20T18:02:29.382Z",
+        "reasonRef": "operations/media-preflight-2026-12-20.json",
+        "holdKind": "verified-media-preflight-hold"
+      },
+      "retainedAttempts": 0,
+      "nextAttemptAt": "2026-12-21T18:08:10.630Z"
+    }
+  ],
+  "fallback": {
+    "status": "unavailable",
+    "reason": "No approved site-scoped Fal endpoint, runtime or budget was established.",
+    "generated": false
+  },
+  "selection": {
+    "order": 33,
+    "reason": "One new independently researched candidate appended to the existing queue. The Renfrew-Collingwood host fireplace compatibility and records intent is distinct. Valor’s current G3 manufacturer banner verifies native story-specific photography. Existing owner direction covers editorial presentation under site policy revision 5. The export will identify the pictured G3 family separately from the exact natural gas model in the manufacturer guide.",
+    "manufacturerAsset": "https://www.valorfireplaces.com/media/responsive/product-banners/bg-g3-vclass.jpg",
+    "dimensions": [
+      1835,
+      935
+    ]
+  },
+  "finishedAttemptCountChanged": false
+}
