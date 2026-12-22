@@ -1,0 +1,39 @@
+{
+  "image": "/images/west-end-rinnai-tankless-return-records.jpg",
+  "featuredType": "illustration",
+  "creationDimensions": [
+    1600,
+    900
+  ],
+  "originalDimensions": [
+    2397,
+    2048
+  ],
+  "derivativeDimensions": [
+    1600,
+    900
+  ],
+  "originalSHA256": "f193b0d0fb2c0e9278ea908dd50eb5ce28b75af3dc10712e63a8901c04763435",
+  "finalSHA256": "dce26a43a50208de12ad667a9c3d4eebefd60fe9ffb9ddae71e4397497fc1a85",
+  "bytes": 204971,
+  "photoFrame": {
+    "left": 615,
+    "top": 55,
+    "width": 925,
+    "height": 790
+  },
+  "upscaling": false,
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Rinnai_water_heaters.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Rinnai_water_heaters.jpg",
+  "credit": "Gasfitter.ca illustration with photograph Rinnai water heaters by Behrat (2011)",
+  "rights": "Original photo and this adaptation are licensed CC BY-SA 3.0. Use under the public licence with attribution and share-alike terms.",
+  "rightsSource": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "picturedSubject": "Two Rinnai tankless units at a dairy farm. The photo documents the pictured equipment only. The article uses a different Canadian household model, RXP199iN. The pictured recirculation arrangement is unverified.",
+  "operation": "Original editorial artwork composed at 1600×900. The whole documentary photograph is inset at reduced size and paired with accessible article context, credit and a Gasfitter.ca label. No equipment features were added or modified.",
+  "receipt": "operations/image-provenance-2026-12-22.json",
+  "status": "desktop-1440-and-phone-390-pass-preview",
+  "caption": "Gasfitter.ca Illustration. Inset photo Rinnai water heaters by Behrat (2011). The dairy-farm equipment is separate from the Canadian RXP199iN described here. Photo and adapted image are CC BY-SA 3.0. Source and licence are linked below.",
+  "alt": "Gasfitter.ca Illustration about tracing a hot-water return before buying a tankless heater, with a documentary photo of two Rinnai units at a dairy farm.",
+  "reuseBasis": "Gasfitter.ca original context artwork with a CC BY-SA 3.0 documentary photograph. Attribution, source, licence, alterations and share-alike terms are retained.",
+  "previewBrowserEvidence": "operations/dec22-preview-browser-evidence.json"
+}

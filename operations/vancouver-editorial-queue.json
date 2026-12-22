@@ -409,6 +409,18 @@
       "sourceCommit": "36ab75fa8ed07ab751ffd6e3f7a84b64dcec9f51",
       "deploymentId": "dpl_GKVZK65CFDt5oWcaFVXdPdV48C1P",
       "verifiedAt": "2026-12-21T17:15:13.283451+00:00"
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T17:10:06.475480+00:00",
+      "title": "West End Tankless Water Heater Quotes and Hot-Water Returns",
+      "slug": "west-end-tankless-water-heater-recirculation-return-records",
+      "neighbourhood": "West End",
+      "appliance": "water-heater",
+      "bodyWords": 2275,
+      "url": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+      "sourceState": "source-committed-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -882,21 +894,22 @@
       "order": 34,
       "neighbourhood": "West End",
       "topic": "Identify the hot-water return and confirm the scope of a tankless recirculation quote",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "water-heater",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-22",
+      "slug": "west-end-tankless-water-heater-recirculation-return-records",
+      "title": "West End Tankless Water Heater Quotes and Hot-Water Returns",
+      "bodyWords": 2275
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-21T17:12:41.734915+00:00",
+    "at": "2026-12-22T17:10:06.475480+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-21",
-    "order": 33,
-    "outcome": "published-production-verified",
-    "proofRef": "operations/publishing-run-2026-12-21.json",
-    "sourceCommit": "36ab75fa8ed07ab751ffd6e3f7a84b64dcec9f51",
-    "deploymentId": "dpl_GKVZK65CFDt5oWcaFVXdPdV48C1P",
-    "verifiedAt": "2026-12-21T17:15:13.283451+00:00"
+    "date": "2026-12-22",
+    "order": 34,
+    "outcome": "source-committed-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-22.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

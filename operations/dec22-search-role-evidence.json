@@ -1,0 +1,467 @@
+{
+  "datePacific": "2026-12-22",
+  "site": "gasfitter.ca",
+  "observedAt": "2026-12-22T17:05:44.485476+00:00",
+  "scope": "Read-only before the December 22 release. Raw HTTP identity and article status plus current connector evidence.",
+  "source": {
+    "repository": "SHTFTV/gasfitter-ca",
+    "branch": "main",
+    "commit": "717db416163d0f152c2c50e1c8f28f90ad8384b4",
+    "title": "Record verified Renfrew-Collingwood production and browser evidence",
+    "url": "https://github.com/SHTFTV/gasfitter-ca/commit/717db416163d0f152c2c50e1c8f28f90ad8384b4",
+    "committedAt": "2026-12-21T17:15:45Z",
+    "changedFiles": [
+      "operations/dec21-production-browser-evidence.json",
+      "operations/image-provenance-2026-12-21.json",
+      "operations/publishing-run-2026-12-21.json",
+      "operations/vancouver-editorial-queue.json"
+    ]
+  },
+  "production": {
+    "host": "www.gasfitter.ca",
+    "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+    "deploymentId": "dpl_4a48RqRwh3BNA3pk143XaemsMDup",
+    "providerReadyState": "READY",
+    "target": "production",
+    "providerSourceCommit": "717db416163d0f152c2c50e1c8f28f90ad8384b4",
+    "publicReleaseIdentity": {
+      "url": "https://www.gasfitter.ca/release-identity.json",
+      "http": 200,
+      "bytes": 118,
+      "byteCap": 64000,
+      "contentType": "application/json; charset=utf-8",
+      "site": "gasfitter.ca",
+      "sourceCommit": "717db416163d0f152c2c50e1c8f28f90ad8384b4",
+      "builtAt": "2026-12-21T17:16:13.456Z"
+    },
+    "mainMatchesBoundVercelAndPublicIdentity": true,
+    "latestArticle": {
+      "url": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+      "http": 200,
+      "bytes": 29476,
+      "byteCap": 4000000,
+      "contentType": "text/html; charset=utf-8",
+      "title": "Adding a Gas Insert to a Wood Fireplace in Renfrew-Collingwood? Check the Host Records First | Gas Fitter Canada",
+      "canonical": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+      "datePublished": "2026-12-21T17:12:41.734915+00:00"
+    },
+    "identityMeaning": "Current binding is the December 21 production evidence commit. The earlier initial article deployment is recorded under worker evidence."
+  },
+  "canonicalStandard": {
+    "source": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "blob": "b02fbbf173864ce07b10790e8864b2ed56083203",
+    "roleRequirements": [
+      "Worker execution binds the approved SOT, actual scoped writer and durable transaction.",
+      "Checker supplies exact-page desktop and phone evidence with attributable review.",
+      "Supervisor verifies actual source, API, deployment and publication receipts.",
+      "Independent watchdog detects silence of both worker and supervisor, with actual owner delivery and verified recovery."
+    ],
+    "sha256": "5da17426f00b2c16f15a28416e9efbe75ff96377b3df14e7988af198be5ee78c"
+  },
+  "siteSot": {
+    "source": "https://github.com/SHTFTV/gasfitter-ca/blob/717db416163d0f152c2c50e1c8f28f90ad8384b4/operations/site-sot.json",
+    "blob": "6f9969e8c3eaa9586872b1047a312d750e4dc3c6",
+    "revision": 5,
+    "approved": true,
+    "operatingStandardVersion": 2,
+    "qualityPolicyVersion": 1,
+    "soleWriter": "Existing Codex heartbeat publish-daily-vancouver-gas-guide; no second publisher authorized or configured by this change",
+    "operationally_complete": false,
+    "remainingGates": [
+      "Native cloud publisher and LLM provider scoped access not configured",
+      "Atomic writer lease and per-item bounded retry/failure isolation not proven",
+      "Independent scheduled visual checker and supervisor not proven",
+      "External watchdog worker+supervisor silence, incident/canary reader delivery and verified recovery not proven"
+    ],
+    "canonicalStandardReview": {
+      "reviewedRevision": "7db7fb95b4e5adb940debf1e195eff4f56e6bb37",
+      "contentSHA256": "b34b85bf368c4349f6cb883225c5466b821df6a30132652bf71bdb939f16ffb1",
+      "reviewedAt": "2026-12-14T17:13:26.187710+00:00",
+      "version": 2,
+      "runtimeAdoptionClaim": false
+    },
+    "sha256": "6e6c35569e01b5cc01935d61ead5c35c568f38f050a55fd430501f0c20c42997"
+  },
+  "google": {
+    "property": {
+      "siteUrl": "sc-domain:gasfitter.ca",
+      "tags": [],
+      "dataSource": "GSC",
+      "ga4PropertyId": null,
+      "permissionLevel": "siteOwner",
+      "readable": true,
+      "activated": true,
+      "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+      "gscScope": "full",
+      "property": "sc-domain:gasfitter.ca",
+      "status": "",
+      "tagList": ""
+    },
+    "current": {
+      "clicks": 66,
+      "impressions": 13563,
+      "ctr": 0.48661800486618007,
+      "avgPosition": 26.81619110816191
+    },
+    "previous": {
+      "clicks": 52,
+      "impressions": 11803,
+      "ctr": 0.44056595780733715,
+      "avgPosition": 26.79920359230704
+    },
+    "range": {
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-19",
+      "days": 28
+    },
+    "comparison": {
+      "startDate": "2026-10-25",
+      "endDate": "2026-11-21"
+    },
+    "deltas": {
+      "clicks": 14,
+      "impressions": 1760,
+      "ctrPoints": 0.046052047058842915,
+      "positionDelta": 0.016987515854868462
+    },
+    "settledThrough": "2026-12-20",
+    "dataSource": "api",
+    "dataMaturity": {
+      "firstIncompleteDate": "2026-12-21",
+      "settledThrough": "2026-12-20",
+      "dateBasis": "America/Los_Angeles",
+      "source": "gsc-api-metadata",
+      "probe": {
+        "searchType": "web",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-22",
+        "dataState": "all"
+      }
+    },
+    "canonicalSitemap": {
+      "path": "https://www.gasfitter.ca/sitemap.xml",
+      "lastSubmitted": "2026-12-13T00:30:34.523Z",
+      "isPending": false,
+      "isSitemapsIndex": false,
+      "type": "sitemap",
+      "lastDownloaded": "2026-12-17T22:14:21.406Z",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "161",
+          "indexed": null
+        }
+      ]
+    },
+    "sitewideIndexedPages": null
+  },
+  "bing": {
+    "status": "pending-setup",
+    "color": "yellow",
+    "publicationBlocking": false,
+    "notConfigured": true,
+    "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+    "ownershipVerified": null,
+    "sitewideIndexedPages": null
+  },
+  "commandCenter": {
+    "url": "https://markett-ca.vercel.app/api/command-center-status",
+    "http": 200,
+    "bytes": 13003952,
+    "byteCap": 32000000,
+    "contentType": "application/json",
+    "assembledAt": "2026-12-22T17:05:43.127Z",
+    "rowPath": "rows.26",
+    "domain": "gasfitter.ca",
+    "status": "red",
+    "latestObservedPublication": {
+      "url": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+      "title": "Adding a Gas Insert to a Wood Fireplace in Renfrew-Collingwood? Check the Host Records First",
+      "publishedAt": "2026-12-21T17:12:41.000Z",
+      "verifiedAt": "2026-12-22T17:05:41.231Z",
+      "checkedAt": "2026-12-22T17:05:41.231Z",
+      "status": "done",
+      "receiptState": "independently-live-canonical-feed-verified",
+      "runTrigger": "unknown"
+    },
+    "lastPublication": {
+      "url": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+      "title": "Adding a Gas Insert to a Wood Fireplace in Renfrew-Collingwood? Check the Host Records First",
+      "publishedAt": "2026-12-21T17:12:41.000Z",
+      "verifiedAt": "2026-12-22T17:05:41.231Z",
+      "checkedAt": "2026-12-22T17:05:41.231Z",
+      "status": "done",
+      "receiptState": "independently-live-canonical-feed-verified",
+      "runTrigger": "unknown"
+    },
+    "roleQueue": {
+      "lastCheckAt": "2026-12-19T14:25:59.199Z",
+      "source": {
+        "repository": "SHTFTV/gasfitter-ca",
+        "sourceCommit": "89f52ee41dc55a145823b960ca902f56619c86d2",
+        "sotPath": "operations/site-sot.json",
+        "requiredRuleVersion": 2
+      },
+      "probe": {
+        "checkedAt": "2026-12-19T14:25:59.006Z",
+        "sourceUrl": "https://www.gasfitter.ca/publishing-status.json",
+        "status": "partial",
+        "trigger": null,
+        "runUrl": null,
+        "scope": "Actual publisher status only; does not certify any role."
+      },
+      "roles": [
+        {
+          "role": "worker",
+          "status": "blocked",
+          "blocker": "Actual worker receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        },
+        {
+          "role": "visual-checker",
+          "status": "blocked",
+          "blocker": "Actual visual-checker receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        },
+        {
+          "role": "supervisor",
+          "status": "blocked",
+          "blocker": "Actual supervisor receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        },
+        {
+          "role": "independent-watchdog",
+          "status": "blocked",
+          "blocker": "Actual independent-watchdog receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        }
+      ]
+    },
+    "google": {
+      "ownershipCheckedAt": "2026-12-09T05:10:59.308764+00:00",
+      "sitemapCheckedAt": "2026-12-22T02:54:25.597Z",
+      "indexedPages": null
+    },
+    "bing": {
+      "status": "unknown-access-blocked",
+      "checkedAt": "2026-12-09T05:01:45.575679+00:00",
+      "searchStatus": {
+        "color": "yellow",
+        "label": "Access unknown",
+        "reason": "No Bing Webmaster API key configured in GSC Wizard. Does not imply domains absent from Bing.",
+        "nextAction": "Existing search owner must inspect the authenticated Bing account; retain existing registration and historical sitemap receipts.",
+        "lastCheckAt": "2026-12-09T05:01:45.575679+00:00",
+        "retry": "No credential grant or setup activation inferred.",
+        "launchBlocking": false
+      }
+    },
+    "interpretation": "Fresh dashboard assembly and December 21 article observation. Its central role queue still uses December 19 adapter evidence on an older source revision."
+  },
+  "nativeFourRoles": {
+    "worker": {
+      "status": "scheduled-Codex-heartbeat-publication-verified-Dec21",
+      "nativeCloudPublisherProof": "unverified",
+      "receiptUrl": "https://github.com/SHTFTV/gasfitter-ca/blob/717db416163d0f152c2c50e1c8f28f90ad8384b4/operations/publishing-run-2026-12-21.json",
+      "receiptBlob": "427465667ce3d6e513c7ab74ebc591b604d80c1c",
+      "triggeredAt": "2026-12-21T17:04:54.368Z",
+      "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
+      "url": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+      "sourceCommit": "36ab75fa8ed07ab751ffd6e3f7a84b64dcec9f51",
+      "deploymentId": "dpl_GKVZK65CFDt5oWcaFVXdPdV48C1P",
+      "verifiedAt": "2026-12-21T17:15:13.283451+00:00",
+      "productionVerification": "passed"
+    },
+    "checker": {
+      "status": "latest-native-scheduled-run-failed",
+      "observerHead": "717db416163d0f152c2c50e1c8f28f90ad8384b4",
+      "matchingReturnedRuns": [
+        {
+          "id": 51050043493,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 117
+        },
+        {
+          "id": 50967851230,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 116
+        },
+        {
+          "id": 50921880461,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 115
+        }
+      ],
+      "configuration": {
+        "source": "https://github.com/SHTFTV/gasfitter-ca/blob/717db416163d0f152c2c50e1c8f28f90ad8384b4/.github/workflows/visual-checker.yml",
+        "blob": "7abcf7da8d0ebac419387bd678762ac59a755dca",
+        "lastSuccessfulObserverConfigSource": "https://github.com/SHTFTV/gasfitter-ca/blob/f6044f35ffb994462793f87b0c481590b4b794f3/.github/workflows/visual-checker.yml",
+        "lastSuccessfulObserverConfigBlob": "7abcf7da8d0ebac419387bd678762ac59a755dca",
+        "sameWorkflowBlobAsLastKnownSuccessful": true,
+        "runningOn": "ubuntu-latest",
+        "cronUTC": "23,53 * * * *",
+        "permissions": {
+          "contents": "read"
+        },
+        "timeoutMinutes": 12,
+        "applicationStep": "cd operations/visual && node check.mjs",
+        "configuredArtifactUploadCondition": "always()"
+      },
+      "latest": {
+        "id": 51050043493,
+        "name": "Gasfitter independent visual checker",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 117,
+        "workflow_id": 416443030,
+        "runUrl": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/51050043493",
+        "requestedEvent": "schedule",
+        "jobs": [
+          {
+            "id": 157619564860,
+            "name": "inspect",
+            "status": "completed",
+            "conclusion": "failure",
+            "run_id": 51050043493,
+            "logs_url": null,
+            "steps": null
+          }
+        ],
+        "directStepList": [],
+        "artifactCount": 0,
+        "jobLogAccess": {
+          "error": "GitHub API error 404: ﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\nRequestId:700018ff-301e-004b-3f36-9226f2000000\nTime:2026-12-22T17:05:36.4383115Z</Message></Error>",
+          "errorCode": "NOT_FOUND"
+        },
+        "scope": "No observable application step or retained artifact. Exact failure origin is unconfirmed."
+      },
+      "datedEarlierExecution": {
+        "evidenceFile": "work/gas-daily-2026-12-20/evidence/search-role-refresh.json",
+        "url": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50563759443",
+        "observerHead": "f6044f35ffb994462793f87b0c481590b4b794f3",
+        "executionAt": "2026-12-20T01:15:36.1161399Z",
+        "status": "mechanical-pass-review-pending",
+        "observations": 8,
+        "artifact": {
+          "id": 17340417069,
+          "name": "gasfitter-visual-50563759443",
+          "createdAt": "2026-12-20T01:15:37Z",
+          "digest": "sha256:13581528677b8b320bb43216732950d793ad38fa7771f3280d8012c57efb4cbf",
+          "headSha": "f6044f35ffb994462793f87b0c481590b4b794f3",
+          "expired": false
+        },
+        "scope": "Eight real route/device mechanical passes cover Dec 19 Fairview and existing home, blog and planner. Attributable visual review pending for this native receipt. No Dec 20 article verification.",
+        "loadedRoleSotMatches": true
+      }
+    },
+    "supervisor": {
+      "status": "latest-native-scheduled-run-failed",
+      "observerHead": "717db416163d0f152c2c50e1c8f28f90ad8384b4",
+      "matchingReturnedRuns": [
+        {
+          "id": 51038022306,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 118
+        },
+        {
+          "id": 50961971487,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 117
+        },
+        {
+          "id": 50907576828,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 116
+        }
+      ],
+      "configuration": {
+        "source": "https://github.com/SHTFTV/gasfitter-ca/blob/717db416163d0f152c2c50e1c8f28f90ad8384b4/.github/workflows/supervisor.yml",
+        "blob": "857b43a38a2c810eeb9736e519d3a776b9a0f8ba",
+        "lastSuccessfulObserverConfigSource": "https://github.com/SHTFTV/gasfitter-ca/blob/f6044f35ffb994462793f87b0c481590b4b794f3/.github/workflows/supervisor.yml",
+        "lastSuccessfulObserverConfigBlob": "857b43a38a2c810eeb9736e519d3a776b9a0f8ba",
+        "sameWorkflowBlobAsLastKnownSuccessful": true,
+        "runningOn": "ubuntu-latest",
+        "cronUTC": "17,47 * * * *",
+        "permissions": {
+          "contents": "read"
+        },
+        "timeoutMinutes": 8,
+        "applicationStep": "node scripts/supervise.mjs",
+        "configuredArtifactUploadCondition": "always()"
+      },
+      "latest": {
+        "id": 51038022306,
+        "name": "Gasfitter read-only supervisor",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 118,
+        "workflow_id": 416419137,
+        "runUrl": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/51038022306",
+        "requestedEvent": "schedule",
+        "jobs": [
+          {
+            "id": 157578728829,
+            "name": "inspect",
+            "status": "completed",
+            "conclusion": "failure",
+            "run_id": 51038022306,
+            "logs_url": null,
+            "steps": null
+          }
+        ],
+        "directStepList": [],
+        "artifactCount": 0,
+        "jobLogAccess": {
+          "error": "GitHub API error 404: ﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\nRequestId:1cfcf694-501e-0012-3236-9297a0000000\nTime:2026-12-22T17:05:36.3550432Z</Message></Error>",
+          "errorCode": "NOT_FOUND"
+        },
+        "scope": "No observable application step or retained artifact. Exact failure origin is unconfirmed."
+      },
+      "datedEarlierExecution": {
+        "evidenceFile": "work/gas-daily-2026-12-20/evidence/search-role-refresh.json",
+        "url": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/50545572555",
+        "observerHead": "f6044f35ffb994462793f87b0c481590b4b794f3",
+        "executionAt": "2026-12-19T22:05:15.9344356Z",
+        "status": "partial",
+        "observations": 5,
+        "artifact": {
+          "id": 17332154429,
+          "name": "gasfitter-supervisor-50545572555",
+          "createdAt": "2026-12-19T22:05:16Z",
+          "digest": "sha256:e11842fcf5b10f07eb94d9fd86102d047245871df5ef9a825a173bfe327b3c1b",
+          "headSha": "f6044f35ffb994462793f87b0c481590b4b794f3",
+          "expired": false
+        },
+        "scope": "Five observed checks passed and native status was partial; stdout lacks scoped Vercel deployment proof, loaded hash and exact article URL.",
+        "loadedRoleSotMatches": null
+      }
+    },
+    "watchdog": {
+      "status": "unverified",
+      "reason": "No independent confirmation of both worker and supervisor silence detection, delivered owner alert or matching recovery. Current Command Center row still has no watchdog receipt."
+    },
+    "sharedWatcherDiagnostic": {
+      "status": "execution-boundary-cause-unconfirmed",
+      "evidence": "Two independent workflows with a common hosted runner failed before any observable step. Both workflow definitions match earlier successful native runs. The direct job step endpoints return empty lists, no artifacts exist, and GitHub returned HTTP 404 BlobNotFound on both job logs.",
+      "possibleBoundary": "GitHub-hosted runner dispatch or account execution eligibility remains plausible and unverified. Available job metadata does not identify a specific provider, budget or queue condition.",
+      "nextEvidenceNeeded": "Read run-level GitHub Actions annotations or the organization's runner and Actions billing/entitlement status with existing administrative access. No source defect or configuration repair is established by the available evidence.",
+      "changed": false
+    }
+  },
+  "fal": {
+    "status": "site-scoped-runtime-endpoint-budget-unverified",
+    "visibleEnvCount": 0,
+    "hiddenProductionEnvCount": 0,
+    "visibleFalNames": [],
+    "decrypted": false,
+    "scope": "Non-decrypted Vercel project environment metadata. No approved Gasfitter-specific endpoint or budget evidence was observed."
+  },
+  "savedAt": "2026-12-22T17:06:40.188499+00:00"
+}

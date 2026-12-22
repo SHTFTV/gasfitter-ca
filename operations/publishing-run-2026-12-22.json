@@ -1,0 +1,115 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-22",
+  "status": "source-committed-production-verification-pending",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "triggeredAt": "2026-12-22T17:03:38.741Z",
+  "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-22T17:03:38.741Z",
+    "nonce": "c7ef4331-3b41-4481-b231-bbb2e1077685",
+    "order": 34,
+    "date": "2026-12-22",
+    "expectedHead": "717db416163d0f152c2c50e1c8f28f90ad8384b4",
+    "claimedAt": "2026-12-22T17:07:22.087Z",
+    "expiresAt": "2026-12-22T17:37:22.087Z"
+  },
+  "selectedOrder": 34,
+  "url": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+  "article": {
+    "title": "West End Tankless Water Heater Quotes and Hot-Water Returns",
+    "slug": "west-end-tankless-water-heater-recirculation-return-records",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T17:10:06.475480+00:00",
+    "neighbourhood": "West End",
+    "appliance": "water-heater",
+    "bodyWordCount": 2275
+  },
+  "prepublicationCanonical": {
+    "checkedAt": "2026-12-22T17:07:04.301234+00:00",
+    "results": [
+      {
+        "path": "/",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/blog/",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/feed.xml",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/sitemap.xml",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/release-identity.json",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "newSlug": false,
+        "dateToday": false,
+        "release": {
+          "site": "gasfitter.ca",
+          "sourceCommit": "717db416163d0f152c2c50e1c8f28f90ad8384b4",
+          "builtAt": "2026-12-21T17:16:13.456Z"
+        }
+      },
+      {
+        "path": "/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/renfrew-collingwood-wood-fireplace-gas-insert-host-records/",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/west-end-tankless-water-heater-recirculation-return-records/",
+        "status": 404,
+        "finalUrl": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/"
+      },
+      {
+        "path": "/kerrisdale-compare-natural-gas-pool-heater-proposals/",
+        "status": 404,
+        "finalUrl": "https://www.gasfitter.ca/kerrisdale-compare-natural-gas-pool-heater-proposals/"
+      }
+    ]
+  },
+  "previewEvidence": "operations/dec22-preview-browser-evidence.json",
+  "sourceEvidence": "operations/dec22-editorial-source-evidence.json",
+  "imageEvidence": "operations/image-provenance-2026-12-22.json",
+  "searchAndRoles": "operations/dec22-search-role-evidence.json",
+  "validation": {
+    "prerenderedRoutes": 161,
+    "testsPassed": 11,
+    "testsFailed": 0,
+    "testsSkipped": 1,
+    "skipReason": "Existing baseline fixture not present. Verified 34 previous article objects unchanged with a separate exact data comparison."
+  },
+  "itemIsolation": {
+    "preparedGuidesRemaining": 0,
+    "appendedDistinctQueueOrder": 34,
+    "priorFurnaceHoldRetained": 7,
+    "mediaHold": 24,
+    "mediaHoldRef": "operations/media-preflight-2026-12-22.json",
+    "selectedAlternative": 34
+  }
+}

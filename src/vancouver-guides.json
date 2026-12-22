@@ -1,5 +1,215 @@
 [
   {
+    "slug": "west-end-tankless-water-heater-recirculation-return-records",
+    "title": "West End Tankless Water Heater Quotes and Hot-Water Returns",
+    "description": "Compare West End tankless recirculation quotes by documenting a dedicated return, crossover proposal or unknown water route and keeping gas assessment separate.",
+    "neighbourhood": "West End",
+    "appliance": "water-heater",
+    "intent": "compare-tankless-recirculation-quote-scope-dedicated-return-crossover-or-unverified",
+    "contentOrigin": "Original planning guide. Layout, route lengths and retained loads are fictional. Manufacturer model evidence is separate from the documentary photograph.",
+    "intro": [
+      "Before comparing West End tankless water heater quotes, ask each contractor to identify which recirculation arrangement the quote assumes. A dedicated return uses separate return piping. A crossover arrangement uses the existing cold-water line for the return path through a compatible bypass device. If the route has not been verified, ask for a quote that says it is unknown and explains how it will be investigated. Keep this water-side question separate from the gas line assessment. Both affect the proposed work, and a clear answer about one leaves the other to be assessed on its own evidence.",
+      "The example uses Rinnai Canada’s RXP199iN and a fictional layout in Vancouver’s West End. It shows how to read two proposals that name the same appliance but describe different work. Start with the fixtures you want assessed, the equipment and piping records available to you, and the people who can arrange access. Bring the exact model documents to the qualified reviewers. The immediate aim is to find out which parts of the quote are supported by records and which depend on a site visit."
+    ],
+    "sections": [
+      {
+        "heading": "Describe what you notice at the fixtures",
+        "paragraphs": [
+          "Tell the contractor which fixture prompted the enquiry and what you actually observe. For example, the kitchen tap may be the fixture you care about most, while another person in the dwelling is concerned about a bathroom. Keep those observations separate. Note whether the issue is consistent or varies. A short account of when and where you notice a delay is more useful than a general request for instant hot water throughout the dwelling. It gives the contractor a way to ask follow-up questions about the relevant outlets and current system.",
+          "An existing recirculation control, an old invoice or a note from the owner may explain part of the setup. Give the reviewer the record and state where it came from. A control labelled circulation gives the assessor a lead. It leaves open whether that control is in use, what equipment it serves and how the return path is arranged. If it appears that service changed after a renovation, record the date if known and ask whether there are revised documents.",
+          "Ask how any proposed improvement will be evaluated at the fixture that prompted the enquiry. A practical note might identify what the household wants reviewed at the kitchen sink and whether there is also a concern about normal cold-water use at that location. Keep it as an observation and question for the contractor. Do not use a brochure performance figure as a promise for a particular fixture. If the quote lists a control or operating mode, ask who will explain what it does and what evidence will be available after the work."
+        ]
+      },
+      {
+        "heading": "Keep three return descriptions available in the brief",
+        "paragraphs": [
+          "A documented dedicated return is a separate water line that provides the return path. A reliable drawing or qualified observation can help establish which equipment and fixtures it serves. If a previous drawing shows a return line, identify the drawing’s date and scope. It may show the intended layout when the work was proposed. Ask the assessor whether later work or inaccessible sections leave questions about the route now. Where the quote relies on reusing that line, ask who will verify the assumption before the work is committed.",
+          "Rinnai’s family manual also describes crossover recirculation, in which a compatible thermal bypass allows return through the existing cold-water supply line. For quote comparison, the distinction is about which water path and equipment the contractor is proposing to assess. Ask what the arrangement could mean for the fixtures that matter to you and how the contractor would evaluate the existing plumbing. Have the qualified reviewer confirm model-specific compatibility and any implications for normal cold-water use. A crossover proposal deserves its own scope and evidence even when the appliance named in both quotes is identical.",
+          "The third option is an unresolved return. Use that description when an invoice says only that a pump was installed, when a drawing omits a line, or when no qualified person has confirmed a route. The quote can then identify a first assessment step and explain how the price or work scope would be reconsidered once the route is known. This is a useful outcome because it separates an open question from a firm proposal. A quote that gives a single price while leaving the water path unstated makes the two offers harder to compare."
+        ]
+      },
+      {
+        "heading": "Confirm the model and the scope of its manual",
+        "paragraphs": [
+          "Rinnai Canada lists the RXP199iN under its SENSEI RXP range. Its RXP specification lists maximum gas consumption of 199,000 BTU per hour for that model. Retain the exact designation, proposed natural-gas configuration and applicable literature in the equipment record. Ask the qualified installer to verify the intended fuel against the supplied unit and its documentation before the connected load is assessed. The RXP designation matters when looking for recirculation documentation, since similar-looking models may belong to a different product family or offer a different configuration.",
+          "The Canadian product page provides access to Rinnai’s residential installation and operation manual, document 100000839. Its recirculation section distinguishes dedicated and crossover arrangements for applicable pump models. Use the manual to identify the questions for the installer and the exact document that will govern the proposed equipment. The manual represents the manufacturer’s design conditions. A particular building still needs assessment to establish the existing water route, whether the proposed arrangement is suitable, and what other work the quote includes.",
+          "When a proposal names only a tankless heater of a particular size, ask for the complete model before comparing it with another proposal. If the seller changes the unit, request the replacement model’s applicable documents. Recheck the gas-input figure and the recirculation assumptions. Keep the earlier selection in the record so the contractor can see what changed. A short equipment schedule with the model, fuel and source page is easier to check than a collection of brochure screenshots whose captions may refer to different products."
+        ]
+      },
+      {
+        "heading": "Compare the work included and the work still to be assessed",
+        "paragraphs": [
+          "Put the two quotes side by side. Ask each about the evidence for its return-path assumption, what water-side work it includes and who would review the gas supply. If a quote assumes a dedicated return shown in an older drawing, ask how that assumption will be checked. If a quote proposes crossover, ask which parts of compatibility and fixture operation it includes in its review. If nobody can verify the path yet, ask what the contractor can price now and what would require a revised proposal.",
+          "For a fictional comparison, one company might quote a new heater on the understanding that an existing separate return can be used. Another might quote the same heater with recirculation work subject to an assessment of a crossover arrangement. The apparent price difference may reflect those assumptions. Ask for the basis in writing so you can compare equivalent scopes and understand what would change if the assessor finds something different. If you authorize an initial visit only, keep that decision associated with the assessment scope it covers.",
+          "Request a review of the handover as part of that comparison. For example, one quote may identify who documents the confirmed water path, who explains any operating controls and who provides the equipment records after the work. Another may cover only the initial assessment. Ask the contractor to identify the expected deliverable at each stage. A written finding that more access is needed can be sufficient for the first visit. A later installation scope should identify the verified arrangement and the remaining dependencies before you rely on a completion estimate."
+        ]
+      },
+      {
+        "heading": "Trace the 46-Foot Heater Route in the Fictional Sketch",
+        "paragraphs": [
+          "In the Gasfitter.ca planner, enter a fictional 16-foot common gas section from the meter to a junction. The proposed heater branch adds 26 feet and a separate four-foot rise, making the heater’s complete entered route 46 feet. The retained furnace branch adds 14 feet plus a two-foot rise, making its route 32 feet. The retained range branch adds 20 feet plus a three-foot rise, making 39 feet. Each appliance path includes the same common section. These lengths are teaching values and describe no West End installation.",
+          "The entered sections total 85 feet when each distinct section is counted once. Add the shared 16 feet to the separate branches of 30, 16 and 23 feet. Summing the three complete appliance routes gives 117 feet because the shared 16 feet appears in every path. Give the assessor the connection sketch and identify the figure they asked for. If the source length already includes its vertical travel, mark that basis so it is counted once.",
+          "Using the documented maximum gas consumption of 199,000 BTU per hour for the proposed heater and fictional retained inputs of 71,000 for the furnace and 48,000 for the range gives a known entered subtotal of 318,000 BTU per hour. The three listed appliances share the recorded common section in the teaching sketch. The actual meter assignment, pressure, pipe material, condition and full inventory remain unverified. The planner records the inputs and sums entered values. A qualified assessment is required for pressure loss, sizing, service capacity and installation feasibility."
+        ]
+      },
+      {
+        "heading": "Keep water-return evidence out of the gas-route total",
+        "paragraphs": [
+          "A drawing may show the gas route and the water lines on adjacent layers or in the same equipment room. Label each system clearly when you assemble the enquiry. A dimension that helps the installer understand the hot-water run or return path belongs with the water-side records. The gas sketch uses the measured sections of the gas route. Even if two lines appear to travel in the same direction, their connections and lengths need their own evidence. An uncertain water route can remain unresolved even when the example gas sketch is mathematically complete.",
+          "Where a route is concealed, describe the source of the information available. For example, an earlier drawing may show a gas branch serving the equipment room, while the only water-side record is an invoice mentioning recirculation. Send the drawing and invoice with separate notes. The reviewer can then confirm what still needs to be established about both systems. Keep an unknown length, material or appliance rating flagged rather than entering zero. Distinguishing these gaps helps the contractor understand why a quotation may need further assessment.",
+          "If the proposals use different equipment locations, give the contractor a separate sketch for each option. A change in location may affect more than one route, and each revised record needs its own measurements and assumptions. Keep the shared section in the version where its connection is supported and identify a proposed change as such. The next person reading the file should be able to tell whether the difference came from moving the heater on the drawing, finding a different connection or obtaining a more reliable measurement."
+        ]
+      },
+      {
+        "heading": "Ask who can confirm records and access",
+        "paragraphs": [
+          "The City’s West End profile describes a neighbourhood with varied building types. Use the records for the particular premises rather than assuming that the property has an individual meter, a return line or an appliance arrangement typical of its street. If relevant piping or equipment is in an area controlled by someone else, ask the authorized property contact what records they hold and who can provide access. Give the contractor a clear list of what can be viewed and what still requires a separate arrangement.",
+          "A useful access request can identify the dwelling and equipment area, the purpose of the visit and the specific unresolved question. For instance, the authorized contact might be asked to locate a drawing that shows which fixtures a return line serves. Keep any conditions or responses with the relevant proposal. If a document addresses a different unit or an earlier phase of work, say so. That preserves the distinction between a helpful lead and a record that establishes the layout for the equipment being considered."
+        ]
+      },
+      {
+        "heading": "Confirm gas permits and utility coordination separately",
+        "paragraphs": [
+          "The City of Vancouver says new natural-gas installations and alterations require a gas permit. Section 23 of BC’s Gas Safety Regulation sets out the types of gas installation work a local government with a delegated inspection service may permit. The rules distinguish fully detached dwellings served by an individual meter from other premises. For the latter, service-meter pressure and the total connected load for that meter both matter. Have the licensed contractor establish the actual premises, connected equipment, conditions and applicable authority. Technical Safety BC’s alteration bulletin also addresses replacements and other changes to gas systems. The City also describes mechanical and electrical permit requirements for space and water heating. Ask who will check each applicable permit for the exact scope and address.",
+          "FortisBC describes its service upgrade process when increased use leads the gas fitter to identify a need for a meter exchange. The utility asks for the fitter’s contact information, required delivery pressure and total load. Ask who will coordinate that request if the assessment indicates it is needed. Keep actual utility records with their date, units and scope. An entered subtotal in a planning file cannot establish the existing service capacity, and the water recirculation arrangement does not settle a gas permit or utility decision."
+        ]
+      },
+      {
+        "heading": "Leave the next reviewer a brief they can check",
+        "paragraphs": [
+          "Send the current equipment proposal, the fixture observations, any documented water-return evidence and the gas-line sketch together, with a date or revision. State whether the return is documented as dedicated, proposed as crossover, or unresolved. Name the people who will confirm the unknowns. Ask for the assessment and quote to identify the water, gas and any related responsibilities clearly enough to compare with another proposal. Keep the exact model and source documents attached to the version being reviewed.",
+          "If the contractor later confirms a different water route, update that part of the record and ask whether the quotation changes. If the model or gas route also changes, update that separately and retain the earlier assumptions with their dates. The Gasfitter.ca guide on an unknown gas-line route can help you organize that part of the enquiry. The Riley Park guide explains the difference between the longest entered route and the largest recorded appliance input. This guide’s first question is which water return the quote describes and what evidence supports it."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How can I tell whether the quote assumes a dedicated return?",
+        "answer": "Ask the contractor to identify the proposed water path and the record that supports it. A dedicated return uses separate return piping. If the path has not been verified, keep it marked unresolved."
+      },
+      {
+        "question": "How does crossover recirculation differ?",
+        "answer": "Rinnai’s manual describes a compatible bypass arrangement that uses the existing cold-water supply line for the return path. Have the qualified installer confirm whether the exact equipment and building arrangement support the proposal."
+      },
+      {
+        "question": "What gas figure does the example Rinnai use?",
+        "answer": "Rinnai lists a maximum gas consumption of 199,000 BTU per hour for the RXP199iN. Confirm the supplied unit’s exact model, fuel configuration and applicable documents."
+      },
+      {
+        "question": "What does the fictional 46-foot heater route count?",
+        "answer": "It counts the 16-foot common section, the 26-foot heater branch and a four-foot rise. The distinct network totals 85 feet when the shared section is counted once."
+      },
+      {
+        "question": "Does 318,000 BTU per hour prove available service capacity?",
+        "answer": "It is the known entered subtotal of three stated inputs in the fictional sketch. The actual meter, connected inventory, pressure, material and condition require qualified verification."
+      },
+      {
+        "question": "Who handles the gas permit and utility review?",
+        "answer": "Ask the licensed contractor to identify the applicable permit authority and confirm who will coordinate with FortisBC if the qualified assessment identifies a service change. Handle the water-return scope as a separate part of the quote."
+      }
+    ],
+    "sources": [
+      {
+        "label": "City of Vancouver West End neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/west-end.aspx"
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "BC Gas Safety Regulation, section 23",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23"
+      },
+      {
+        "label": "Technical Safety BC gas installation permit jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia"
+      },
+      {
+        "label": "Technical Safety BC gas equipment or system alteration bulletin",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting"
+      },
+      {
+        "label": "FortisBC natural-gas service upgrade process",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "Rinnai Canada RXP199iN and RXP specification resources",
+        "url": "https://www.rinnai.ca/professional/product-detail/rxp199in"
+      },
+      {
+        "label": "Rinnai residential installation and operation manual 100000839",
+        "url": "https://rinnai.widen.net/content/l2ijec4uvv/original/100000839%20SENSEI%20RX%20Residential%20Installation%20and%20Operation%20Manual.pdf?u=dayyv3&download=true"
+      },
+      {
+        "label": "Gasfitter.ca gas-line sketch planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "Related: Renfrew-Collingwood guide to unknown gas routes",
+        "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/"
+      },
+      {
+        "label": "Related: Riley Park longest route and largest load",
+        "url": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/"
+      },
+      {
+        "label": "Behrat’s original Rinnai water heaters photograph (Wikimedia Commons)",
+        "url": "https://commons.wikimedia.org/wiki/File:Rinnai_water_heaters.jpg"
+      },
+      {
+        "label": "Creative Commons Attribution-ShareAlike 3.0 licence",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/"
+      }
+    ],
+    "guideLabel": "TANKLESS PLANNING GUIDE",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T17:10:06.475480+00:00",
+    "image": "/images/west-end-rinnai-tankless-return-records.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "imageAlt": "Gasfitter.ca Illustration about tracing a hot-water return before buying a tankless heater, with a documentary photo of two Rinnai units at a dairy farm.",
+    "imageCredit": "Gasfitter.ca Illustration. Inset photo Rinnai water heaters by Behrat (2011). The dairy-farm equipment is separate from the Canadian RXP199iN described here. Photo and adapted image are CC BY-SA 3.0. Source and licence are linked below.",
+    "imageProvenance": {
+      "featuredType": "illustration",
+      "creationDimensions": [
+        1600,
+        900
+      ],
+      "originalDimensions": [
+        2397,
+        2048
+      ],
+      "derivativeDimensions": [
+        1600,
+        900
+      ],
+      "originalSHA256": "f193b0d0fb2c0e9278ea908dd50eb5ce28b75af3dc10712e63a8901c04763435",
+      "finalSHA256": "dce26a43a50208de12ad667a9c3d4eebefd60fe9ffb9ddae71e4397497fc1a85",
+      "photoFrame": {
+        "left": 615,
+        "top": 55,
+        "width": 925,
+        "height": 790
+      },
+      "upscaling": false,
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Rinnai_water_heaters.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rinnai_water_heaters.jpg",
+      "credit": "Gasfitter.ca illustration with photograph Rinnai water heaters by Behrat (2011)",
+      "rights": "Original photo and this adaptation are licensed CC BY-SA 3.0. Use under the public licence with attribution and share-alike terms.",
+      "rightsSource": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "picturedSubject": "Two Rinnai tankless units at a dairy farm. The photo documents the pictured equipment only. The article uses a different Canadian household model, RXP199iN. The pictured recirculation arrangement is unverified.",
+      "operation": "Original editorial artwork composed at 1600×900. The whole documentary photograph is inset at reduced size and paired with accessible article context, credit and a Gasfitter.ca label. No equipment features were added or modified.",
+      "receipt": "operations/image-provenance-2026-12-22.json"
+    },
+    "bodyWordCount": 2275
+  },
+  {
     "slug": "renfrew-collingwood-wood-fireplace-gas-insert-host-records",
     "title": "Adding a Gas Insert to a Wood Fireplace in Renfrew-Collingwood? Check the Host Records First",
     "description": "Prepare the existing fireplace and chimney records, exact insert model and gas-line sketch a qualified contractor needs before you buy.",

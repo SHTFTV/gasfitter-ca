@@ -1,0 +1,205 @@
+{
+  "checkedAt": "2026-12-22T17:12:32.885802+00:00",
+  "sourceChecks": {
+    "checkedAt": "2026-12-22T17:10:20.499136+00:00",
+    "resources": [
+      {
+        "label": "City of Vancouver West End neighbourhood",
+        "url": "https://vancouver.ca/news-calendar/west-end.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "The current official page was readable in the web reader. It supports the City neighbourhood context. The direct script received 403."
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "The current official page was readable in the web reader. It describes gas permits and the related space and water heating permit requirements. The direct script received 403."
+      },
+      {
+        "label": "BC Gas Safety Regulation, section 23",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "http": 200,
+        "finalUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "type": "text/html;charset=utf-8",
+        "signature": "<?xml"
+      },
+      {
+        "label": "Technical Safety BC gas installation permit jurisdiction",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-installation-permit-and-safety-jurisdiction-british-columbia",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Technical Safety BC gas equipment or system alteration bulletin",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "FortisBC natural-gas service upgrade process",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "http": 200,
+        "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "type": "text/html; charset=utf-8",
+        "signature": " <!DO"
+      },
+      {
+        "label": "Rinnai Canada RXP199iN and RXP specification resources",
+        "url": "https://www.rinnai.ca/professional/product-detail/rxp199in",
+        "http": 200,
+        "finalUrl": "https://www.rinnai.ca/professional/product-detail/rxp199in",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Rinnai residential installation and operation manual 100000839",
+        "url": "https://rinnai.widen.net/content/l2ijec4uvv/original/100000839%20SENSEI%20RX%20Residential%20Installation%20and%20Operation%20Manual.pdf?u=dayyv3&download=true",
+        "http": 200,
+        "type": "application/pdf",
+        "signature": "%PDF-",
+        "finalUrlNote": "The verified stable media-library link redirected to a time-limited download URL."
+      },
+      {
+        "label": "Gasfitter.ca gas-line sketch planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Related: Renfrew-Collingwood guide to unknown gas routes",
+        "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Related: Riley Park longest route and largest load",
+        "url": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Behrat’s original Rinnai water heaters photograph (Wikimedia Commons)",
+        "url": "https://commons.wikimedia.org/wiki/File:Rinnai_water_heaters.jpg",
+        "http": 200,
+        "finalUrl": "https://commons.wikimedia.org/wiki/File:Rinnai_water_heaters.jpg",
+        "type": "text/html; charset=UTF-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Creative Commons Attribution-ShareAlike 3.0 licence",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "http": 200,
+        "finalUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "type": "text/html",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      }
+    ]
+  },
+  "editorialReview": {
+    "checkedAt": "2026-12-22T17:10:27.592892+00:00",
+    "draftSHA256": "3dc457e70e60c3fe883d1638bb8ad0ee12251d4a36313cd51626fb3177356d45",
+    "slug": "west-end-tankless-water-heater-recirculation-return-records",
+    "introAndParagraphWords": 2268,
+    "faqCount": 6,
+    "fixtureIntent": "Compare a documented dedicated return, proposed crossover, and unresolved return separately from gas assessment. Distinct from unknown gas route and replacement nameplate guides. No invented local job or housing condition.",
+    "workedExample": {
+      "commonFeet": 16,
+      "distinctBranchFeet": [
+        30,
+        16,
+        23
+      ],
+      "routeFeet": [
+        46,
+        32,
+        39
+      ],
+      "uniquePipeFeet": 85,
+      "sumOfRoutesFeet": 117,
+      "repeatedCommonFeet": 32,
+      "knownListedInputBtuh": 318000
+    },
+    "findings": {
+      "model": "Official Canadian product corroborates RXP199iN, recirculation capable, published 15000–199000 gas rating.",
+      "manual": {
+        "status": "direct HTTPS PDF and independently extracted via PDFKit",
+        "localPath": "evidence/rinnai-100000839.pdf",
+        "sha256": "e71b44361e54d3aede15b9501aeb74e4dd025ccddc86d9e18d8c41c1ed2c7ec6",
+        "pdfPages": [
+          49,
+          59,
+          61,
+          62,
+          63
+        ],
+        "supports": "Manufacturer distinguishes dedicated return from crossover, and identifies the crossover-only thermal bypass between hot and cold lines. The exact Canada model is corroborated independently by primary Canadian model page."
+      },
+      "permits": "Current City/TSBC and BC Gas Safety Regulation s.23 support gas permit and conditional jurisdiction as written. Do not infer jurisdiction from hypothetical load.",
+      "safety": "No DIY instructions or sizing/service capacity claims. Planner source supports separate route length and rise.",
+      "photo": "Documentary Rinnai dairy-farm photograph, specific RXP model and return path do not appear established."
+    },
+    "optionalRevision": "Ask the contractor to confirm separate municipal mechanical and electrical permit scope where applicable, alongside gas permit.",
+    "publisherFinalVersionReported": {
+      "bodyWordsPublisherCounter": 2275,
+      "municipalMechanicalElectricalPermitScopeSentenceAdded": true
+    },
+    "result": "peer review passes draft content and source claims"
+  },
+  "materialization": {
+    "checkedAt": "2026-12-22T17:10:06.475480+00:00",
+    "draftSHA256": "3dc457e70e60c3fe883d1638bb8ad0ee12251d4a36313cd51626fb3177356d45",
+    "materializedSHA256": "9f7857565fdf22a0980789ff8e6e3ebec9c920b4063b6e9774d3ca2adfeaf9ab",
+    "previousObjectsPreserved": 34,
+    "bodyWordCount": 2275,
+    "paragraphs": 26,
+    "sourceLinks": 14,
+    "faqPairs": 6
+  },
+  "retrievedPDF": {
+    "url": "https://rinnai.widen.net/content/l2ijec4uvv/original/100000839%20SENSEI%20RX%20Residential%20Installation%20and%20Operation%20Manual.pdf?u=dayyv3&download=true",
+    "http": 200,
+    "sha256": "e71b44361e54d3aede15b9501aeb74e4dd025ccddc86d9e18d8c41c1ed2c7ec6",
+    "bytes": 8905545,
+    "document": "100000839",
+    "recirculationPages": [
+      49,
+      59,
+      61,
+      62,
+      63
+    ],
+    "scope": "The manufacturer manual distinguishes dedicated return and crossover arrangements. The Canadian product page independently identifies the RXP199iN and its maximum gas consumption of 199,000 BTU/h."
+  },
+  "canadianModel": "Rinnai RXP199iN",
+  "exampleFuel": "Natural gas, verify exact installed fuel configuration",
+  "maximumInputBTUh": 199000,
+  "workedRoutesFt": [
+    46,
+    32,
+    39
+  ],
+  "longestFeet": 46,
+  "distinctFeet": 85,
+  "knownBTUh": 318000,
+  "scope": "Fictional gas routes and retained inputs. Water return, actual gas assessment and permit decisions require their own evidence. The cover photo depicts separate Rinnai dairy-farm equipment."
+}
