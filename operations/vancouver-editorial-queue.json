@@ -419,8 +419,11 @@
       "appliance": "water-heater",
       "bodyWords": 2275,
       "url": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
-      "sourceState": "source-committed-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "published-production-verified",
+      "productionVerification": "passed",
+      "sourceCommit": "c4602436221d2bff7c617c2b0a18491b5b7ab8bf",
+      "deploymentId": "dpl_dZ7ZHNoBBycCGd2Do4muTm6kUTvh",
+      "verifiedAt": "2026-12-22T17:13:47.029532+00:00"
     }
   ],
   "queue": [
@@ -908,8 +911,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-22",
     "order": 34,
-    "outcome": "source-committed-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-22.json"
+    "outcome": "published-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-22.json",
+    "sourceCommit": "c4602436221d2bff7c617c2b0a18491b5b7ab8bf",
+    "deploymentId": "dpl_dZ7ZHNoBBycCGd2Do4muTm6kUTvh",
+    "verifiedAt": "2026-12-22T17:13:47.029532+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

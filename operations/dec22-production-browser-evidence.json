@@ -1,0 +1,215 @@
+{
+  "checkedAt": "2026-12-22T17:13:46.515Z",
+  "base": "https://www.gasfitter.ca",
+  "phase": "production",
+  "plannerOnly": false,
+  "articleBinding": {
+    "kind": "materialized",
+    "slug": "west-end-tankless-water-heater-recirculation-return-records",
+    "payloadSHA256": "a53379c7c08b38fe0ee15f2a808dc2e16c5c135968f5dc62264f14930c1bfab7"
+  },
+  "status": "mechanical-and-visual-pass",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "desktop-article-opening.png",
+          "sha256": "ea99576b4daa548c6c999f65ea8391659a60f8479f82d4948b35e0e9e62b5192",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-hero.png",
+          "sha256": "34a76a50115033f3cb887720729c2a3fe6afa172990bd9458b493f9ab144c0b3",
+          "pixels": [
+            852,
+            480
+          ]
+        },
+        {
+          "file": "desktop-worked-example.png",
+          "sha256": "14a1d030b7b8987b018bd38429a1283c64e3e7029bd9b63282c0ce4e12b5a98e",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-blog-card.png",
+          "sha256": "0881dd84b701b59cdb441ad9116e41f6f87c9938bb02f3cb2574dacb9bffd24a",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-home-card.png",
+          "sha256": "2f7a2e2132e0936ef84c226083852b251d0259056ae465a3d93725e70f43bb34",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-planner.png",
+          "sha256": "a953512f62ad4b53784832f19edc9e6898a505b201e172524fbc5eeefbe79089",
+          "pixels": [
+            1440,
+            3938
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-22T17:10:06.475480+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-22",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "dce26a43a50208de12ad667a9c3d4eebefd60fe9ffb9ddae71e4397497fc1a85",
+      "featuredAssetIdentity": {
+        "heroPath": "/images/west-end-rinnai-tankless-return-records.jpg",
+        "blogCardPath": "/images/west-end-rinnai-tankless-return-records.jpg",
+        "homeCardPath": "/images/west-end-rinnai-tankless-return-records.jpg",
+        "openGraphURL": "https://www.gasfitter.ca/images/west-end-rinnai-tankless-return-records.jpg",
+        "twitterURL": "https://www.gasfitter.ca/images/west-end-rinnai-tankless-return-records.jpg",
+        "responseSHA256": "dce26a43a50208de12ad667a9c3d4eebefd60fe9ffb9ddae71e4397497fc1a85"
+      },
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 318,000 BTU/h. Longest entered route: 46.0 ft to Rinnai RXP199iN, natural gas.",
+        "enteredNetworkFeet": 85,
+        "routesFt": [
+          46,
+          32,
+          39
+        ],
+        "longestFeet": 46,
+        "knownBTUh": 318000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "phone-article-opening.png",
+          "sha256": "ffc31963e08949636672c1ccbbf7b0fc6a8748d833ba32e52a4fa18cd25f88ca",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-hero.png",
+          "sha256": "a471c3feffeb2313dcda4d59c79d94602d9834c9e75a1e0270310f2b7b6c4edd",
+          "pixels": [
+            342,
+            193
+          ]
+        },
+        {
+          "file": "phone-worked-example.png",
+          "sha256": "8cbd6c3ce5c0ac4a82555f1ed3ccdb294855eed3d30e36467d28ff6493b32513",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-blog-card.png",
+          "sha256": "54f806eab350f1ea70e6bd2bbd1be8fe8eeffccb6f844fdd6de6848dcf1d8712",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-home-card.png",
+          "sha256": "2031dc03f88ef7cb7d6bdda4cc8d49cac4baa5e6713a3c40451119307fafbdbc",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-planner.png",
+          "sha256": "e12ffdb3c558b5a7082a8f46c9519c5012125e727bb57496cc545f8de008c315",
+          "pixels": [
+            390,
+            6390
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-22T17:10:06.475480+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-22",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "dce26a43a50208de12ad667a9c3d4eebefd60fe9ffb9ddae71e4397497fc1a85",
+      "featuredAssetIdentity": {
+        "heroPath": "/images/west-end-rinnai-tankless-return-records.jpg",
+        "blogCardPath": "/images/west-end-rinnai-tankless-return-records.jpg",
+        "homeCardPath": "/images/west-end-rinnai-tankless-return-records.jpg",
+        "openGraphURL": "https://www.gasfitter.ca/images/west-end-rinnai-tankless-return-records.jpg",
+        "twitterURL": "https://www.gasfitter.ca/images/west-end-rinnai-tankless-return-records.jpg",
+        "responseSHA256": "dce26a43a50208de12ad667a9c3d4eebefd60fe9ffb9ddae71e4397497fc1a85"
+      },
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 318,000 BTU/h. Longest entered route: 46.0 ft to Rinnai RXP199iN, natural gas.",
+        "enteredNetworkFeet": 85,
+        "routesFt": [
+          46,
+          32,
+          39
+        ],
+        "longestFeet": 46,
+        "knownBTUh": 318000,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": false,
+  "visualReviewedAt": "2026-12-22T17:14:11.375442+00:00",
+  "observed": "At both widths the complete tankless equipment photograph and the Gasfitter.ca and Illustration labels remain within the hero and card. The retained photo shows dairy-farm units. Both viewports support adding, editing and positioning an appliance, show incomplete route state and export the expected JSON. The route and retained appliance inputs are fictional.",
+  "viewportScope": "Installed Chrome at 1440×1000 and 390×844 emulated phone width. Social preview image and canonical checked in served metadata. External social caches and physical phone hardware were untested.",
+  "visualNote": "The existing floating planner button partly overlaps lower text and the initial phone viewport. The hero and linked card retain the entire artwork when scrolled into view. Both labels and the pictured appliances remain visible."
+}

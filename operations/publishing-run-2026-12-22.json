@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-22",
-  "status": "source-committed-production-verification-pending",
+  "status": "published-production-verified",
   "automationId": "publish-daily-vancouver-gas-guide",
   "triggeredAt": "2026-12-22T17:03:38.741Z",
   "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
@@ -111,5 +111,130 @@
     "mediaHold": 24,
     "mediaHoldRef": "operations/media-preflight-2026-12-22.json",
     "selectedAlternative": 34
+  },
+  "productionVerification": "passed",
+  "sourceCommit": "c4602436221d2bff7c617c2b0a18491b5b7ab8bf",
+  "deploymentId": "dpl_dZ7ZHNoBBycCGd2Do4muTm6kUTvh",
+  "verifiedAt": "2026-12-22T17:13:47.029532+00:00",
+  "productionEvidence": "operations/dec22-production-browser-evidence.json",
+  "productionHTTP": {
+    "checkedAt": "2026-12-22T17:13:47.029532+00:00",
+    "status": "pass",
+    "sourceCommit": "c4602436221d2bff7c617c2b0a18491b5b7ab8bf",
+    "deploymentId": "dpl_dZ7ZHNoBBycCGd2Do4muTm6kUTvh",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+        "sha256": "bc52f7466c8c4f307a57ae97b7f2263c0727b8a40acf926be03ad0f8d37ce0b9"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/west-end-rinnai-tankless-return-records.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/west-end-rinnai-tankless-return-records.jpg",
+        "sha256": "dce26a43a50208de12ad667a9c3d4eebefd60fe9ffb9ddae71e4397497fc1a85"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "a62428dc438bb371be8e0865577bbb3ac49e595ad1d6737b5b416357346546ad"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "cd8ebd8c1d71bf8dbd000396da3243ae4ad876f565b2c43bfa4ccc3ce63460d2"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "ddbed90e4f45ee809686d439c4d8516afc8f2116021f517fce22156c57c7a619"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "7c8b30200f0efde25dd985c8d9068dce8426130f2ae266f9c118057b293616e6"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "bbc0ba1dce40c9eabbbbc4686e3b36d358758f1facbb757bc4699fb7177bec0c"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "2ca9b224cf084f3f62d5091ace2ae9dbaa0bcf834bb30ba8ea141f2457b63f89"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "8beff55c4f6b257b20dd48b96f40a170ad3e74859a30602b8183b2d88c5003b1"
+      },
+      "internalSource8": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "internalSource9": {
+        "url": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/renfrew-collingwood-tankless-water-heater-unknown-gas-line-route/",
+        "sha256": "d273a6ada8c1b2d0d76c9c7cd617160ed96bfd9946ac383e66df995e24a147ff"
+      },
+      "internalSource10": {
+        "url": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/riley-park-gas-dryer-longest-route-shared-load/",
+        "sha256": "0449d21710ec9c7d37a5f1409762b85b0757450bf4811e1a23f1ac8ea1e13517"
+      },
+      "internalSource13": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "8beff55c4f6b257b20dd48b96f40a170ad3e74859a30602b8183b2d88c5003b1"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+    "articlePublishedAt": "2026-12-22T17:10:06.475480+00:00",
+    "bodyWords": 2275,
+    "allBodyParagraphsPresent": 26,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 14,
+    "heroCardSocialIdentity": "same exact reviewed 1600x900 illustrated cover bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "c4602436221d2bff7c617c2b0a18491b5b7ab8bf",
+      "builtAt": "2026-12-22T17:13:16.749Z"
+    },
+    "publisherSchema": {
+      "@type": "Organization",
+      "name": "Gasfitter.ca",
+      "url": "https://www.gasfitter.ca/"
+    },
+    "bylineScope": "Actual organization byline and schema author/publisher URL verified; no invented person or credentials."
+  },
+  "executionEvidence": {
+    "scheduledCodexWorker": "Dec 22 publication verified through the existing heartbeat sole writer",
+    "nativeCloudPublisher": "unverified",
+    "currentRunVisualQA": "Direct Chrome observations at 1440×1000 and 390×844",
+    "nativeChecker": "Latest inspected schedule failed without job steps or artifacts",
+    "nativeSupervisor": "Latest inspected schedule failed without job steps or artifacts",
+    "externalWatchdog": "unverified"
   }
 }

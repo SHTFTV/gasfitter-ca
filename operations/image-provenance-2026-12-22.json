@@ -31,9 +31,20 @@
   "picturedSubject": "Two Rinnai tankless units at a dairy farm. The photo documents the pictured equipment only. The article uses a different Canadian household model, RXP199iN. The pictured recirculation arrangement is unverified.",
   "operation": "Original editorial artwork composed at 1600×900. The whole documentary photograph is inset at reduced size and paired with accessible article context, credit and a Gasfitter.ca label. No equipment features were added or modified.",
   "receipt": "operations/image-provenance-2026-12-22.json",
-  "status": "desktop-1440-and-phone-390-pass-preview",
+  "status": "desktop-1440-and-phone-390-pass-production",
   "caption": "Gasfitter.ca Illustration. Inset photo Rinnai water heaters by Behrat (2011). The dairy-farm equipment is separate from the Canadian RXP199iN described here. Photo and adapted image are CC BY-SA 3.0. Source and licence are linked below.",
   "alt": "Gasfitter.ca Illustration about tracing a hot-water return before buying a tankless heater, with a documentary photo of two Rinnai units at a dairy farm.",
   "reuseBasis": "Gasfitter.ca original context artwork with a CC BY-SA 3.0 documentary photograph. Attribution, source, licence, alterations and share-alike terms are retained.",
-  "previewBrowserEvidence": "operations/dec22-preview-browser-evidence.json"
+  "previewBrowserEvidence": "operations/dec22-preview-browser-evidence.json",
+  "productionBrowserEvidence": "operations/dec22-production-browser-evidence.json",
+  "production": {
+    "sourceCommit": "c4602436221d2bff7c617c2b0a18491b5b7ab8bf",
+    "deploymentId": "dpl_dZ7ZHNoBBycCGd2Do4muTm6kUTvh",
+    "verifiedAt": "2026-12-22T17:13:47.029532+00:00",
+    "verifiedRaster": [
+      1600,
+      900
+    ],
+    "checkedSHA256": "dce26a43a50208de12ad667a9c3d4eebefd60fe9ffb9ddae71e4397497fc1a85"
+  }
 }
