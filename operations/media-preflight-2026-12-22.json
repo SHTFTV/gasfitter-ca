@@ -1,0 +1,36 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-22T17:07:22.087Z",
+  "triggeredBy": "publish-daily-vancouver-gas-guide:2026-12-22T17:03:38.741Z",
+  "sourceHead": "717db416163d0f152c2c50e1c8f28f90ad8384b4",
+  "items": [
+    {
+      "order": 24,
+      "neighbourhood": "Kerrisdale",
+      "appliance": "pool-heater",
+      "outcome": "verified-media-preflight-hold",
+      "previousReasonRef": "operations/media-preflight-2026-12-21.json",
+      "reason": "Current official results did not add a rights-cleared, story-specific high-resolution cover. The new Pentair catalog plus European promotional photos did not establish a reusable exact Canadian unit. The Commons heat exchanger depicts a different appliance, and the CC0 pool image does not show a gas heater. The existing Gasfitter-specific Fal runtime and budget remain unverified.",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-22T18:07:22.087Z"
+    },
+    {
+      "order": 7,
+      "outcome": "retained-attempt-ceiling",
+      "reasonRef": "operations/furnace-media-hold-2026-11-29.json",
+      "attempts": 3
+    }
+  ],
+  "preparedIndexReview": {
+    "publishedOrders": [
+      16,
+      17,
+      23,
+      26,
+      29
+    ],
+    "eligiblePreparedOrders": []
+  },
+  "selectedOrder": 34,
+  "publicationCount": 0
+}

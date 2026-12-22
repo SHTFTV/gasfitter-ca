@@ -877,6 +877,14 @@
       "slug": "renfrew-collingwood-wood-fireplace-gas-insert-host-records",
       "title": "Adding a Gas Insert to a Wood Fireplace in Renfrew-Collingwood? Check the Host Records First",
       "bodyWords": 2257
+    },
+    {
+      "order": 34,
+      "neighbourhood": "West End",
+      "topic": "Identify the hot-water return and confirm the scope of a tankless recirculation quote",
+      "status": "requires-research-writing-and-visual-review",
+      "appliance": "water-heater",
+      "requiresLongestRunAndPlannerExample": true
     }
   ],
   "lastScheduledRun": {
