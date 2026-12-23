@@ -904,6 +904,14 @@
       "slug": "west-end-tankless-water-heater-recirculation-return-records",
       "title": "West End Tankless Water Heater Quotes and Hot-Water Returns",
       "bodyWords": 2275
+    },
+    {
+      "order": 35,
+      "neighbourhood": "Oakridge",
+      "topic": "Coordinate gas-line and electrical assessments when the customer reports no spare panel space for cooking",
+      "status": "requires-research-writing-and-visual-review",
+      "appliance": "gas-stove",
+      "requiresLongestRunAndPlannerExample": true
     }
   ],
   "lastScheduledRun": {

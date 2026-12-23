@@ -1,0 +1,39 @@
+{
+  "site": "gasfitter.ca",
+  "checkedAt": "2026-12-23T16:59:50.552Z",
+  "sourceHead": "09da1b452a9c2bc4a8960d9c15998e5e495d938c",
+  "triggeredBy": "publish-daily-vancouver-gas-guide:2026-12-23T16:55:52.075Z",
+  "items": [
+    {
+      "order": 24,
+      "appliance": "pool-heater",
+      "outcome": "verified-media-preflight-hold",
+      "reason": "Bounded current official-photo review did not establish a new suitable native-size source with permitted reuse. Prior restrictions and source mismatches remain. Gasfitter-specific Fal endpoint and budget are unverified.",
+      "previousReasonRef": "operations/media-preflight-2026-12-22.json",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-23T17:59:50.552Z"
+    },
+    {
+      "order": 7,
+      "outcome": "retained-attempt-ceiling",
+      "attempts": 3,
+      "reasonRef": "operations/furnace-media-hold-2026-11-29.json"
+    }
+  ],
+  "preparedIndexReview": {
+    "publishedOrders": [
+      16,
+      17,
+      23,
+      26,
+      29
+    ],
+    "eligiblePreparedOrders": []
+  },
+  "selectedOrder": 35,
+  "additionalCandidateMedia": {
+    "bosch": "Exact Canadian NGM8058UC technical documents verified. Product images held under explicit current reuse restriction.",
+    "miele": "Existing rights-cleared original2018-028_03.jpg sufficient at2835x1939, source press licence refreshed. Photo _04 native1400x1050 fails; _01 and _02 show induction. Use archival SmartLine context and separately document Canadian KM2032G."
+  },
+  "publicationCount": 0
+}
