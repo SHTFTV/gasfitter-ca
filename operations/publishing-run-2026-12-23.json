@@ -1,7 +1,7 @@
 {
   "site": "gasfitter.ca",
   "date": "2026-12-23",
-  "status": "source-committed-production-verification-pending",
+  "status": "published-production-verified",
   "automationId": "publish-daily-vancouver-gas-guide",
   "triggeredAt": "2026-12-23T16:55:52.075Z",
   "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
@@ -111,5 +111,130 @@
     "mediaHold": 24,
     "mediaHoldRef": "operations/media-preflight-2026-12-23.json",
     "selectedAlternative": 35
+  },
+  "productionVerification": "passed",
+  "sourceCommit": "4fdb3232a307197ea59d950811fe8afe7053e06e",
+  "deploymentId": "dpl_CUV9k3xZUS7NQpcYU6U8yF8qDiGM",
+  "verifiedAt": "2026-12-23T17:06:05.065616+00:00",
+  "productionEvidence": "operations/dec23-production-browser-evidence.json",
+  "productionHTTP": {
+    "checkedAt": "2026-12-23T17:06:05.065616+00:00",
+    "status": "pass",
+    "sourceCommit": "4fdb3232a307197ea59d950811fe8afe7053e06e",
+    "deploymentId": "dpl_CUV9k3xZUS7NQpcYU6U8yF8qDiGM",
+    "resources": {
+      "article": {
+        "url": "https://www.gasfitter.ca/oakridge-gas-cooktop-electrical-panel-assessment/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/oakridge-gas-cooktop-electrical-panel-assessment/",
+        "sha256": "5d957e6abc7859d6dc5130ca08f980914d95b32f9f5c3c20f9a2193918d7b300"
+      },
+      "image": {
+        "url": "https://www.gasfitter.ca/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "sha256": "b554cf9f61c30b5298303172694117c2bae700b6df2ed5facde57b027fb3c44e"
+      },
+      "home": {
+        "url": "https://www.gasfitter.ca/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "sha256": "b07fc8fc96f3e06d11a1caa39091e448f8689a04c06d7c7a6a743ef7940f17c3"
+      },
+      "blog": {
+        "url": "https://www.gasfitter.ca/blog/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "sha256": "fca554f46b99e5ecaccdb880b5ea195b5a40bee58d9a5ae717a24cf3b3876839"
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "sha256": "4b3925f682780e21c9370bea2c7fa7079b4b01f5ce431a56c1d0aecdbd17206f"
+      },
+      "sitemap": {
+        "url": "https://www.gasfitter.ca/sitemap.xml",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "sha256": "56f2e2b4d5a50c36321109e27c473b3543dc7dcd4f3507b3089b26aa72a4cfd4"
+      },
+      "planner": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "identity": {
+        "url": "https://www.gasfitter.ca/release-identity.json",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "sha256": "c967af683ff60e7e7253b74920e3908e5b0aff9c459ccc8ae66a685991daf6e7"
+      },
+      "relatedQuotes": {
+        "url": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/compare-gas-fitting-quotes-bc/",
+        "sha256": "600445264b4665d7ea36c17584bc1f5c4f2604e1557765a184e64b702ce7c036"
+      },
+      "relatedHandover": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "2a665808117b87ae938d7571561a08cc4030bf47432d4a503fb62c4103315471"
+      },
+      "internalSource8": {
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "sha256": "3a17c4d7fd1d100e1b5fc312511a2ca6a5eca4dbf2d45372509beb5d68734b0e"
+      },
+      "internalSource9": {
+        "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+        "sha256": "3bed4341c282e7b9af4f72d9e8fb612f786bd2bc753a9615432e5c715b74ba8f"
+      },
+      "internalSource10": {
+        "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+        "sha256": "2e81e814b32a39aba3f0acfeab77838e46ec528081026d417cebf241f8f8e6a3"
+      },
+      "internalSource13": {
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "sha256": "2a665808117b87ae938d7571561a08cc4030bf47432d4a503fb62c4103315471"
+      }
+    },
+    "canonical": "https://www.gasfitter.ca/oakridge-gas-cooktop-electrical-panel-assessment/",
+    "articlePublishedAt": "2026-12-23T17:03:06.250390+00:00",
+    "bodyWords": 2219,
+    "allBodyParagraphsPresent": 29,
+    "faqVisibleSchemaPairs": 6,
+    "sourceLinksPresent": 14,
+    "heroCardSocialIdentity": "same exact reviewed 1600x900 illustrated cover bytes",
+    "feedItemsForCanonical": 1,
+    "sitemapEntriesForCanonical": 1,
+    "releaseIdentity": {
+      "site": "gasfitter.ca",
+      "sourceCommit": "4fdb3232a307197ea59d950811fe8afe7053e06e",
+      "builtAt": "2026-12-23T17:05:42.972Z"
+    },
+    "publisherSchema": {
+      "@type": "Organization",
+      "name": "Gasfitter.ca",
+      "url": "https://www.gasfitter.ca/"
+    },
+    "bylineScope": "Actual organization byline and schema author/publisher URL verified; no invented person or credentials."
+  },
+  "executionEvidence": {
+    "scheduledCodexWorker": "Dec 23 publication verified through the existing heartbeat sole writer",
+    "nativeCloudPublisher": "unverified",
+    "currentRunVisualQA": "Direct Chrome observations at1440×1000and390×844",
+    "nativeChecker": "Latest inspected schedule failed without job steps or artifacts",
+    "nativeSupervisor": "Latest inspected schedule failed without job steps or artifacts",
+    "externalWatchdog": "unverified"
   }
 }

@@ -434,8 +434,11 @@
       "appliance": "gas-stove",
       "bodyWords": 2219,
       "url": "https://www.gasfitter.ca/oakridge-gas-cooktop-electrical-panel-assessment/",
-      "sourceState": "source-committed-production-verification-pending",
-      "productionVerification": "pending"
+      "sourceState": "published-production-verified",
+      "productionVerification": "passed",
+      "sourceCommit": "4fdb3232a307197ea59d950811fe8afe7053e06e",
+      "deploymentId": "dpl_CUV9k3xZUS7NQpcYU6U8yF8qDiGM",
+      "verifiedAt": "2026-12-23T17:06:05.065616+00:00"
     }
   ],
   "queue": [
@@ -935,8 +938,11 @@
     "automationId": "publish-daily-vancouver-gas-guide",
     "date": "2026-12-23",
     "order": 35,
-    "outcome": "source-committed-production-verification-pending",
-    "proofRef": "operations/publishing-run-2026-12-23.json"
+    "outcome": "published-production-verified",
+    "proofRef": "operations/publishing-run-2026-12-23.json",
+    "sourceCommit": "4fdb3232a307197ea59d950811fe8afe7053e06e",
+    "deploymentId": "dpl_CUV9k3xZUS7NQpcYU6U8yF8qDiGM",
+    "verifiedAt": "2026-12-23T17:06:05.065616+00:00"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",

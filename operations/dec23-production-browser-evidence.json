@@ -1,0 +1,215 @@
+{
+  "checkedAt": "2026-12-23T17:06:03.271Z",
+  "base": "https://www.gasfitter.ca",
+  "phase": "production",
+  "plannerOnly": false,
+  "articleBinding": {
+    "kind": "materialized",
+    "slug": "oakridge-gas-cooktop-electrical-panel-assessment",
+    "payloadSHA256": "04a972abd98f2c1ea78921450472cfbf4a6b4dd645e04a446119b89c77717def"
+  },
+  "status": "mechanical-and-visual-pass",
+  "browser": "Installed Google Chrome through Playwright",
+  "devices": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "desktop-article-opening.png",
+          "sha256": "4db997f06e3b7f9f4e6a3452a17848815b586d5356500a4b9fe4aee657f1ba13",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-hero.png",
+          "sha256": "7af01a886b73958e5f7944a9dbad22e9919680b21895d423d7b4b6870b50a568",
+          "pixels": [
+            852,
+            480
+          ]
+        },
+        {
+          "file": "desktop-worked-example.png",
+          "sha256": "fdcf51d9eabaaf1e6795e7408574351a3eac557f42c2570c64b59ebdba07ffaf",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-blog-card.png",
+          "sha256": "fda9bea0efe0c4e078202fc7e76dd02258940dc80fd13896006f4f20246ab1b4",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-home-card.png",
+          "sha256": "d80b50c2155506c71d5de9d5c52f0a9cf63dfa8271b04ee44d5fef1b24b429ce",
+          "pixels": [
+            1440,
+            1000
+          ]
+        },
+        {
+          "file": "desktop-planner.png",
+          "sha256": "cf8ec69c454fa7becd7084f431c8b905c8160cd291d8a27baea15bb17b582bcf",
+          "pixels": [
+            1440,
+            3938
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-23T17:03:06.250390+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-23",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "b554cf9f61c30b5298303172694117c2bae700b6df2ed5facde57b027fb3c44e",
+      "featuredAssetIdentity": {
+        "heroPath": "/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "blogCardPath": "/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "homeCardPath": "/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "openGraphURL": "https://www.gasfitter.ca/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "twitterURL": "https://www.gasfitter.ca/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "responseSHA256": "b554cf9f61c30b5298303172694117c2bae700b6df2ed5facde57b027fb3c44e"
+      },
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 257,700 BTU/h. Longest entered route: 54.0 ft to Miele KM 2032 G, natural gas.",
+        "enteredNetworkFeet": 94,
+        "routesFt": [
+          54,
+          33,
+          45
+        ],
+        "longestFeet": 54,
+        "knownBTUh": 257700,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "pageErrors": [],
+      "screenshots": [
+        {
+          "file": "phone-article-opening.png",
+          "sha256": "db26a3fb73879f1378ef7d08844f561a8f6e015275d9b45ba383182e7b8af782",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-hero.png",
+          "sha256": "36c184746da2eaadc13f7473ab9d8b377a678b6aa485a5b70569b66859b09e7c",
+          "pixels": [
+            342,
+            193
+          ]
+        },
+        {
+          "file": "phone-worked-example.png",
+          "sha256": "04bcdd21a0dc672c64aad79b0a1344e7a2b52725b5c206467b77e3f7d2c3c745",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-blog-card.png",
+          "sha256": "4f630fb0e283d8a49e0512de4cbf9d7ed2cb77ae631b5aa836398defb8dce680",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-home-card.png",
+          "sha256": "75b5e1c450a802c33e715dbc8090e69aa3d2849420c1ce9812afd73d1ae98bb4",
+          "pixels": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "phone-planner.png",
+          "sha256": "06841e2ba3de8d7afcd5053a541be9dadc8428785e58a69906c2b312fe8e9b96",
+          "pixels": [
+            390,
+            6390
+          ]
+        }
+      ],
+      "articleIdentity": {
+        "author": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gasfitter.ca",
+          "url": "https://www.gasfitter.ca/"
+        },
+        "datePublished": "2026-12-23T17:03:06.250390+00:00",
+        "visibleByline": "Gasfitter.ca Editorial · 2026-12-23",
+        "authorLink": "https://www.gasfitter.ca/"
+      },
+      "featuredSHA256": "b554cf9f61c30b5298303172694117c2bae700b6df2ed5facde57b027fb3c44e",
+      "featuredAssetIdentity": {
+        "heroPath": "/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "blogCardPath": "/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "homeCardPath": "/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "openGraphURL": "https://www.gasfitter.ca/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "twitterURL": "https://www.gasfitter.ca/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+        "responseSHA256": "b554cf9f61c30b5298303172694117c2bae700b6df2ed5facde57b027fb3c44e"
+      },
+      "articleMetadataAndDiscovery": true,
+      "planner": {
+        "summary": "Known input: 257,700 BTU/h. Longest entered route: 54.0 ft to Miele KM 2032 G, natural gas.",
+        "enteredNetworkFeet": 94,
+        "routesFt": [
+          54,
+          33,
+          45
+        ],
+        "longestFeet": 54,
+        "knownBTUh": 257700,
+        "addEditPositionControlsPassed": true,
+        "actualJSONExportPassed": true,
+        "scope": "Entered arithmetic and connections. Professional assessment uses verified meter, loads, pressure and project facts."
+      },
+      "status": "mechanical-and-visual-pass"
+    }
+  ],
+  "externalSubmission": false,
+  "realPropertyDataUsed": false,
+  "publicationClaim": false,
+  "visualJudgementRequired": false,
+  "visualReviewedAt": "2026-12-23T17:06:52.266168+00:00",
+  "observed": "At both widths the complete SmartLine gas module, neighbouring kitchen elements and Gasfitter.ca label remain inside the hero and card crops. The photograph is credited as an archival manufacturer setting. The exact Canadian KM 2032 G is documented separately. Actual add, edit, position, incomplete route and JSON export interactions passed at both widths.",
+  "viewportScope": "Installed Chrome at 1440×1000 and 390×844 emulated phone width. Social preview image and canonical checked in served metadata. External social caches and physical phone hardware were untested.",
+  "visualNote": "The existing floating planner button overlaps some lower text and part of the initial phone viewport. Scrolling exposes the complete hero and card image. The gas module and site label are visible in both crops."
+}
