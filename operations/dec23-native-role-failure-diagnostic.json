@@ -1,0 +1,52 @@
+{
+  "observedAt": "2026-12-23T17:08:57.503863+00:00",
+  "scope": "Current two failed native Gasfitter observer jobs. Public provider annotations obtained without credentials.",
+  "cause": "github-account-billing-lock",
+  "providerMessage": "The job was not started because your account is locked due to a billing issue.",
+  "proof": {
+    "checkedAt": "2026-12-23T17:08:57.503863+00:00",
+    "scope": "Unauthenticated public read only. No credentials supplied or retrieved.",
+    "results": [
+      {
+        "job": 158524839639,
+        "url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/check-runs/158524839639/annotations",
+        "http": 200,
+        "annotations": [
+          {
+            "path": ".github",
+            "blob_href": "https://github.com/SHTFTV/gasfitter-ca/blob/09da1b452a9c2bc4a8960d9c15998e5e495d938c/.github",
+            "start_line": 1,
+            "start_column": null,
+            "end_line": 1,
+            "end_column": null,
+            "annotation_level": "failure",
+            "title": "",
+            "message": "The job was not started because your account is locked due to a billing issue.",
+            "raw_details": ""
+          }
+        ]
+      },
+      {
+        "job": 158522110397,
+        "url": "https://api.github.com/repos/SHTFTV/gasfitter-ca/check-runs/158522110397/annotations",
+        "http": 200,
+        "annotations": [
+          {
+            "path": ".github",
+            "blob_href": "https://github.com/SHTFTV/gasfitter-ca/blob/09da1b452a9c2bc4a8960d9c15998e5e495d938c/.github",
+            "start_line": 1,
+            "start_column": null,
+            "end_line": 1,
+            "end_column": null,
+            "annotation_level": "failure",
+            "title": "",
+            "message": "The job was not started because your account is locked due to a billing issue.",
+            "raw_details": ""
+          }
+        ]
+      }
+    ]
+  },
+  "requiresOwnerAction": "Resolve the GitHub account billing lock. Spending limits and payments require the owner.",
+  "changesMade": false
+}

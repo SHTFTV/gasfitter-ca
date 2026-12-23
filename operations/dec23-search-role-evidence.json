@@ -355,7 +355,9 @@
         "logAccess": {
           "error": "GitHub API error 404: ﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\nRequestId:775e794e-901e-00df-20fe-924930000000\nTime:2026-12-23T16:58:31.6325124Z</Message></Error>",
           "errorCode": "NOT_FOUND"
-        }
+        },
+        "verifiedFailureCause": "The job was not started because your account is locked due to a billing issue.",
+        "failureCauseEvidence": "operations/dec23-native-role-failure-diagnostic.json"
       },
       "gap": "No reported steps or artifact and no retrievable job log for the latest failure. Cause unverified. No runner, budget or application defect diagnosis inferred."
     },
@@ -412,13 +414,21 @@
         "logAccess": {
           "error": "GitHub API error 404: ﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\nRequestId:850860ef-701e-0058-29fe-92342f000000\nTime:2026-12-23T16:58:31.5990098Z</Message></Error>",
           "errorCode": "NOT_FOUND"
-        }
+        },
+        "verifiedFailureCause": "The job was not started because your account is locked due to a billing issue.",
+        "failureCauseEvidence": "operations/dec23-native-role-failure-diagnostic.json"
       },
       "gap": "No reported steps or artifact and no retrievable job log for the latest failure. Cause unverified. No runner, budget or application defect diagnosis inferred."
     },
     "watchdog": {
       "status": "unverified",
       "reason": "No independent worker-plus-supervisor silence detection, delivered owner alert or matching recovery proof. Central adapter reports the watchdog receipt missing."
+    },
+    "failureDiagnostic": {
+      "observedAt": "2026-12-23T17:08:57.503863+00:00",
+      "cause": "github-account-billing-lock",
+      "providerMessage": "The job was not started because your account is locked due to a billing issue.",
+      "proofRef": "operations/dec23-native-role-failure-diagnostic.json"
     }
   },
   "fal": {

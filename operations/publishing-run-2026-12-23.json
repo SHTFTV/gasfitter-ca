@@ -233,8 +233,9 @@
     "scheduledCodexWorker": "Dec 23 publication verified through the existing heartbeat sole writer",
     "nativeCloudPublisher": "unverified",
     "currentRunVisualQA": "Direct Chrome observations at1440×1000and390×844",
-    "nativeChecker": "Latest inspected schedule failed without job steps or artifacts",
-    "nativeSupervisor": "Latest inspected schedule failed without job steps or artifacts",
+    "nativeChecker": "GitHub confirms the account billing lock prevented this scheduled job from starting.",
+    "nativeSupervisor": "GitHub confirms the account billing lock prevented this scheduled job from starting.",
     "externalWatchdog": "unverified"
-  }
+  },
+  "nativeRoleFailureEvidence": "operations/dec23-native-role-failure-diagnostic.json"
 }
