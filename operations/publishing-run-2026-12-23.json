@@ -1,0 +1,115 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-23",
+  "status": "source-committed-production-verification-pending",
+  "automationId": "publish-daily-vancouver-gas-guide",
+  "triggeredAt": "2026-12-23T16:55:52.075Z",
+  "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
+  "lease": {
+    "owner": "codex:publish-daily-vancouver-gas-guide",
+    "jobId": "publish-daily-vancouver-gas-guide:2026-12-23T16:55:52.075Z",
+    "nonce": "ba69f7e0-9c2b-4182-98a3-14aabef865da",
+    "order": 35,
+    "date": "2026-12-23",
+    "expectedHead": "09da1b452a9c2bc4a8960d9c15998e5e495d938c",
+    "claimedAt": "2026-12-23T16:59:50.552Z",
+    "expiresAt": "2026-12-23T17:29:50.552Z"
+  },
+  "selectedOrder": 35,
+  "url": "https://www.gasfitter.ca/oakridge-gas-cooktop-electrical-panel-assessment/",
+  "article": {
+    "title": "Oakridge Gas Cooktop Planning When Your Electrical Panel Seems Full",
+    "slug": "oakridge-gas-cooktop-electrical-panel-assessment",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T17:03:06.250390+00:00",
+    "neighbourhood": "Oakridge",
+    "appliance": "gas-stove",
+    "bodyWordCount": 2219
+  },
+  "prepublicationCanonical": {
+    "checkedAt": "2026-12-23T16:57:48.324358+00:00",
+    "results": [
+      {
+        "path": "/",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/blog/",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/blog/",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/feed.xml",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/feed.xml",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/sitemap.xml",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/sitemap.xml",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/release-identity.json",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/release-identity.json",
+        "newSlug": false,
+        "dateToday": false,
+        "release": {
+          "site": "gasfitter.ca",
+          "sourceCommit": "09da1b452a9c2bc4a8960d9c15998e5e495d938c",
+          "builtAt": "2026-12-22T17:14:40.870Z"
+        }
+      },
+      {
+        "path": "/west-end-tankless-water-heater-recirculation-return-records/",
+        "status": 200,
+        "finalUrl": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+        "newSlug": false,
+        "dateToday": false,
+        "release": null
+      },
+      {
+        "path": "/oakridge-gas-cooktop-electrical-panel-assessment/",
+        "status": 404,
+        "finalUrl": "https://www.gasfitter.ca/oakridge-gas-cooktop-electrical-panel-assessment/"
+      },
+      {
+        "path": "/kerrisdale-compare-natural-gas-pool-heater-proposals/",
+        "status": 404,
+        "finalUrl": "https://www.gasfitter.ca/kerrisdale-compare-natural-gas-pool-heater-proposals/"
+      }
+    ]
+  },
+  "previewEvidence": "operations/dec23-preview-browser-evidence.json",
+  "sourceEvidence": "operations/dec23-editorial-source-evidence.json",
+  "imageEvidence": "operations/image-provenance-2026-12-23.json",
+  "searchAndRoles": "operations/dec23-search-role-evidence.json",
+  "validation": {
+    "prerenderedRoutes": 162,
+    "testsPassed": 11,
+    "testsFailed": 0,
+    "testsSkipped": 1,
+    "skipReason": "Existing baseline fixture not present. Verified 35 previous article objects unchanged with a separate exact data comparison."
+  },
+  "itemIsolation": {
+    "preparedGuidesRemaining": 0,
+    "appendedDistinctQueueOrder": 35,
+    "priorFurnaceHoldRetained": 7,
+    "mediaHold": 24,
+    "mediaHoldRef": "operations/media-preflight-2026-12-23.json",
+    "selectedAlternative": 35
+  }
+}

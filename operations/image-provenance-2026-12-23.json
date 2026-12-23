@@ -1,0 +1,35 @@
+{
+  "image": "/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+  "originalDimensions": [
+    2835,
+    1939
+  ],
+  "derivativeDimensions": [
+    1600,
+    900
+  ],
+  "originalSHA256": "caed1319b1bc495531060f32c466bc99981fc4f44135860d897c39320acdcc43",
+  "finalSHA256": "b554cf9f61c30b5298303172694117c2bae700b6df2ed5facde57b027fb3c44e",
+  "bytes": 195300,
+  "crop": {
+    "left": 450,
+    "top": 280,
+    "width": 2304,
+    "height": 1296
+  },
+  "upscaling": false,
+  "sourceUrl": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028_03.zip",
+  "sourcePage": "https://www.miele.de/en/m/modular-elegance-for-creative-chefs-4407.htm",
+  "credit": "Miele",
+  "rights": "Asset-specific press release grants free editorial use and requests a copy. That request is retained. The owner authorizes editorial manufacturer photography under the current site policy.",
+  "rightsSource": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028-smartline-from-miele-individual-cooking-centre-for-the-discerning.pdf",
+  "picturedSubject": "Archival 2018 Miele SmartLine press setting with a two-flame gas module, Teppan Yaki and countertop extractor. This is distinct from the Canadian KM 2032 G documented in the article. It establishes no local project, electrical installation or panel condition.",
+  "operation": "Mechanical crop and reduction of the existing rights-cleared original, with a small site label and archival manufacturer identification. Equipment and installation details are unaltered.",
+  "reusedOriginalFrom": "operations/image-provenance-2026-12-15.json",
+  "receipt": "operations/image-provenance-2026-12-23.json",
+  "status": "desktop-1440-and-phone-390-pass-preview",
+  "caption": "Miele manufacturer photograph from the 2018 SmartLine press release, cropped and labelled by Gasfitter.ca. The two-flame SmartLine module is distinct from the Canadian KM 2032 G documented here. This archival setting establishes no Oakridge project or electrical-panel condition.",
+  "alt": "Archival Miele SmartLine manufacturer kitchen photograph showing a two-flame gas module, extractor and Teppan Yaki, with a Gasfitter.ca label.",
+  "reuseBasis": "Reuse of the rights-cleared original Miele 2018 press photograph under its asset-specific editorial grant. Manufacturer credit, archival identity, public source and copy request are retained.",
+  "previewBrowserEvidence": "operations/dec23-preview-browser-evidence.json"
+}

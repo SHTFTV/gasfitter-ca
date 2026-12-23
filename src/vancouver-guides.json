@@ -1,5 +1,224 @@
 [
   {
+    "slug": "oakridge-gas-cooktop-electrical-panel-assessment",
+    "title": "Oakridge Gas Cooktop Planning When Your Electrical Panel Seems Full",
+    "description": "Prepare an Oakridge gas-cooktop enquiry with separate electrical-panel and gas-line assessments, exact model records, shared-route examples and permit questions.",
+    "neighbourhood": "Oakridge",
+    "appliance": "gas-stove",
+    "intent": "coordinate-customer-selected-gas-cooktop-and-electrical-panel-assessment",
+    "contentOrigin": "Original service-planning guide. Route lengths and retained appliance figures are fictional, not a customer installation.",
+    "intro": [
+      "If your Oakridge kitchen project starts with the concern that the electrical panel seems full, arrange two coordinated assessments before treating a gas cooktop as the solution. A qualified electrical contractor needs to review the proposed appliance’s electrical supply and the existing installation. A qualified gas fitter needs to assess the natural-gas connection and connected equipment. Gas cooking still has electrical requirements. An occupied panel, a photograph of its cover or a salesperson’s reassurance does not establish either trade’s scope.",
+      "This guide helps you prepare an enquiry for a customer-selected cooktop, using the Canadian Miele KM 2032 G as a documented example. It is about getting a useful gas-line assessment alongside an electrical review, rather than choosing an appliance for you. Bring the complete model, relevant records and the question that prompted the project. Keep access, permits, utility decisions and unresolved conditions visible so each contractor can explain what must be established before a firm installation proposal."
+    ],
+    "sections": [
+      {
+        "heading": "Turn ‘the panel is full’ into an assessment question",
+        "paragraphs": [
+          "Write down what led you to describe the panel as full. Perhaps a previous electrician raised a concern, an old renovation quote mentioned additional work, or you can see that the labelled positions on the closed panel appear occupied. These are different starting points. Attribute each statement to its source and date where known. If you have no professional finding, say that panel capacity is unverified. Do not remove covers, touch wiring or investigate inside the equipment to improve the enquiry.",
+          "Ask the electrical contractor what records are needed to review the proposed cooktop supply and any other kitchen changes. The concern may involve the existing circuit, service, installation condition or several proposed loads together. Let the contractor identify which questions apply. A useful response states the assessment scope and what remains to be checked. It should not depend on the homeowner interpreting a panel label or assuming that a lower electrical requirement automatically makes a particular installation suitable.",
+          "Keep observations and conclusions in separate columns in your private notes. For example, ‘previous quote requested electrical review’ is a record you can attach, while ‘there is no possible electrical solution’ is a conclusion that the record may not support. Ask the reviewer whether earlier advice still applies to the current selection. This is particularly useful when the older proposal involved a different cooking appliance or included other equipment that is no longer part of the project."
+        ]
+      },
+      {
+        "heading": "Keep the gas service request clear",
+        "paragraphs": [
+          "Tell the gas fitter whether the cooktop is replacing an existing gas appliance, replacing electric cooking, or being added where the previous arrangement is unknown. Identify the selected location and whether it has changed since any available drawing was prepared. Ask for assessment of the gas supply to that location and the equipment remaining on the same system. A request for a gas-line assessment gives the fitter a defined starting point without suggesting that a connection already exists or is usable.",
+          "Keep the electrical assessment alongside this request. For example, a fictional household might want a cooktop near its current cooking position while also changing cabinetry and ventilation. The gas fitter can identify questions about the gas route, and the electrical contractor can identify questions about supply and associated equipment. Neither review substitutes for the other. Ask who will coordinate changes if the final position or appliance differs from the version first assessed, especially before committing to cabinetry or finishes.",
+          "A practical first appointment request can name the selected cooktop, state that the electrical review is pending and ask which gas records should be available for a visit. If there is no existing gas connection at the proposed location, say so only when that fact is established; otherwise describe it as unverified. The goal is to help the contractor plan an appropriate assessment, rather than asking for a firm installation price based on an incomplete telephone description."
+        ]
+      },
+      {
+        "heading": "Record the Canadian model and its two different ratings",
+        "paragraphs": [
+          "Miele Canada’s project page identifies the KM 2032 G as a gas cooktop with electronic ignition and lists an electrical connection of 120V, 60Hz and 15A. Preserve that exact model designation in the enquiry. The applicable operating and installation manual identifies Canadian coverage on its cover. Its printed page 48 gives the KM 2032 total nominal natural-gas rating as 34,700 BTU per hour. The separately listed propane total is different and should not be substituted into a natural-gas record.",
+          "Use the manufacturer’s wording when recording the gas figure: total nominal natural-gas rating. Do not present an individual burner figure as the whole cooktop rating or use the electrical supply specification as gas consumption. Have the qualified reviewer confirm the actual supplied unit, fuel configuration, data plate and applicable instructions. The model documents make the example specific; they do not establish the condition of a proposed Oakridge installation, the suitability of an existing outlet or the capacity of its gas service."
+        ]
+      },
+      {
+        "heading": "Understand what the 15A declaration does and does not tell you",
+        "paragraphs": [
+          "The listed 15A electrical connection is a declared supply requirement from the Canadian product page. It is not a measurement of this cooktop’s operating consumption and should not be entered as the household’s measured demand. Avoid multiplying brochure figures into a claimed load calculation or concluding that a particular breaker arrangement will work. Give the specification to the electrical contractor, along with other proposed changes, and ask for the appropriate assessment of the actual electrical installation.",
+          "The manual’s printed pages 49 and 50 address electrical connection, including a suitable grounded outlet, accessible connection and compatibility with the unit’s data plate. They direct electrical questions to qualified people. Those pages do not independently print the Canadian page’s numeric 120V, 60Hz and 15A declaration. Keeping the sources separate makes the brief easier to verify. Ask the contractor to explain any necessary electrical work and its permit scope instead of promising that gas cooking will avoid that work.",
+          "Avoid comparing the cooktop’s declared supply with the rating of an appliance being removed as though the difference automatically creates usable electrical capacity. The actual circuit arrangement and the rest of the installation matter to the qualified review. Similarly, do not assume that a nearby receptacle is available simply because it is physically close. Tell the electrician what is accessible and provide records if available; let the contractor determine what the proposed connection requires in the real kitchen."
+        ]
+      },
+      {
+        "heading": "Separate cooking, ventilation and other kitchen changes",
+        "paragraphs": [
+          "Make a short schedule of the equipment included in the renovation enquiry. The cooktop is one item. Any proposed oven, ventilation equipment, lighting or other changed appliance needs its own identity and review where relevant. Do not assume the cooktop specification covers an independently supplied oven or the kitchen’s total electrical requirements. If another selection has not been made, mark it pending rather than assigning a convenient allowance and describing the design as settled.",
+          "Ask each proposal to identify which associated work it includes. One contractor may be pricing an assessment only, while another may have assumed an agreed final kitchen layout. That difference can matter more than the headline price. Identify who will resolve ventilation and cabinetry questions, who can approve a change in appliance location, and when the gas and electrical reviewers need the updated information. These are coordination questions for the actual project, not instructions to alter either system yourself."
+        ]
+      },
+      {
+        "heading": "Use Oakridge context without guessing the building",
+        "paragraphs": [
+          "The City’s Oakridge profile places the neighbourhood in south-central Vancouver and describes residential areas alongside major community destinations. It provides genuine local context, but it cannot tell a contractor what is inside your property. A neighbourhood name does not establish service size, panel condition, available gas pressure, ownership arrangements or a usable route. Give the address privately to the appointed reviewers and supply property-specific records rather than borrowing assumptions from a nearby building or a neighbourhood description.",
+          "If access passes through common property or another occupied area, identify who can arrange it before the visit. Keep the public-facing enquiry concise and share sensitive access details through the agreed private channel. An owner, manager or strata contact may hold drawings or earlier permits, but possession of a document does not verify the current installation. Ask the relevant reviewer which records are useful and what they will need to inspect within their qualified scope."
+        ]
+      },
+      {
+        "heading": "Trace the 54-Foot Cooktop Route in the Fictional Sketch",
+        "paragraphs": [
+          "Consider a completely fictional sketch with a 19-foot common section from the meter-side starting point to a junction. The proposed cooktop branch then contains 31 feet plus a recorded 4-foot rise. Its entered route is 19 plus 31 plus 4, or 54 feet. The retained tankless branch contains 12 feet plus a 2-foot rise, giving a 33-foot route. The retained fireplace branch contains 23 feet plus a 3-foot rise, giving a 45-foot route. These are illustrative entered lengths, not observations at an Oakridge property.",
+          "The distinct sections total 94 feet: 19 plus 31 plus 4 plus 12 plus 2 plus 23 plus 3. Adding the three full routes would count the common section repeatedly. In this example, enter the cooktop’s documented 34,700 nominal natural-gas rating alongside a fictional retained tankless input of 199,000 and a fictional fireplace input of 24,000 BTU per hour. The known entered subtotal is 257,700 BTU per hour. The largest entered appliance figure belongs to the tankless heater, while the cooktop has the longest entered route."
+        ]
+      },
+      {
+        "heading": "Keep the sketch useful without treating it as a design",
+        "paragraphs": [
+          "The gas-line planner records technical inputs, entered lengths and known appliance figures. Use it to make the fictional distinction between shared sections, individual routes and equipment records understandable. Label a route estimate as an estimate and preserve its source. If a section has not been established, leave that uncertainty explicit. A drawing that shows where information is missing can support a better assessment than a complete-looking drawing assembled from guesses.",
+          "The planner does not calculate pressure loss, approve pipe sizes, establish meter capacity or decide installation feasibility. The fictional subtotal is not evidence that every gas appliance has been found. Meter details, available pressure, pipe material, actual configuration and other equipment remain subject to qualified verification. Ask the fitter how the measured installation and complete equipment list will be established. The electrical contractor’s separate review also remains necessary regardless of what the gas sketch records."
+        ]
+      },
+      {
+        "heading": "Ask who handles each permit and utility question",
+        "paragraphs": [
+          "Vancouver’s gas-permit page describes local gas-permit scope and limits; section 23 of the provincial Gas Safety Regulation also matters when determining the responsible authority. Ask the gas contractor to confirm jurisdiction for the actual premises, pressure and complete connected load. Technical Safety BC’s alteration bulletin addresses additions, replacements and removals. Avoid assuming that a replacement cooktop or a small-looking connection is automatically outside permit requirements. Get the responsible permit pathway identified as part of the proposed work.",
+          "The City also maintains a separate electrical-permit process. Have the electrical contractor identify the proposed electrical work, applicable permit responsibility and any coordination with other approvals. FortisBC’s service-upgrade information provides the utility pathway when a gas fitter identifies a need involving the service or meter. A homeowner’s sketch does not approve a meter change or supply pressure. Ask who will contact the utility if required, which information will be submitted and which decisions remain with FortisBC.",
+          "Keep permit responsibilities attached to named scopes rather than a vague note that someone will handle approvals. Ask whether the proposal includes preparing the application, arranging required inspection and supplying completion records. Where another contractor controls related work, identify the handoff. This is useful even before a firm installation proposal exists: it exposes a missing responsibility while changes are still being discussed. The appropriate authority and contractors must establish the actual requirements; a planning article cannot approve the project."
+        ]
+      },
+      {
+        "heading": "Compare the assessment outputs before comparing installation prices",
+        "paragraphs": [
+          "Request a short written summary from each trade describing what was reviewed, what remains unknown and what additional investigation is proposed. For the gas scope, this might identify the selected equipment record and outstanding route or service questions. For the electrical scope, it might identify the proposed supply arrangement as assessed by the contractor and any further work required. Do not ask one trade to certify the other’s findings merely to make the paperwork shorter.",
+          "In a hypothetical comparison, one offer includes a visit to establish existing conditions while another assumes those conditions have already been confirmed. Treat them as different scopes until clarified. Ask which charges concern assessment, permitted work, utility coordination, access or restoring affected finishes. No standard price or outcome follows from this example. The useful comparison is whether both offers address the same current appliance and layout, explain their assumptions, and give you a clear next decision."
+        ]
+      },
+      {
+        "heading": "Freeze one version before ordering or handing over the project",
+        "paragraphs": [
+          "Give the coordinated brief a version date and retain the manufacturer documents used for that version. If the model, cooking position or other equipment changes, send the revision to both reviewers. The Sunset exact-model guide explains why a complete designation matters. The Mount Pleasant kitchen-change guide addresses updating a brief when a kitchen decision changes. Neither substitutes for reviewing the actual installation.",
+          "Before committing to the next stage, ask what findings support the proposed work and which approvals or selections remain outstanding. Keep the initial panel concern in the record, along with the electrical contractor’s actual conclusion when available. Preserve unresolved gas questions until the fitter has answered them. A clear handover lets the next person see the customer-selected appliance, the two assessment scopes and the decisions still to be made, without turning a planning document into an approval.",
+          "Retain the final equipment record separately from an attractive photograph or a general brochure. A picture can explain appearance without proving the exact engine, fuel configuration or connection requirements. If the material used in the discussion shows a related product family, label that distinction clearly. The contractor should receive the actual selected model’s documentation and the revised layout, not be expected to infer technical specifications from an image. This also helps a later reviewer understand why a particular document was used."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a gas cooktop mean I can avoid electrical work?",
+        "answer": "No. The Canadian KM 2032G page specifies an electrical connection. Have a qualified electrical contractor assess the actual supply and proposed kitchen changes alongside the gas fitter’s separate review."
+      },
+      {
+        "question": "Does a panel that looks full prove it needs replacement?",
+        "answer": "No. Record what prompted the concern and ask a qualified electrical contractor to assess the installation. Do not remove covers or interpret occupied positions as a completed capacity assessment."
+      },
+      {
+        "question": "What gas figure does this Miele example use?",
+        "answer": "The manual’s printed page 48 lists a total nominal natural-gas rating of 34,700 BTU per hour for KM 2032. Confirm the actual supplied model, fuel configuration and data plate with the qualified reviewer."
+      },
+      {
+        "question": "Does 15A mean the cooktop constantly consumes 15 amps?",
+        "answer": "No. It is the electrical connection declaration on the Canadian product page, not measured operating consumption or a household demand calculation. The electrical contractor must evaluate the actual installation."
+      },
+      {
+        "question": "Does the fictional 257,700 BTU subtotal approve the gas supply?",
+        "answer": "No. It combines the documented cooktop rating with two fictional retained appliance figures. It does not establish a complete equipment list, pressure, pipe sizing, pressure loss or meter capacity."
+      },
+      {
+        "question": "What should I send with my first enquiry?",
+        "answer": "Send the exact selected model, the panel concern and its source, available drawings or permits, proposed kitchen changes and an appropriate access contact. Keep unknown conditions explicit and sensitive access information private."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Miele Canada KM2032G product and electrical connection",
+        "url": "https://ca.miele.ca/project/en/Product/Details/1645"
+      },
+      {
+        "label": "Miele operating and installation manual: nominal ratings p48, electrical pp49–50",
+        "url": "https://media.miele.com/downloads/94/37/04_F61547C6F7151EEBA38CE0C8D30D9437.pdf"
+      },
+      {
+        "label": "City of Vancouver Oakridge",
+        "url": "https://vancouver.ca/news-calendar/oakridge.aspx"
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx"
+      },
+      {
+        "label": "City of Vancouver electrical permits",
+        "url": "https://vancouver.ca/home-property-development/electrical-permit.aspx"
+      },
+      {
+        "label": "BC Gas Safety Regulation section23",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23"
+      },
+      {
+        "label": "Technical Safety BC gas alteration permitting",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting"
+      },
+      {
+        "label": "FortisBC natural-gas service upgrade",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service"
+      },
+      {
+        "label": "gas-line planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/"
+      },
+      {
+        "label": "Sunset exact-model guide",
+        "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/"
+      },
+      {
+        "label": "Mount Pleasant kitchen-change guide",
+        "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/"
+      },
+      {
+        "label": "Miele archival SmartLine press photograph and original caption",
+        "url": "https://www.miele.de/en/m/modular-elegance-for-creative-chefs-4407.htm"
+      },
+      {
+        "label": "Miele SmartLine asset-specific editorial permission",
+        "url": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028-smartline-from-miele-individual-cooking-centre-for-the-discerning.pdf"
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/"
+      }
+    ],
+    "guideLabel": "GAS COOKTOP GUIDE",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T17:03:06.250390+00:00",
+    "image": "/images/oakridge-miele-gas-cooktop-electrical-brief.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "useOriginalImage": true,
+    "imageAlt": "Archival Miele SmartLine manufacturer kitchen photograph showing a two-flame gas module, extractor and Teppan Yaki, with a Gasfitter.ca label.",
+    "imageCredit": "Miele manufacturer photograph from the 2018 SmartLine press release, cropped and labelled by Gasfitter.ca. The two-flame SmartLine module is distinct from the Canadian KM 2032 G documented here. This archival setting establishes no Oakridge project or electrical-panel condition.",
+    "imageProvenance": {
+      "originalDimensions": [
+        2835,
+        1939
+      ],
+      "derivativeDimensions": [
+        1600,
+        900
+      ],
+      "originalSHA256": "caed1319b1bc495531060f32c466bc99981fc4f44135860d897c39320acdcc43",
+      "finalSHA256": "b554cf9f61c30b5298303172694117c2bae700b6df2ed5facde57b027fb3c44e",
+      "crop": {
+        "left": 450,
+        "top": 280,
+        "width": 2304,
+        "height": 1296
+      },
+      "upscaling": false,
+      "sourceUrl": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028_03.zip",
+      "sourcePage": "https://www.miele.de/en/m/modular-elegance-for-creative-chefs-4407.htm",
+      "credit": "Miele",
+      "rights": "Asset-specific press release grants free editorial use and requests a copy. That request is retained. The owner authorizes editorial manufacturer photography under the current site policy.",
+      "rightsSource": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028-smartline-from-miele-individual-cooking-centre-for-the-discerning.pdf",
+      "picturedSubject": "Archival 2018 Miele SmartLine press setting with a two-flame gas module, Teppan Yaki and countertop extractor. This is distinct from the Canadian KM 2032 G documented in the article. It establishes no local project, electrical installation or panel condition.",
+      "operation": "Mechanical crop and reduction of the existing rights-cleared original, with a small site label and archival manufacturer identification. Equipment and installation details are unaltered.",
+      "reusedOriginalFrom": "operations/image-provenance-2026-12-15.json",
+      "receipt": "operations/image-provenance-2026-12-23.json"
+    },
+    "bodyWordCount": 2219
+  },
+  {
     "slug": "west-end-tankless-water-heater-recirculation-return-records",
     "title": "West End Tankless Water Heater Quotes and Hot-Water Returns",
     "description": "Compare West End tankless recirculation quotes by documenting a dedicated return, crossover proposal or unknown water route and keeping gas assessment separate.",

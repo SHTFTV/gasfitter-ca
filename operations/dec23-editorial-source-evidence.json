@@ -1,0 +1,191 @@
+{
+  "checkedAt": "2026-12-23T17:05:12.061160+00:00",
+  "sourceChecks": {
+    "checkedAt": "2026-12-23T17:03:09.926261+00:00",
+    "resources": [
+      {
+        "label": "Miele Canada KM2032G product and electrical connection",
+        "url": "https://ca.miele.ca/project/en/Product/Details/1645",
+        "http": 200,
+        "finalUrl": "https://ca.miele.ca/project/en/Product/Details/1645",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "Miele operating and installation manual: nominal ratings p48, electrical pp49–50",
+        "url": "https://media.miele.com/downloads/94/37/04_F61547C6F7151EEBA38CE0C8D30D9437.pdf",
+        "http": 200,
+        "finalUrl": "https://media.miele.com/downloads/94/37/04_F61547C6F7151EEBA38CE0C8D30D9437.pdf",
+        "type": "application/pdf",
+        "signature": "%PDF-"
+      },
+      {
+        "label": "City of Vancouver Oakridge",
+        "url": "https://vancouver.ca/news-calendar/oakridge.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "The current official City page was fully readable through the web reader. It places Oakridge in south-central Vancouver. No property-specific conditions inferred."
+      },
+      {
+        "label": "City of Vancouver gas permits",
+        "url": "https://vancouver.ca/home-property-development/gas-permit.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "The current official City page was fully readable through the web reader. Actual jurisdiction and permit scope require the premises, pressure and complete load."
+      },
+      {
+        "label": "City of Vancouver electrical permits",
+        "url": "https://vancouver.ca/home-property-development/electrical-permit.aspx",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "The current official City page was fully readable through the web reader. It identifies electrical work and permit responsibilities."
+      },
+      {
+        "label": "BC Gas Safety Regulation section23",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "http": 200,
+        "finalUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15_103_2004#section23",
+        "type": "text/html;charset=utf-8",
+        "signature": "<?xml"
+      },
+      {
+        "label": "Technical Safety BC gas alteration permitting",
+        "url": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "http": 200,
+        "finalUrl": "https://www.technicalsafetybc.ca/regulatory-resources/regulatory-notices/information-bulletin-gas-equipment-or-system-alteration-permitting",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!DOC"
+      },
+      {
+        "label": "FortisBC natural-gas service upgrade",
+        "url": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "http": 200,
+        "finalUrl": "https://www.fortisbc.com/services/natural-gas-services/upgrade-your-natural-gas-service",
+        "type": "text/html; charset=utf-8",
+        "signature": " <!DO"
+      },
+      {
+        "label": "gas-line planner",
+        "url": "https://www.gasfitter.ca/gas-line-planner/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-line-planner/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Sunset exact-model guide",
+        "url": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/sunset-customer-selected-gas-stove-exact-model-before-line-assessment/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Mount Pleasant kitchen-change guide",
+        "url": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/mount-pleasant-kitchen-changes-update-gas-line-brief/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      },
+      {
+        "label": "Miele archival SmartLine press photograph and original caption",
+        "url": "https://www.miele.de/en/m/modular-elegance-for-creative-chefs-4407.htm",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "The current official press page was fully readable through the web reader. Photo 3 depicts the gas module and adjacent kitchen elements in an archival 2018 setting."
+      },
+      {
+        "label": "Miele SmartLine asset-specific editorial permission",
+        "url": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028-smartline-from-miele-individual-cooking-centre-for-the-discerning.pdf",
+        "http": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "officialReaderEvidence": "The current official four-page PDF was fully readable through the web reader. Its header grants free editorial use and requests copies. Page 4 caption identifies Photo 3. The original granted media and retained PDF are preserved."
+      },
+      {
+        "label": "Gas work handover records in B.C.",
+        "url": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "http": 200,
+        "finalUrl": "https://www.gasfitter.ca/gas-work-handover-records-bc/",
+        "type": "text/html; charset=utf-8",
+        "signature": "<!doc"
+      }
+    ]
+  },
+  "editorialReview": {
+    "status": "pass-with-materialization-correction",
+    "draftSha256": "f79d798a4389a80d7c94a13988689c3c5ffb81ffa072196b286a2ef9a81c65cc",
+    "bodyWhitespaceTokens": 2246,
+    "faqCount": 6,
+    "technical": "Canadian KM2032G declaration120V60Hz15A is accurately attributed to product page. Manual nominalNG34700 separately sourced. No guaranteed avoidance of electrical work, demand/capacity inference or DIY instructions.",
+    "math": {
+      "routesFeet": [
+        54,
+        33,
+        45
+      ],
+      "uniqueFeet": 94,
+      "scopedEnteredBtuPerHour": 257700
+    },
+    "requiredMaterializationCorrection": "Replace Markdown gas-line planner link in plaintext paragraph with plain label and use native source/footer link.",
+    "imagePendingAtDraft": "Root adding archival SmartLine manufacturer photograph attribution and explicit KM2032G distinction during materialization.",
+    "sourceTransport": "Five of eight direct references200. Three Vancouver pages403 with this client; full official pages retrieved current web reader. See cooktop-source-transport.json.",
+    "draftEdited": false
+  },
+  "materialization": {
+    "checkedAt": "2026-12-23T17:03:06.250390+00:00",
+    "draftSHA256": "f79d798a4389a80d7c94a13988689c3c5ffb81ffa072196b286a2ef9a81c65cc",
+    "materializedSHA256": "539b939a874e12672f6434f207c5377b6dfef33dc675dc78be1f48ad38994ef8",
+    "previousObjectsPreserved": 35,
+    "bodyWordCount": 2219,
+    "paragraphs": 29,
+    "sourceLinks": 14,
+    "faqPairs": 6
+  },
+  "materializationCorrections": "Three Markdown links are plain labels in the existing paragraph renderer and clickable anchors in the native source list. Exact image attribution and archival distinction added.",
+  "retrievedPDF": {
+    "url": "https://media.miele.com/downloads/94/37/04_F61547C6F7151EEBA38CE0C8D30D9437.pdf",
+    "http": 200,
+    "sha256": "c99b14775a37aeeee86145da20ba8e3af827527032abd0559274fbfc7849ea26",
+    "bytes": 1391898,
+    "document": "en-US, CA; M.-Nr. 10 810 470 /04",
+    "gasRatingPage": 48,
+    "electricalConnectionPages": [
+      49,
+      50
+    ],
+    "scope": "Canadian KM 2032 G product page declares 120V/60Hz/15A. The USCA manual p48 lists nominal natural-gas total34700BTU/h, and pp49–50 address accessible compatible grounded supply and qualified work."
+  },
+  "rightsVerification": {
+    "observedAt": "2026-12-23T17:01:50Z",
+    "source": "https://www.miele.de/media/ex/ce/presseartikel/2018/2018-028-smartline-from-miele-individual-cooking-centre-for-the-discerning.pdf",
+    "directHTTP": 403,
+    "officialReader": {
+      "contentType": "application/pdf",
+      "pages": 4,
+      "readable": true,
+      "grantLocation": "PDF page1 header",
+      "grant": "Free for editorial use",
+      "photo3CaptionLocation": "PDF page4",
+      "copyRequest": "Please submit copies to Miele Public Relations, retained as a request. External delivery is unverified."
+    },
+    "retainedPDF": {
+      "path": "miele-smartline-editorial-rights-retained.pdf",
+      "bytes": 383118,
+      "sha256": "92568747173a22aa7d78d0c20cb327e4df341448e5cb2bb091002809ef723805"
+    },
+    "sourceOriginal": "operations/image-provenance-2026-12-15.json"
+  },
+  "canadianModel": "Miele KM 2032 G",
+  "exampleFuel": "Natural gas, verify exact supplied configuration",
+  "nominalNaturalGasBTUh": 34700,
+  "workedRoutesFt": [
+    54,
+    33,
+    45
+  ],
+  "longestFeet": 54,
+  "distinctFeet": 94,
+  "knownBTUh": 257700,
+  "scope": "Fictional gas routes and retained inputs. Electrical capacity, gas sizing, service and installation require qualified assessments. The manufacturer cover photograph depicts archival SmartLine equipment."
+}

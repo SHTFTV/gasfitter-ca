@@ -1,0 +1,441 @@
+{
+  "datePacific": "2026-12-23",
+  "site": "gasfitter.ca",
+  "observedAt": "2026-12-23T16:58:41.279575+00:00",
+  "scope": "Read-only evidence refresh before the December 23 daily publication. All live observations are time-bound.",
+  "source": {
+    "repository": "SHTFTV/gasfitter-ca",
+    "branch": "main",
+    "sha": "09da1b452a9c2bc4a8960d9c15998e5e495d938c",
+    "title": "Record West End guide production and browser verification",
+    "url": "https://github.com/SHTFTV/gasfitter-ca/commit/09da1b452a9c2bc4a8960d9c15998e5e495d938c",
+    "committedAt": "2026-12-22T17:14:27Z",
+    "changedFiles": [
+      "operations/dec22-production-browser-evidence.json",
+      "operations/image-provenance-2026-12-22.json",
+      "operations/publishing-run-2026-12-22.json",
+      "operations/vancouver-editorial-queue.json"
+    ]
+  },
+  "production": {
+    "host": "www.gasfitter.ca",
+    "projectId": "prj_Hv99AWPjVjWFrOcGoamE94AX2YeF",
+    "deploymentId": "dpl_Ckfw9CFLvjpTKCDsqd13ex55Tq5A",
+    "providerReadyState": "READY",
+    "target": "production",
+    "providerSourceCommit": "09da1b452a9c2bc4a8960d9c15998e5e495d938c",
+    "publicReleaseIdentity": {
+      "url": "https://www.gasfitter.ca/release-identity.json",
+      "http": 200,
+      "bytes": 118,
+      "byteCap": 64000,
+      "contentType": "application/json; charset=utf-8",
+      "site": "gasfitter.ca",
+      "sourceCommit": "09da1b452a9c2bc4a8960d9c15998e5e495d938c",
+      "builtAt": "2026-12-22T17:14:40.870Z"
+    },
+    "mainMatchesBoundVercelAndPublicIdentity": true,
+    "lastArticle": {
+      "url": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+      "http": 200,
+      "bytes": 29416,
+      "byteCap": 4000000,
+      "contentType": "text/html; charset=utf-8",
+      "title": "West End Tankless Water Heater Quotes and Hot-Water Returns | Gas Fitter Canada",
+      "canonical": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+      "datePublished": "2026-12-22T17:10:06.475480+00:00"
+    },
+    "currentDayEligibility": {
+      "sourceState": {
+        "blob": "08f22b8e538ddb5295762dc9981fe01919448a60",
+        "source": "https://github.com/SHTFTV/gasfitter-ca/blob/09da1b452a9c2bc4a8960d9c15998e5e495d938c/operations/publisher-state.json",
+        "leaseActive": false,
+        "completedDec23": false,
+        "lastCompletedDate": "2026-12-22",
+        "completedDateCount": 32
+      },
+      "feed": {
+        "url": "https://www.gasfitter.ca/feed.xml",
+        "http": 200,
+        "bytes": 21852,
+        "byteCap": 4000000,
+        "contentType": "application/xml",
+        "itemsObserved": 40,
+        "itemsWithParsedPublicationDates": 40,
+        "unparsedDates": 0,
+        "latest": {
+          "url": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+          "title": "West End Tankless Water Heater Quotes and Hot-Water Returns",
+          "publishedAt": "2026-12-22T17:10:06+00:00",
+          "datePacific": "2026-12-22"
+        },
+        "datedDec23Items": [],
+        "scope": "Only actual publication dates of returned RSS items; does not establish absence from all unpublished or unlisted source content."
+      },
+      "observation": "No December 23 completion exists in the frozen main state. The live RSS feed's 40 returned dated items contain no December 23 post, and its latest article is the December 22 West End guide."
+    }
+  },
+  "canonicalStandard": {
+    "source": "https://github.com/SHTFTV/markett-ca/blob/main/docs/completion/OPERATING-STANDARD.md",
+    "blob": "b02fbbf173864ce07b10790e8864b2ed56083203",
+    "roleRequirements": [
+      "Worker proves approved SOT, actual execution identity and durable fenced publication.",
+      "Checker proves exact-page desktop and phone checks with attributable visual review.",
+      "Supervisor checks actual source, API, deployment and publication receipts.",
+      "Independent watchdog detects both worker and supervisor silence, delivers owner alerts and proves recovery."
+    ],
+    "sha256": "5da17426f00b2c16f15a28416e9efbe75ff96377b3df14e7988af198be5ee78c"
+  },
+  "siteSot": {
+    "source": "https://github.com/SHTFTV/gasfitter-ca/blob/09da1b452a9c2bc4a8960d9c15998e5e495d938c/operations/site-sot.json",
+    "blob": "6f9969e8c3eaa9586872b1047a312d750e4dc3c6",
+    "revision": 5,
+    "approved": true,
+    "operatingStandardVersion": 2,
+    "qualityPolicyVersion": 1,
+    "soleWriter": "Existing Codex heartbeat publish-daily-vancouver-gas-guide; no second publisher authorized or configured by this change",
+    "operationally_complete": false,
+    "remainingGates": [
+      "Native cloud publisher and LLM provider scoped access not configured",
+      "Atomic writer lease and per-item bounded retry/failure isolation not proven",
+      "Independent scheduled visual checker and supervisor not proven",
+      "External watchdog worker+supervisor silence, incident/canary reader delivery and verified recovery not proven"
+    ],
+    "canonicalStandardReview": {
+      "reviewedRevision": "7db7fb95b4e5adb940debf1e195eff4f56e6bb37",
+      "contentSHA256": "b34b85bf368c4349f6cb883225c5466b821df6a30132652bf71bdb939f16ffb1",
+      "reviewedAt": "2026-12-14T17:13:26.187710+00:00",
+      "version": 2,
+      "runtimeAdoptionClaim": false
+    },
+    "sha256": "6e6c35569e01b5cc01935d61ead5c35c568f38f050a55fd430501f0c20c42997"
+  },
+  "google": {
+    "property": {
+      "siteUrl": "sc-domain:gasfitter.ca",
+      "tags": [],
+      "dataSource": "GSC",
+      "ga4PropertyId": null,
+      "permissionLevel": "siteOwner",
+      "readable": true,
+      "activated": true,
+      "connectedAt": "2026-09-29T22:59:35.404054+00:00",
+      "gscScope": "full",
+      "property": "sc-domain:gasfitter.ca",
+      "status": "",
+      "tagList": ""
+    },
+    "current": {
+      "clicks": 67,
+      "impressions": 13475,
+      "ctr": 0.4972170686456401,
+      "avgPosition": 26.774100185528756
+    },
+    "previous": {
+      "clicks": 51,
+      "impressions": 11843,
+      "ctr": 0.43063412986574345,
+      "avgPosition": 26.79363336992316
+    },
+    "range": {
+      "startDate": "2026-11-23",
+      "endDate": "2026-12-20",
+      "days": 28
+    },
+    "comparison": {
+      "startDate": "2026-10-26",
+      "endDate": "2026-11-22"
+    },
+    "deltas": {
+      "clicks": 16,
+      "impressions": 1632,
+      "ctrPoints": 0.06658293877989663,
+      "positionDelta": -0.019533184394404657
+    },
+    "settledThrough": "2026-12-21",
+    "dataSource": "api",
+    "dataMaturity": {
+      "firstIncompleteDate": "2026-12-22",
+      "settledThrough": "2026-12-21",
+      "dateBasis": "America/Los_Angeles",
+      "source": "gsc-api-metadata",
+      "probe": {
+        "searchType": "web",
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-23",
+        "dataState": "all"
+      }
+    },
+    "canonicalSitemap": {
+      "path": "https://www.gasfitter.ca/sitemap.xml",
+      "lastSubmitted": "2026-12-13T00:30:34.523Z",
+      "isPending": false,
+      "isSitemapsIndex": false,
+      "type": "sitemap",
+      "lastDownloaded": "2026-12-22T19:32:22.967Z",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "166",
+          "indexed": null
+        }
+      ]
+    },
+    "sitewideIndexedPages": null
+  },
+  "bing": {
+    "status": "pending-setup",
+    "color": "yellow",
+    "publicationBlocking": false,
+    "notConfigured": true,
+    "reason": "No Bing Webmaster Tools API key is configured for this property in GSC Wizard. Add your Bing Webmaster API key on the connected Google account in the GSC Wizard app to enable Bing data.",
+    "ownershipVerified": null,
+    "sitewideIndexedPages": null
+  },
+  "commandCenter": {
+    "url": "https://markett-ca.vercel.app/api/command-center-status",
+    "http": 200,
+    "bytes": 12965879,
+    "byteCap": 32000000,
+    "contentType": "application/json",
+    "assembledAt": "2026-12-23T16:58:38.543Z",
+    "rowPath": "rows.26",
+    "domain": "gasfitter.ca",
+    "status": "unknown",
+    "latestObservedPublication": {
+      "url": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+      "title": "West End Tankless Water Heater Quotes and Hot-Water Returns",
+      "publishedAt": "2026-12-22T17:10:06.000Z",
+      "verifiedAt": "2026-12-23T16:58:37.043Z",
+      "checkedAt": "2026-12-23T16:58:37.043Z",
+      "status": "done",
+      "receiptState": "independently-live-canonical-feed-verified",
+      "runTrigger": "unknown"
+    },
+    "lastPublication": {
+      "url": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+      "title": "West End Tankless Water Heater Quotes and Hot-Water Returns",
+      "publishedAt": "2026-12-22T17:10:06.000Z",
+      "verifiedAt": "2026-12-23T16:58:37.043Z",
+      "checkedAt": "2026-12-23T16:58:37.043Z",
+      "status": "done",
+      "receiptState": "independently-live-canonical-feed-verified",
+      "runTrigger": "unknown"
+    },
+    "roleQueue": {
+      "lastCheckAt": "2026-12-19T14:25:59.199Z",
+      "source": {
+        "repository": "SHTFTV/gasfitter-ca",
+        "sourceCommit": "89f52ee41dc55a145823b960ca902f56619c86d2",
+        "sotPath": "operations/site-sot.json",
+        "requiredRuleVersion": 2
+      },
+      "probe": {
+        "checkedAt": "2026-12-19T14:25:59.006Z",
+        "sourceUrl": "https://www.gasfitter.ca/publishing-status.json",
+        "status": "partial",
+        "trigger": null,
+        "runUrl": null,
+        "scope": "Actual publisher status only; does not certify any role."
+      },
+      "roles": [
+        {
+          "role": "worker",
+          "status": "blocked",
+          "blocker": "Actual worker receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        },
+        {
+          "role": "visual-checker",
+          "status": "blocked",
+          "blocker": "Actual visual-checker receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        },
+        {
+          "role": "supervisor",
+          "status": "blocked",
+          "blocker": "Actual supervisor receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        },
+        {
+          "role": "independent-watchdog",
+          "status": "blocked",
+          "blocker": "Actual independent-watchdog receipt missing from site adapter.",
+          "lastAttemptAt": "2026-12-19T14:25:59.199Z"
+        }
+      ]
+    },
+    "google": {
+      "ownershipCheckedAt": "2026-12-09T05:10:59.308764+00:00",
+      "sitemapCheckedAt": "2026-12-23T00:17:35.842Z",
+      "indexedPages": null
+    },
+    "bing": {
+      "status": "unknown-access-blocked",
+      "checkedAt": "2026-12-09T05:01:45.575679+00:00",
+      "searchStatus": {
+        "color": "yellow",
+        "label": "Access unknown",
+        "reason": "No Bing Webmaster API key configured in GSC Wizard. Does not imply domains absent from Bing.",
+        "nextAction": "Existing search owner must inspect the authenticated Bing account; retain existing registration and historical sitemap receipts.",
+        "lastCheckAt": "2026-12-09T05:01:45.575679+00:00",
+        "retry": "No credential grant or setup activation inferred.",
+        "launchBlocking": false
+      }
+    },
+    "scope": "Exact Gasfitter row from bounded public HTTPS. Columns, valuation and all remote state were left untouched.",
+    "freshness": "Assembly and latest article observation are current. Central role queue remains on December 19 evidence and an older source revision."
+  },
+  "nativeFourRoles": {
+    "worker": {
+      "status": "scheduled-Codex-heartbeat-publication-verified-Dec22",
+      "nativeCloudPublisherProof": "unverified",
+      "receiptURL": "https://github.com/SHTFTV/gasfitter-ca/blob/09da1b452a9c2bc4a8960d9c15998e5e495d938c/operations/publishing-run-2026-12-22.json",
+      "receiptBlob": "b5b175991cbba9ee131aa1ff63998757b43ee0a5",
+      "triggeredAt": "2026-12-22T17:03:38.741Z",
+      "execution": "Existing scheduled Codex heartbeat and sole repository writer.",
+      "url": "https://www.gasfitter.ca/west-end-tankless-water-heater-recirculation-return-records/",
+      "sourceCommit": "c4602436221d2bff7c617c2b0a18491b5b7ab8bf",
+      "deploymentId": "dpl_dZ7ZHNoBBycCGd2Do4muTm6kUTvh",
+      "verifiedAt": "2026-12-22T17:13:47.029532+00:00",
+      "productionVerification": "passed"
+    },
+    "checker": {
+      "status": "latest-native-scheduled-run-failed",
+      "observerSourceCommit": "09da1b452a9c2bc4a8960d9c15998e5e495d938c",
+      "returnedRuns": [
+        {
+          "id": 51315371428,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 121
+        },
+        {
+          "id": 51240037293,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 120
+        },
+        {
+          "id": 51199169944,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 119
+        },
+        {
+          "id": 51135839359,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 118
+        }
+      ],
+      "latest": {
+        "id": 51315371428,
+        "name": "Gasfitter independent visual checker",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 121,
+        "workflow_id": 416443030,
+        "runURL": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/51315371428",
+        "requestEventFilter": "schedule",
+        "jobs": [
+          {
+            "id": 158524839639,
+            "name": "inspect",
+            "status": "completed",
+            "conclusion": "failure",
+            "run_id": 51315371428,
+            "logs_url": null,
+            "steps": null
+          }
+        ],
+        "artifactCount": 0,
+        "logAccess": {
+          "error": "GitHub API error 404: ﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\nRequestId:775e794e-901e-00df-20fe-924930000000\nTime:2026-12-23T16:58:31.6325124Z</Message></Error>",
+          "errorCode": "NOT_FOUND"
+        }
+      },
+      "gap": "No reported steps or artifact and no retrievable job log for the latest failure. Cause unverified. No runner, budget or application defect diagnosis inferred."
+    },
+    "supervisor": {
+      "status": "latest-native-scheduled-run-failed",
+      "observerSourceCommit": "09da1b452a9c2bc4a8960d9c15998e5e495d938c",
+      "returnedRuns": [
+        {
+          "id": 51314572090,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 122
+        },
+        {
+          "id": 51236350708,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 121
+        },
+        {
+          "id": 51192774415,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 120
+        },
+        {
+          "id": 51129538930,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 119
+        }
+      ],
+      "latest": {
+        "id": 51314572090,
+        "name": "Gasfitter read-only supervisor",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 122,
+        "workflow_id": 416419137,
+        "runURL": "https://github.com/SHTFTV/gasfitter-ca/actions/runs/51314572090",
+        "requestEventFilter": "schedule",
+        "jobs": [
+          {
+            "id": 158522110397,
+            "name": "inspect",
+            "status": "completed",
+            "conclusion": "failure",
+            "run_id": 51314572090,
+            "logs_url": null,
+            "steps": null
+          }
+        ],
+        "artifactCount": 0,
+        "logAccess": {
+          "error": "GitHub API error 404: ﻿<?xml version=\"1.0\" encoding=\"utf-8\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\nRequestId:850860ef-701e-0058-29fe-92342f000000\nTime:2026-12-23T16:58:31.5990098Z</Message></Error>",
+          "errorCode": "NOT_FOUND"
+        }
+      },
+      "gap": "No reported steps or artifact and no retrievable job log for the latest failure. Cause unverified. No runner, budget or application defect diagnosis inferred."
+    },
+    "watchdog": {
+      "status": "unverified",
+      "reason": "No independent worker-plus-supervisor silence detection, delivered owner alert or matching recovery proof. Central adapter reports the watchdog receipt missing."
+    }
+  },
+  "fal": {
+    "status": "site-scoped-runtime-endpoint-budget-unverified",
+    "visibleEnvCount": 0,
+    "hiddenProductionEnvCount": 0,
+    "visibleFalNames": [],
+    "decrypted": false,
+    "scope": "Authenticated, non-decrypted project environment metadata only. No existing Gasfitter-specific approved endpoint or budget established."
+  },
+  "actions": {
+    "remoteMutations": 0,
+    "secretValuesRead": 0,
+    "paidCalls": 0,
+    "budgetChanges": 0,
+    "cloudJobsRetried": 0,
+    "publicationClaim": false
+  },
+  "savedAt": "2026-12-23T16:59:14.331047+00:00"
+}

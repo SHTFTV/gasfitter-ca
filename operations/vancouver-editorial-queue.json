@@ -424,6 +424,18 @@
       "sourceCommit": "c4602436221d2bff7c617c2b0a18491b5b7ab8bf",
       "deploymentId": "dpl_dZ7ZHNoBBycCGd2Do4muTm6kUTvh",
       "verifiedAt": "2026-12-22T17:13:47.029532+00:00"
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T17:03:06.250390+00:00",
+      "title": "Oakridge Gas Cooktop Planning When Your Electrical Panel Seems Full",
+      "slug": "oakridge-gas-cooktop-electrical-panel-assessment",
+      "neighbourhood": "Oakridge",
+      "appliance": "gas-stove",
+      "bodyWords": 2219,
+      "url": "https://www.gasfitter.ca/oakridge-gas-cooktop-electrical-panel-assessment/",
+      "sourceState": "source-committed-production-verification-pending",
+      "productionVerification": "pending"
     }
   ],
   "queue": [
@@ -909,21 +921,22 @@
       "order": 35,
       "neighbourhood": "Oakridge",
       "topic": "Coordinate gas-line and electrical assessments when the customer reports no spare panel space for cooking",
-      "status": "requires-research-writing-and-visual-review",
+      "status": "published",
       "appliance": "gas-stove",
-      "requiresLongestRunAndPlannerExample": true
+      "requiresLongestRunAndPlannerExample": true,
+      "date": "2026-12-23",
+      "slug": "oakridge-gas-cooktop-electrical-panel-assessment",
+      "title": "Oakridge Gas Cooktop Planning When Your Electrical Panel Seems Full",
+      "bodyWords": 2219
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-22T17:10:06.475480+00:00",
+    "at": "2026-12-23T17:03:06.250390+00:00",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-22",
-    "order": 34,
-    "outcome": "published-production-verified",
-    "proofRef": "operations/publishing-run-2026-12-22.json",
-    "sourceCommit": "c4602436221d2bff7c617c2b0a18491b5b7ab8bf",
-    "deploymentId": "dpl_dZ7ZHNoBBycCGd2Do4muTm6kUTvh",
-    "verifiedAt": "2026-12-22T17:13:47.029532+00:00"
+    "date": "2026-12-23",
+    "order": 35,
+    "outcome": "source-committed-production-verification-pending",
+    "proofRef": "operations/publishing-run-2026-12-23.json"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
