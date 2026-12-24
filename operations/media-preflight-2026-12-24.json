@@ -1,0 +1,57 @@
+{
+  "site": "gasfitter.ca",
+  "date": "2026-12-24",
+  "checkedAt": "2026-12-24T17:18:00.000Z",
+  "sourceHead": "8dddc9a8dd3e463cc69a28e40d3e8900885cbdae",
+  "triggeredBy": "publish-daily-vancouver-gas-guide:2026-12-24 17:10:57 UTC",
+  "leaseNonce": "6347b0ad-5e91-4c3f-a640-9e6db363da50",
+  "sourceOfTruthRevision": 5,
+  "candidate": {
+    "order": 24,
+    "neighbourhood": "Kerrisdale",
+    "appliance": "pool-heater",
+    "topic": "Two pool-heater proposals: comparing model documents before selection"
+  },
+  "result": "verified-media-preflight-hold",
+  "reason": "No story-specific image passed the 1600x900 no-upscaling source check. The official Pentair MasterTemp 125 page currently exposes a 1280-pixel thumbnail; the official 2025–2026 catalog contains a product photo, but the embedded original dimensions and exact Canadian image asset were not verified. The official Hayward 2026 brochure was identified, but its exact Canadian model/photo asset dimensions and production-ready provenance were not verified. The site-scoped Fal runtime and budget connection are not available in the current tool environment, so no fallback image was generated. No article or image was staged.",
+  "primarySources": [
+    {
+      "title": "Pentair MasterTemp 125 official product page",
+      "url": "https://www.pentair.com/pool-spa/products/heaters-heat-pumps/mastertemp-125-high-performance-heater.html",
+      "checkedAt": "2026-12-24T17:18:00.000Z",
+      "observed": "Official product page; 1280px image endpoint only."
+    },
+    {
+      "title": "Pentair 2025–2026 Pool Product Catalog, heaters section",
+      "url": "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/catalogs/2025-pool-product-catalog/low-resolution-pdfs-for-posting-2025-2026-edition/heaters-heat-pumps-2025-2026/sec06_heaters_2025-2026.pdf",
+      "checkedAt": "2026-12-24T17:18:00.000Z",
+      "observed": "Official catalog describes MasterTemp 125, natural-gas model 461059; embedded photo original not dimension-verified."
+    },
+    {
+      "title": "Hayward Universal H-Series official 2026 brochure",
+      "url": "https://commerce.hayward-pool-assets.com/magento/2026/HS500FDN/LITUHSBRO26_Universal_H_Series_Brochure_DIGITAL_a3e3.pdf",
+      "checkedAt": "2026-12-24T17:18:00.000Z",
+      "observed": "Official current product-family source; exact Canadian product photo and native size not verified."
+    }
+  ],
+  "priorHold": "operations/media-preflight-2026-12-23.json",
+  "imageGeneration": {
+    "attempted": false,
+    "reason": "No site-scoped Fal tool/runtime or verifiable budget connection was available; the site policy does not authorize substituting another image provider."
+  },
+  "queueRemainder": {
+    "order7": {
+      "status": "retained-attempt-ceiling",
+      "attempts": 3
+    },
+    "eligibleDistinctAlternative": false
+  },
+  "productionAccess": {
+    "existingDec23VercelDeploymentArticleFetch": {
+      "http": 200,
+      "url": "https://gasfitter-2x171auhq-colins-projects-208e3ca1.vercel.app/oakridge-gas-cooktop-electrical-panel-assessment/"
+    },
+    "customDomainDirectCheck": "unavailable: local resolver returned curl DNS resolution failure; no browser surface available"
+  },
+  "publicationCount": 0
+}

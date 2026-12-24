@@ -934,15 +934,13 @@
     }
   ],
   "lastScheduledRun": {
-    "at": "2026-12-23T17:03:06.250390+00:00",
+    "at": "2026-12-24T17:18:00.000Z",
     "automationId": "publish-daily-vancouver-gas-guide",
-    "date": "2026-12-23",
-    "order": 35,
-    "outcome": "published-production-verified",
-    "proofRef": "operations/publishing-run-2026-12-23.json",
-    "sourceCommit": "4fdb3232a307197ea59d950811fe8afe7053e06e",
-    "deploymentId": "dpl_CUV9k3xZUS7NQpcYU6U8yF8qDiGM",
-    "verifiedAt": "2026-12-23T17:06:05.065616+00:00"
+    "date": "2026-12-24",
+    "order": 24,
+    "outcome": "failed-item-media-preflight",
+    "proofRef": "operations/publishing-run-2026-12-24.json",
+    "sourceHeadBeforeFinish": "8dddc9a8dd3e463cc69a28e40d3e8900885cbdae"
   },
   "featuredImageStandard": {
     "required": "One story-specific featured image used for the article hero, journal card and social preview. Prefer credited official manufacturer photography. Use a clearly labelled original editorial illustration if there is no suitable photograph.",
